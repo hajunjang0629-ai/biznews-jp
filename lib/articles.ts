@@ -15,6 +15,450 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: "musk-s-spacex-denies-post-report-iran-us-161a10f3",
+    title: "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+    titleJa: "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+    summaryJa: "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
+    bodyOriginal: `Elon Musk's SpaceX on Sunday denied a Washington Post report that said Iranian forces used the company's Starlink satellite internet service to attack the U.S. military, demanding a retraction and apology from the newspaper.
+"We have no evidence either internally or from the Pentagon that Starlink was used by Iranian forces. Because it never happened," SpaceX said in a statement on X, calling the report "patently false."
+The Pentagon also disputed elements of the Post report, which comes as congressional Democrats prepare to intensify scrutiny of Musk's businesses when they take control of Congress in January.
+The Post reported Saturday, citing four people familiar with the operations, that Iran exploited Starlink to support its military campaign against U.S. forces. Musk learned of the unauthorized use in March, the newspaper reported.
+A classified U.S. Central Command report provided to Defense Secretary Pete Hegseth this summer described Iran's military use of the technology, the Post reported.
+"The Department has no record of any Central Command report to the Office of the Secretary of War on this subject," Pentagon spokesman Sean Parnell wrote in a post on X Sunday. His statement did not directly address whether Iranian forces had used Starlink.
+SpaceX said it had disputed the newspaper's reporting weeks before publication. The Post said in its Saturday article that Musk and SpaceX had not responded to multiple requests for comment about the alleged misuse of its services.
+Rep. Jim Himes, D-Conn., the incoming chairman of the House Intelligence Committee, told CNN's "State of the Union" on Sunday that Iran's alleged use of Starlink was "on the list of things that SpaceX needs to answer for."
+"We need to really understand if and how the Iranians might have been able to use that service to target our people," Himes said.
+Himes has already threatened to withdraw support for funding SpaceX-developed military systems, demanding in a Nov. 20 letter to Musk that the company explain who ordered restrictions on Ukraine's access to Starshield, the military counterpart to Starlink.
+Ukrainian President Volodymyr Zelenskyy said earlier this month that SpaceX's military-grade satellite internet service continued to operate under speed limits in parts of the country, compromising its ability to defend itself against Russia.
+Himes wrote that the situation in Ukraine "calls into question every contract the U.S. Government has with SpaceX."
+SpaceX secured at least $6.78 billion in federal work this year through Oct. 1, nearly twice its total for all of 2024, according to FedScout data previously reported by CNBC.
+Starlink is not licensed to operate in Iran but has helped Iranian dissidents circumvent government-imposed internet blackouts. The Trump administration smuggled roughly 6,000 Starlink terminals into Iran following a deadly crackdown on protesters in January, The Wall Street Journal reported in February.`,
+    bodyJa: `Elon Musk's SpaceX on Sunday denied a Washington Post report that said Iranian forces used the company's Starlink satellite internet service to attack the U.S. military, demanding a retraction and apology from the newspaper.
+"We have no evidence either internally or from the Pentagon that Starlink was used by Iranian forces. Because it never happened," SpaceX said in a statement on X, calling the report "patently false."
+The Pentagon also disputed elements of the Post report, which comes as congressional Democrats prepare to intensify scrutiny of Musk's businesses when they take control of Congress in January.
+The Post reported Saturday, citing four people familiar with the operations, that Iran exploited Starlink to support its military campaign against U.S. forces. Musk learned of the unauthorized use in March, the newspaper reported.
+A classified U.S. Central Command report provided to Defense Secretary Pete Hegseth this summer described Iran's military use of the technology, the Post reported.
+"The Department has no record of any Central Command report to the Office of the Secretary of War on this subject," Pentagon spokesman Sean Parnell wrote in a post on X Sunday. His statement did not directly address whether Iranian forces had used Starlink.
+SpaceX said it had disputed the newspaper's reporting weeks before publication. The Post said in its Saturday article that Musk and SpaceX had not responded to multiple requests for comment about the alleged misuse of its services.
+Rep. Jim Himes, D-Conn., the incoming chairman of the House Intelligence Committee, told CNN's "State of the Union" on Sunday that Iran's alleged use of Starlink was "on the list of things that SpaceX needs to answer for."
+"We need to really understand if and how the Iranians might have been able to use that service to target our people," Himes said.
+Himes has already threatened to withdraw support for funding SpaceX-developed military systems, demanding in a Nov. 20 letter to Musk that the company explain who ordered restrictions on Ukraine's access to Starshield, the military counterpart to Starlink.
+Ukrainian President Volodymyr Zelenskyy said earlier this month that SpaceX's military-grade satellite internet service continued to operate under speed limits in parts of the country, compromising its ability to defend itself against Russia.
+Himes wrote that the situation in Ukraine "calls into question every contract the U.S. Government has with SpaceX."
+SpaceX secured at least $6.78 billion in federal work this year through Oct. 1, nearly twice its total for all of 2024, according to FedScout data previously reported by CNBC.
+Starlink is not licensed to operate in Iran but has helped Iranian dissidents circumvent government-imposed internet blackouts. The Trump administration smuggled roughly 6,000 Starlink terminals into Iran following a deadly crackdown on protesters in January, The Wall Street Journal reported in February.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+    publishedAt: "2026-11-29T20:10:34+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 7,
+  },
+  {
+    id: "polls-close-in-spain-s-election-that-cou-01c6ca33",
+    title: "Polls close in Spain’s election that could pull Madrid closer to Trump’s Washington",
+    titleJa: "Polls close in Spain’s election that could pull Madrid closer to Trump’s Washington",
+    summaryJa: "Polls closed on Sunday for a snap election in Spain that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
+    bodyOriginal: `Polls closed on Sunday in Spain's snap election that could bring down socialist Prime Minister Pedro Sánchez, who has repeatedly clashed with U.S. President Donald Trump.
+Turnout was on track to be one of the highest ever, reaching 68% at 6 p.m. local time, Reuters reported, citing interior ministry data. Sanchez, who has tried to mobilize left-wing voters, has said a turnout of 75% or more would favor the left.
+It could also put the far right in government for the first time in the country's modern democratic era.
+Opinion polls point to a victory for the center-right Popular Party, and it could win a majority with far-right Vox, according to Reuters. A government led by the PP could shift Spain's approach to Washington, Beijing and NATO.
+It's the first test of whether Europe's mainstream conservatives are willing to bring the far right into government, ahead of elections in France and Poland next year.
+Housing, cost of living in focus
+Despite Spain's economy growing 2.7% year over year in the third quarter, more than twice the euro zone's 1.3%, the campaign has been dominated by housing and cost-of-living crises.
+Inflation soared to 4.9% in the year to October, above a euro zone average of 4%. November's flash estimate published Friday showed Spanish inflation cooling to 4.1%, still well above the 2.3% reading at the start of the year. In an October YouGov survey, 53% of respondents named housing one of the country's two most important issues.
+Home purchase prices nearly doubled in the decade to the second quarter of 2026, according to Eurostat. In 2025, house prices rose nearly three times as fast as household incomes, the European Commission said.
+Nationwide protests began after an 87-year-old woman died two weeks after being evicted from her Madrid apartment in September.
+Sánchez called the snap election after lawmakers rejected two government decrees designed to broaden housing protections, including limiting rent increases and blocking certain evictions and automatic lease renewals. Congress later ratified a revised version of one decree, limiting rent increases and evictions in some circumstances.
+Sánchez's 'anti-Trump' campaign
+Sánchez has made a name for himself internationally after clashing with Trump over NATO spending, the war in Gaza and Spain's refusal to let U.S. forces use its bases for operations against Iran. Trump even threatened to cut off "all trade" with Spain during the dispute over the bases.
+At a Nov. 21 rally in Tenerife, Sánchez asked: "What good has President Trump brought to the United States and, by extension, to the world?"
+He has also told voters that the PP and Vox would roll back government cost-of-living assistance. Days before the election, Sánchez's government approved 1.21 billion euros ($1.33 billion) to extend public transport discounts through 2027 and approved a general pay increase of up to 4.5% for 2027.
+But in a final pre-election survey for El Español on Nov. 23, 66% of respondents gave Sánchez a failing grade and 29.5% a passing one. His government has faced scrutiny over its handling of the Ceuta migrant crisis, two deadly train collisions this year and corruption cases involving people close to the prime minister.
+PP leader Alberto Núñez Feijóo, the current favorite to replace Sánchez, has made alleged government corruption and inflation central to his campaign. At a Nov. 22 rally in Murcia, he said the government wanted voters to forget "that inflation is eating into your pay check, that you can't afford a home, that you're paying more than ever for everything."
+The PP led the final El País polling average, published Nov. 24, with 31.4%, followed by Sánchez's Socialists at 29.1% and Vox at 17.9%. Several seat projections put the PP and Vox above the 176 seats needed for a majority in the 350-seat lower house. If Vox joins a government, it would be the first far-right party to do so since Spain returned to democracy after Francisco Franco, the dictator who ruled for 40 years, died in 1975.
+PP looks to market solutions to housing crisis
+The PP wants to repeal the 2023 housing law and scrap rent caps in designated high-pressure areas. It proposes speeding up construction permits and lowering taxes on first homes for buyers under 40. Vox also wants to repeal the housing law and would prioritize Spanish citizens for subsidized housing and public services.
+Sánchez's Socialists want to extend renter protections and make at least a quarter of new homes public or permanently price-restricted. It would use proceeds from a bank levy to support housing, which it says will raise a further $1.5 billion. The PP has pledged to scrap this.
+The PP also favors easing climate rules, extending the life of nuclear plants and replacing a decree that sets tight new renewable-power requirements on data centers with large new grid connections.
+Immigration could weigh on PP-Vox coalition
+A PP-Vox coalition would have its tensions, with immigration likely to be a major pressure point as Vox has an increasingly hard line on deportation and the militarization of some borders. The parties clashed in regional governments over the distribution of unaccompanied migrant children, leading Vox to quit several coalitions in 2024.
+Immigration has since gained more prominence amid the government's handling of reports that more than 70,000 people crossed from Morocco into the Spanish enclave of Ceuta on July 30 and 31.
+"Immigration has played a significant role in supporting Spain's recent growth, a strong role for Vox could complicate the government's ability to sustain that," said Jess Middleton, senior Europe analyst at risk intelligence company Verisk Maplecroft.
+The parties also differ on defense commitments: both support more investment, but neither has committed to NATO's target of spending 5% of GDP on defense. The PP pledges closer NATO cooperation, while Vox puts greater emphasis on border security.
+The PP favors closer integration with the European Union, while Vox wants more independence from it. The success or failure of a PP-Vox partnership will also have wider lessons for Europe "where long-standing firewalls against far-right parties are coming under strain," added Middleton, pointing to the rise of Germany's AfD and the prospect of Marine Le Pen potentially winning next year's election in France.
+U.S.-Spain relations
+A shift to the right could improve relations between the U.S. and Spain. Sánchez used his tenure to strengthen ties with Beijing, the country's largest goods trading partner outside the EU.
+The U.S. remained Spain's largest source of foreign direct investment. Flows more than doubled to 11.6 billion euros in the 12 months through June 2026, from 5.1 billion euros in the previous 12 months, according to Spain's Economy Ministry.
+Carla Hobbs, head of the European Council on Foreign Relations' Madrid office, expects a PP-led government to seek closer ties with Washington and bring its China policy more in line with the EU's. Vox could complicate that. The first test for Washington would be whether a new government changes Spain's position on defense spending or the use of its bases.
+— CNBC's Terri Cullen contributed to this report.`,
+    bodyJa: `Polls closed on Sunday in Spain's snap election that could bring down socialist Prime Minister Pedro Sánchez, who has repeatedly clashed with U.S. President Donald Trump.
+Turnout was on track to be one of the highest ever, reaching 68% at 6 p.m. local time, Reuters reported, citing interior ministry data. Sanchez, who has tried to mobilize left-wing voters, has said a turnout of 75% or more would favor the left.
+It could also put the far right in government for the first time in the country's modern democratic era.
+Opinion polls point to a victory for the center-right Popular Party, and it could win a majority with far-right Vox, according to Reuters. A government led by the PP could shift Spain's approach to Washington, Beijing and NATO.
+It's the first test of whether Europe's mainstream conservatives are willing to bring the far right into government, ahead of elections in France and Poland next year.
+Housing, cost of living in focus
+Despite Spain's economy growing 2.7% year over year in the third quarter, more than twice the euro zone's 1.3%, the campaign has been dominated by housing and cost-of-living crises.
+Inflation soared to 4.9% in the year to October, above a euro zone average of 4%. November's flash estimate published Friday showed Spanish inflation cooling to 4.1%, still well above the 2.3% reading at the start of the year. In an October YouGov survey, 53% of respondents named housing one of the country's two most important issues.
+Home purchase prices nearly doubled in the decade to the second quarter of 2026, according to Eurostat. In 2025, house prices rose nearly three times as fast as household incomes, the European Commission said.
+Nationwide protests began after an 87-year-old woman died two weeks after being evicted from her Madrid apartment in September.
+Sánchez called the snap election after lawmakers rejected two government decrees designed to broaden housing protections, including limiting rent increases and blocking certain evictions and automatic lease renewals. Congress later ratified a revised version of one decree, limiting rent increases and evictions in some circumstances.
+Sánchez's 'anti-Trump' campaign
+Sánchez has made a name for himself internationally after clashing with Trump over NATO spending, the war in Gaza and Spain's refusal to let U.S. forces use its bases for operations against Iran. Trump even threatened to cut off "all trade" with Spain during the dispute over the bases.
+At a Nov. 21 rally in Tenerife, Sánchez asked: "What good has President Trump brought to the United States and, by extension, to the world?"
+He has also told voters that the PP and Vox would roll back government cost-of-living assistance. Days before the election, Sánchez's government approved 1.21 billion euros ($1.33 billion) to extend public transport discounts through 2027 and approved a general pay increase of up to 4.5% for 2027.
+But in a final pre-election survey for El Español on Nov. 23, 66% of respondents gave Sánchez a failing grade and 29.5% a passing one. His government has faced scrutiny over its handling of the Ceuta migrant crisis, two deadly train collisions this year and corruption cases involving people close to the prime minister.
+PP leader Alberto Núñez Feijóo, the current favorite to replace Sánchez, has made alleged government corruption and inflation central to his campaign. At a Nov. 22 rally in Murcia, he said the government wanted voters to forget "that inflation is eating into your pay check, that you can't afford a home, that you're paying more than ever for everything."
+The PP led the final El País polling average, published Nov. 24, with 31.4%, followed by Sánchez's Socialists at 29.1% and Vox at 17.9%. Several seat projections put the PP and Vox above the 176 seats needed for a majority in the 350-seat lower house. If Vox joins a government, it would be the first far-right party to do so since Spain returned to democracy after Francisco Franco, the dictator who ruled for 40 years, died in 1975.
+PP looks to market solutions to housing crisis
+The PP wants to repeal the 2023 housing law and scrap rent caps in designated high-pressure areas. It proposes speeding up construction permits and lowering taxes on first homes for buyers under 40. Vox also wants to repeal the housing law and would prioritize Spanish citizens for subsidized housing and public services.
+Sánchez's Socialists want to extend renter protections and make at least a quarter of new homes public or permanently price-restricted. It would use proceeds from a bank levy to support housing, which it says will raise a further $1.5 billion. The PP has pledged to scrap this.
+The PP also favors easing climate rules, extending the life of nuclear plants and replacing a decree that sets tight new renewable-power requirements on data centers with large new grid connections.
+Immigration could weigh on PP-Vox coalition
+A PP-Vox coalition would have its tensions, with immigration likely to be a major pressure point as Vox has an increasingly hard line on deportation and the militarization of some borders. The parties clashed in regional governments over the distribution of unaccompanied migrant children, leading Vox to quit several coalitions in 2024.
+Immigration has since gained more prominence amid the government's handling of reports that more than 70,000 people crossed from Morocco into the Spanish enclave of Ceuta on July 30 and 31.
+"Immigration has played a significant role in supporting Spain's recent growth, a strong role for Vox could complicate the government's ability to sustain that," said Jess Middleton, senior Europe analyst at risk intelligence company Verisk Maplecroft.
+The parties also differ on defense commitments: both support more investment, but neither has committed to NATO's target of spending 5% of GDP on defense. The PP pledges closer NATO cooperation, while Vox puts greater emphasis on border security.
+The PP favors closer integration with the European Union, while Vox wants more independence from it. The success or failure of a PP-Vox partnership will also have wider lessons for Europe "where long-standing firewalls against far-right parties are coming under strain," added Middleton, pointing to the rise of Germany's AfD and the prospect of Marine Le Pen potentially winning next year's election in France.
+U.S.-Spain relations
+A shift to the right could improve relations between the U.S. and Spain. Sánchez used his tenure to strengthen ties with Beijing, the country's largest goods trading partner outside the EU.
+The U.S. remained Spain's largest source of foreign direct investment. Flows more than doubled to 11.6 billion euros in the 12 months through June 2026, from 5.1 billion euros in the previous 12 months, according to Spain's Economy Ministry.
+Carla Hobbs, head of the European Council on Foreign Relations' Madrid office, expects a PP-led government to seek closer ties with Washington and bring its China policy more in line with the EU's. Vox could complicate that. The first test for Washington would be whether a new government changes Spain's position on defense spending or the use of its bases.
+— CNBC's Terri Cullen contributed to this report.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+    publishedAt: "2026-11-29T20:05:52+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "hunger-games-feasts-at-lackluster-thank-9215ab36",
+    title: "'Hunger Games' feasts at lackluster Thanksgiving box office",
+    titleJa: "'Hunger Games' feasts at lackluster Thanksgiving box office",
+    summaryJa: "The Thanksgiving holiday generated an estimated $217 million in ticket sales, one of the lowest hauls in modern cinematic history, according to Rentrak.",
+    bodyOriginal: `The Thanksgiving box office was more famine than feast this year.
+The five-day holiday, which spans Wednesday through Sunday, generated an estimated $217 million in ticket sales, one of the lowest hauls in modern cinematic history, according to data from Rentrak.
+Since 2000, only eight Thanksgiving box offices have generated less than $220 million in receipts.
+The four years between 2020 and 2023 struggled because of pandemic restrictions and production shutdowns, while the first three years of the '00s likely saw smaller hauls due to lower ticket prices. Prior to the pandemic, this holiday period averaged around $250 million in ticket sales.
+"Only two Thanksgiving frames have ever crossed $300 million," Paul Dergarabedian, head of marketplace trends at Rentrak, told CNBC. "And only one of those has crossed $400 million. This year is much more in line with the $200 million range we've seen over the years, albeit at the lower end of it."
+Lionsgate's "Hunger Games: Sunrise on the Reaping" led the pack with $83.5 million during the five-day spread, outpacing newcomers like Disney's "Hexed," Universal's "Focker-in-Law," Angel Studios' "Hershey" and Netflix's "The Further Mis-Adventures of Cliff Booth."
+"Measuring up to the strong holiday results of the past two years was always going to be a tall order considering the dominance of Wicked and Disney animated sequels at the time," Shawn Robbins, director of analytics at Fandango and founder of Box Office Theory, told CNBC. "That said, this year delivered on expectations all around with a variety of movies in the market, franchises to originals to indies."
+A change in tradition
+Since the pandemic, the Thanksgiving holiday box office has seesawed from an all-time low of $21 million in 2020 to a historic $425 million in 2024. The earlier years were marred by fewer releases because of production shutdowns, lower foot traffic due to health protocols, and a lack of vaccines.
+As the box office righted itself, studios saw audience habits change. Moviegoers began gravitating towards known intellectual properties as ticket prices inflated and took fewer chances on original content unless word of mouth was strong.
+And that became even more apparent during the Thanksgiving holiday. Prior to the pandemic, the five-day period was synonymous with the release of a blockbuster Disney animated film and was typically when the company launched a new franchise. Thanksgiving has been host to the debuts of "Frozen," "Coco," "Moana" and "Tangled," among others.
+These days, Disney has struggled to connect with audiences through original films. "Moana 2," "Zootopia 2," "Toy Story 5," and "Inside Out 2" all generated more than $1 billion at the global box office, while its original stories have struggled, with 2026's "Hoppers" being the only one to generate more than $255 million globally with its $389 million haul.
+In 2024, "Moana 2" opened over the Thanksgiving holiday to a record $225.4 million domestically. "Zootopia 2" debuted in 2025 with nearly $159 million in ticket sales during the same period. Meanwhile, this year, "Hexed" generated $32 million during its launch over the five-day holiday.
+"Clearly Disney's 'Hexed,' an original film, didn't have the same gravitational pull as last year's 'Zootopia 2' or 'Moana 2' the year before, both sequels to movies audiences already knew and loved," Dergarabedian said.
+A strong finish
+While the 2026 Thanksgiving period was not as robust as in previous years, steady foot traffic and a diverse slate of theatrical releases bode well for the overall annual box office haul.
+"December could be historic," Dergarabedian said. "The domestic box office could cross $10 billion for the first time since 2019, and with 'Avengers: Doomsday' and 'Dune: Part Three' opening together Dec. 18, we could be looking at one of the biggest domestic box office weekends ever, with a shot at the record."
+Through Sunday, the domestic box office is estimated at $9.22 billion, up more than 18% compared to the same period in 2025. While that figure lags about 9% behind 2019, the marker for pre-pandemic success, the annual haul is just about $770 million away from crossing the $10 billion mark.
+"The sustained excellent performance by 'The Hunger Games: Sunrise on the Reaping' is a major anchor as 2026 continues pacing to fly far beyond the $10 billion threshold with Avengers, Dune, Jumanji and other Christmas releases still around the corner," Fandango's Robbins said.
+Disclosure: CNBC and Fandango are divisions of Versant Media.`,
+    bodyJa: `The Thanksgiving box office was more famine than feast this year.
+The five-day holiday, which spans Wednesday through Sunday, generated an estimated $217 million in ticket sales, one of the lowest hauls in modern cinematic history, according to data from Rentrak.
+Since 2000, only eight Thanksgiving box offices have generated less than $220 million in receipts.
+The four years between 2020 and 2023 struggled because of pandemic restrictions and production shutdowns, while the first three years of the '00s likely saw smaller hauls due to lower ticket prices. Prior to the pandemic, this holiday period averaged around $250 million in ticket sales.
+"Only two Thanksgiving frames have ever crossed $300 million," Paul Dergarabedian, head of marketplace trends at Rentrak, told CNBC. "And only one of those has crossed $400 million. This year is much more in line with the $200 million range we've seen over the years, albeit at the lower end of it."
+Lionsgate's "Hunger Games: Sunrise on the Reaping" led the pack with $83.5 million during the five-day spread, outpacing newcomers like Disney's "Hexed," Universal's "Focker-in-Law," Angel Studios' "Hershey" and Netflix's "The Further Mis-Adventures of Cliff Booth."
+"Measuring up to the strong holiday results of the past two years was always going to be a tall order considering the dominance of Wicked and Disney animated sequels at the time," Shawn Robbins, director of analytics at Fandango and founder of Box Office Theory, told CNBC. "That said, this year delivered on expectations all around with a variety of movies in the market, franchises to originals to indies."
+A change in tradition
+Since the pandemic, the Thanksgiving holiday box office has seesawed from an all-time low of $21 million in 2020 to a historic $425 million in 2024. The earlier years were marred by fewer releases because of production shutdowns, lower foot traffic due to health protocols, and a lack of vaccines.
+As the box office righted itself, studios saw audience habits change. Moviegoers began gravitating towards known intellectual properties as ticket prices inflated and took fewer chances on original content unless word of mouth was strong.
+And that became even more apparent during the Thanksgiving holiday. Prior to the pandemic, the five-day period was synonymous with the release of a blockbuster Disney animated film and was typically when the company launched a new franchise. Thanksgiving has been host to the debuts of "Frozen," "Coco," "Moana" and "Tangled," among others.
+These days, Disney has struggled to connect with audiences through original films. "Moana 2," "Zootopia 2," "Toy Story 5," and "Inside Out 2" all generated more than $1 billion at the global box office, while its original stories have struggled, with 2026's "Hoppers" being the only one to generate more than $255 million globally with its $389 million haul.
+In 2024, "Moana 2" opened over the Thanksgiving holiday to a record $225.4 million domestically. "Zootopia 2" debuted in 2025 with nearly $159 million in ticket sales during the same period. Meanwhile, this year, "Hexed" generated $32 million during its launch over the five-day holiday.
+"Clearly Disney's 'Hexed,' an original film, didn't have the same gravitational pull as last year's 'Zootopia 2' or 'Moana 2' the year before, both sequels to movies audiences already knew and loved," Dergarabedian said.
+A strong finish
+While the 2026 Thanksgiving period was not as robust as in previous years, steady foot traffic and a diverse slate of theatrical releases bode well for the overall annual box office haul.
+"December could be historic," Dergarabedian said. "The domestic box office could cross $10 billion for the first time since 2019, and with 'Avengers: Doomsday' and 'Dune: Part Three' opening together Dec. 18, we could be looking at one of the biggest domestic box office weekends ever, with a shot at the record."
+Through Sunday, the domestic box office is estimated at $9.22 billion, up more than 18% compared to the same period in 2025. While that figure lags about 9% behind 2019, the marker for pre-pandemic success, the annual haul is just about $770 million away from crossing the $10 billion mark.
+"The sustained excellent performance by 'The Hunger Games: Sunrise on the Reaping' is a major anchor as 2026 continues pacing to fly far beyond the $10 billion threshold with Avengers, Dune, Jumanji and other Christmas releases still around the corner," Fandango's Robbins said.
+Disclosure: CNBC and Fandango are divisions of Versant Media.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html",
+    publishedAt: "2026-11-29T19:55:37+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "my-husband-secretly-sends-his-ex-wife-1-62497597",
+    title: "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
+    titleJa: "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
+    summaryJa: "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”",
+    bodyOriginal: `“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”`,
+    bodyJa: `“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”`,
+    source: "MarketWatch",
+    sourceUrl: "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
+    publishedAt: "2026-11-29T15:15:00+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.mktw.net/im-93318812",
+    readTime: 2,
+  },
+  {
+    id: "netflix-s-gaming-strategy-is-maturing-wi-e54a32ed",
+    title: "Netflix's gaming strategy is maturing. Will it pay off?",
+    titleJa: "Netflix's gaming strategy is maturing. Will it pay off?",
+    summaryJa: "Netflix has narrowed its gaming push to four areas as it seeks stronger engagement, retention and a clearer payoff from games.",
+    bodyOriginal: `In a January 2019 shareholder letter, Netflix wrote, "We compete with, and lose to, Fortnite more than HBO."
+The implications were clear: Video games claim a share of users' time that Netflix wanted to win. Americans have cumulatively spent more than 2 billion minutes per day in 2026 playing video games on their TVs, according to Nielsen. Take-Two's long-awaited Grand Theft Auto VI, released on Nov. 19, was played for more than 40 billion minutes on PlayStation 5s alone in its first weekend. It generated $3.79 billion in retail sales in a single day.
+Netflix initially launched just five original mobile games in November 2021 and has since debuted more than 100 titles in a bid to capture and keep gamers on the platform. The company's co-CEO Greg Peters, who was chief operating officer and chief product officer when Netflix launched its gaming efforts, described that original strategy as "taking a bunch of different approaches to try and be successful in that space."
+Now, Netflix says its gaming division has matured. And executives say they are poised to take advantage of an industry that they estimate at $150 billion in consumer spending, excluding revenue from China and Russia.
+"We're scratching the surface in terms of what we think the total potential of the space offers for us," Peters said in the company's July earnings call. "We've been building some solid foundations and now we're seeing exciting positive signals."
+Netflix has narrowed its focus to four gaming areas: narrative titles based on the streamer's existing franchises, mainstream games, kids' games and party games. It's also expanding beyond mobile into games that can be played on living room TVs in an effort to broaden its appeal.
+The company has previously licensed hit releases, including Take-Two's Red Dead Redemption and earlier installments of the Grand Theft Auto franchise, though the latter have since been removed. It's developed mobile games based on popular series such as Squid Game: Unleashed and Black Mirror: Thronglets. And it most recently launched a gaming app exclusively for kids called Playground.
+Momentum in gaming could help Netflix stave off investor concerns about stagnating viewing hours at a time when the leading streamer is searching for growth.
+Chasing engagement
+Netflix stock is down more than 35% this year. And though the company said in its most recent earnings report that engagement was "healthy," it also acknowledged concerns about its viewing hour growth in the U.S.
+"To be clear, we want to grow view hours faster. We're not satisfied. We're working on it," Chief Financial Officer Spencer Neumann said in the October earnings call.
+The company has faced increasing competition from YouTube and suffered from a relative lack of hit movies and television shows.
+The company revealed plans on Oct. 14 to cut roughly 6% of its employees. It also replaced its longtime Chief Content Officer Bela Bajaria and film chief Dan Lin in an executive shake-up.
+Many on Wall Street say Netflix needs new ways to engage its subscribers.
+"Anything they could do to touch consumers, members in more ways is something they're interested in pursuing," LightShed Partners media and technology analyst Brandon Ross told CNBC. "I don't think of this as being any different than some of Netflix's other endeavors into podcasts or creators."
+"What I do think is that it's much more difficult for them to pull off than other forms of video and audio content," he added.
+Ross said his skepticism stems from a history of entertainment companies trying and failing to develop video games.
+"It's been notoriously hard for non-game companies to build gaming studio DNA," he said. "It's just a different culture, a different form of content creation. It hasn't worked."
+Disney established its own video game publishing division, called Disney Interactive, in 1994, but closed that business in 2016. Then-CEO Bob Iger said at the time, "We did not have enough confidence in the business in terms of it being stable enough to stay in it."
+Instead, Disney now primarily licenses its storylines and characters to developers such as Electronic Arts and Sony's Insomniac Games. And in 2024, Disney invested $1.5 billion in Fortnite developer Epic Games.
+Warner Bros. Games, now a part of Skydance, has had breakout hits such as Hogwarts Legacy, but that company has also "really had their ups and downs," according to Ross.
+And unlike at Netflix, games from Warner Bros. are not bundled into streaming subscriptions.
+Choose your own adventure
+Netflix stands apart from other entertainment giants through its efforts to include gaming in its standard subscription plans and even embed some titles into its already popular streaming platform. But several years in, Netflix gaming hasn't yet caught significant traction.
+Netflix gaming attracted roughly 1.7 million daily active users as of the third quarter, according to data from Apptopia. That's less than 1% of Netflix's most recently stated subscriber count of 325 million, reported in January.
+It's also down from an average of 2.2 million daily players in September 2023, even though Netflix has gained subscribers and reformulated its gaming strategy since then.
+In the early years of its gaming rollout, Netflix built out its offering through the acquisitions of video game developers Night School Studio, in September 2021, and Next Games and Boss Fight Entertainment, both in March 2022. Netflix bought Next Games for about $72 million. Terms of the other deals weren't disclosed.
+"We've been doing these small acquisitions to build up the know-how and the creative chops to be able to make some really great gains," co-founder and then-co-CEO Reed Hastings said during an April 2022 earnings call.
+The investments helped Netflix more than triple its offerings in a year, expanding from 24 games in October 2022 to 77 games in October 2023. The titles spanned diverse genres. Some, such as Stranger Things: 1984, were based on Netflix releases. Others, such as Terra Nil or Highwater, featured original storylines. Still others were modeled after physical card games, such as Solitaire.
+By September 2023, global users had downloaded Netflix mobile games a total of 70.5 million times, according to data from Apptopia, a relatively small reach compared with Netflix's general audience and the number of titles it offered.
+"Our current scale and frankly, our current investment level are both very, very, very small relative to our overall content spend and engagement," Peters told investors in October 2023. "Now our job is to incrementally scale to the place where games have a material impact on the business."
+By the end of 2025, Netflix had shuttered or sold several of its in-house video game studios in what Peters called a "less is more strategy."
+The company's narrowed focus coincided with its launch of cloud gaming, which allows users to play Netflix's games on their TVs through the traditional Netflix platform, more closely mirroring how avid video game players engage with blockbuster releases.
+In December 2025, the streamer officially rolled out a feature that allowed players to use their phones as controllers. The controller app has been downloaded more than 48 million times from launch through Nov. 18, 2026, according to Apptopia. Downloads peaked in July, with over 9 million downloads in that month alone. The app has been opened 977 million times by users, according to Apptopia.
+Netflix said in July that monthly active players for cloud games had increased 11-fold since October 2025, which Peters called "significantly ahead of the curve that we had for mobile games with even higher retention value."
+Games played on TVs represent about 57%, or 870 million sessions, of total game play on Netflix so far in 2026, according to Apptopia. This has risen significantly since 2023 when TV games made up only 0.2% of total gameplay.
+Netflix's TV game lineup currently features mostly multiplayer party games, such as Scrabble Shake-Up and Pictionary: Game Night, but the company is interested in expanding its portfolio to create narrative, blockbuster games using existing franchises, a person familiar with the company's thinking told CNBC.
+Netflix's narrative horror TV game Unhinged, which features the voice of actress Zoë Kravitz, premiered this summer and teases what is to come from the streamer, according to the person, who asked to remain unnamed in order to discuss internal strategy.
+Netflix has also focused on creating games for children, launching its dedicated app Playground in April. The app features beloved characters from "Peppa Pig," "Sesame Street" and Dr. Seuss stories, as well as characters from Netflix's own films.
+The company began embedding Netflix movies and TV shows within the Playground app earlier this month, allowing kids to play games and watch content without leaving the app.
+Peters said in a July earnings call that engagement in kids' games was up 600% year over year.
+Is it enough?
+LightShed's Ross said he remains "very skeptical" about the future for Netflix's games.
+"The little bit of success that they have had has been on these kind of, like, family games," he said. "But that even hasn't really had legs."
+Ross noted the possibility for artificial intelligence to make game development easier, potentially giving Netflix a surprise hit.
+"Maybe that allows you to take more shots on goal," he said. "You can make a game for much cheaper. You feature it on the home screen of Netflix, and maybe something kind of catches on."
+Still, Brian Pitz, BMO Capital Markets managing director and head of internet and interactive entertainment equity research, told CNBC that for Netflix, games are likely to be just a "nice to have."
+"There'll be little, tiny wins, but none of those wins are going to really move the needle unless they do a more transformational type of deal," he said.
+Mobile games typically don't have the same revenue potential as immersive, blockbuster games, he said. The wildly popular mobile game Candy Crush Saga, for example, is free on the app store, while GTA VI costs $79 for the most basic level, Pitz noted.
+But building a substantial internal gaming studio, one with the capacity to rival major games such as GTA, would be difficult for Netflix, he said.
+"I really believe that M&A is going to be the way for Netflix," he said. "If they really do want to be serious about this, and especially if they want to make hardcore, midcore games, I think it's 80%-20% likely that they're going to have to buy versus build it from scratch."`,
+    bodyJa: `In a January 2019 shareholder letter, Netflix wrote, "We compete with, and lose to, Fortnite more than HBO."
+The implications were clear: Video games claim a share of users' time that Netflix wanted to win. Americans have cumulatively spent more than 2 billion minutes per day in 2026 playing video games on their TVs, according to Nielsen. Take-Two's long-awaited Grand Theft Auto VI, released on Nov. 19, was played for more than 40 billion minutes on PlayStation 5s alone in its first weekend. It generated $3.79 billion in retail sales in a single day.
+Netflix initially launched just five original mobile games in November 2021 and has since debuted more than 100 titles in a bid to capture and keep gamers on the platform. The company's co-CEO Greg Peters, who was chief operating officer and chief product officer when Netflix launched its gaming efforts, described that original strategy as "taking a bunch of different approaches to try and be successful in that space."
+Now, Netflix says its gaming division has matured. And executives say they are poised to take advantage of an industry that they estimate at $150 billion in consumer spending, excluding revenue from China and Russia.
+"We're scratching the surface in terms of what we think the total potential of the space offers for us," Peters said in the company's July earnings call. "We've been building some solid foundations and now we're seeing exciting positive signals."
+Netflix has narrowed its focus to four gaming areas: narrative titles based on the streamer's existing franchises, mainstream games, kids' games and party games. It's also expanding beyond mobile into games that can be played on living room TVs in an effort to broaden its appeal.
+The company has previously licensed hit releases, including Take-Two's Red Dead Redemption and earlier installments of the Grand Theft Auto franchise, though the latter have since been removed. It's developed mobile games based on popular series such as Squid Game: Unleashed and Black Mirror: Thronglets. And it most recently launched a gaming app exclusively for kids called Playground.
+Momentum in gaming could help Netflix stave off investor concerns about stagnating viewing hours at a time when the leading streamer is searching for growth.
+Chasing engagement
+Netflix stock is down more than 35% this year. And though the company said in its most recent earnings report that engagement was "healthy," it also acknowledged concerns about its viewing hour growth in the U.S.
+"To be clear, we want to grow view hours faster. We're not satisfied. We're working on it," Chief Financial Officer Spencer Neumann said in the October earnings call.
+The company has faced increasing competition from YouTube and suffered from a relative lack of hit movies and television shows.
+The company revealed plans on Oct. 14 to cut roughly 6% of its employees. It also replaced its longtime Chief Content Officer Bela Bajaria and film chief Dan Lin in an executive shake-up.
+Many on Wall Street say Netflix needs new ways to engage its subscribers.
+"Anything they could do to touch consumers, members in more ways is something they're interested in pursuing," LightShed Partners media and technology analyst Brandon Ross told CNBC. "I don't think of this as being any different than some of Netflix's other endeavors into podcasts or creators."
+"What I do think is that it's much more difficult for them to pull off than other forms of video and audio content," he added.
+Ross said his skepticism stems from a history of entertainment companies trying and failing to develop video games.
+"It's been notoriously hard for non-game companies to build gaming studio DNA," he said. "It's just a different culture, a different form of content creation. It hasn't worked."
+Disney established its own video game publishing division, called Disney Interactive, in 1994, but closed that business in 2016. Then-CEO Bob Iger said at the time, "We did not have enough confidence in the business in terms of it being stable enough to stay in it."
+Instead, Disney now primarily licenses its storylines and characters to developers such as Electronic Arts and Sony's Insomniac Games. And in 2024, Disney invested $1.5 billion in Fortnite developer Epic Games.
+Warner Bros. Games, now a part of Skydance, has had breakout hits such as Hogwarts Legacy, but that company has also "really had their ups and downs," according to Ross.
+And unlike at Netflix, games from Warner Bros. are not bundled into streaming subscriptions.
+Choose your own adventure
+Netflix stands apart from other entertainment giants through its efforts to include gaming in its standard subscription plans and even embed some titles into its already popular streaming platform. But several years in, Netflix gaming hasn't yet caught significant traction.
+Netflix gaming attracted roughly 1.7 million daily active users as of the third quarter, according to data from Apptopia. That's less than 1% of Netflix's most recently stated subscriber count of 325 million, reported in January.
+It's also down from an average of 2.2 million daily players in September 2023, even though Netflix has gained subscribers and reformulated its gaming strategy since then.
+In the early years of its gaming rollout, Netflix built out its offering through the acquisitions of video game developers Night School Studio, in September 2021, and Next Games and Boss Fight Entertainment, both in March 2022. Netflix bought Next Games for about $72 million. Terms of the other deals weren't disclosed.
+"We've been doing these small acquisitions to build up the know-how and the creative chops to be able to make some really great gains," co-founder and then-co-CEO Reed Hastings said during an April 2022 earnings call.
+The investments helped Netflix more than triple its offerings in a year, expanding from 24 games in October 2022 to 77 games in October 2023. The titles spanned diverse genres. Some, such as Stranger Things: 1984, were based on Netflix releases. Others, such as Terra Nil or Highwater, featured original storylines. Still others were modeled after physical card games, such as Solitaire.
+By September 2023, global users had downloaded Netflix mobile games a total of 70.5 million times, according to data from Apptopia, a relatively small reach compared with Netflix's general audience and the number of titles it offered.
+"Our current scale and frankly, our current investment level are both very, very, very small relative to our overall content spend and engagement," Peters told investors in October 2023. "Now our job is to incrementally scale to the place where games have a material impact on the business."
+By the end of 2025, Netflix had shuttered or sold several of its in-house video game studios in what Peters called a "less is more strategy."
+The company's narrowed focus coincided with its launch of cloud gaming, which allows users to play Netflix's games on their TVs through the traditional Netflix platform, more closely mirroring how avid video game players engage with blockbuster releases.
+In December 2025, the streamer officially rolled out a feature that allowed players to use their phones as controllers. The controller app has been downloaded more than 48 million times from launch through Nov. 18, 2026, according to Apptopia. Downloads peaked in July, with over 9 million downloads in that month alone. The app has been opened 977 million times by users, according to Apptopia.
+Netflix said in July that monthly active players for cloud games had increased 11-fold since October 2025, which Peters called "significantly ahead of the curve that we had for mobile games with even higher retention value."
+Games played on TVs represent about 57%, or 870 million sessions, of total game play on Netflix so far in 2026, according to Apptopia. This has risen significantly since 2023 when TV games made up only 0.2% of total gameplay.
+Netflix's TV game lineup currently features mostly multiplayer party games, such as Scrabble Shake-Up and Pictionary: Game Night, but the company is interested in expanding its portfolio to create narrative, blockbuster games using existing franchises, a person familiar with the company's thinking told CNBC.
+Netflix's narrative horror TV game Unhinged, which features the voice of actress Zoë Kravitz, premiered this summer and teases what is to come from the streamer, according to the person, who asked to remain unnamed in order to discuss internal strategy.
+Netflix has also focused on creating games for children, launching its dedicated app Playground in April. The app features beloved characters from "Peppa Pig," "Sesame Street" and Dr. Seuss stories, as well as characters from Netflix's own films.
+The company began embedding Netflix movies and TV shows within the Playground app earlier this month, allowing kids to play games and watch content without leaving the app.
+Peters said in a July earnings call that engagement in kids' games was up 600% year over year.
+Is it enough?
+LightShed's Ross said he remains "very skeptical" about the future for Netflix's games.
+"The little bit of success that they have had has been on these kind of, like, family games," he said. "But that even hasn't really had legs."
+Ross noted the possibility for artificial intelligence to make game development easier, potentially giving Netflix a surprise hit.
+"Maybe that allows you to take more shots on goal," he said. "You can make a game for much cheaper. You feature it on the home screen of Netflix, and maybe something kind of catches on."
+Still, Brian Pitz, BMO Capital Markets managing director and head of internet and interactive entertainment equity research, told CNBC that for Netflix, games are likely to be just a "nice to have."
+"There'll be little, tiny wins, but none of those wins are going to really move the needle unless they do a more transformational type of deal," he said.
+Mobile games typically don't have the same revenue potential as immersive, blockbuster games, he said. The wildly popular mobile game Candy Crush Saga, for example, is free on the app store, while GTA VI costs $79 for the most basic level, Pitz noted.
+But building a substantial internal gaming studio, one with the capacity to rival major games such as GTA, would be difficult for Netflix, he said.
+"I really believe that M&A is going to be the way for Netflix," he said. "If they really do want to be serious about this, and especially if they want to make hardcore, midcore games, I think it's 80%-20% likely that they're going to have to buy versus build it from scratch."`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
+    publishedAt: "2026-11-29T13:00:01+00:00",
+    category: "マクロ経済",
+    imageUrl: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "harsh-winter-in-europe-could-drive-energ-a9b3ba09",
+    title: "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+    titleJa: "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+    summaryJa: "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+    bodyOriginal: `Harsh winter in Europe could drive energy prices 'even higher', agency boss warns
+- Published
+The head of the International Energy Agency has warned "even higher" energy prices could be on the way if there is a "harsh winter" in Europe.
+Speaking to the BBC's Sunday with Laura Kuenssberg, Fatih Birol said it was "impossible" to imagine the energy system returning to how it was before the Iran war.
+Energy bills are set to soar by 26% for millions of UK households in January 2027 after a surge in gas prices since the war began in February this year pushed up the cap for domestic customers.
+However, Birol warned wholesale prices could go even higher if the conflict, which he called "the largest energy security threat in history", is not resolved.
+Higher global prices feed through to UK domestic energy bills and affect the wider economy, through fuel prices and other rising costs.
+"Oil prices, gas prices, natural gas prices, fertilisers, all of them increased substantially," Birol said.
+"The vase is broken. Once it is broken, you cannot bring it back together," he added.
+"In my view, most importantly, I don't see any credible pathway for the energy system, global energy system goes back where it was before the war."
+Ofgem, the energy regulator for Great Britain, has said forthcoming energy price rises in January have been driven entirely by higher wholesale costs faced by suppliers owing, primarily, to the Iran war.
+Ofgem's energy price cap, adjusted four times a year, aims to protect customers by limiting how much household energy prices can rise in one go.
+Wholesale gas prices, paid by suppliers, were up 33% in the last three months, the period used to set the January to March cap. They have more than doubled since late 2025.
+A typical energy bill, combining gas and electricity, for households will increase by about £37 a month in the first three months of 2027, although the price will depend on how much energy a household uses, so it could be closer to £60 extra a month in winter.
+A household using a typical amount of energy in England, Scotland and Wales and paying by direct debit, would see their annual bill rise from £1,723 to £2,166 if the increase was sustained for a year, Ofgem said.
+Charities and suppliers expect debt to rise and a wave of people to need emergency support.
+The price per unit of energy could go up again in April if, as Birol suggests, wholesale prices continue to rise. The April price cap will be based on what happens to gas prices over the next three months.
+However, overall domestic bills tend to fall in the spring as the weather warms and people switch off their heating.
+Birol told the BBC that "everything will depend on, first of all, if the Strait of Hormuz is going to be opened, and in a convincing way for all the market".
+"If we have a harsh winter in Europe, we may have difficulties. I don't think that we will have shortages, but we may see even higher prices than we have now," he added.
+The energy chief also warned that there had been a 400% increase in the number of attempted cyber attacks on energy infrastructure in recent years.
+The UK government announced in the Autumn Budget that up to 20 million households in England will get a £100 payment from 4 January to help with their energy bills this winter, with equivalent payments in Scotland and Wales.
+Birol's interview will be broadcast on Sunday with Laura Kuenssberg at 09:00 GMT on 29 November on BBC One.
+Get in touch
+How are you being affected by rising energy prices?
+Related topics
+- Published4 days ago
+- Published4 days ago`,
+    bodyJa: `Harsh winter in Europe could drive energy prices 'even higher', agency boss warns
+- Published
+The head of the International Energy Agency has warned "even higher" energy prices could be on the way if there is a "harsh winter" in Europe.
+Speaking to the BBC's Sunday with Laura Kuenssberg, Fatih Birol said it was "impossible" to imagine the energy system returning to how it was before the Iran war.
+Energy bills are set to soar by 26% for millions of UK households in January 2027 after a surge in gas prices since the war began in February this year pushed up the cap for domestic customers.
+However, Birol warned wholesale prices could go even higher if the conflict, which he called "the largest energy security threat in history", is not resolved.
+Higher global prices feed through to UK domestic energy bills and affect the wider economy, through fuel prices and other rising costs.
+"Oil prices, gas prices, natural gas prices, fertilisers, all of them increased substantially," Birol said.
+"The vase is broken. Once it is broken, you cannot bring it back together," he added.
+"In my view, most importantly, I don't see any credible pathway for the energy system, global energy system goes back where it was before the war."
+Ofgem, the energy regulator for Great Britain, has said forthcoming energy price rises in January have been driven entirely by higher wholesale costs faced by suppliers owing, primarily, to the Iran war.
+Ofgem's energy price cap, adjusted four times a year, aims to protect customers by limiting how much household energy prices can rise in one go.
+Wholesale gas prices, paid by suppliers, were up 33% in the last three months, the period used to set the January to March cap. They have more than doubled since late 2025.
+A typical energy bill, combining gas and electricity, for households will increase by about £37 a month in the first three months of 2027, although the price will depend on how much energy a household uses, so it could be closer to £60 extra a month in winter.
+A household using a typical amount of energy in England, Scotland and Wales and paying by direct debit, would see their annual bill rise from £1,723 to £2,166 if the increase was sustained for a year, Ofgem said.
+Charities and suppliers expect debt to rise and a wave of people to need emergency support.
+The price per unit of energy could go up again in April if, as Birol suggests, wholesale prices continue to rise. The April price cap will be based on what happens to gas prices over the next three months.
+However, overall domestic bills tend to fall in the spring as the weather warms and people switch off their heating.
+Birol told the BBC that "everything will depend on, first of all, if the Strait of Hormuz is going to be opened, and in a convincing way for all the market".
+"If we have a harsh winter in Europe, we may have difficulties. I don't think that we will have shortages, but we may see even higher prices than we have now," he added.
+The energy chief also warned that there had been a 400% increase in the number of attempted cyber attacks on energy infrastructure in recent years.
+The UK government announced in the Autumn Budget that up to 20 million households in England will get a £100 payment from 4 January to help with their energy bills this winter, with equivalent payments in Scotland and Wales.
+Birol's interview will be broadcast on Sunday with Laura Kuenssberg at 09:00 GMT on 29 November on BBC One.
+Get in touch
+How are you being affected by rising energy prices?
+Related topics
+- Published4 days ago
+- Published4 days ago`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-11-29T08:54:20+00:00",
+    category: "エネルギー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f571/live/48c622e0-eb7d-11f1-8cf6-ff91d893adb6.jpg",
+    readTime: 9,
+  },
+  {
+    id: "k-beauty-s-global-boom-draws-investors-b-5c23ec54",
+    title: "K-beauty’s global boom draws investors — but can the growth last?",
+    titleJa: "K-beauty’s global boom draws investors — but can the growth last?",
+    summaryJa: "From snail mucin to salmon DNA, K-beauty has become a global superstar, and U.S. investors are testing whether the viral boom is worth cashing in on.",
+    bodyOriginal: `From snail mucin to salmon DNA and high-tech LED wands, K-beauty is hitting shelves in U.S. stores, and investors are now testing whether the viral boom is worth cashing in on.
+U.S. fund manager Guinness Atkinson launched what it says is the country's first-ever K-beauty ETF, KBTY, in November. The fund tracks 25 companies spanning the Korean beauty ecosystem, including popular skincare brand Medicube's owner APR, Cosmax, Kolmar Korea, Cosmecca Korea, and Amorepacific.
+The K-beauty boom has helped put South Korea in the spotlight, with the country overtaking France as the top exporter of cosmetics to the U.S. in 2025, according to the U.S. International Trade Commission.
+Exports of K-beauty products to the U.S. soared 197% between 2020 and 2024, according to a May report from Nielsen IQ. Globally, sales of K-beauty products grew 53% year-on-year and were up 131% from two years ago.
+With exports booming, brands like Medicube, Laneige, COSRX, and Dr Jart are becoming familiar names for U.S. shoppers.
+U.S. shoppers spent $2.8 billion on K-beauty products in the 52 weeks through March 21, with sales up 48% year over year, according to the Nielsen IQ report.
+As K-beauty penetrates the U.S. market and continues to gain global popularity on social media, investors are questioning whether the industry will see long-term gains as tariff swings and fast-moving consumer trends pose potential headwinds.
+"Social media has shown how quickly consumer trends can spill over into financial markets," eToro analyst Gabriel Debach told CNBC.
+However, viral consumer trends don't always translate into long-term growth for investors, Debach said. Pop Mart, the seller of collectible plushies Labubu, saw revenue increase 245% to 250% year on year in the third quarter of 2025. However, its third-quarter revenues in 2026 fell 45% to 50% from a year earlier.
+"What makes K-beauty interesting in the US right now is that the story has moved beyond social-media buzz," Mintel's principal strategist of Beauty & Personal Care, Andrew McDougall, told CNBC. "We're seeing it show up in trade, consumer behaviour and physical retail at the same time.
+"I think that's an important distinction, as viral interest can generate searches and TikTok views, but it's much harder for a fad alone to generate sustained growth in trade flows and retail distribution," he said.
+Korean beauty stocks
+The KBTY ETF includes beauty brands, the manufacturers who make their products, distributors, retailers, and more, according to Guinness Atkinson's research report.
+"The Korean beauty industry runs on a shared industrial system, and that system is the durable competitive advantage," Guinness Atkinson said, adding that Korean beauty brands rent laboratories and factories rather than owning them.
+"The contract manufacturers keep libraries of ready-made, stable formulations a brand can select and customize, handle the regulatory work and the packaging, and will accept orders as small as a thousand units — small enough to test an idea rather than bet the company on it."
+The biggest firm in the fund, APR, has a market cap of about 11.2 trillion Korean won ($8.4 billion), and is up 30% year-to-date. Its shares surged nearly 100% earlier this year ahead of a planned launch of its Medicube products at U.S. Costco stores. The stock gained 362% in 2025.
+Cosmax, a cosmetics manufacturing company, is up 93% year-to-date and has a market cap of 3.6 trillion won. L'Oreal, the world's largest cosmetics company, announced in September that it will collaborate with Cosmax on next-generation beauty research.
+Kolmar Korea, a contract manufacturer that develops and makes cosmetics for other brands, has a market cap of around 3 trillion won, and is up 108% year-to-date.
+Meanwhile, Amorepacific, the nearly 9 trillion-won company behind popular brands COSRX and Laneige, is up 19% this year.
+"Guinness' new ETF offers exposure that is difficult to obtain through traditional Korean equity funds," Debach said.
+He flagged that cosmetics stocks make up only around 1% of South Korea's main index, the KOSPI, which is dominated by stocks like Samsung Electronics and SK Hynix.
+Meanwhile, the iShares MSCI South Korea ETF, which manages almost $20 billion, holds only two of the 25 companies in the new fund, with a combined weight of just 1.07%, Debach added.
+South Korean beauty stocks rallied on Thursday ahead of Black Friday, as K-beauty products dominated Amazon's skincare bestseller rankings globally across the U.S., U.K., Germany, France, Spain, and Italy — as of Nov. 25, according to data compiled by Meritz Securities.
+K-beauty products also ranked high in Amazon's U.S. beauty and personal care category on Friday morning.
+Debach said he expects to see similar products launch in the U.S. and Europe as ETF providers are commercially incentivized to capitalize on emerging trends by launching specialized products with higher fees.
+"What I would watch is whether investors keep putting money into the fund when share prices fall and social media attention moves elsewhere," he added.
+"The US-listed K-pop ETF was liquidated in 2025 despite the worldwide popularity of Korean music. A global consumer phenomenon does not necessarily make for a commercially successful ETF."
+Tariff risk
+Mintel's McDougall warned that one of the risks to long-term K-beauty growth is whether the industry can offset tariff costs.
+"Affordability is another potential tension, as part of K-beauty's appeal has been its ability to offer consumers an unusual combination of innovation, efficacy and accessible pricing," McDougall told CNBC.
+"If tariffs, logistics, regulatory requirements or retail mark-ups significantly raise prices, brands risk weakening one of the reasons consumers were willing to experiment with them in the first place."
+U.S. trade policy has changed repeatedly since 2025, with duties on South Korean goods potentially rising up to 15%, under a proposal announced this week by the Trump administration.
+Guinness Atkinson warned that companies could pass on some of these costs to consumers, potentially eroding K-beauty's price advantage, or absorb it and take a hit to margins.`,
+    bodyJa: `From snail mucin to salmon DNA and high-tech LED wands, K-beauty is hitting shelves in U.S. stores, and investors are now testing whether the viral boom is worth cashing in on.
+U.S. fund manager Guinness Atkinson launched what it says is the country's first-ever K-beauty ETF, KBTY, in November. The fund tracks 25 companies spanning the Korean beauty ecosystem, including popular skincare brand Medicube's owner APR, Cosmax, Kolmar Korea, Cosmecca Korea, and Amorepacific.
+The K-beauty boom has helped put South Korea in the spotlight, with the country overtaking France as the top exporter of cosmetics to the U.S. in 2025, according to the U.S. International Trade Commission.
+Exports of K-beauty products to the U.S. soared 197% between 2020 and 2024, according to a May report from Nielsen IQ. Globally, sales of K-beauty products grew 53% year-on-year and were up 131% from two years ago.
+With exports booming, brands like Medicube, Laneige, COSRX, and Dr Jart are becoming familiar names for U.S. shoppers.
+U.S. shoppers spent $2.8 billion on K-beauty products in the 52 weeks through March 21, with sales up 48% year over year, according to the Nielsen IQ report.
+As K-beauty penetrates the U.S. market and continues to gain global popularity on social media, investors are questioning whether the industry will see long-term gains as tariff swings and fast-moving consumer trends pose potential headwinds.
+"Social media has shown how quickly consumer trends can spill over into financial markets," eToro analyst Gabriel Debach told CNBC.
+However, viral consumer trends don't always translate into long-term growth for investors, Debach said. Pop Mart, the seller of collectible plushies Labubu, saw revenue increase 245% to 250% year on year in the third quarter of 2025. However, its third-quarter revenues in 2026 fell 45% to 50% from a year earlier.
+"What makes K-beauty interesting in the US right now is that the story has moved beyond social-media buzz," Mintel's principal strategist of Beauty & Personal Care, Andrew McDougall, told CNBC. "We're seeing it show up in trade, consumer behaviour and physical retail at the same time.
+"I think that's an important distinction, as viral interest can generate searches and TikTok views, but it's much harder for a fad alone to generate sustained growth in trade flows and retail distribution," he said.
+Korean beauty stocks
+The KBTY ETF includes beauty brands, the manufacturers who make their products, distributors, retailers, and more, according to Guinness Atkinson's research report.
+"The Korean beauty industry runs on a shared industrial system, and that system is the durable competitive advantage," Guinness Atkinson said, adding that Korean beauty brands rent laboratories and factories rather than owning them.
+"The contract manufacturers keep libraries of ready-made, stable formulations a brand can select and customize, handle the regulatory work and the packaging, and will accept orders as small as a thousand units — small enough to test an idea rather than bet the company on it."
+The biggest firm in the fund, APR, has a market cap of about 11.2 trillion Korean won ($8.4 billion), and is up 30% year-to-date. Its shares surged nearly 100% earlier this year ahead of a planned launch of its Medicube products at U.S. Costco stores. The stock gained 362% in 2025.
+Cosmax, a cosmetics manufacturing company, is up 93% year-to-date and has a market cap of 3.6 trillion won. L'Oreal, the world's largest cosmetics company, announced in September that it will collaborate with Cosmax on next-generation beauty research.
+Kolmar Korea, a contract manufacturer that develops and makes cosmetics for other brands, has a market cap of around 3 trillion won, and is up 108% year-to-date.
+Meanwhile, Amorepacific, the nearly 9 trillion-won company behind popular brands COSRX and Laneige, is up 19% this year.
+"Guinness' new ETF offers exposure that is difficult to obtain through traditional Korean equity funds," Debach said.
+He flagged that cosmetics stocks make up only around 1% of South Korea's main index, the KOSPI, which is dominated by stocks like Samsung Electronics and SK Hynix.
+Meanwhile, the iShares MSCI South Korea ETF, which manages almost $20 billion, holds only two of the 25 companies in the new fund, with a combined weight of just 1.07%, Debach added.
+South Korean beauty stocks rallied on Thursday ahead of Black Friday, as K-beauty products dominated Amazon's skincare bestseller rankings globally across the U.S., U.K., Germany, France, Spain, and Italy — as of Nov. 25, according to data compiled by Meritz Securities.
+K-beauty products also ranked high in Amazon's U.S. beauty and personal care category on Friday morning.
+Debach said he expects to see similar products launch in the U.S. and Europe as ETF providers are commercially incentivized to capitalize on emerging trends by launching specialized products with higher fees.
+"What I would watch is whether investors keep putting money into the fund when share prices fall and social media attention moves elsewhere," he added.
+"The US-listed K-pop ETF was liquidated in 2025 despite the worldwide popularity of Korean music. A global consumer phenomenon does not necessarily make for a commercially successful ETF."
+Tariff risk
+Mintel's McDougall warned that one of the risks to long-term K-beauty growth is whether the industry can offset tariff costs.
+"Affordability is another potential tension, as part of K-beauty's appeal has been its ability to offer consumers an unusual combination of innovation, efficacy and accessible pricing," McDougall told CNBC.
+"If tariffs, logistics, regulatory requirements or retail mark-ups significantly raise prices, brands risk weakening one of the reasons consumers were willing to experiment with them in the first place."
+U.S. trade policy has changed repeatedly since 2025, with duties on South Korean goods potentially rising up to 15%, under a proposal announced this week by the Trump administration.
+Guinness Atkinson warned that companies could pass on some of these costs to consumers, potentially eroding K-beauty's price advantage, or absorb it and take a hit to margins.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
+    publishedAt: "2026-11-29T06:00:02+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 10,
+  },
+  {
     id: "israeli-leadership-rivals-to-hold-critic-bb170ff7",
     title: "Israeli leadership rivals to hold critical talks to break election deadlock",
     titleJa: "Israeli leadership rivals to hold critical talks to break election deadlock",
@@ -1051,6 +1495,96 @@ Related topics
     readTime: 6,
   },
   {
+    id: "i-don-t-know-what-i-d-do-without-it-why-68f0aa71",
+    title: "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
+    titleJa: "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
+    summaryJa: "With baskets loaded full of bargains, fans of the much-loved chain tell the BBC the high street doesn't need more empty shops.",
+    bodyOriginal: `'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland
+- Published
+For Charlie Franklyn, a trip to Poundland is almost as routine as going to work.
+The care worker from Teesside pops into her local branch nearly every day – it's where she buys cleaning products, beauty bargains and the budget-friendly finds she loves sharing online.
+Charlie has been creating social media content for five years, and Poundland is one of her regular filming spots.
+Her videos showcasing the store and its wares have proved popular, and although she's never been paid by the retailer, she's been gifted products over the years and built relationships with staff who invite her in to film.
+"For me, Poundland is more than just a shopping stop. I buy so many things from there that are much cheaper than in other shops."
+'We don't need empty shops on the high street'
+The budget retailer has gone into administration, putting 11,000 jobs at risk in the run-up to Christmas. For now, its 600 stores continue to trade as usual but they will eventually close if a buyer can't be found to rescue some or all of the business.
+Charlie says she was "surprised by the news" and is worried about what it could mean for shoppers like her.
+"With the cost-of-living crisis going on, places like Poundland are so important and we really don't need empty shops on the high street," she tells the BBC.
+"I don't know what I'll do without it."
+Other shoppers the BBC spoke to are equally concerned. Kimi Browne, 26, from London, doesn't often shop at Poundland but relies on it for seasonal bargains, including Halloween decorations and accessories for her clothes.
+She says the retailer is "an important part of the community as it offers affordable products for families".
+Rea Catedrilla has a friend who works at the Poundland store in Notting Hill and feels "sad and sorry" for those who could lose their jobs.
+She visits Poundland around four times per week because "it's less expensive than other shops and it's very convenient".
+Poundland opened its first store in Burton-upon-Trent in 1990 and grew into one of the UK's best-known discount retailers, with 900 shops across the country at its peak.
+But rising costs and competition from supermarkets such as Aldi and Lidl put pressure on the business and, in June 2025, it was sold to US investment firm Gordon Brothers for a nominal £1.
+There had been signs of a recovery - Poundland made a profit of £18.1m in the year to September, compared with a £68m loss the previous year. But Gordon Brothers insists the business has repeatedly missed its budget forecasts and remains "vulnerable to any potential downturn in future trading".
+News of the administration has left many Poundland staff on edge. Aboud, 39, who manages the Camden branch in north London, says it feels like a "slap in the face", as he thought the chain had started to recover over the last 18 months.
+"Everything we've worked hard for was for nothing. Someone has come in and dismantled all that effort."
+Aboud says his colleagues at the store have been emotional and that it's "very worrying to have a job at risk given the current climate".
+But he adds that his team "are still hopeful" a buyer could rescue the chain and they continue to give "100% regardless of the circumstances".
+'Yesterday's business'
+Retail expert Mary Portas said that when Poundland first opened, it was "everything under one roof that you didn't even know you wanted or needed" but it failed to keep pace as the market evolved.
+While inflation has made it harder to sustain the £1 pricing model, other discount retailers have also made value shopping a more appealing experience, she says.
+"Value brands, instead of looking shabby, which quite frankly Poundland often did, have taken themselves into a much better place," she says.
+"On so many levels, Poundland just felt like yesterday's business."
+The company has now appointed consultancy AlixPartners to oversee a sale of part or all of the discount retailer. Administrators will decide whether to sell the business as a whole or break it up, with the latter considered the more likely outcome.
+Helen Howes, Poundland's store manager in Camborne, Cornwall, says she wishes staff "could have been told more at times".
+She adds that losing Poundland would be "devastating" for the town as it's one of its larger shops and an important draw for shoppers.
+Jilly, who shops at the branch in Ealing, says the store has been a "godsend" and that it would be a blow to the local community if it closed.
+Her shopping trolley is filled with everything from cleaning products and stationery to "upmarket things that I will gift for Christmas".
+"It's tragic, everyone losing their jobs just before Christmas," she adds.
+Additional reporting by Emma Simpson.
+Related topics
+- Published3 days ago
+- Published3 days ago
+- Published3 days ago`,
+    bodyJa: `'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland
+- Published
+For Charlie Franklyn, a trip to Poundland is almost as routine as going to work.
+The care worker from Teesside pops into her local branch nearly every day – it's where she buys cleaning products, beauty bargains and the budget-friendly finds she loves sharing online.
+Charlie has been creating social media content for five years, and Poundland is one of her regular filming spots.
+Her videos showcasing the store and its wares have proved popular, and although she's never been paid by the retailer, she's been gifted products over the years and built relationships with staff who invite her in to film.
+"For me, Poundland is more than just a shopping stop. I buy so many things from there that are much cheaper than in other shops."
+'We don't need empty shops on the high street'
+The budget retailer has gone into administration, putting 11,000 jobs at risk in the run-up to Christmas. For now, its 600 stores continue to trade as usual but they will eventually close if a buyer can't be found to rescue some or all of the business.
+Charlie says she was "surprised by the news" and is worried about what it could mean for shoppers like her.
+"With the cost-of-living crisis going on, places like Poundland are so important and we really don't need empty shops on the high street," she tells the BBC.
+"I don't know what I'll do without it."
+Other shoppers the BBC spoke to are equally concerned. Kimi Browne, 26, from London, doesn't often shop at Poundland but relies on it for seasonal bargains, including Halloween decorations and accessories for her clothes.
+She says the retailer is "an important part of the community as it offers affordable products for families".
+Rea Catedrilla has a friend who works at the Poundland store in Notting Hill and feels "sad and sorry" for those who could lose their jobs.
+She visits Poundland around four times per week because "it's less expensive than other shops and it's very convenient".
+Poundland opened its first store in Burton-upon-Trent in 1990 and grew into one of the UK's best-known discount retailers, with 900 shops across the country at its peak.
+But rising costs and competition from supermarkets such as Aldi and Lidl put pressure on the business and, in June 2025, it was sold to US investment firm Gordon Brothers for a nominal £1.
+There had been signs of a recovery - Poundland made a profit of £18.1m in the year to September, compared with a £68m loss the previous year. But Gordon Brothers insists the business has repeatedly missed its budget forecasts and remains "vulnerable to any potential downturn in future trading".
+News of the administration has left many Poundland staff on edge. Aboud, 39, who manages the Camden branch in north London, says it feels like a "slap in the face", as he thought the chain had started to recover over the last 18 months.
+"Everything we've worked hard for was for nothing. Someone has come in and dismantled all that effort."
+Aboud says his colleagues at the store have been emotional and that it's "very worrying to have a job at risk given the current climate".
+But he adds that his team "are still hopeful" a buyer could rescue the chain and they continue to give "100% regardless of the circumstances".
+'Yesterday's business'
+Retail expert Mary Portas said that when Poundland first opened, it was "everything under one roof that you didn't even know you wanted or needed" but it failed to keep pace as the market evolved.
+While inflation has made it harder to sustain the £1 pricing model, other discount retailers have also made value shopping a more appealing experience, she says.
+"Value brands, instead of looking shabby, which quite frankly Poundland often did, have taken themselves into a much better place," she says.
+"On so many levels, Poundland just felt like yesterday's business."
+The company has now appointed consultancy AlixPartners to oversee a sale of part or all of the discount retailer. Administrators will decide whether to sell the business as a whole or break it up, with the latter considered the more likely outcome.
+Helen Howes, Poundland's store manager in Camborne, Cornwall, says she wishes staff "could have been told more at times".
+She adds that losing Poundland would be "devastating" for the town as it's one of its larger shops and an important draw for shoppers.
+Jilly, who shops at the branch in Ealing, says the store has been a "godsend" and that it would be a blow to the local community if it closed.
+Her shopping trolley is filled with everything from cleaning products and stationery to "upmarket things that I will gift for Christmas".
+"It's tragic, everyone losing their jobs just before Christmas," she adds.
+Additional reporting by Emma Simpson.
+Related topics
+- Published3 days ago
+- Published3 days ago
+- Published3 days ago`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-11-28T01:12:28+00:00",
+    category: "金融政策",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bf6/live/878d30a0-ea4b-11f1-b220-b9f21129b546.jpg",
+    readTime: 10,
+  },
+  {
     id: "poison-seller-kenneth-law-apologises-in-bcd9c26d",
     title: "'Poison seller' Kenneth Law apologises in court to the families of his victims",
     titleJa: "'Poison seller' Kenneth Law apologises in court to the families of his victims",
@@ -1763,664 +2297,6 @@ Since the program's launch in July, families and friends have contributed more t
     category: "テクノロジー",
     imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
     readTime: 3,
-  },
-  {
-    id: "two-italians-killed-in-kuwait-drone-atta-0594dea0",
-    title: "Two Italians killed in Kuwait drone attack; Trump says Iran war ends ‘whenever I want it’",
-    titleJa: "Two Italians killed in Kuwait drone attack; Trump says Iran war ends ‘whenever I want it’",
-    summaryJa: "Iran's foreign minister Abbas Araghchi said \"The incident is suspicious and looks like a precooked recipe for war.\"",
-    bodyOriginal: `Two Italians have been killed after an alleged Iranian attack on Kuwait, Kuwaiti forces said Thursday.
-In a post on X, Kuwait's army said the deaths followed Iranian attacks on the country, with the two Italians killed by falling missile debris. Two others were also injured.
-In response, a spokesperson for Iran's military told state media that no offensive or military operations had been carried out in the area and that "these accusations should be viewed as a cover for continued malevolence and an attempt to exacerbate insecurity in the region" by U.S. and Israeli forces.
-Iranian Foreign Minister Abbas Araghchi said on Telegram that he had spoken with his Italian counterpart, Antonio Tajani, and expressed regret over their deaths, while stressing that Tehran had no role or involvement in the incident.
-"The incident is suspicious and looks like a precooked recipe for war," Araghchi wrote on X.
-He also said Iran was ready to cooperate with the governments of Kuwait and Italy in investigating the incident.
-Separately, Israel said Thursday that it was prepared to carry out strikes against Iran "at any moment," even without U.S. forces joining the effort, according to Israeli military spokesman Effie Defrin on Israeli broadcaster Kan.
-The comments came after U.S. envoy Jared Kushner told a podcast Wednesday that Israel "needs to get out of the constant wartime mindset."
-Israel has been pushing the Trump administration to back another offensive against Tehran, with Reuters reporting on Nov. 18 that Israeli spy chief Roman Gofman pushed for joint strikes when he met U.S. officials earlier in the month.
-Late Thursday, President Donald Trump said on PBS that the U.S. had "victory at hand" in the Iran conflict and reiterated that victory would come "whenever I want it to be, to be honest."
-Speaking during a Thanksgiving call with U.S. military personnel, Trump said Washington was still trying to give Iran "every chance to make a deal and save a lot of lives."
-But he added that he was not sure whether Tehran would agree.
-"Some people question why. Are they crazy? Maybe they are," Trump said.`,
-    bodyJa: `Two Italians have been killed after an alleged Iranian attack on Kuwait, Kuwaiti forces said Thursday.
-In a post on X, Kuwait's army said the deaths followed Iranian attacks on the country, with the two Italians killed by falling missile debris. Two others were also injured.
-In response, a spokesperson for Iran's military told state media that no offensive or military operations had been carried out in the area and that "these accusations should be viewed as a cover for continued malevolence and an attempt to exacerbate insecurity in the region" by U.S. and Israeli forces.
-Iranian Foreign Minister Abbas Araghchi said on Telegram that he had spoken with his Italian counterpart, Antonio Tajani, and expressed regret over their deaths, while stressing that Tehran had no role or involvement in the incident.
-"The incident is suspicious and looks like a precooked recipe for war," Araghchi wrote on X.
-He also said Iran was ready to cooperate with the governments of Kuwait and Italy in investigating the incident.
-Separately, Israel said Thursday that it was prepared to carry out strikes against Iran "at any moment," even without U.S. forces joining the effort, according to Israeli military spokesman Effie Defrin on Israeli broadcaster Kan.
-The comments came after U.S. envoy Jared Kushner told a podcast Wednesday that Israel "needs to get out of the constant wartime mindset."
-Israel has been pushing the Trump administration to back another offensive against Tehran, with Reuters reporting on Nov. 18 that Israeli spy chief Roman Gofman pushed for joint strikes when he met U.S. officials earlier in the month.
-Late Thursday, President Donald Trump said on PBS that the U.S. had "victory at hand" in the Iran conflict and reiterated that victory would come "whenever I want it to be, to be honest."
-Speaking during a Thanksgiving call with U.S. military personnel, Trump said Washington was still trying to give Iran "every chance to make a deal and save a lot of lives."
-But he added that he was not sure whether Tehran would agree.
-"Some people question why. Are they crazy? Maybe they are," Trump said.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/11/27/us-iran-war-trump-hormuz-italian-killed-trump.html",
-    publishedAt: "2026-11-27T03:30:23+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 5,
-  },
-  {
-    id: "from-250-job-to-9-000-bill-inside-the-ro-8360d1b1",
-    title: "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale",
-    titleJa: "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale",
-    summaryJa: "Networks of plumbers and electricians are scamming people on a large scale, the BBC reveals.",
-    bodyOriginal: `From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale
-- Published
-Organised networks of rogue plumbers and electricians have been scamming people on a large scale, a BBC investigation has found.
-Nessar Khawaja, who used the online name ThatGuyNess, regularly posted TikTok videos showing his work as a plumber, explaining how he made thousands of pounds from "desperate" customers, and recruiting online to expand his network.
-"Me and my team, we're top of the food chain," he said in one video.
-The investigation found the 23-year-old is a key figure within an organised group that is systematically ripping off customers and teaching others to do the same.
-The BBC put these allegations to Khawaja in writing. He denied any wrongdoing and said his social media posts were intended as light-hearted comedy that did not reflect how he operated in practice.
-In a recorded phone call, Khawaja insisted he was an entertainer, was joking and that the BBC had "taken things out of context".
-In another video, Khawaja made claims he had electricians working for him who made more than £40,000 a month.
-"I've got 100-120 engineers. Imagine how much money I am making them and making from them," he said.
-One of Khawaja's associates told an undercover BBC journalist during a secretly-recorded recruitment call that engineers working for them had to hand over 60% from every job to the network.
-After being approached for comment, TikTok said it banned the account for "breaching its rules on fraud and scams".
-Trading Standards said the average rogue trader call-out scam now costs the victim about £10,000.
-The impact can be devastating.
-Clive, who lives in London, is undergoing treatment for cancer.
-He said he had felt forced to pay the rogue trader who came to his home and charged £9,153 for installing an outdoor socket to fit garden lights he already owned.
-An independent electrical expert told the BBC the job had not been done properly, was left in an unsafe state and should have cost no more than £250.
-Clive said he no longer feels safe in his home.
-He explained how he had searched for a local electrician on Google when his usual tradesperson was unavailable and came across Chriss Electrician Ltd.
-Clive said the engineer spent about two hours at the property before presenting him with the bill.
-"I was shocked," said Clive.
-He added he had felt pressured into paying as the work had already been completed.
-He went to his local bank branch to move money between accounts before returning home and making the payment through the engineer's portable card reader.
-Despite his doubts about the costs, Clive said he had feared what might happen if he refused to pay.
-"If I hadn't paid him, I thought something might happen," he said.
-"When people come to the door now, I think, 'Oh God, who's that?' I don't feel safe any more."
-Hunting the Rogue Traders
-Sky-high bills. Hostile threats. What happens when the person you hire to fix a domestic problem is plotting to rip you off?
-While the BBC has not seen evidence that Khawaja controls or runs this company, it has established the following:
-Companies House places Chriss Electrician Ltd at an address in Ilford
-Khawaja appears as the listed director of two dissolved companies inside that same building, one inside the very same flat
-Khawaja's company First Choice Maintenance 24/7 Limited was registered 22 days before Chriss Electrician Ltd was incorporated and registered at the same flat as its address.
-The BBC contacted Chriss Electrician Ltd for comment but it has not responded.
-Khawaja denied having any connection with Chriss Electrician Ltd.
-Clive was refunded by his bank after it was contacted by the BBC. The bank said it had done so as a "gesture of goodwill".
-'I was threatened with rape after locksmith scam'
-- Published5 March
-Secret filming catches locksmith charging 10 times quote
-- Published13 February
-Like Clive, another man, who the BBC has named as Tom, felt he had no choice but to settle the bill when he mistakenly called a rogue trader to his property in Essex after finding a leak.
-He says he was initially quoted £49 over the phone after calling a listing at the top of Google purporting to be an established business.
-But on arrival, the plumber increased the call-out fee to £250 and the costs kept on climbing.
-"He charged us for the first load of repairs, and then the second load with the water cylinder. Basically, he was running my taps constantly saying, 'Look, it's coming out this hot', which caused me to panic."
-By the end, the plumber presented a bill for £6,237.60.
-"I noticed afterwards that the invoice said Ibby & Co. Ltd. That was when alarm bells started ringing because I had never heard of that company. It wasn't the company I called out, essentially."
-Customer received threats
-Tom called another plumber to get a second opinion and was told the work that was completed should have cost no more than £1,000.
-When Tom called the company to complain, he received threats from an unknown man. The call was recorded and the BBC heard threats including: "We'll show up at your house. And we're gonna be sleeping there for months."
-Ibrahim Nazir, the plumber who came to Tom's property and the listed director of Ibby and Co Ltd, has been contacted by the BBC for comment but has not responded.
-Sources close to Khawaja place Nazir inside the same network.
-Khawaja said he did not know anything about the job involving Tom and stated Nazir was not in his employ.
-Monetising vulnerability and desperation is key to the rogue trader business model, insiders say.
-One insider forwarded the BBC a script being circulated by a different rogue trader network recruiting young men for commission-based work.
-The document tells recruits to hike prices if children or pets are trapped inside and even instructs them to fake picking a lock for seven minutes before drilling it.
-'You make up the pricing'
-Lee, not his real name, spent a year working for Khawaja as a plumber until, he says, his conscience got the better of him.
-"It got a bit too much for me," he said. "I didn't like scamming people. So, I left.
-"I've worked for London's biggest plumbing company and, no word of a lie, this lot have more jobs. They're giants."
-Rather than relying on solid reputations and recommendation, rogue traders rely on search engine traffic.
-They either pay to get their details at the top of Google, which means they are seen first, or they mimic the names of reputable companies by making tiny changes to the business name.
-Reached by the BBC's undercover journalist posing as a plumber seeking to work with them, one of Khawaja's associates said: "We're a lead company. We'll send you jobs, and then you go to the jobs.
-"We sort the jobs through online advertisement. Usually we'll try and get emergencies so we can charge more. You make up the pricing."
-The associate told the undercover reporter they had to charge in the region of £400 for every job, regardless of what work was actually needed.
-Both Clive and Tom reported what happened to the Metropolitan Police and Essex Police.
-Khawaja said he was not a party to the phone call with the undercover journalist and could not comment on its contents.
-He said the alleged statements did not reflect how he operates.
-He separately told the BBC in the recorded phone call: "You guys should know I am an entertainer and you guys are taking it out of context."
-"I am clearly joking and I'm entertaining and I am engaging with the comments, it is not literal," he added.
-He said the right of reply sent to him by the BBC contained "false information which has nothing to do with me".
-What did TikTok and Google say?
-TikTok said its community guidelines were "clear" and did not "allow any attempts to scam, trick or defraud people".
-The firm said in the three months up to June 2026, it had removed 99.2% of content found to be in breach of its "policies on fraud and scams... before it was reported to us".
-The BBC put questions to Google including why rogue traders were able to advertise on its platform. It did not answer specific questions, but a Google spokesperson said: "We have strict ads policies that govern the types of ads and advertisers we allow on our platforms.
-"Keeping our users and partners safe is our top priority and we invest heavily in the enforcement of our policies.
-"We have a team of thousands working around the clock to create and enforce our policies at scale."
-Get in touch
-Do you have a story to share with the BBC London investigations team in confidence?
-More from London and East Investigations
-- Published28 September
-- Published20 August`,
-    bodyJa: `From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale
-- Published
-Organised networks of rogue plumbers and electricians have been scamming people on a large scale, a BBC investigation has found.
-Nessar Khawaja, who used the online name ThatGuyNess, regularly posted TikTok videos showing his work as a plumber, explaining how he made thousands of pounds from "desperate" customers, and recruiting online to expand his network.
-"Me and my team, we're top of the food chain," he said in one video.
-The investigation found the 23-year-old is a key figure within an organised group that is systematically ripping off customers and teaching others to do the same.
-The BBC put these allegations to Khawaja in writing. He denied any wrongdoing and said his social media posts were intended as light-hearted comedy that did not reflect how he operated in practice.
-In a recorded phone call, Khawaja insisted he was an entertainer, was joking and that the BBC had "taken things out of context".
-In another video, Khawaja made claims he had electricians working for him who made more than £40,000 a month.
-"I've got 100-120 engineers. Imagine how much money I am making them and making from them," he said.
-One of Khawaja's associates told an undercover BBC journalist during a secretly-recorded recruitment call that engineers working for them had to hand over 60% from every job to the network.
-After being approached for comment, TikTok said it banned the account for "breaching its rules on fraud and scams".
-Trading Standards said the average rogue trader call-out scam now costs the victim about £10,000.
-The impact can be devastating.
-Clive, who lives in London, is undergoing treatment for cancer.
-He said he had felt forced to pay the rogue trader who came to his home and charged £9,153 for installing an outdoor socket to fit garden lights he already owned.
-An independent electrical expert told the BBC the job had not been done properly, was left in an unsafe state and should have cost no more than £250.
-Clive said he no longer feels safe in his home.
-He explained how he had searched for a local electrician on Google when his usual tradesperson was unavailable and came across Chriss Electrician Ltd.
-Clive said the engineer spent about two hours at the property before presenting him with the bill.
-"I was shocked," said Clive.
-He added he had felt pressured into paying as the work had already been completed.
-He went to his local bank branch to move money between accounts before returning home and making the payment through the engineer's portable card reader.
-Despite his doubts about the costs, Clive said he had feared what might happen if he refused to pay.
-"If I hadn't paid him, I thought something might happen," he said.
-"When people come to the door now, I think, 'Oh God, who's that?' I don't feel safe any more."
-Hunting the Rogue Traders
-Sky-high bills. Hostile threats. What happens when the person you hire to fix a domestic problem is plotting to rip you off?
-While the BBC has not seen evidence that Khawaja controls or runs this company, it has established the following:
-Companies House places Chriss Electrician Ltd at an address in Ilford
-Khawaja appears as the listed director of two dissolved companies inside that same building, one inside the very same flat
-Khawaja's company First Choice Maintenance 24/7 Limited was registered 22 days before Chriss Electrician Ltd was incorporated and registered at the same flat as its address.
-The BBC contacted Chriss Electrician Ltd for comment but it has not responded.
-Khawaja denied having any connection with Chriss Electrician Ltd.
-Clive was refunded by his bank after it was contacted by the BBC. The bank said it had done so as a "gesture of goodwill".
-'I was threatened with rape after locksmith scam'
-- Published5 March
-Secret filming catches locksmith charging 10 times quote
-- Published13 February
-Like Clive, another man, who the BBC has named as Tom, felt he had no choice but to settle the bill when he mistakenly called a rogue trader to his property in Essex after finding a leak.
-He says he was initially quoted £49 over the phone after calling a listing at the top of Google purporting to be an established business.
-But on arrival, the plumber increased the call-out fee to £250 and the costs kept on climbing.
-"He charged us for the first load of repairs, and then the second load with the water cylinder. Basically, he was running my taps constantly saying, 'Look, it's coming out this hot', which caused me to panic."
-By the end, the plumber presented a bill for £6,237.60.
-"I noticed afterwards that the invoice said Ibby & Co. Ltd. That was when alarm bells started ringing because I had never heard of that company. It wasn't the company I called out, essentially."
-Customer received threats
-Tom called another plumber to get a second opinion and was told the work that was completed should have cost no more than £1,000.
-When Tom called the company to complain, he received threats from an unknown man. The call was recorded and the BBC heard threats including: "We'll show up at your house. And we're gonna be sleeping there for months."
-Ibrahim Nazir, the plumber who came to Tom's property and the listed director of Ibby and Co Ltd, has been contacted by the BBC for comment but has not responded.
-Sources close to Khawaja place Nazir inside the same network.
-Khawaja said he did not know anything about the job involving Tom and stated Nazir was not in his employ.
-Monetising vulnerability and desperation is key to the rogue trader business model, insiders say.
-One insider forwarded the BBC a script being circulated by a different rogue trader network recruiting young men for commission-based work.
-The document tells recruits to hike prices if children or pets are trapped inside and even instructs them to fake picking a lock for seven minutes before drilling it.
-'You make up the pricing'
-Lee, not his real name, spent a year working for Khawaja as a plumber until, he says, his conscience got the better of him.
-"It got a bit too much for me," he said. "I didn't like scamming people. So, I left.
-"I've worked for London's biggest plumbing company and, no word of a lie, this lot have more jobs. They're giants."
-Rather than relying on solid reputations and recommendation, rogue traders rely on search engine traffic.
-They either pay to get their details at the top of Google, which means they are seen first, or they mimic the names of reputable companies by making tiny changes to the business name.
-Reached by the BBC's undercover journalist posing as a plumber seeking to work with them, one of Khawaja's associates said: "We're a lead company. We'll send you jobs, and then you go to the jobs.
-"We sort the jobs through online advertisement. Usually we'll try and get emergencies so we can charge more. You make up the pricing."
-The associate told the undercover reporter they had to charge in the region of £400 for every job, regardless of what work was actually needed.
-Both Clive and Tom reported what happened to the Metropolitan Police and Essex Police.
-Khawaja said he was not a party to the phone call with the undercover journalist and could not comment on its contents.
-He said the alleged statements did not reflect how he operates.
-He separately told the BBC in the recorded phone call: "You guys should know I am an entertainer and you guys are taking it out of context."
-"I am clearly joking and I'm entertaining and I am engaging with the comments, it is not literal," he added.
-He said the right of reply sent to him by the BBC contained "false information which has nothing to do with me".
-What did TikTok and Google say?
-TikTok said its community guidelines were "clear" and did not "allow any attempts to scam, trick or defraud people".
-The firm said in the three months up to June 2026, it had removed 99.2% of content found to be in breach of its "policies on fraud and scams... before it was reported to us".
-The BBC put questions to Google including why rogue traders were able to advertise on its platform. It did not answer specific questions, but a Google spokesperson said: "We have strict ads policies that govern the types of ads and advertisers we allow on our platforms.
-"Keeping our users and partners safe is our top priority and we invest heavily in the enforcement of our policies.
-"We have a team of thousands working around the clock to create and enforce our policies at scale."
-Get in touch
-Do you have a story to share with the BBC London investigations team in confidence?
-More from London and East Investigations
-- Published28 September
-- Published20 August`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-11-27T00:58:49+00:00",
-    category: "金融政策",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3451/live/fbe22210-e9cb-11f1-99a1-253766e7ad8b.jpg",
-    readTime: 10,
-  },
-  {
-    id: "sovereign-wealth-funds-are-acting-more-l-a4441d34",
-    title: "Sovereign wealth funds are acting more like private equity giants — and inheriting their risks",
-    titleJa: "Sovereign wealth funds are acting more like private equity giants — and inheriting their risks",
-    summaryJa: "Sovereign wealth funds are increasingly originating deals, taking controlling stakes and building their own investment platforms.",
-    bodyOriginal: `For decades, sovereign wealth funds were among private equity's most deep-pocketed backers, entrusting billions of dollars to buyout firms to invest on their behalf. Increasingly, they are doing the dealmaking themselves.
-From originating transactions and taking controlling stakes in companies to building their own investment platforms, some of the world's largest state investors are adopting the playbook of traditional private equity giants, according to industry veterans.
-"The imminent change is that the lines between LPs and GPs are becoming increasingly blurry. This could bring more fundamental changes in the long term," Diego Lopez of Global SWF told CNBC.
-Limited partners, or LPs, typically commit capital to private equity funds, while general partners, or GPs, are responsible for sourcing deals and managing investments.
-Sovereign funds and state investment companies are increasingly taking on the GP role, Lopez said, pointing to the establishment of their own private equity management platforms, such as Mubadala Capital and Singapore's Seviora.
-The shift is also reflected in the way some of the world's largest sovereign investors are approaching dealmaking.
-"They originate transactions rather than waiting for them. They build platforms rather than buying single assets. They take control positions and operate what they own," PwC said in their latest report on sovereign wealth funds.
-"Whether you're a company, a general partner, or a government, you'll find that these institutions are no longer the limited partner you're raising money from; they're the principal sitting across the table."
-Last year, Abu Dhabi's MGX, an investment vehicle established by state fund Mubadala in 2024, anchored the roughly $40 billion acquisition of Aligned Data Centers alongside BlackRock, Nvidia and Microsoft. A year earlier, a consortium led by Mubadala Capital acquired a 68% equity stake in alternative asset manager Fortress, which at the time managed more than $48 billion.
-Some sovereign funds are striking deals at a speed typically associated with large private equity firms, according to PwC.
-Singapore's GIC recorded 553 transactions between July 2023 and July 2026, Abu Dhabi's Mubadala 397 and the Abu Dhabi Investment Authority 367, according to PwC's analysis of PitchBook data, which includes transactions by subsidiaries.
-The shift comes as sovereign wealth funds command unprecedented financial firepower. Their assets have surged about 59% over the past five years to $16.5 trillion, up from $10.4 trillion in 2022 and more than nine times the $1.8 trillion they managed in 2005, according to data provided to CNBC by research firm Global SWF which focuses on state-owned investors.
-PwC projects that sovereign wealth fund assets to reach $22.4 trillion by 2030.
-Cutting out the middleman
-While sovereign funds' push into direct investing has been underway for years, a more challenging fundraising environment for PE firms and a resurgence in megadeals have recently accelerated the trend.
-The fundraising slowdown has tilted bargaining power toward large institutional investors, allowing them to negotiate more opportunities to invest directly alongside private equity managers, said Kyle Walters of PitchBook.
-A key attraction is the potential to save on fees. Co-investments typically carry little or no management fees and no carried interest, which is the share of investment profits that managers receive. Additionally, direct deals can eliminate external manager fees altogether.
-"For a large SWF writing big checks, the fee savings in dollar terms can be substantial," Walters said.
-Sovereign funds also enjoy structural advantages over traditional buyout firms. Unlike conventional private equity funds, which operate within predetermined lifespans, sovereign investors can hold assets for decades, the experts highlighted.
-They can also deploy substantial sums from their own balance sheets without having to raise fresh capital, an advantage particularly valuable in capital-intensive sectors such as AI infrastructure and energy.
-But deep pockets and patient capital alone do not guarantee success.
-As sovereign wealth funds take controlling stakes in companies, they assume operational responsibilities traditionally borne by private equity managers, while potentially stretching their own capacity to source deals, conduct due diligence and manage complex assets, PwC cautioned.
-"Building the required capability, the talent, the systems, and the governance is a slower process than committing the capital," PwC said. The firm also flagged concentration risks as sovereign investors increasingly pile into similar investment themes, particularly AI, data centers and power infrastructure, leaving even geographically diversified portfolios vulnerable to the same underlying risks.
-Relationship reset?
-Despite their growing ambitions, industry experts are skeptical that sovereign wealth funds will supplant established private equity managers.
-"This new path these large LPs are paving is more of a partnership than a competition between GPs and LPs," Walters said, noting that much of the increased activity is taking the form of co-investments.
-He pointed to the $55 billion take-private deal for video-game maker Electronic Arts announced last year, in which Saudi Arabia's PIF contributed significant capital, as an example of how both sides ae joining hands.
-Traditional buyout firms also retain an edge in sourcing deals and managing portfolio companies.
-"However, capital alone does not replace the specialist sourcing, operational expertise, and active ownership capabilities required to consistently create value, which experienced managers have built over time," said Vincent Ng, managing director and co-head of Asia at Partners Group.
-Direct investing also raises concentration risks, while illiquidity could become a problem during crises when governments need access to capital, experts said.
-Rather than displacing traditional buyout firms, sovereign investors' growing ambitions could change the economics of private equity, forcing managers to become more flexible in how they work with their biggest clients.
-"This is likely to reshape the relationship between asset owners and managers, with more customized mandates, co-investments, and long-term partnerships," Ng said.`,
-    bodyJa: `For decades, sovereign wealth funds were among private equity's most deep-pocketed backers, entrusting billions of dollars to buyout firms to invest on their behalf. Increasingly, they are doing the dealmaking themselves.
-From originating transactions and taking controlling stakes in companies to building their own investment platforms, some of the world's largest state investors are adopting the playbook of traditional private equity giants, according to industry veterans.
-"The imminent change is that the lines between LPs and GPs are becoming increasingly blurry. This could bring more fundamental changes in the long term," Diego Lopez of Global SWF told CNBC.
-Limited partners, or LPs, typically commit capital to private equity funds, while general partners, or GPs, are responsible for sourcing deals and managing investments.
-Sovereign funds and state investment companies are increasingly taking on the GP role, Lopez said, pointing to the establishment of their own private equity management platforms, such as Mubadala Capital and Singapore's Seviora.
-The shift is also reflected in the way some of the world's largest sovereign investors are approaching dealmaking.
-"They originate transactions rather than waiting for them. They build platforms rather than buying single assets. They take control positions and operate what they own," PwC said in their latest report on sovereign wealth funds.
-"Whether you're a company, a general partner, or a government, you'll find that these institutions are no longer the limited partner you're raising money from; they're the principal sitting across the table."
-Last year, Abu Dhabi's MGX, an investment vehicle established by state fund Mubadala in 2024, anchored the roughly $40 billion acquisition of Aligned Data Centers alongside BlackRock, Nvidia and Microsoft. A year earlier, a consortium led by Mubadala Capital acquired a 68% equity stake in alternative asset manager Fortress, which at the time managed more than $48 billion.
-Some sovereign funds are striking deals at a speed typically associated with large private equity firms, according to PwC.
-Singapore's GIC recorded 553 transactions between July 2023 and July 2026, Abu Dhabi's Mubadala 397 and the Abu Dhabi Investment Authority 367, according to PwC's analysis of PitchBook data, which includes transactions by subsidiaries.
-The shift comes as sovereign wealth funds command unprecedented financial firepower. Their assets have surged about 59% over the past five years to $16.5 trillion, up from $10.4 trillion in 2022 and more than nine times the $1.8 trillion they managed in 2005, according to data provided to CNBC by research firm Global SWF which focuses on state-owned investors.
-PwC projects that sovereign wealth fund assets to reach $22.4 trillion by 2030.
-Cutting out the middleman
-While sovereign funds' push into direct investing has been underway for years, a more challenging fundraising environment for PE firms and a resurgence in megadeals have recently accelerated the trend.
-The fundraising slowdown has tilted bargaining power toward large institutional investors, allowing them to negotiate more opportunities to invest directly alongside private equity managers, said Kyle Walters of PitchBook.
-A key attraction is the potential to save on fees. Co-investments typically carry little or no management fees and no carried interest, which is the share of investment profits that managers receive. Additionally, direct deals can eliminate external manager fees altogether.
-"For a large SWF writing big checks, the fee savings in dollar terms can be substantial," Walters said.
-Sovereign funds also enjoy structural advantages over traditional buyout firms. Unlike conventional private equity funds, which operate within predetermined lifespans, sovereign investors can hold assets for decades, the experts highlighted.
-They can also deploy substantial sums from their own balance sheets without having to raise fresh capital, an advantage particularly valuable in capital-intensive sectors such as AI infrastructure and energy.
-But deep pockets and patient capital alone do not guarantee success.
-As sovereign wealth funds take controlling stakes in companies, they assume operational responsibilities traditionally borne by private equity managers, while potentially stretching their own capacity to source deals, conduct due diligence and manage complex assets, PwC cautioned.
-"Building the required capability, the talent, the systems, and the governance is a slower process than committing the capital," PwC said. The firm also flagged concentration risks as sovereign investors increasingly pile into similar investment themes, particularly AI, data centers and power infrastructure, leaving even geographically diversified portfolios vulnerable to the same underlying risks.
-Relationship reset?
-Despite their growing ambitions, industry experts are skeptical that sovereign wealth funds will supplant established private equity managers.
-"This new path these large LPs are paving is more of a partnership than a competition between GPs and LPs," Walters said, noting that much of the increased activity is taking the form of co-investments.
-He pointed to the $55 billion take-private deal for video-game maker Electronic Arts announced last year, in which Saudi Arabia's PIF contributed significant capital, as an example of how both sides ae joining hands.
-Traditional buyout firms also retain an edge in sourcing deals and managing portfolio companies.
-"However, capital alone does not replace the specialist sourcing, operational expertise, and active ownership capabilities required to consistently create value, which experienced managers have built over time," said Vincent Ng, managing director and co-head of Asia at Partners Group.
-Direct investing also raises concentration risks, while illiquidity could become a problem during crises when governments need access to capital, experts said.
-Rather than displacing traditional buyout firms, sovereign investors' growing ambitions could change the economics of private equity, forcing managers to become more flexible in how they work with their biggest clients.
-"This is likely to reshape the relationship between asset owners and managers, with more customized mandates, co-investments, and long-term partnerships," Ng said.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/11/27/swf-private-equity-risks.html",
-    publishedAt: "2026-11-27T00:22:29+00:00",
-    category: "エネルギー",
-    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "why-is-there-a-shortage-of-wizard-elevat-10b92806",
-    title: "Why is there a shortage of 'wizard' elevator mechanics?",
-    titleJa: "Why is there a shortage of 'wizard' elevator mechanics?",
-    summaryJa: "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?",
-    bodyOriginal: `Why is there a shortage of 'wizard' elevator mechanics?
-- Published
-Some of them are angry. Nerves are frayed. Many of them are just relieved that he's here.
-When a lift stops working in Chicago, frazzled building managers might get a visit from Jim Lembesis. For more than 47 years, Lembesis has repaired and upgraded lifts. He says he understands why staff and residents are so anxious to have things working again.
-"They wait and they wait," says Lembesis, a field technician for Parkway Elevators. "There's a lot of frustration. Sometimes it's a repeat issue. It's a never-ending cycle, you know what I mean?"
-The widely reported shortage of lift and escalator mechanics in the US, which is also a problem in many other countries, has got worse over time, he adds: "It's been like night and day compared to when I started."
-Everyone needs a lift now and again. Some people depend on them – elderly residents of high-rise buildings, say, or wheelchair users.
-Storm-damaged lifts in Hawaiian apartment blocks this year left some residents trapped, external in their homes for weeks. A lack of mechanics, and problems sourcing parts, were blamed for the repair delays.
-In the US, the average salary for a lift mechanic, external is $110,000 (£83,000). And yet people in the industry say it is difficult to attract new workers.
-Sure, says Lembesis, you do encounter some dangers in a job like this. There are risks of falling from a great height – or being electrocuted. Once, he was even hit on the head with an umbrella by an elderly lady after he rescued her from a stuck lift.
-But there are so many skills to learn, and great camaraderie and knowledge-sharing among mechanics, he says. As one recruiter puts it, these technicians amaze people with their ability to fix things. They are like "wizards". The overall-clad shamans who know how to get modern life running again.
-Nine times out of 10, the problem is with the doors, says Lembesis. These components repeatedly move back and forth. "People hit them with carts, and dirt and debris [falls into them]," says Lembesis. "[The doors] take the most beating."
-Mechanics often keep various spare door parts in their vehicles, ready to use.
-But technicians like Lembesis don't just have to get lifts working, they also have to verify the lifts are safe. He remembers one case, decades ago, getting called out to a burning building. His role was to ensure the lifts, which were being drenched with huge volumes of water, were still safe to use while firefighters tackled the blaze.
-"I was there for 15 hours that night," he says. "Everyone, on the way out of the door, shook my hand."
-Finding good lift technicians is "becoming more difficult" says Matt Hollinshead, president of the US National Association for Elevator Contractors. "We have a four-year apprenticeship," he says. That's the first hurdle. And many states require certification or licensing before you can work on lifts.
-"We have a vast array of equipment that has to be maintained in the United States." Some lifts are 100-years-old. As time goes on, the technological knowledge required to repair them only grows.
-Hollinshead says that weeks or months-long delays to lift repairs are not typically due to staff shortages but that, in such cases, it's likely that a particular part isn't readily available. Manufacturing a replacement hydraulic cylinder takes six to 12 weeks, he notes.
-But the lack of technicians does mean that that building managers might have to wait days before someone can even diagnose what's wrong with a lift after it stops working.
-Hollinshead says teaching the basics of the trade in high schools or technical schools could entice more people into the role.
-Matt Allred, a recruiter and host of The Elevator Careers Podcast, emphasises the many skills that lift mechanics require. "You're a little bit of a wizard, right? You show up and if you can fix it – 'Wow!'."
-He blames major lift companies, in part, for locking down maintenance contracts, making it difficult or impossible for third-party repairers to intervene when a lift fails.
-Two large lift manufacturers approached by BBC News declined interviews. The chief executive of Otis, one of the firms, said in May that her company was struggling to hire enough staff, external to meet demand. The firm also states on its website, external that the shortage of lift mechanics affects "almost every part of the world".
-However, a spokesman for Otis claimed its "US talent pipeline" was healthy, and declined an interview.
-Everyone else who spoke to BBC News said hiring was challenging in the US. Allred was recently contacted by a major lift company and asked to help them find a technician. "I was surprised that a major company would reach out to a little recruiting shop," he says, suggesting that this reflects the extent of the labour shortage.
-That shortage is also a problem in the UK. "It is bad and getting worse," says Dave Cooper, president of the Chartered Institution of Building Services Engineers, who is also chief executive of a lift and escalator engineering consultancy.
-"We've known food delivery companies to refuse to deliver to flats above the ground floor because the lift is out of service."
-Offering better tax breaks to companies that train lift mechanics could help ensure that plenty of workers continue to enter the industry, he adds.
-Training to be a lift mechanic is "not a quick route to competency – and it requires people to stick at it for the long term" says Karen Slade, head of assessment at the Lift and Escalator Industry Association (Leia).
-Continued investment in training and attracting new workers is "essential", according to Leia. There are currently 259 active lift and escalator apprentices in the UK, the body adds.
-Back in Chicago, Lembesis is working with two younger mechanics who have been "really good", he says, so there's at least some hope for the future.
-He stresses again how rewarding he finds his work. The people for whom he fixes lifts tend to be very appreciative.
-"I love that. You get that reaction from the customers," he says. "Without them, you got nothing."
-Technology of Business
-- Published6 November
-- Published9 October
-- Published25 September`,
-    bodyJa: `Why is there a shortage of 'wizard' elevator mechanics?
-- Published
-Some of them are angry. Nerves are frayed. Many of them are just relieved that he's here.
-When a lift stops working in Chicago, frazzled building managers might get a visit from Jim Lembesis. For more than 47 years, Lembesis has repaired and upgraded lifts. He says he understands why staff and residents are so anxious to have things working again.
-"They wait and they wait," says Lembesis, a field technician for Parkway Elevators. "There's a lot of frustration. Sometimes it's a repeat issue. It's a never-ending cycle, you know what I mean?"
-The widely reported shortage of lift and escalator mechanics in the US, which is also a problem in many other countries, has got worse over time, he adds: "It's been like night and day compared to when I started."
-Everyone needs a lift now and again. Some people depend on them – elderly residents of high-rise buildings, say, or wheelchair users.
-Storm-damaged lifts in Hawaiian apartment blocks this year left some residents trapped, external in their homes for weeks. A lack of mechanics, and problems sourcing parts, were blamed for the repair delays.
-In the US, the average salary for a lift mechanic, external is $110,000 (£83,000). And yet people in the industry say it is difficult to attract new workers.
-Sure, says Lembesis, you do encounter some dangers in a job like this. There are risks of falling from a great height – or being electrocuted. Once, he was even hit on the head with an umbrella by an elderly lady after he rescued her from a stuck lift.
-But there are so many skills to learn, and great camaraderie and knowledge-sharing among mechanics, he says. As one recruiter puts it, these technicians amaze people with their ability to fix things. They are like "wizards". The overall-clad shamans who know how to get modern life running again.
-Nine times out of 10, the problem is with the doors, says Lembesis. These components repeatedly move back and forth. "People hit them with carts, and dirt and debris [falls into them]," says Lembesis. "[The doors] take the most beating."
-Mechanics often keep various spare door parts in their vehicles, ready to use.
-But technicians like Lembesis don't just have to get lifts working, they also have to verify the lifts are safe. He remembers one case, decades ago, getting called out to a burning building. His role was to ensure the lifts, which were being drenched with huge volumes of water, were still safe to use while firefighters tackled the blaze.
-"I was there for 15 hours that night," he says. "Everyone, on the way out of the door, shook my hand."
-Finding good lift technicians is "becoming more difficult" says Matt Hollinshead, president of the US National Association for Elevator Contractors. "We have a four-year apprenticeship," he says. That's the first hurdle. And many states require certification or licensing before you can work on lifts.
-"We have a vast array of equipment that has to be maintained in the United States." Some lifts are 100-years-old. As time goes on, the technological knowledge required to repair them only grows.
-Hollinshead says that weeks or months-long delays to lift repairs are not typically due to staff shortages but that, in such cases, it's likely that a particular part isn't readily available. Manufacturing a replacement hydraulic cylinder takes six to 12 weeks, he notes.
-But the lack of technicians does mean that that building managers might have to wait days before someone can even diagnose what's wrong with a lift after it stops working.
-Hollinshead says teaching the basics of the trade in high schools or technical schools could entice more people into the role.
-Matt Allred, a recruiter and host of The Elevator Careers Podcast, emphasises the many skills that lift mechanics require. "You're a little bit of a wizard, right? You show up and if you can fix it – 'Wow!'."
-He blames major lift companies, in part, for locking down maintenance contracts, making it difficult or impossible for third-party repairers to intervene when a lift fails.
-Two large lift manufacturers approached by BBC News declined interviews. The chief executive of Otis, one of the firms, said in May that her company was struggling to hire enough staff, external to meet demand. The firm also states on its website, external that the shortage of lift mechanics affects "almost every part of the world".
-However, a spokesman for Otis claimed its "US talent pipeline" was healthy, and declined an interview.
-Everyone else who spoke to BBC News said hiring was challenging in the US. Allred was recently contacted by a major lift company and asked to help them find a technician. "I was surprised that a major company would reach out to a little recruiting shop," he says, suggesting that this reflects the extent of the labour shortage.
-That shortage is also a problem in the UK. "It is bad and getting worse," says Dave Cooper, president of the Chartered Institution of Building Services Engineers, who is also chief executive of a lift and escalator engineering consultancy.
-"We've known food delivery companies to refuse to deliver to flats above the ground floor because the lift is out of service."
-Offering better tax breaks to companies that train lift mechanics could help ensure that plenty of workers continue to enter the industry, he adds.
-Training to be a lift mechanic is "not a quick route to competency – and it requires people to stick at it for the long term" says Karen Slade, head of assessment at the Lift and Escalator Industry Association (Leia).
-Continued investment in training and attracting new workers is "essential", according to Leia. There are currently 259 active lift and escalator apprentices in the UK, the body adds.
-Back in Chicago, Lembesis is working with two younger mechanics who have been "really good", he says, so there's at least some hope for the future.
-He stresses again how rewarding he finds his work. The people for whom he fixes lifts tend to be very appreciative.
-"I love that. You get that reaction from the customers," he says. "Without them, you got nothing."
-Technology of Business
-- Published6 November
-- Published9 October
-- Published25 September`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-11-27T00:02:19+00:00",
-    category: "貿易",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c0e/live/0c8a5940-e7e0-11f1-99a1-253766e7ad8b.jpg",
-    readTime: 10,
-  },
-  {
-    id: "uk-to-pay-participation-fee-to-deliver-e-79ce82f0",
-    title: "UK to pay 'participation' fee to deliver EU deals",
-    titleJa: "UK to pay 'participation' fee to deliver EU deals",
-    summaryJa: "Details of the contribution towards EU running costs have been revealed in new legal documents.",
-    bodyOriginal: `UK to pay 'participation' fee to deliver EU deals
-- Published
-The UK will pay a "participation fee" to the EU as part of the deals agreed by Andy Burnham, according to legal documents.
-The surcharge will go towards the running costs of EU agencies and systems required to deliver two of the agreements unveiled by the prime minister last week.
-It will be paid in addition to a contribution towards costs that broadly mirrors how EU members contribute to the bloc's shared budget, the documents show.
-The government has sought to contrast the financial costs of the deals against their overall effect on the economy, which it estimates will receive an eventual boost by billions a year due to increased trade.
-The government is yet to publish an estimate of overall additional costs, but officials said they expected them to be in the low tens of millions per year and "massively outweighed" by predicted economic gains.
-British ministers had already said they were prepared to pay towards administrative costs required to implement deals to re-link the UK to the EU's carbon trading regime, and align Britain with the EU's food standards.
-Now, details of how the payments will be calculated have been revealed in treaties to deliver the two agreements, which are meant to take effect during 2028.
-Legal text for a third agreement agreed last week, on youth visas for 18 to 31 year olds, is expected to be published in the coming days.
-Fee details
-According to the treaties, the payments will be made as a share of the running costs of three EU agencies, as well as various systems that will be used to implement the food standards and emissions deals.
-The bulk of the payments, to be made in euros, will come in the form of an "operational contribution" in proportion to the size of the British economy compared to that of the EU.
-This broadly mirrors the way in which EU member states split the cost of their main contributions towards the bloc's overall budget.
-But in addition, the UK will also pay a "participation fee" set at 4% of its main contribution figure.
-The government has pointed to the 2021 Brexit trade agreement negotiated by the Conservatives, which also applied an additional surcharge to UK contributions towards the cost of relevant EU programmes.
-However, any additional contributions are likely to be seized upon by opponents of the latest deals.
-Ministers had declined to enter into specifics of the fees during negotiations on the treaties. On Sunday, Foreign Secretary Ed Miliband said the latest deals agreed by Burnham were "not about cost to the taxpayer".
-'Extraordinary powers'
-It comes as the government published separate legislation granting it broad powers to incorporate new EU laws required to implement the agreements, without having to hold a full vote each time.
-The food standards deal in particular will mean Britain will have to align with scores of current EU food-related laws that have been updated since Brexit, along with future rules in these areas.
-The government argues the new powers are required because it would be impractical to run a full parliamentary process each time UK legislation needs to be updated to make the agreement work.
-But it has prompted criticism from opposition parties, because the UK no longer has voting rights at the EU to shape European legislation.
-The government argues the UK will get a say on new rules, with the treaty texts confirming British experts can be consulted when new EU laws are being drawn up, with the UK granted "observer" status in certain meetings.
-But Conservative leader Kemi Badenoch said Burnham was showing "disdain for the democratic process" by asking for a "blank cheque to install and enact EU law".
-"The prime minister is telling MPs to hand him extraordinary powers whilst having no idea what the EU will actually agree to," she added.
-Reform UK leader Nigel Farage has argued the Burnham's deals would take Britain back into "much of the European Union's single market".
-He added: "European economies are not growing as fast as ours. The idea that getting closer to the EU will mean growth for us is a myth."
-Get our flagship newsletter with all the headlines you need to start the day. Sign up here.
-Related topics
-- Published16 hours ago
-- Published1 day ago`,
-    bodyJa: `UK to pay 'participation' fee to deliver EU deals
-- Published
-The UK will pay a "participation fee" to the EU as part of the deals agreed by Andy Burnham, according to legal documents.
-The surcharge will go towards the running costs of EU agencies and systems required to deliver two of the agreements unveiled by the prime minister last week.
-It will be paid in addition to a contribution towards costs that broadly mirrors how EU members contribute to the bloc's shared budget, the documents show.
-The government has sought to contrast the financial costs of the deals against their overall effect on the economy, which it estimates will receive an eventual boost by billions a year due to increased trade.
-The government is yet to publish an estimate of overall additional costs, but officials said they expected them to be in the low tens of millions per year and "massively outweighed" by predicted economic gains.
-British ministers had already said they were prepared to pay towards administrative costs required to implement deals to re-link the UK to the EU's carbon trading regime, and align Britain with the EU's food standards.
-Now, details of how the payments will be calculated have been revealed in treaties to deliver the two agreements, which are meant to take effect during 2028.
-Legal text for a third agreement agreed last week, on youth visas for 18 to 31 year olds, is expected to be published in the coming days.
-Fee details
-According to the treaties, the payments will be made as a share of the running costs of three EU agencies, as well as various systems that will be used to implement the food standards and emissions deals.
-The bulk of the payments, to be made in euros, will come in the form of an "operational contribution" in proportion to the size of the British economy compared to that of the EU.
-This broadly mirrors the way in which EU member states split the cost of their main contributions towards the bloc's overall budget.
-But in addition, the UK will also pay a "participation fee" set at 4% of its main contribution figure.
-The government has pointed to the 2021 Brexit trade agreement negotiated by the Conservatives, which also applied an additional surcharge to UK contributions towards the cost of relevant EU programmes.
-However, any additional contributions are likely to be seized upon by opponents of the latest deals.
-Ministers had declined to enter into specifics of the fees during negotiations on the treaties. On Sunday, Foreign Secretary Ed Miliband said the latest deals agreed by Burnham were "not about cost to the taxpayer".
-'Extraordinary powers'
-It comes as the government published separate legislation granting it broad powers to incorporate new EU laws required to implement the agreements, without having to hold a full vote each time.
-The food standards deal in particular will mean Britain will have to align with scores of current EU food-related laws that have been updated since Brexit, along with future rules in these areas.
-The government argues the new powers are required because it would be impractical to run a full parliamentary process each time UK legislation needs to be updated to make the agreement work.
-But it has prompted criticism from opposition parties, because the UK no longer has voting rights at the EU to shape European legislation.
-The government argues the UK will get a say on new rules, with the treaty texts confirming British experts can be consulted when new EU laws are being drawn up, with the UK granted "observer" status in certain meetings.
-But Conservative leader Kemi Badenoch said Burnham was showing "disdain for the democratic process" by asking for a "blank cheque to install and enact EU law".
-"The prime minister is telling MPs to hand him extraordinary powers whilst having no idea what the EU will actually agree to," she added.
-Reform UK leader Nigel Farage has argued the Burnham's deals would take Britain back into "much of the European Union's single market".
-He added: "European economies are not growing as fast as ours. The idea that getting closer to the EU will mean growth for us is a myth."
-Get our flagship newsletter with all the headlines you need to start the day. Sign up here.
-Related topics
-- Published16 hours ago
-- Published1 day ago`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/ck2057x387ego?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-11-26T23:17:12+00:00",
-    category: "貿易",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e264/live/8e58c180-e9e5-11f1-ab41-f1f84c0c758a.png",
-    readTime: 10,
-  },
-  {
-    id: "asia-made-a-big-ai-bet-on-nvidia-what-ha-80778f1c",
-    title: "Asia made a big AI bet on Nvidia. What happens now?",
-    titleJa: "Asia made a big AI bet on Nvidia. What happens now?",
-    summaryJa: "Asian stocks have been on a rollercoaster ride after Jensen Huang's shock return as Nvidia CEO.",
-    bodyOriginal: `Asia made a big AI bet on Nvidia. What happens now?
-- Published
-Jensen Huang's extraordinary return as Nvidia's boss rocked not only its shares in New York but also sent shockwaves through the artificial intelligence (AI) industry around the world.
-Those jolts were felt particularly in Asia as the saga highlighted the region's huge exposure to the technology.
-Tech-heavy stock indexes in Japan, South Korea and Taiwan went on a rollercoaster ride this week. Markets soared after a near-trillion dollar surge in Nvidia's share price but then slumped as concerns about political and regulatory scrutiny hit investor confidence.
-The chipmaker is a "symbolic bellwether" of the AI trade that is fast becoming key to places like South Korea, Taiwan, Singapore and Malaysia," says Dylan Loh, an international studies lecturer at Nanyang Technological University.
-From chip manufacturing to data centres to foreign investments, AI has become a strategic priority for these economies - and they are now increasingly dependent on Nvidia's fortunes.
-Nvidia is everywhere
-In Nvidia, the AI industry has the unrivalled power of cutting-edge chips and the financial clout that turned it into "the bank of AI". And in Huang, it has a high-profile evangelist.
-That combination has put it at the heart of the AI ecosystem in more ways than one.
-For one, Nvidia was able to grow rapidly by outsourcing chip production instead of having to spend heavily to build its own manufacturing plants.
-It contracts out most of its production to Taiwanese chipmaking giant TSMC.
-That means Taiwan is vulnerable to changes in AI tech demand, says Paul Cavey, founder of Taipei-based research firm East Asia Econ.
-"The surge in [Taiwan's] real economic growth since 2024 has been because of the big increase in AI related exports".
-Huang said earlier this year that Nvidia plans to invest around $150bn (£114.4bn) a year in Taiwan at a launch to celebrate the firm's planned headquarters on the island.
-To a lesser extent, South Korea and Japan are also exposed to the industry, Cavey adds. They are among its suppliers of key components such as memory chips and testing equipment, with firms like Samsung and SK Hynix making the firm's processors.
-On top of that, Nvidia is a financial backstop and major lender to companies in the AI supply chain.
-It is difficult to overstate the role Nvidia, with Huang at its helm, has played in the region's AI industry. Nvidia's chips fill its data centres, power its AI models and feed the companies making cars and electronics.
-"Asia isn't just a customer base for Nvidia. It is an indispensable engine of the company's AI dominance because of East Asia's semiconductor manufacturing and memory ecosystems," Loh says.
-In the Asia-Pacific region, the data centre market, which is largely powered by Nvidia chips, is in the midst of an "unprecedented boom", according to property services firm CBRE, external. The volume of investment has been rising steadily in recent years to reach a record of $11.6bn (£8.85bn) in 2025.
-In South East Asia, Singapore-based AI company Megaspeed had become the region's biggest buyer of Nvidia chips before it was accused of smuggling them to China. Megaspeed has said it "conducts legitimate and lawful business" and has "retained external legal counsel to conduct a thorough internal investigation".
-The US has said it intends to ban Megaspeed Ltd from doing business in the United States.
-But in a timely example of the importance of AI to this region, Singapore this week further raised its growth forecast for this year as the technology boosts its economy.
-The world's biggest tech firms - Google, Microsoft, Oracle - also plan to boost their spending on infrastructure in the region by roughly 60% this year, CBRE added.
-The demand for neoclouds, which are specialised data centres which power AI, has also risen rapidly, it said.
-For economies betting heavily on AI, Nvidia has become "hugely important", with vast sums being spent on its chips and factory activity increasingly dependent on its technology, Loh told the BBC.
-Huang's return carries risks
-In many economies, news of Huang's return to Nvidia was met with jubilation.
-In Taiwan, where he was born and the home of "Jensanity", investors jokingly described his return as a "one man saves the village" story.
-Social media and groups on messaging platform Line saw posts like "Old Huang is back," while some investors said "Daddy is back to save my life" and "the humanitarian corridor is open."
-However, some said the episode should also prompt a closer look at how effective Taiwan has been in building a "non-China" semiconductor supply chain, and how risks from the industry's heavy reliance on Nvidia should be managed better.
-Asia's technology industry has been under increasing pressure from the US in recent years. The administrations of both Joe Biden and Donald Trump have tightened rules on the export of Nvidia's most advanced chips to China.
-Those efforts seem to have been renewed. Just last week, Washington announced new rules that will increase scrutiny of data centre operators in Singapore, Malaysia, Thailand, Indonesia and Brazil.
-The latest move not only restricts the export of high-end chips to China, but also access to their computing power, which Chinese firms currently rent abroad to train AI models.
-This will hit South East Asian countries, which have invested billions in data centre infrastructure to cater to Chinese firms. Nvidia has already paused shipments to the region, according to the Financial Times, although it is unclear if this is only a temporary move while it figures out how to comply with the new export rules.
-Nvidia did not immediately respond to a BBC request for comment.
-Then there is the growing bipartisan backlash against President Trump and Nvidia after he said he "made the deal" to "convince" the company‘s board to reinstate Huang.
-Huang is also due to testify before Congress next week. And as Democrats prepare to take control of the US House and Senate in the New Year, Huang is likely to face further risks.
-"Jensen's return may resolve the immediate leadership crisis, but it does not resolve the legal and political overhangs," said Charu Chanana, chief investment strategist from Saxo Bank.
-Investor concerns about the trillions of dollars being poured into AI and the pivotal role Nvidia plays in the industry were already sending tremors through global stock markets.
-Some fear that while the company and its charismatic leader have been crucial in driving AI's growth that concentration of influence also poses a threat.
-Especially now when it appears that Huang's future - which is still uncertain - could impact economies that are heavily exposed to the AI industry.
-"I would say the President and White House would love to brush this over and say its fine but I believe Democrats in Congress will definitely be probing", Ray Wang, founder of San Francisco-based Constellation Research said.
-"The story is not over yet... Jensen coming back is probably the biggest, baddest return ever. The question is what will happen next?"
-Additional reporting by Benny Lu, BBC Chinese
-Related topics
-- Published20 July`,
-    bodyJa: `Asia made a big AI bet on Nvidia. What happens now?
-- Published
-Jensen Huang's extraordinary return as Nvidia's boss rocked not only its shares in New York but also sent shockwaves through the artificial intelligence (AI) industry around the world.
-Those jolts were felt particularly in Asia as the saga highlighted the region's huge exposure to the technology.
-Tech-heavy stock indexes in Japan, South Korea and Taiwan went on a rollercoaster ride this week. Markets soared after a near-trillion dollar surge in Nvidia's share price but then slumped as concerns about political and regulatory scrutiny hit investor confidence.
-The chipmaker is a "symbolic bellwether" of the AI trade that is fast becoming key to places like South Korea, Taiwan, Singapore and Malaysia," says Dylan Loh, an international studies lecturer at Nanyang Technological University.
-From chip manufacturing to data centres to foreign investments, AI has become a strategic priority for these economies - and they are now increasingly dependent on Nvidia's fortunes.
-Nvidia is everywhere
-In Nvidia, the AI industry has the unrivalled power of cutting-edge chips and the financial clout that turned it into "the bank of AI". And in Huang, it has a high-profile evangelist.
-That combination has put it at the heart of the AI ecosystem in more ways than one.
-For one, Nvidia was able to grow rapidly by outsourcing chip production instead of having to spend heavily to build its own manufacturing plants.
-It contracts out most of its production to Taiwanese chipmaking giant TSMC.
-That means Taiwan is vulnerable to changes in AI tech demand, says Paul Cavey, founder of Taipei-based research firm East Asia Econ.
-"The surge in [Taiwan's] real economic growth since 2024 has been because of the big increase in AI related exports".
-Huang said earlier this year that Nvidia plans to invest around $150bn (£114.4bn) a year in Taiwan at a launch to celebrate the firm's planned headquarters on the island.
-To a lesser extent, South Korea and Japan are also exposed to the industry, Cavey adds. They are among its suppliers of key components such as memory chips and testing equipment, with firms like Samsung and SK Hynix making the firm's processors.
-On top of that, Nvidia is a financial backstop and major lender to companies in the AI supply chain.
-It is difficult to overstate the role Nvidia, with Huang at its helm, has played in the region's AI industry. Nvidia's chips fill its data centres, power its AI models and feed the companies making cars and electronics.
-"Asia isn't just a customer base for Nvidia. It is an indispensable engine of the company's AI dominance because of East Asia's semiconductor manufacturing and memory ecosystems," Loh says.
-In the Asia-Pacific region, the data centre market, which is largely powered by Nvidia chips, is in the midst of an "unprecedented boom", according to property services firm CBRE, external. The volume of investment has been rising steadily in recent years to reach a record of $11.6bn (£8.85bn) in 2025.
-In South East Asia, Singapore-based AI company Megaspeed had become the region's biggest buyer of Nvidia chips before it was accused of smuggling them to China. Megaspeed has said it "conducts legitimate and lawful business" and has "retained external legal counsel to conduct a thorough internal investigation".
-The US has said it intends to ban Megaspeed Ltd from doing business in the United States.
-But in a timely example of the importance of AI to this region, Singapore this week further raised its growth forecast for this year as the technology boosts its economy.
-The world's biggest tech firms - Google, Microsoft, Oracle - also plan to boost their spending on infrastructure in the region by roughly 60% this year, CBRE added.
-The demand for neoclouds, which are specialised data centres which power AI, has also risen rapidly, it said.
-For economies betting heavily on AI, Nvidia has become "hugely important", with vast sums being spent on its chips and factory activity increasingly dependent on its technology, Loh told the BBC.
-Huang's return carries risks
-In many economies, news of Huang's return to Nvidia was met with jubilation.
-In Taiwan, where he was born and the home of "Jensanity", investors jokingly described his return as a "one man saves the village" story.
-Social media and groups on messaging platform Line saw posts like "Old Huang is back," while some investors said "Daddy is back to save my life" and "the humanitarian corridor is open."
-However, some said the episode should also prompt a closer look at how effective Taiwan has been in building a "non-China" semiconductor supply chain, and how risks from the industry's heavy reliance on Nvidia should be managed better.
-Asia's technology industry has been under increasing pressure from the US in recent years. The administrations of both Joe Biden and Donald Trump have tightened rules on the export of Nvidia's most advanced chips to China.
-Those efforts seem to have been renewed. Just last week, Washington announced new rules that will increase scrutiny of data centre operators in Singapore, Malaysia, Thailand, Indonesia and Brazil.
-The latest move not only restricts the export of high-end chips to China, but also access to their computing power, which Chinese firms currently rent abroad to train AI models.
-This will hit South East Asian countries, which have invested billions in data centre infrastructure to cater to Chinese firms. Nvidia has already paused shipments to the region, according to the Financial Times, although it is unclear if this is only a temporary move while it figures out how to comply with the new export rules.
-Nvidia did not immediately respond to a BBC request for comment.
-Then there is the growing bipartisan backlash against President Trump and Nvidia after he said he "made the deal" to "convince" the company‘s board to reinstate Huang.
-Huang is also due to testify before Congress next week. And as Democrats prepare to take control of the US House and Senate in the New Year, Huang is likely to face further risks.
-"Jensen's return may resolve the immediate leadership crisis, but it does not resolve the legal and political overhangs," said Charu Chanana, chief investment strategist from Saxo Bank.
-Investor concerns about the trillions of dollars being poured into AI and the pivotal role Nvidia plays in the industry were already sending tremors through global stock markets.
-Some fear that while the company and its charismatic leader have been crucial in driving AI's growth that concentration of influence also poses a threat.
-Especially now when it appears that Huang's future - which is still uncertain - could impact economies that are heavily exposed to the AI industry.
-"I would say the President and White House would love to brush this over and say its fine but I believe Democrats in Congress will definitely be probing", Ray Wang, founder of San Francisco-based Constellation Research said.
-"The story is not over yet... Jensen coming back is probably the biggest, baddest return ever. The question is what will happen next?"
-Additional reporting by Benny Lu, BBC Chinese
-Related topics
-- Published20 July`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-11-26T23:08:12+00:00",
-    category: "金融政策",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c76/live/9f54a560-e956-11f1-a629-63e812fa871f.jpg",
-    readTime: 10,
-  },
-  {
-    id: "trump-demands-probe-into-record-setting-cde0fd0e",
-    title: "Trump demands probe into ‘record setting error’ after third-quarter GDP data gets massive revision higher",
-    titleJa: "Trump demands probe into ‘record setting error’ after third-quarter GDP data gets massive revision higher",
-    summaryJa: "President Donald Trump on Thursday deemed the latest gross domestic product revision a mistake, claiming that it should be \"immediately investigated.\"",
-    bodyOriginal: `President Donald Trump on Thursday falsely deemed the latest gross domestic product revision a mistake, claiming that it should be "immediately investigated."
-Data released Wednesday from the Commerce Department revealed that the U.S. economy exhibited much stronger growth for the third quarter than initially estimated, showing that real GDP grew at a 4.3% annualized rate. That was revised upward from the department's advance estimate of 3.4%.
-That revision was a "RECORD SETTING ERROR," Trump said in a Truth Social post, suggesting that the initial release could have influenced the outcome of the 2026 U.S. midterm elections, where Democrats flipped both chambers of Congress and even multiple governorships.
-"I would like to wish a Happy Thanksgiving to even those who issued fake Economic Numbers, just prior to the Election, and corrected them yesterday, three weeks late, showing that the GDP was actually 4.3%, versus 3.4%, A RECORD SETTING ERROR, and one so grave that it should be immediately investigated," Trump wrote.
-However, the difference between the advance estimate and the figure in the second release is far from being an all-time record. It was the largest revision since the 1.2 percentage point revision seen in the second quarter of 2020.
-On an absolute basis, the latest revision was tied for 16th among all revisions from the advance estimate to the second release since 1990. It also tied four other quarters with a similar 0.9 percentage point difference — and was approximately double the average revision of 0.43 percentage points for all 147 quarters.
-The upward revision shows Trump's policies are "delivering results" that defy expectations, White House spokesman Matthew Middleton told CNBC.
-Nothing new
-Revisions to U.S. economic numbers are not out of the ordinary. Initial reports count on partial survey data and early estimates. Those data are later updated with more survey responses — which sometimes leads to changes from the initial reports.
-GDP data is revised repeatedly over a five year period. By the time the final revision is done, the average absolute error from the second release to the final is 1.14 percentage points.
-The advance estimate for Q3 U.S. GDP, which came just days before Election Day in early November, was still better than the figure economists had expected at the time. It also showed a significant step-up in growth from the second quarter.
-Because that was a strong showing for the economy, some on Wall Street consider this week's revision to be a confirmation of the economy's recent growth trend.
-Jim Baird of Plante Moran Financial Advisors said immediately following the release that it "reinforces an increasingly familiar tension" that the economy is "performing quite well, but its resilience also gives the Fed an even stronger case for further rate hikes."
-"The economy isn't merely hanging in there. It continues to demonstrate considerable resilience, with consumers spending, businesses investing and few signs that restrictive monetary policy is creating significant cracks in the broader expansion," the firm's chief investment officer said.
-Traders are currently pricing in a nearly 100% chance of a hike at the Federal Open Market Committee's December meeting, per the CME FedWatch tool. They're also anticipating an additional hike in January.
-— CNBC's Jeff Cox and Fred Imbert contributed reporting`,
-    bodyJa: `President Donald Trump on Thursday falsely deemed the latest gross domestic product revision a mistake, claiming that it should be "immediately investigated."
-Data released Wednesday from the Commerce Department revealed that the U.S. economy exhibited much stronger growth for the third quarter than initially estimated, showing that real GDP grew at a 4.3% annualized rate. That was revised upward from the department's advance estimate of 3.4%.
-That revision was a "RECORD SETTING ERROR," Trump said in a Truth Social post, suggesting that the initial release could have influenced the outcome of the 2026 U.S. midterm elections, where Democrats flipped both chambers of Congress and even multiple governorships.
-"I would like to wish a Happy Thanksgiving to even those who issued fake Economic Numbers, just prior to the Election, and corrected them yesterday, three weeks late, showing that the GDP was actually 4.3%, versus 3.4%, A RECORD SETTING ERROR, and one so grave that it should be immediately investigated," Trump wrote.
-However, the difference between the advance estimate and the figure in the second release is far from being an all-time record. It was the largest revision since the 1.2 percentage point revision seen in the second quarter of 2020.
-On an absolute basis, the latest revision was tied for 16th among all revisions from the advance estimate to the second release since 1990. It also tied four other quarters with a similar 0.9 percentage point difference — and was approximately double the average revision of 0.43 percentage points for all 147 quarters.
-The upward revision shows Trump's policies are "delivering results" that defy expectations, White House spokesman Matthew Middleton told CNBC.
-Nothing new
-Revisions to U.S. economic numbers are not out of the ordinary. Initial reports count on partial survey data and early estimates. Those data are later updated with more survey responses — which sometimes leads to changes from the initial reports.
-GDP data is revised repeatedly over a five year period. By the time the final revision is done, the average absolute error from the second release to the final is 1.14 percentage points.
-The advance estimate for Q3 U.S. GDP, which came just days before Election Day in early November, was still better than the figure economists had expected at the time. It also showed a significant step-up in growth from the second quarter.
-Because that was a strong showing for the economy, some on Wall Street consider this week's revision to be a confirmation of the economy's recent growth trend.
-Jim Baird of Plante Moran Financial Advisors said immediately following the release that it "reinforces an increasingly familiar tension" that the economy is "performing quite well, but its resilience also gives the Fed an even stronger case for further rate hikes."
-"The economy isn't merely hanging in there. It continues to demonstrate considerable resilience, with consumers spending, businesses investing and few signs that restrictive monetary policy is creating significant cracks in the broader expansion," the firm's chief investment officer said.
-Traders are currently pricing in a nearly 100% chance of a hike at the Federal Open Market Committee's December meeting, per the CME FedWatch tool. They're also anticipating an additional hike in January.
-— CNBC's Jeff Cox and Fred Imbert contributed reporting`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
-    publishedAt: "2026-11-26T21:13:17+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
-    readTime: 8,
-  },
-  {
-    id: "faisal-islam-why-trump-s-new-tariffs-are-f42fab11",
-    title: "Faisal Islam: Why Trump's new tariffs are less of a threat",
-    titleJa: "Faisal Islam: Why Trump's new tariffs are less of a threat",
-    summaryJa: "Other countries have rerouted trade in response to his first tariff salvo, now they are looking beyond Trump's tenure.",
-    bodyOriginal: `Faisal Islam: Why Trump's new tariffs are less of a threat
-- Published
-There was none of last April's fanfare, the Rose Garden reveal, the gameshow blue board or "Liberation Day" rhetoric surrounding Trump's tariff announcement this week.
-Instead there is something rather tentative about this latest exercise with talk of further negotiations.
-"We expect to have a broad, even a plurilateral negotiation to talk about excess capacity and how to resolve it," US Trade Representative Jamieson Greer told CNBC.
-Around the world the view is that this week's announcement is an attempt to shore up the domestic legal underpinning of these tariffs, more than a fundamental change in the Trump trade agenda.
-The tariffs are also not due to come in until January or possibly February, after a period of consultation. There has already been eight months of process and hearings, and the rates announced are upper ceilings, often up for negotiation. It's quite the contrast to the overnight shock meted out to the world last April.
-Still, the USA is making the argument that large swathes of the rest of the world, including allies, are harming the US goods trade position by supporting their own industries. This is the basis for the tariffs, in large part replacing the previous tariffs justified on "forced labour" provisions.
-The UK, which was unaffected by the new tariff announcements, remains caught by the forced labour provisions, albeit at a rate of 10% extra on global tariffs. There was no move in response to the UK's digital services tax.
-It means for many important countries there are now two legal bases upon which the Trump tariffs rest, after the Supreme Court struck down the original emergency basis earlier this year. A group of 25 states has taken the Trump administration to court to strike down the forced labour tariffs.
-The tariffs will have to be finalised under a Democrat Congress, which has influence, but not power. The Speaker-designate Hakeem Jeffries said this week that the new House would in its first 100 days "move aggressively to… repeal the Trump tariffs".
-The Chinese rate of 20% is the truce rate from last year's Trump-Xi deal. The truce is due to expire in mid-January. Beijing's response was muted, no retaliation, criticism of industrial overcapacity as a "false issue", and a call to implement the Xi-Trump deal. The leverage over China has weakened, with the US share of its exports dropping to around 10% this year, down from 15%, just two years ago, and 19% in 2018.
-US announces new tariffs on host of countries including China
-- Published17 hours ago
-New UK-EU treaty has 10-year termination clause
-- Published5 hours ago
-However, the most interesting spot to focus on is closer to home for Trump. Over half of Canada tariffs are authorised under "Section 338" of the 1930s Smoot-Hawley act. There is already a Senate Bill to repeal them, and it is possible that there would be enough rebel Republicans in the House and Senate to threaten to over-ride any Presidential veto. The incoming Senate Finance Committee chair Ron Wyden last week said Democrats were focussed on "figuring out a way to beat Trump and his veto".
-Before that an interim deal is being sought, and Democrat senators such as Chris Coons are appearing on Canadian TV, telling CBC, external: "Frankly, if you can get an interim deal, I'd take it, and then put it to us in the new majority to legislate an even better deal."
-The rest of world is watching the machinations in Washington and also looking beyond Donald Trump's tenure.
-It pays to look at how the initial Trump trade-quake has reshaped the pattern of world trade already.
-The rest of the world has rerouted its trade flows around Donald Trump's tariff wall, proving far more resilient than expected. In cash terms, China's exports so far in 2026 are down about 8% on 2024, but that is more than 25 times made up for by its increased exports to everywhere else.
-Canada has seen flat exports to the USA since tariffs, fewer cars and lumber, but pricier flows of energy. Its exports, especially commodities, to the rest of the world have rocketed.
-This means that next month's G20 summit at the president's Miami resort is an important moment. In general US allies have not rocked the boat, accepting the lower level of tariffs as part of the new reality. Could the middle powers choose to upset their host in Florida next month?
-The bigger question however, is how much the Democrats decide to keep of the America First trade agenda. It will not be all, but nor will it be nothing. Economists now expect some of these tariffs to stay in place for years.`,
-    bodyJa: `Faisal Islam: Why Trump's new tariffs are less of a threat
-- Published
-There was none of last April's fanfare, the Rose Garden reveal, the gameshow blue board or "Liberation Day" rhetoric surrounding Trump's tariff announcement this week.
-Instead there is something rather tentative about this latest exercise with talk of further negotiations.
-"We expect to have a broad, even a plurilateral negotiation to talk about excess capacity and how to resolve it," US Trade Representative Jamieson Greer told CNBC.
-Around the world the view is that this week's announcement is an attempt to shore up the domestic legal underpinning of these tariffs, more than a fundamental change in the Trump trade agenda.
-The tariffs are also not due to come in until January or possibly February, after a period of consultation. There has already been eight months of process and hearings, and the rates announced are upper ceilings, often up for negotiation. It's quite the contrast to the overnight shock meted out to the world last April.
-Still, the USA is making the argument that large swathes of the rest of the world, including allies, are harming the US goods trade position by supporting their own industries. This is the basis for the tariffs, in large part replacing the previous tariffs justified on "forced labour" provisions.
-The UK, which was unaffected by the new tariff announcements, remains caught by the forced labour provisions, albeit at a rate of 10% extra on global tariffs. There was no move in response to the UK's digital services tax.
-It means for many important countries there are now two legal bases upon which the Trump tariffs rest, after the Supreme Court struck down the original emergency basis earlier this year. A group of 25 states has taken the Trump administration to court to strike down the forced labour tariffs.
-The tariffs will have to be finalised under a Democrat Congress, which has influence, but not power. The Speaker-designate Hakeem Jeffries said this week that the new House would in its first 100 days "move aggressively to… repeal the Trump tariffs".
-The Chinese rate of 20% is the truce rate from last year's Trump-Xi deal. The truce is due to expire in mid-January. Beijing's response was muted, no retaliation, criticism of industrial overcapacity as a "false issue", and a call to implement the Xi-Trump deal. The leverage over China has weakened, with the US share of its exports dropping to around 10% this year, down from 15%, just two years ago, and 19% in 2018.
-US announces new tariffs on host of countries including China
-- Published17 hours ago
-New UK-EU treaty has 10-year termination clause
-- Published5 hours ago
-However, the most interesting spot to focus on is closer to home for Trump. Over half of Canada tariffs are authorised under "Section 338" of the 1930s Smoot-Hawley act. There is already a Senate Bill to repeal them, and it is possible that there would be enough rebel Republicans in the House and Senate to threaten to over-ride any Presidential veto. The incoming Senate Finance Committee chair Ron Wyden last week said Democrats were focussed on "figuring out a way to beat Trump and his veto".
-Before that an interim deal is being sought, and Democrat senators such as Chris Coons are appearing on Canadian TV, telling CBC, external: "Frankly, if you can get an interim deal, I'd take it, and then put it to us in the new majority to legislate an even better deal."
-The rest of world is watching the machinations in Washington and also looking beyond Donald Trump's tenure.
-It pays to look at how the initial Trump trade-quake has reshaped the pattern of world trade already.
-The rest of the world has rerouted its trade flows around Donald Trump's tariff wall, proving far more resilient than expected. In cash terms, China's exports so far in 2026 are down about 8% on 2024, but that is more than 25 times made up for by its increased exports to everywhere else.
-Canada has seen flat exports to the USA since tariffs, fewer cars and lumber, but pricier flows of energy. Its exports, especially commodities, to the rest of the world have rocketed.
-This means that next month's G20 summit at the president's Miami resort is an important moment. In general US allies have not rocked the boat, accepting the lower level of tariffs as part of the new reality. Could the middle powers choose to upset their host in Florida next month?
-The bigger question however, is how much the Democrats decide to keep of the America First trade agenda. It will not be all, but nor will it be nothing. Economists now expect some of these tariffs to stay in place for years.`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-11-26T19:55:58+00:00",
-    category: "エネルギー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a44e/live/be7b3450-e9af-11f1-859a-37130cd3a1d7.jpg",
-    readTime: 10,
   },
 ];
 
