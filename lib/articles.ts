@@ -15,6 +15,328 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: "israeli-leadership-rivals-to-hold-critic-bb170ff7",
+    title: "Israeli leadership rivals to hold critical talks to break election deadlock",
+    titleJa: "Israeli leadership rivals to hold critical talks to break election deadlock",
+    summaryJa: "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
+    bodyOriginal: `Israeli leadership rivals to hold critical talks to break election deadlock
+- Published
+Israel's caretaker Prime Minister Benjamin Netanyahu is due to meet opposition leader Gadi Eisenkot on Sunday morning for talks to resolve the deadlock created by last month's election.
+On Saturday, Netanyahu said he would agree to Eisenkot becoming prime minister first as part of a rotating national unity government.
+Eisenkot's centrist Yashar party and three other Jewish opposition parties won 48 seats in October's election. Netanyahu's bloc won 53, with both short of a majority in the 120-seat Knesset.
+Eisenkot has a week before a deadline elapses for him to form an administration on 6 December.
+In a social media post on Saturday, Netanyahu said "my responsibility as a leader obligates me to put everything aside, including the principle of the largest party", adding he would initially serve as an "alternate prime minister".
+Eisenkot, a former army chief, swiftly responded by inviting caretaker Prime Minister Netanyahu to "genuine and accelerated negotiations".
+It comes after Eisenkot accused Netanyahu's right-wing Likud party on Friday of stalling coalition talks.
+Israel's President Isaac Herzog said he consulted all parties during the week after the election before he gave Eisenkot 28 days to form a government.
+Two Arab-led alliances, the United Arab List and the Joint List, together won an unprecedented 19 seats following a surge in turnout among Arab voters.
+That has positioned them as potential kingmakers, however, all but one of the Jewish parties pledged before the polls not to work with them to form a government.
+In an interview with Israel's Channel 12 on Saturday, the leader of moderate Islamist Raam party Mansour Abbas suggested that he and his party recognised Hamas as a "terror group". He confirmed he had voted for a bill Raam had co-sponsored which had included the designation. Such a move could pave the way for his party to join a coalition to unseat Netanyahu.
+Eisenkot has made some progress towards achieving the majority he needs, agreeing coalition deals with the Yisrael Beiteinu party and The Democrats.
+The fourth member of his bloc, the Beyachad party, is led by former Israel Prime Minister Naftali Bennett, who said on Thursday that he was in favour of a unity government involving Likud, with Eisenkot serving first as PM.
+After Netanyahu's comments on Sunday, Bennett said Netanyahu had made the right decision in being "willing to join a unity government led by Eisenkot, a government based on an alliance of those who serve".
+Netanyahu said he was making the proposal of a unity government because of "the magnitude of the existential danger and the possibility that a government will be formed that does not have the capacity to deal with this danger".
+"If Likud is ready for genuine unity, I am ready to assess the seriousness of its intentions over the next 24 hours," Eisenkot said in response.
+Yashar's leader said negotiations would be on the "detailed proposal" sent to Netanyahu last Sunday. Eisenkot added that "to this very moment, we have received no response".
+On Friday, Eisenkot accused Likud of "stalling" and claimed the party had not put forward any concrete proposals over the past two weeks.
+He went on to ask if Likud was serious about negotiations - with Netanyahu's offer coming hours later on Saturday.
+No political party in Israel has ever won an outright majority, meaning all governments have been coalitions.
+In the period 2019 to 2022, one of the most politically fractured in Israeli politics, there were five separate elections as Netanyahu and his rivals struggled time and again to co-operate.
+- Published30 October
+- Published3 days ago`,
+    bodyJa: `Israeli leadership rivals to hold critical talks to break election deadlock
+- Published
+Israel's caretaker Prime Minister Benjamin Netanyahu is due to meet opposition leader Gadi Eisenkot on Sunday morning for talks to resolve the deadlock created by last month's election.
+On Saturday, Netanyahu said he would agree to Eisenkot becoming prime minister first as part of a rotating national unity government.
+Eisenkot's centrist Yashar party and three other Jewish opposition parties won 48 seats in October's election. Netanyahu's bloc won 53, with both short of a majority in the 120-seat Knesset.
+Eisenkot has a week before a deadline elapses for him to form an administration on 6 December.
+In a social media post on Saturday, Netanyahu said "my responsibility as a leader obligates me to put everything aside, including the principle of the largest party", adding he would initially serve as an "alternate prime minister".
+Eisenkot, a former army chief, swiftly responded by inviting caretaker Prime Minister Netanyahu to "genuine and accelerated negotiations".
+It comes after Eisenkot accused Netanyahu's right-wing Likud party on Friday of stalling coalition talks.
+Israel's President Isaac Herzog said he consulted all parties during the week after the election before he gave Eisenkot 28 days to form a government.
+Two Arab-led alliances, the United Arab List and the Joint List, together won an unprecedented 19 seats following a surge in turnout among Arab voters.
+That has positioned them as potential kingmakers, however, all but one of the Jewish parties pledged before the polls not to work with them to form a government.
+In an interview with Israel's Channel 12 on Saturday, the leader of moderate Islamist Raam party Mansour Abbas suggested that he and his party recognised Hamas as a "terror group". He confirmed he had voted for a bill Raam had co-sponsored which had included the designation. Such a move could pave the way for his party to join a coalition to unseat Netanyahu.
+Eisenkot has made some progress towards achieving the majority he needs, agreeing coalition deals with the Yisrael Beiteinu party and The Democrats.
+The fourth member of his bloc, the Beyachad party, is led by former Israel Prime Minister Naftali Bennett, who said on Thursday that he was in favour of a unity government involving Likud, with Eisenkot serving first as PM.
+After Netanyahu's comments on Sunday, Bennett said Netanyahu had made the right decision in being "willing to join a unity government led by Eisenkot, a government based on an alliance of those who serve".
+Netanyahu said he was making the proposal of a unity government because of "the magnitude of the existential danger and the possibility that a government will be formed that does not have the capacity to deal with this danger".
+"If Likud is ready for genuine unity, I am ready to assess the seriousness of its intentions over the next 24 hours," Eisenkot said in response.
+Yashar's leader said negotiations would be on the "detailed proposal" sent to Netanyahu last Sunday. Eisenkot added that "to this very moment, we have received no response".
+On Friday, Eisenkot accused Likud of "stalling" and claimed the party had not put forward any concrete proposals over the past two weeks.
+He went on to ask if Likud was serious about negotiations - with Netanyahu's offer coming hours later on Saturday.
+No political party in Israel has ever won an outright majority, meaning all governments have been coalitions.
+In the period 2019 to 2022, one of the most politically fractured in Israeli politics, there were five separate elections as Netanyahu and his rivals struggled time and again to co-operate.
+- Published30 October
+- Published3 days ago`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-11-29T04:12:53+00:00",
+    category: "貿易",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db77/live/eabc95a0-eb98-11f1-bdd0-e527ae0222ff.jpg",
+    readTime: 9,
+  },
+  {
+    id: "google-halts-illegal-construction-of-bel-98f692d1",
+    title: "Google halts 'illegal construction' of Belgian AI data centre",
+    titleJa: "Google halts 'illegal construction' of Belgian AI data centre",
+    summaryJa: "The legal row comes as global backlash against data centres grows over environmental concerns.",
+    bodyOriginal: `Google halts 'illegal construction' of Belgian AI data centre
+- Published
+Google has halted what Belgian authorities called the "illegal construction" of an artificial intelligence (AI) data centre.
+The US technology company said it had paused the works in Farciennes "pending additional guidance".
+The firm is accused of not having the correct planning permission - a "major offence", according to Wallonia government spokesperson Nicolas Yernaux.
+In a statement, Google said "we have operated in Belgium for over 15 years and remain committed to complying with local laws".
+There is a growing backlash against the construction of the data centres at the heart of the AI boom over concerns about the amount of energy they consume.
+This particular project has been locked in litigation for months after Google applied to amend the terms of its planning permission.
+According to local media, the tech company sought to change its proposed cooling system from air cooling to a method which would draw water from the nearby River Sambre.
+Regional officials refused this application, however work on the site continued, prompting concerns by people living nearby and environmental groups.
+"That Google continues to build without a permit is disrespectful to the environment, local residents, and the law," said Joeri Thijs from Greenpeace Belgium.
+"The consequences of the climate crisis will only increase. In this context, the construction of energy-guzzling data centres cannot remain under the radar," he added.
+A court hearing is scheduled to hear the case in the new year.
+There are around 13,500 data centres around the world with 54 located in Belgium, according to Data Center Map which tracks operational and pre-operational sites.
+The US has more than 5,200 such centres, the most of any country. Their proliferation became a hot topic during the mid-term elections with three states electing Democrat senators and governors who called for tighter regulation on data centres.
+Related topics
+- Published6 November
+- Published3 November`,
+    bodyJa: `Google halts 'illegal construction' of Belgian AI data centre
+- Published
+Google has halted what Belgian authorities called the "illegal construction" of an artificial intelligence (AI) data centre.
+The US technology company said it had paused the works in Farciennes "pending additional guidance".
+The firm is accused of not having the correct planning permission - a "major offence", according to Wallonia government spokesperson Nicolas Yernaux.
+In a statement, Google said "we have operated in Belgium for over 15 years and remain committed to complying with local laws".
+There is a growing backlash against the construction of the data centres at the heart of the AI boom over concerns about the amount of energy they consume.
+This particular project has been locked in litigation for months after Google applied to amend the terms of its planning permission.
+According to local media, the tech company sought to change its proposed cooling system from air cooling to a method which would draw water from the nearby River Sambre.
+Regional officials refused this application, however work on the site continued, prompting concerns by people living nearby and environmental groups.
+"That Google continues to build without a permit is disrespectful to the environment, local residents, and the law," said Joeri Thijs from Greenpeace Belgium.
+"The consequences of the climate crisis will only increase. In this context, the construction of energy-guzzling data centres cannot remain under the radar," he added.
+A court hearing is scheduled to hear the case in the new year.
+There are around 13,500 data centres around the world with 54 located in Belgium, according to Data Center Map which tracks operational and pre-operational sites.
+The US has more than 5,200 such centres, the most of any country. Their proliferation became a hot topic during the mid-term elections with three states electing Democrat senators and governors who called for tighter regulation on data centres.
+Related topics
+- Published6 November
+- Published3 November`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-11-29T02:28:05+00:00",
+    category: "エネルギー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg",
+    readTime: 5,
+  },
+  {
+    id: "taiwan-s-opposition-fends-off-beijing-cr-39770b2c",
+    title: "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+    titleJa: "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+    summaryJa: "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
+    bodyOriginal: `Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty
+- Published
+Taiwan's main opposition party held key mayoral seats in Taipei, but posted significant losses elsewhere in crucial local elections on Saturday.
+Chiang Wan-an of the Kuomintang (KMT), which favours closer ties with China, won nearly 54% of the vote in Taipei's keenly watched race, beating the ruling party's Puma Shen, a former activist under sanctions by Beijing.
+But Shen said the outcome was still a "victory for democracy", with his Democratic Progressive Party (DPP) winning in areas seen as KMT strongholds.
+The results will not impact policy towards China, which claims Taiwan as its territory, but are seen as a gauge of party support ahead of presidential elections due in early 2028.
+Chiang fended off a considerable challenge from the DPP's Shen, who leveraged social media to mount an innovative campaign focused on local issues, including affordable housing and public transport.
+The DPP has not held the Taipei mayor position for nearly three decades, so a victory for Shen, a former civil defence activist, would have been a major upset.
+Conceding defeat, he said: "There will be times we succeed, and there will be times we fail, but we will carry forward Taiwan's courage and spirit, it will not decline."
+"It's a shame," one Shen supporter at his campaign rally told BBC Chinese. "But I think he has shown us a new way of doing politics."
+In the run-up to the vote, Beijing had called Shen a "danger to stability" in the Taiwan Strait. The DPP was also repeatedly targeted with AI videos spreading false claims about Shen and the party leader, President Lai Ching-te, BBC Verify found.
+Deepfakes appeared to show Shen using drugs, while others sought to undermine or ridicule politicians by showing them in children's clothing.
+The Chinese Communist Party (CCP) refuses to engage with the DPP, which it views as separatists.
+Although bread-and-butter issues were the focus of local elections across Taiwan, they took place against a backdrop of persistent military pressure from Beijing, which routinely encircles the island with fighter jets and warships.
+Beijing has "dodged their worst nightmare" of having Taipei run by the DPP and Puma Shen, said William Yang, Senior Northeast Asia Analyst at the International Crisis Group.
+In its first statement since the vote, China's Taiwan Affairs Office said: "No matter how Taiwan's political landscape changes... It cannot stop the historical trend that the motherland must and will inevitably be reunified."
+Taiwan's Mainland Affairs Council, the part of Taiwan's government that manages relations with Beijing, called on the CCP to engage with its democratically elected government with "no preconditions and equal dignity".
+Speaking through tears at his own campaign event, Chiang said that the residents of Taipei had used their vote "to endorse the city government's performance".
+He added that the result showed that a "silent majority" in Taipei wanted "stability, prosperity and practical solutions to problems, rather than political noise and division".
+A Chiang supporter told BBC Chinese: "I feel really emotional... The last four years were only his first term, so we needed to get him re-elected so he can continue his policies."
+However, Chiang triumphed with a much-reduced majority from his initial victory four years ago, when he won with more than 67% of the vote.
+His reduced majority underscores a challenging picture for the KMT across Taiwan, which was defeated in areas historically considered strongholds for the party.
+The party lost in the central city of Taichung, whose outgoing KMT mayor, Lu Shiow-yen, had served a maximum eight years in office and is considered a leading contender for her party's nomination for president.
+Liu's inability to hand her Taichung mayor role to a KMT successor will jeopardise her chances of securing her party's nomination, as well as exacerbating party infighting, Yang said.
+"Beijing will have to closely monitor the power struggle in the KMT in the coming months and then determine whether they need to recalibrate their approach toward dealing with the 2028 presidential election," Yang said.
+Incumbent DPP president Lai Ching-te, who Beijing also views as a "separatist", is widely expected to run for a second term in the next presidential election scheduled for early 2028.
+But Lev Nachman, an associate professor at National Taiwan University who researches Taiwanese politics, said the DPP not winning in Taipei does "take the wind out of [Lai Ching-te's] re-election sails".
+"Interestingly, I think everyone is a little bit disappointed with the results," he said.
+Additional reporting by Evelyn Yang and Phoebe Kong.`,
+    bodyJa: `Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty
+- Published
+Taiwan's main opposition party held key mayoral seats in Taipei, but posted significant losses elsewhere in crucial local elections on Saturday.
+Chiang Wan-an of the Kuomintang (KMT), which favours closer ties with China, won nearly 54% of the vote in Taipei's keenly watched race, beating the ruling party's Puma Shen, a former activist under sanctions by Beijing.
+But Shen said the outcome was still a "victory for democracy", with his Democratic Progressive Party (DPP) winning in areas seen as KMT strongholds.
+The results will not impact policy towards China, which claims Taiwan as its territory, but are seen as a gauge of party support ahead of presidential elections due in early 2028.
+Chiang fended off a considerable challenge from the DPP's Shen, who leveraged social media to mount an innovative campaign focused on local issues, including affordable housing and public transport.
+The DPP has not held the Taipei mayor position for nearly three decades, so a victory for Shen, a former civil defence activist, would have been a major upset.
+Conceding defeat, he said: "There will be times we succeed, and there will be times we fail, but we will carry forward Taiwan's courage and spirit, it will not decline."
+"It's a shame," one Shen supporter at his campaign rally told BBC Chinese. "But I think he has shown us a new way of doing politics."
+In the run-up to the vote, Beijing had called Shen a "danger to stability" in the Taiwan Strait. The DPP was also repeatedly targeted with AI videos spreading false claims about Shen and the party leader, President Lai Ching-te, BBC Verify found.
+Deepfakes appeared to show Shen using drugs, while others sought to undermine or ridicule politicians by showing them in children's clothing.
+The Chinese Communist Party (CCP) refuses to engage with the DPP, which it views as separatists.
+Although bread-and-butter issues were the focus of local elections across Taiwan, they took place against a backdrop of persistent military pressure from Beijing, which routinely encircles the island with fighter jets and warships.
+Beijing has "dodged their worst nightmare" of having Taipei run by the DPP and Puma Shen, said William Yang, Senior Northeast Asia Analyst at the International Crisis Group.
+In its first statement since the vote, China's Taiwan Affairs Office said: "No matter how Taiwan's political landscape changes... It cannot stop the historical trend that the motherland must and will inevitably be reunified."
+Taiwan's Mainland Affairs Council, the part of Taiwan's government that manages relations with Beijing, called on the CCP to engage with its democratically elected government with "no preconditions and equal dignity".
+Speaking through tears at his own campaign event, Chiang said that the residents of Taipei had used their vote "to endorse the city government's performance".
+He added that the result showed that a "silent majority" in Taipei wanted "stability, prosperity and practical solutions to problems, rather than political noise and division".
+A Chiang supporter told BBC Chinese: "I feel really emotional... The last four years were only his first term, so we needed to get him re-elected so he can continue his policies."
+However, Chiang triumphed with a much-reduced majority from his initial victory four years ago, when he won with more than 67% of the vote.
+His reduced majority underscores a challenging picture for the KMT across Taiwan, which was defeated in areas historically considered strongholds for the party.
+The party lost in the central city of Taichung, whose outgoing KMT mayor, Lu Shiow-yen, had served a maximum eight years in office and is considered a leading contender for her party's nomination for president.
+Liu's inability to hand her Taichung mayor role to a KMT successor will jeopardise her chances of securing her party's nomination, as well as exacerbating party infighting, Yang said.
+"Beijing will have to closely monitor the power struggle in the KMT in the coming months and then determine whether they need to recalibrate their approach toward dealing with the 2028 presidential election," Yang said.
+Incumbent DPP president Lai Ching-te, who Beijing also views as a "separatist", is widely expected to run for a second term in the next presidential election scheduled for early 2028.
+But Lev Nachman, an associate professor at National Taiwan University who researches Taiwanese politics, said the DPP not winning in Taipei does "take the wind out of [Lai Ching-te's] re-election sails".
+"Interestingly, I think everyone is a little bit disappointed with the results," he said.
+Additional reporting by Evelyn Yang and Phoebe Kong.`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-11-29T02:17:31+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0581/live/5cbbafc0-eb93-11f1-a094-5fdc692f3e33.jpg",
+    readTime: 10,
+  },
+  {
+    id: "they-just-kept-killing-ex-president-s-m-3400a04d",
+    title: "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+    titleJa: "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+    summaryJa: "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
+    bodyOriginal: `'They just kept killing': Ex-president Duterte's murder trial re-opens memories of his violent drug war
+- Published
+When the International Criminal Court opens the trial of former Philippines president Rodrigo Duterte on Monday for crimes against humanity, it will also open the lid on one of the most violent and divisive episodes in the country's history.
+Duterte's supporters – and he is still popular – argue that he should not even be at The Hague, accusing the current government of President Ferdinand Marcos of selling out national sovereignty by sending him to a foreign court.
+But for the families of the thousands of victims of Duterte's anti-drug campaign, the trial brings the comfort of accountability and public acknowledgement of their suffering, which they have been denied in the Philippines in the 10 years since the killings began.
+Duterte, 81, is charged with three counts of murder and attempted murder during his anti-drugs campaign, in which thousands of alleged dealers were shot and killed. Many families say their relatives were innocent.
+The tears stream down Leonila Ignacio's face as she recalls the day her 15-year-old daughter Princess disappeared seven years ago. She had agreed to meet us in the chapel of a church foundation in Manila, because she does not feel safe talking about it near her home. In the bitterly polarised political climate of the Philippines victims' families have often been attacked and threatened on social media.
+Princess had gone to meet a group of boys, and was seen on a CCTV video being rounded up and bundled into a police vehicle. When she checked with the police they denied taking her. She says she got no help at all.
+"It was so hard back then. You feel you are going crazy, you just want to give up, but you can't because there's a life you're fighting for. Even if they showed just the body of my child… it is so hard. I still carry it with me, it still hurts. Even if I want to, I cannot hold back the tears."
+She is accompanied by Randy Delos Santos, whose 17-year-old nephew Kian was shot dead by police in August 2017.
+His was one of the very few cases of killings in the drug war which was properly investigated, thanks to overwhelming evidence that the police had shot him while he was unarmed and in their custody. Three police officers were convicted of his murder. Yet his uncle is still grateful to see Duterte on trial at The Hague.
+"Thank goodness there is a court that paid attention. Thank goodness there are people willing to help, to see that widespread killings happened here in the Philippines. That someone in power abused their authority and used it to violate the human rights of their citizens."
+He said he too had to investigate Kian's murder by himself, with little help from the police.
+For those of us who reported the drug war, it was one of the most distressing stories we had ever covered. The bodies started turning up pretty much from the day Duterte was sworn in as president in 2016.
+On the campaign trail he had made a series of blood-curdling pledges, saying he would kill 100,000 criminals and fatten the fish in Manila Bay with their bodies.
+But many people assumed this was just his tough-man image talking, that he would not try to scale up the brutal anti-crime policies he had implemented as mayor of the southern city of Davao, earning him the nickname "The Punisher".
+The killings were carried out by police officers on so-called tokhang, or door-knocking operations, against those suspected of using or dealing narcotics.
+Invariably these would result in the targets being shot dead, the police claiming they had resisted arrest, or fought back. Then there were the hit squads, ununiformed assassins usually on motorbikes, hired either by the police or drug syndicates, who would shoot victims as they drove past.
+In 2016 I interviewed a young woman who had been recruited as an assassin by a corrupt police officer who was involved in the drug trade. She said she had killed five people in the three months since Duterte's election.
+She was clearly distressed by what she was doing – she had been forced into doing it to get her husband out of jail, she said. At the time she was going into hiding in fear for her life. We have never been able to find out what happened to her after that.
+At times it seemed the killing was getting out of control. The police appeared to be trying to meet quotas. The president, far from restraining them, urged them to carry on, and not to worry about legal repercussions. I will be the one who will go to jail for you, he told them.
+When 32 were killed in a single night in Bulacan, a province north of Manila, in August 2017, Duterte said he would like to see 32 killed every night. At one point he compared himself to Adolf Hitler.
+The ICC has charged him in relation to the deaths of 76 people, though prosecutors say these should be seen as examples from a much wider pattern of killings. The cases date back to before his election as president, to his time in office in Davao where he is alleged to have run death squads.
+As president, Duterte withdrew the Philippines from the ICC in March 2019. But the court says it still has jurisdiction over alleged crimes committed before that date, and that the failure of the Philippines to investigate and prosecute those responsible for the mass killings during the drug war gives it the authority, as a "court of last resort", to try them at The Hague.
+Duterte has denied the charges, his lawyers arguing the death toll during the drug campaign was caused by excessive police enforcement, not an official policy of killing drug users and dealers.
+He is the first Asian leader to be tried at the ICC, and if found guilty, would be the first former head of state or government to be convicted there. Yet the case remains very controversial in the Philippines.
+The way he was taken to The Hague outraged his supporters. He was whisked by police officers onto a private jet at Manila airport in March last year, after returning from a trip to Hong Kong, right after the ICC indictment was made public.
+The Duterte family had formed an alliance with the Marcoses to fight the 2022 election, winning Ferdinand Marcos Jr the presidency and Sara Duterte, Rodrigo's daughter, the vice-presidency.
+But by last year the partnership had broken down, each side trading scathing attacks on the other. The Dutertes believe that the extradition was a purely political manoeuvre by the Marcos administration to weaken them.
+This argument, tapping into public sympathy for the ageing ex-president, probably helped pro-Duterte candidates in the mid-term election for the Philippines Congress last year, and is still used by Sara Duterte, who is widely considered a front-runner for the next presidential election in 2028.
+Even though they exacted a shockingly high human toll, Duterte's drug policies remain popular in much of the country. That makes accountability for the thousands of deaths difficult.
+"When we post something about a mother whose child was killed, most of the reactions on Facebook are laughing emojis. It drives me crazy just looking at it," says former journalist and human rights campaigner Carlos Conde. Speaking to us at the office of the newly created Truth Commission, he described how much online hostility the families of the victims received.
+"There's not a lot of remorse expressed over what Duterte did. In fact, if you just look at social media and how people talk about the drug war comparing then and now, you still see that."
+The Truth Commission is trying to document every killing. So far they have listed 8,320 between 2016 and 2022, when Duterte left office. But they believe there are many thousands more. The records were bad, Conde says. Even some of the death certificates are fraudulent.
+I returned to a neighbourhood in central Manila I had visited in 2016. Back then I found wide support for Duterte and his drug campaign among the residents, but also some unease.
+The local administrator had told me that most of the users and dealers were local pedicab drivers, and that he had tried to save their lives by getting them to register as addicts. But he also worried that once they were on an official list, this could make them even more of a target.
+I asked his replacement, Rosauro Almario, whether the drug war had worked in her district. It did reduce the drug problem, she said, though as a Christian she felt there were more humane ways of dealing with addicts.
+Sentiment among residents had not changed much either. Most people we spoke to believed Duterte's approach had helped clean up the neighbourhood, but among the pedicab drivers there was a different feeling. It was bad, said one man – if you were rich, you lived, if you were poor, you died.
+That is one of the strongest indictments of Duterte's drug campaign, that it was in effect a war on the poor.
+In a riverside community of tiny dwellings made from discarded plywood and cardboard I met Jesusa, a 68-year-old woman whose son Frederick was detained by police in December 2016 in front of the church. When his body was found later, it was tied up with wire. He had been shot dead. There was no investigation.
+"They wanted everyone dead," she said, "because they got promoted. We even heard that from the police. Their rank goes up, and there's extra money. So they just kept killing and killing. Many were even thrown into the river. Even those who were still alive, thrashing in the water, they wouldn't survive because they put weights on them. And right there by the bridge, we'd hear the gunshots."
+On 30 November Jesusa plans to watch the start of the trial when it is broadcast live. She does not have a television, so she will watch on a neighbour's set.
+"What I pray is that he gets punished too. That's my prayer to God – that whatever debt he has, he pays for it."
+Related topics
+- Published26 August 2016
+- Published26 August 2016`,
+    bodyJa: `'They just kept killing': Ex-president Duterte's murder trial re-opens memories of his violent drug war
+- Published
+When the International Criminal Court opens the trial of former Philippines president Rodrigo Duterte on Monday for crimes against humanity, it will also open the lid on one of the most violent and divisive episodes in the country's history.
+Duterte's supporters – and he is still popular – argue that he should not even be at The Hague, accusing the current government of President Ferdinand Marcos of selling out national sovereignty by sending him to a foreign court.
+But for the families of the thousands of victims of Duterte's anti-drug campaign, the trial brings the comfort of accountability and public acknowledgement of their suffering, which they have been denied in the Philippines in the 10 years since the killings began.
+Duterte, 81, is charged with three counts of murder and attempted murder during his anti-drugs campaign, in which thousands of alleged dealers were shot and killed. Many families say their relatives were innocent.
+The tears stream down Leonila Ignacio's face as she recalls the day her 15-year-old daughter Princess disappeared seven years ago. She had agreed to meet us in the chapel of a church foundation in Manila, because she does not feel safe talking about it near her home. In the bitterly polarised political climate of the Philippines victims' families have often been attacked and threatened on social media.
+Princess had gone to meet a group of boys, and was seen on a CCTV video being rounded up and bundled into a police vehicle. When she checked with the police they denied taking her. She says she got no help at all.
+"It was so hard back then. You feel you are going crazy, you just want to give up, but you can't because there's a life you're fighting for. Even if they showed just the body of my child… it is so hard. I still carry it with me, it still hurts. Even if I want to, I cannot hold back the tears."
+She is accompanied by Randy Delos Santos, whose 17-year-old nephew Kian was shot dead by police in August 2017.
+His was one of the very few cases of killings in the drug war which was properly investigated, thanks to overwhelming evidence that the police had shot him while he was unarmed and in their custody. Three police officers were convicted of his murder. Yet his uncle is still grateful to see Duterte on trial at The Hague.
+"Thank goodness there is a court that paid attention. Thank goodness there are people willing to help, to see that widespread killings happened here in the Philippines. That someone in power abused their authority and used it to violate the human rights of their citizens."
+He said he too had to investigate Kian's murder by himself, with little help from the police.
+For those of us who reported the drug war, it was one of the most distressing stories we had ever covered. The bodies started turning up pretty much from the day Duterte was sworn in as president in 2016.
+On the campaign trail he had made a series of blood-curdling pledges, saying he would kill 100,000 criminals and fatten the fish in Manila Bay with their bodies.
+But many people assumed this was just his tough-man image talking, that he would not try to scale up the brutal anti-crime policies he had implemented as mayor of the southern city of Davao, earning him the nickname "The Punisher".
+The killings were carried out by police officers on so-called tokhang, or door-knocking operations, against those suspected of using or dealing narcotics.
+Invariably these would result in the targets being shot dead, the police claiming they had resisted arrest, or fought back. Then there were the hit squads, ununiformed assassins usually on motorbikes, hired either by the police or drug syndicates, who would shoot victims as they drove past.
+In 2016 I interviewed a young woman who had been recruited as an assassin by a corrupt police officer who was involved in the drug trade. She said she had killed five people in the three months since Duterte's election.
+She was clearly distressed by what she was doing – she had been forced into doing it to get her husband out of jail, she said. At the time she was going into hiding in fear for her life. We have never been able to find out what happened to her after that.
+At times it seemed the killing was getting out of control. The police appeared to be trying to meet quotas. The president, far from restraining them, urged them to carry on, and not to worry about legal repercussions. I will be the one who will go to jail for you, he told them.
+When 32 were killed in a single night in Bulacan, a province north of Manila, in August 2017, Duterte said he would like to see 32 killed every night. At one point he compared himself to Adolf Hitler.
+The ICC has charged him in relation to the deaths of 76 people, though prosecutors say these should be seen as examples from a much wider pattern of killings. The cases date back to before his election as president, to his time in office in Davao where he is alleged to have run death squads.
+As president, Duterte withdrew the Philippines from the ICC in March 2019. But the court says it still has jurisdiction over alleged crimes committed before that date, and that the failure of the Philippines to investigate and prosecute those responsible for the mass killings during the drug war gives it the authority, as a "court of last resort", to try them at The Hague.
+Duterte has denied the charges, his lawyers arguing the death toll during the drug campaign was caused by excessive police enforcement, not an official policy of killing drug users and dealers.
+He is the first Asian leader to be tried at the ICC, and if found guilty, would be the first former head of state or government to be convicted there. Yet the case remains very controversial in the Philippines.
+The way he was taken to The Hague outraged his supporters. He was whisked by police officers onto a private jet at Manila airport in March last year, after returning from a trip to Hong Kong, right after the ICC indictment was made public.
+The Duterte family had formed an alliance with the Marcoses to fight the 2022 election, winning Ferdinand Marcos Jr the presidency and Sara Duterte, Rodrigo's daughter, the vice-presidency.
+But by last year the partnership had broken down, each side trading scathing attacks on the other. The Dutertes believe that the extradition was a purely political manoeuvre by the Marcos administration to weaken them.
+This argument, tapping into public sympathy for the ageing ex-president, probably helped pro-Duterte candidates in the mid-term election for the Philippines Congress last year, and is still used by Sara Duterte, who is widely considered a front-runner for the next presidential election in 2028.
+Even though they exacted a shockingly high human toll, Duterte's drug policies remain popular in much of the country. That makes accountability for the thousands of deaths difficult.
+"When we post something about a mother whose child was killed, most of the reactions on Facebook are laughing emojis. It drives me crazy just looking at it," says former journalist and human rights campaigner Carlos Conde. Speaking to us at the office of the newly created Truth Commission, he described how much online hostility the families of the victims received.
+"There's not a lot of remorse expressed over what Duterte did. In fact, if you just look at social media and how people talk about the drug war comparing then and now, you still see that."
+The Truth Commission is trying to document every killing. So far they have listed 8,320 between 2016 and 2022, when Duterte left office. But they believe there are many thousands more. The records were bad, Conde says. Even some of the death certificates are fraudulent.
+I returned to a neighbourhood in central Manila I had visited in 2016. Back then I found wide support for Duterte and his drug campaign among the residents, but also some unease.
+The local administrator had told me that most of the users and dealers were local pedicab drivers, and that he had tried to save their lives by getting them to register as addicts. But he also worried that once they were on an official list, this could make them even more of a target.
+I asked his replacement, Rosauro Almario, whether the drug war had worked in her district. It did reduce the drug problem, she said, though as a Christian she felt there were more humane ways of dealing with addicts.
+Sentiment among residents had not changed much either. Most people we spoke to believed Duterte's approach had helped clean up the neighbourhood, but among the pedicab drivers there was a different feeling. It was bad, said one man – if you were rich, you lived, if you were poor, you died.
+That is one of the strongest indictments of Duterte's drug campaign, that it was in effect a war on the poor.
+In a riverside community of tiny dwellings made from discarded plywood and cardboard I met Jesusa, a 68-year-old woman whose son Frederick was detained by police in December 2016 in front of the church. When his body was found later, it was tied up with wire. He had been shot dead. There was no investigation.
+"They wanted everyone dead," she said, "because they got promoted. We even heard that from the police. Their rank goes up, and there's extra money. So they just kept killing and killing. Many were even thrown into the river. Even those who were still alive, thrashing in the water, they wouldn't survive because they put weights on them. And right there by the bridge, we'd hear the gunshots."
+On 30 November Jesusa plans to watch the start of the trial when it is broadcast live. She does not have a television, so she will watch on a neighbour's set.
+"What I pray is that he gets punished too. That's my prayer to God – that whatever debt he has, he pays for it."
+Related topics
+- Published26 August 2016
+- Published26 August 2016`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-11-28T23:14:55+00:00",
+    category: "自動車",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg",
+    readTime: 10,
+  },
+  {
+    id: "trump-backed-world-liberty-financial-bla-3c2b5dd1",
+    title: "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+    titleJa: "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+    summaryJa: "A cryptocurrency tied to the Trump family-backed World Liberty Financial has lost more than half of its value over the past day.",
+    bodyOriginal: `World Liberty Financial, the cryptocurrency company backed by President Donald Trump and his family, blamed digital currency exchange Binance on Saturday after its token lost more than half its value.
+World Liberty's so-called governance token, WLFI, last traded at about $0.016, down more than 50% from $0.037 a day earlier, according to data from CoinMarketCap.
+The token traded above $0.30 in September 2025, according to Reuters. Unlike stocks, cryptocurrencies trade 24 hours a day, seven days a week.
+World Liberty said in a social media post that Binance had automatically settled and closed perpetual futures contracts linked to the asset, prompting the plunge.
+Binance later said in its own post that it was "aware of the reports regarding WLFI perpetual futures positions… [and] is actively reviewing the market activity and execution data." The exchange sometimes closes positions when trading activity is particularly volatile and volume is thin, among other reasons, according to its website.
+Binance's founder, Changpeng "CZ" Zhao, was pardoned by Trump in October 2025 after pleading guilty in 2023 to charges that he enabled money laundering during his time leading the company.
+The selloff in WLFI comes a month after a lawsuit was filed accusing Trump and World Liberty of "corruptly profiting" off more than $2 billion in digital currency-related deals, violating constitutional restrictions on accepting foreign money.
+World Liberty called the suit's claims meritless and said it complies with U.S. law. The White House said there are no conflicts of interest.
+Months earlier, Chinese billionaire Justin Sun — a crypto investor and former World Liberty advisor — sued the company, alleging it prevented him from selling his tokens after they became tradable. The suit kicked off an ongoing legal spat between Sun and the Trump family.
+In a post on X, Sun claimed Saturday's WLFI plunge was "yet another instance of insiders borrowing in a circular fashion to cash out, selling in violation of the rules, unlawfully freezing investors' assets, and defrauding investors." He called on regulators and law enforcement agencies to take action against World Liberty.
+World Liberty and the White House did not immediately respond to a request for comment.
+World Liberty, launched in 2024, operates the WLFI token and the USD1 stablecoin. An entity affiliated with Trump and his family owns about 38% of the company.
+The crypto business has been highly lucrative for Trump, even as WLFI investors have suffered steep losses. Trump reported more than $1.4 billion in crypto income in his 2025 annual financial disclosure, including nearly $800 million tied to World Liberty.`,
+    bodyJa: `World Liberty Financial, the cryptocurrency company backed by President Donald Trump and his family, blamed digital currency exchange Binance on Saturday after its token lost more than half its value.
+World Liberty's so-called governance token, WLFI, last traded at about $0.016, down more than 50% from $0.037 a day earlier, according to data from CoinMarketCap.
+The token traded above $0.30 in September 2025, according to Reuters. Unlike stocks, cryptocurrencies trade 24 hours a day, seven days a week.
+World Liberty said in a social media post that Binance had automatically settled and closed perpetual futures contracts linked to the asset, prompting the plunge.
+Binance later said in its own post that it was "aware of the reports regarding WLFI perpetual futures positions… [and] is actively reviewing the market activity and execution data." The exchange sometimes closes positions when trading activity is particularly volatile and volume is thin, among other reasons, according to its website.
+Binance's founder, Changpeng "CZ" Zhao, was pardoned by Trump in October 2025 after pleading guilty in 2023 to charges that he enabled money laundering during his time leading the company.
+The selloff in WLFI comes a month after a lawsuit was filed accusing Trump and World Liberty of "corruptly profiting" off more than $2 billion in digital currency-related deals, violating constitutional restrictions on accepting foreign money.
+World Liberty called the suit's claims meritless and said it complies with U.S. law. The White House said there are no conflicts of interest.
+Months earlier, Chinese billionaire Justin Sun — a crypto investor and former World Liberty advisor — sued the company, alleging it prevented him from selling his tokens after they became tradable. The suit kicked off an ongoing legal spat between Sun and the Trump family.
+In a post on X, Sun claimed Saturday's WLFI plunge was "yet another instance of insiders borrowing in a circular fashion to cash out, selling in violation of the rules, unlawfully freezing investors' assets, and defrauding investors." He called on regulators and law enforcement agencies to take action against World Liberty.
+World Liberty and the White House did not immediately respond to a request for comment.
+World Liberty, launched in 2024, operates the WLFI token and the USD1 stablecoin. An entity affiliated with Trump and his family owns about 38% of the company.
+The crypto business has been highly lucrative for Trump, even as WLFI investors have suffered steep losses. Trump reported more than $1.4 billion in crypto income in his 2025 annual financial disclosure, including nearly $800 million tied to World Liberty.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
+    publishedAt: "2026-11-28T21:25:53+00:00",
+    category: "貿易",
+    imageUrl: "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=800&q=80",
+    readTime: 7,
+  },
+  {
     id: "my-husband-spent-80-000-on-a-boat-yet-sa-03dd52b6",
     title: "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
     titleJa: "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
@@ -229,6 +551,46 @@ China is also increasing its crude imports as the situation in the Middle East r
     readTime: 10,
   },
   {
+    id: "u-s-denies-iran-claims-over-uss-abraham-fab79dac",
+    title: "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+    titleJa: "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+    summaryJa: "Centcom denied a claim by the head of Iran's navy that his country's forces struck the USS Abraham Lincoln aircraft carrier on the first day of the war.",
+    bodyOriginal: `U.S. Central Command denied several claims by the head of Iran's Navy on Saturday over military and commercial shipping during the ongoing war.
+"They stole two of our tankers, but the brave commandos of the Iranian Navy took action and took them back," Iranian state media outlet Tasnim News quoted Navy Commander Amir Shahram Irani as saying. "When our forces entered the ship, the team assigned to protect it was asleep, and our commandos were able to capture them as well."
+Centcom said in a post on X: "Iran no longer has a navy. The entire situation the Iranian military commander described is another fabricated lie."
+The U.S. military command also denied a claim by Irani that the country's forces struck the USS Abraham Lincoln aircraft carrier on the first day of the war on Feb. 28, when the U.S. and Israel launched strikes against Iranian targets.
+"The Abraham Lincoln Carrier Strike Group was well defended and never struck by Iran as a result. In fact, the strike group completed a historically successful combat deployment to the Middle East and safely returned to the United States last month," Centcom said.
+Iran also claimed that the U.S. charges "millions of dollars" for vessels to pass through the Strait of Hormuz.
+'No toll'
+"While U.S. forces and regional partners do control the Strait of Hormuz, there is no toll for passing ships. CENTCOM's efforts have restored freedom of navigation through the international waterway," Centcom said.
+Energy supplies through the strait were severely reduced after the war began, sending global oil prices soaring. Since then, the U.S. has enforced a naval blockade of Iranian ports and last week added a third aircraft carrier, the USS Theodore Roosevelt, in the Middle East.
+Brent oil prices snapped a three-week losing streak on Friday, posting their first weekly gain in November, as attacks on tankers in the Strait of Hormuz and Saudi energy infrastructure fanned concerns over Middle East supplies.
+Brent gained about 3% this week, while West Texas Intermediate lost 0.9%.
+In the latest incident, the United Kingdom Maritime Trade Operations (UKMTO) said Saturday that the master of a cargo ship reported being boarded by "armed unauthorised persons" some 64 nautical miles southwest of Balhaf in Yemen.
+While there was no claim of responsibility, Tehran-backed Houthi fighters have opened a second front in the war, repeatedly attacking shipping in the waters to the south and west of the Arabian Peninsula. The Houthis have also been attacking targets in Saudi Arabia.
+Saudi civil defense forces issued several alerts on Saturday, while the Saudi-led Coalition to Support Legitimacy in Yemen said on X that its air defenses "intercepted and destroyed two ballistic missiles" launched by the Houthis towards southern Saudi Arabia.`,
+    bodyJa: `U.S. Central Command denied several claims by the head of Iran's Navy on Saturday over military and commercial shipping during the ongoing war.
+"They stole two of our tankers, but the brave commandos of the Iranian Navy took action and took them back," Iranian state media outlet Tasnim News quoted Navy Commander Amir Shahram Irani as saying. "When our forces entered the ship, the team assigned to protect it was asleep, and our commandos were able to capture them as well."
+Centcom said in a post on X: "Iran no longer has a navy. The entire situation the Iranian military commander described is another fabricated lie."
+The U.S. military command also denied a claim by Irani that the country's forces struck the USS Abraham Lincoln aircraft carrier on the first day of the war on Feb. 28, when the U.S. and Israel launched strikes against Iranian targets.
+"The Abraham Lincoln Carrier Strike Group was well defended and never struck by Iran as a result. In fact, the strike group completed a historically successful combat deployment to the Middle East and safely returned to the United States last month," Centcom said.
+Iran also claimed that the U.S. charges "millions of dollars" for vessels to pass through the Strait of Hormuz.
+'No toll'
+"While U.S. forces and regional partners do control the Strait of Hormuz, there is no toll for passing ships. CENTCOM's efforts have restored freedom of navigation through the international waterway," Centcom said.
+Energy supplies through the strait were severely reduced after the war began, sending global oil prices soaring. Since then, the U.S. has enforced a naval blockade of Iranian ports and last week added a third aircraft carrier, the USS Theodore Roosevelt, in the Middle East.
+Brent oil prices snapped a three-week losing streak on Friday, posting their first weekly gain in November, as attacks on tankers in the Strait of Hormuz and Saudi energy infrastructure fanned concerns over Middle East supplies.
+Brent gained about 3% this week, while West Texas Intermediate lost 0.9%.
+In the latest incident, the United Kingdom Maritime Trade Operations (UKMTO) said Saturday that the master of a cargo ship reported being boarded by "armed unauthorised persons" some 64 nautical miles southwest of Balhaf in Yemen.
+While there was no claim of responsibility, Tehran-backed Houthi fighters have opened a second front in the war, repeatedly attacking shipping in the waters to the south and west of the Arabian Peninsula. The Houthis have also been attacking targets in Saudi Arabia.
+Saudi civil defense forces issued several alerts on Saturday, while the Saudi-led Coalition to Support Legitimacy in Yemen said on X that its air defenses "intercepted and destroyed two ballistic missiles" launched by the Houthis towards southern Saudi Arabia.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
+    publishedAt: "2026-11-28T14:06:43+00:00",
+    category: "エネルギー",
+    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
+    readTime: 7,
+  },
+  {
     id: "ai-data-center-boom-strains-construction-2564b034",
     title: "AI data center boom strains construction labor across the U.S.",
     titleJa: "AI data center boom strains construction labor across the U.S.",
@@ -428,6 +790,58 @@ Also, Buffett's annual letters to shareholders are highly recommended reading. T
     publishedAt: "2026-11-28T13:46:46+00:00",
     category: "マクロ経済",
     imageUrl: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "the-doctor-the-patient-and-the-smartwatc-be8b8304",
+    title: "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment",
+    titleJa: "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment",
+    summaryJa: "Many Americans use a smartwatch or fitness tracker to collect their health data, and doctors say the devices are increasingly becoming part of annual checkups.",
+    bodyOriginal: `A health-tracking device quite literally saved the life of one of Dr. Linda E. Tepper's patients, she says.
+After a heavy snowstorm, the 89-year-old man, who has metastatic prostate cancer, slipped and fell while clearing his backyard with a snow blower, says Tepper, a New York City-based internist at NYU Langone Health. He fractured three bones in his face, had a subdural hematoma and was unconscious in the snow.
+"His Apple Watch detected it and called the police, the ambulance and his daughter," Tepper says, adding: "He would have died out there."
+Wearable health trackers — devices that can measure health metrics ranging from heart rate to sleep and menstrual cycles — are a big business these days. Whoop and Oura, which both sell health wearables, have both announced valuations of more than $10 billion since October 2025. Apple, Google, Samsung and Garmin each sell their own fitness-tracking products, as part of an estimated $71 billion market in 2025.
+And big business often draws skepticism from some consumers, particularly when health is involved. These devices can cost hundreds of dollars. Some require additional monthly subscriptions to analyze all the data they collect. Their accuracy has been questioned in various class-action lawsuits over the past 10-plus years: For example, Oura was sued in August for allegedly inaccurate sleep-stage tracking, a claim the company disputes.
+So as more devices appear on Americans' wrists and biceps, you might wonder: What do actual doctors think of them? In some cases, doctors say wearable health trackers like Oura rings, Whoop bands and Fitbits can help them do their jobs more efficiently. In other cases, inaccurate data points can make patients unnecessarily anxious and present challenges for medical professionals.
+Either way, doctors should get used to interpreting the data they provide, especially as they get "cheaper, more readily accessible, more readily available," says Dr. Neha Vyas, a family physician at Cleveland Clinic.
+Doctors love your wearable health-tracking device, for the most part
+Vyas likes when patients ask her health questions prompted by the data from their wearables, she says. "They actually start a conversation," she says. "If we take the information they have and put it in their clinical picture, I can oftentimes guide them."
+The tech can be beneficial for patients with heart issues, or who want to make sustainable lifestyle changes that could be better supported by using a step tracker or calorie intake tracker, says Vyas. "I only have one data point when I'm in the office. But if I can see what's been going on with someone, whether it's their heart rate, their steps [or] their calorie intake, I'm able to really get a lot of information," she says. "We can really make a profound difference in people's lives for the better."
+Tepper says wearables like Apple Watches are particularly helpful for people with a high risk of falling and injuring themselves. Some of them can even be worn in the shower, she notes. "I think they're remarkable for that," she says.
+On other occasions, devices worn by Tepper's patients have detected atrial fibrillation, an irregular heartbeat that can lead to blood clots, she says: "It was real, and we were able to treat them." Just about anyone can develop atrial fibrillation, according to the American Heart Association, though the risk increases with age and conditions like underlying heart disease or high blood pressure.
+Overall, Vyas and Tepper agree: Wearable health-tracking devices can be helpful and, in some cases, even life-saving.
+...But there are some caveats
+Health-tracking devices can produce a lot of data. Too much, sometimes, says Vyas: "How do we take all this data and actually make it actionable?"
+Some data points that concern patients don't require action, but that doesn't always allay the patients' worries, Tepper says. She highlights sleep tracking as a common example: Some of her patients started taking sleeping pills unnecessarily because they were nervous about their sleep scores, she says. Some sleeping pills can create dependencies and introduce or exacerbate sleep disorders, including some that are potentially life-threatening, according to the Cleveland Clinic.
+"I don't want everybody on a sleeping pill," says Tepper.
+Sometimes, Vyas hears from patients at odd hours of the night because they're anxious about sleep alerts from their fitness trackers, she says. The devices can "create that cycle of health anxiety where they monitor, they get anxious, they need repeated reassurance, and then they keep monitoring just because it's something that's so readily available to them now," she says. "I do have to remember to change the conversation from, 'Hey, what does that data point tell us?' to 'How are you feeling? What are you feeling right now?'"
+If you receive an alert or review some data from your health tech that you find alarming, your first step should be to gauge how your body feels, regardless of what the device told you, Vyas recommends. Then, if you're still worried, present your concern to your doctor before acting on it yourself, she suggests. Always consult with your medical professional before making any major changes that can affect your health.
+"Just as with other forms of technology, it's not going away," Vyas says. Doctors aren't going away either, she notes.`,
+    bodyJa: `A health-tracking device quite literally saved the life of one of Dr. Linda E. Tepper's patients, she says.
+After a heavy snowstorm, the 89-year-old man, who has metastatic prostate cancer, slipped and fell while clearing his backyard with a snow blower, says Tepper, a New York City-based internist at NYU Langone Health. He fractured three bones in his face, had a subdural hematoma and was unconscious in the snow.
+"His Apple Watch detected it and called the police, the ambulance and his daughter," Tepper says, adding: "He would have died out there."
+Wearable health trackers — devices that can measure health metrics ranging from heart rate to sleep and menstrual cycles — are a big business these days. Whoop and Oura, which both sell health wearables, have both announced valuations of more than $10 billion since October 2025. Apple, Google, Samsung and Garmin each sell their own fitness-tracking products, as part of an estimated $71 billion market in 2025.
+And big business often draws skepticism from some consumers, particularly when health is involved. These devices can cost hundreds of dollars. Some require additional monthly subscriptions to analyze all the data they collect. Their accuracy has been questioned in various class-action lawsuits over the past 10-plus years: For example, Oura was sued in August for allegedly inaccurate sleep-stage tracking, a claim the company disputes.
+So as more devices appear on Americans' wrists and biceps, you might wonder: What do actual doctors think of them? In some cases, doctors say wearable health trackers like Oura rings, Whoop bands and Fitbits can help them do their jobs more efficiently. In other cases, inaccurate data points can make patients unnecessarily anxious and present challenges for medical professionals.
+Either way, doctors should get used to interpreting the data they provide, especially as they get "cheaper, more readily accessible, more readily available," says Dr. Neha Vyas, a family physician at Cleveland Clinic.
+Doctors love your wearable health-tracking device, for the most part
+Vyas likes when patients ask her health questions prompted by the data from their wearables, she says. "They actually start a conversation," she says. "If we take the information they have and put it in their clinical picture, I can oftentimes guide them."
+The tech can be beneficial for patients with heart issues, or who want to make sustainable lifestyle changes that could be better supported by using a step tracker or calorie intake tracker, says Vyas. "I only have one data point when I'm in the office. But if I can see what's been going on with someone, whether it's their heart rate, their steps [or] their calorie intake, I'm able to really get a lot of information," she says. "We can really make a profound difference in people's lives for the better."
+Tepper says wearables like Apple Watches are particularly helpful for people with a high risk of falling and injuring themselves. Some of them can even be worn in the shower, she notes. "I think they're remarkable for that," she says.
+On other occasions, devices worn by Tepper's patients have detected atrial fibrillation, an irregular heartbeat that can lead to blood clots, she says: "It was real, and we were able to treat them." Just about anyone can develop atrial fibrillation, according to the American Heart Association, though the risk increases with age and conditions like underlying heart disease or high blood pressure.
+Overall, Vyas and Tepper agree: Wearable health-tracking devices can be helpful and, in some cases, even life-saving.
+...But there are some caveats
+Health-tracking devices can produce a lot of data. Too much, sometimes, says Vyas: "How do we take all this data and actually make it actionable?"
+Some data points that concern patients don't require action, but that doesn't always allay the patients' worries, Tepper says. She highlights sleep tracking as a common example: Some of her patients started taking sleeping pills unnecessarily because they were nervous about their sleep scores, she says. Some sleeping pills can create dependencies and introduce or exacerbate sleep disorders, including some that are potentially life-threatening, according to the Cleveland Clinic.
+"I don't want everybody on a sleeping pill," says Tepper.
+Sometimes, Vyas hears from patients at odd hours of the night because they're anxious about sleep alerts from their fitness trackers, she says. The devices can "create that cycle of health anxiety where they monitor, they get anxious, they need repeated reassurance, and then they keep monitoring just because it's something that's so readily available to them now," she says. "I do have to remember to change the conversation from, 'Hey, what does that data point tell us?' to 'How are you feeling? What are you feeling right now?'"
+If you receive an alert or review some data from your health tech that you find alarming, your first step should be to gauge how your body feels, regardless of what the device told you, Vyas recommends. Then, if you're still worried, present your concern to your doctor before acting on it yourself, she suggests. Always consult with your medical professional before making any major changes that can affect your health.
+"Just as with other forms of technology, it's not going away," Vyas says. Doctors aren't going away either, she notes.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/make-it/2026/11/28/wearable-health-trackers-doctors.html",
+    publishedAt: "2026-11-28T13:00:02+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
     readTime: 10,
   },
   {
@@ -2007,456 +2421,6 @@ The bigger question however, is how much the Democrats decide to keep of the Ame
     category: "エネルギー",
     imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a44e/live/be7b3450-e9af-11f1-859a-37130cd3a1d7.jpg",
     readTime: 10,
-  },
-  {
-    id: "semiconductor-chips-are-the-new-oil-here-c2472664",
-    title: "Semiconductor chips are the new oil. Here's why",
-    titleJa: "Semiconductor chips are the new oil. Here's why",
-    summaryJa: "Semiconductor exports overtook oil and gas for the first time in 2026, as the AI boom fueled chip demand.",
-    bodyOriginal: `The artificial intelligence boom has pushed semiconductors past oil and gas in global export value for the first time, according to a Deutsche Bank analysis of International Trade Centre data.
-Yet the milestone arrives at an awkward moment, just as investors reassess the outlook for artificial intelligence spending and drive down the price of semiconductor stocks. Last week, before Monday's breathtaking reversal, semiconductor stocks suffered their worst weekly loss in a quarter century, with the PHLX Semiconductor Index (SOX) plunging nearly 11% last Friday alone, capping a more than 17% weekly decline.
-Nvidia soared more than 31% Monday after the leading maker of artificial intelligence chips had fallen for a seventh straight week, plunging 46% during that stretch. Then it fell again, dropping almost 10% on Tuesday and Wednesday. Advanced Micro Devices tumbled 20% in two days last Thursday and Friday. Micron Technology sank 27% over the seven days ended last Friday.
-"For decades we've talked about the petrodollar. Perhaps increasingly we need to think about the chip dollar," Jim Reid, global head of macro and thematic research at Deutsche Bank wrote in a report this month.
-Semiconductor exports overtook oil and gas for the first time during the January-March quarter of 2026, reaching about $1.61 trillion, compared with $1.53 trillion for oil and gas, the report said, using four-quarter rolling totals.
-The gap widened in the second quarter, when semiconductor exports totaled about $1.60 trillion and oil and gas exports reached about $1.47 trillion. Disruptions to oil supplies through the Strait of Hormuz after the Iran war helped widen the gap. Daily oil flows through the Strait collapsed nearly 77%, to 4.9 million barrels in the second quarter of 2026 from 21.6 million barrels in the fourth quarter of 2025, according to the U.S. Energy Information Administration.
-AI driven demand
-Yet the demand for semiconductors has proven insatiable in the face of soaring data center construction, boosting global trade in the increasingly scarce AI component. Hundreds of billions of dollars of orders for graphics processing units and data centers aim at providing AI computing power, Rothschild & Co. Redburn wrote in a report last Thursday.
-"Compute will be the new commodity fueling this transformation on a global scale," Rothschild analyst Cara Thomson said.
-The shift toward chips has macroeconomic implications just as the explosion in oil trade did in the 1970s.
-Oil-exporting countries historically recycled much of their surpluses into the purchase of U.S. Treasuries and other bonds, helping finance U.S. deficits and underpin demand for other government debt.
-Reid at Deutsche Bank said that since semiconductor-surplus countries in Asia are more closely tied to U.S. tech companies, some chip-export earnings could flow back into U.S. technology stocks, startups and data centers, further helping to finance the AI investment cycle.
-The changing dynamics in global trade could also tilt the mix of global financial flows, Reid said. "So welcome to the chip-dollar era: potentially more growth, more excitement, more volatility, and structurally higher yields" in corporate and government debt.`,
-    bodyJa: `The artificial intelligence boom has pushed semiconductors past oil and gas in global export value for the first time, according to a Deutsche Bank analysis of International Trade Centre data.
-Yet the milestone arrives at an awkward moment, just as investors reassess the outlook for artificial intelligence spending and drive down the price of semiconductor stocks. Last week, before Monday's breathtaking reversal, semiconductor stocks suffered their worst weekly loss in a quarter century, with the PHLX Semiconductor Index (SOX) plunging nearly 11% last Friday alone, capping a more than 17% weekly decline.
-Nvidia soared more than 31% Monday after the leading maker of artificial intelligence chips had fallen for a seventh straight week, plunging 46% during that stretch. Then it fell again, dropping almost 10% on Tuesday and Wednesday. Advanced Micro Devices tumbled 20% in two days last Thursday and Friday. Micron Technology sank 27% over the seven days ended last Friday.
-"For decades we've talked about the petrodollar. Perhaps increasingly we need to think about the chip dollar," Jim Reid, global head of macro and thematic research at Deutsche Bank wrote in a report this month.
-Semiconductor exports overtook oil and gas for the first time during the January-March quarter of 2026, reaching about $1.61 trillion, compared with $1.53 trillion for oil and gas, the report said, using four-quarter rolling totals.
-The gap widened in the second quarter, when semiconductor exports totaled about $1.60 trillion and oil and gas exports reached about $1.47 trillion. Disruptions to oil supplies through the Strait of Hormuz after the Iran war helped widen the gap. Daily oil flows through the Strait collapsed nearly 77%, to 4.9 million barrels in the second quarter of 2026 from 21.6 million barrels in the fourth quarter of 2025, according to the U.S. Energy Information Administration.
-AI driven demand
-Yet the demand for semiconductors has proven insatiable in the face of soaring data center construction, boosting global trade in the increasingly scarce AI component. Hundreds of billions of dollars of orders for graphics processing units and data centers aim at providing AI computing power, Rothschild & Co. Redburn wrote in a report last Thursday.
-"Compute will be the new commodity fueling this transformation on a global scale," Rothschild analyst Cara Thomson said.
-The shift toward chips has macroeconomic implications just as the explosion in oil trade did in the 1970s.
-Oil-exporting countries historically recycled much of their surpluses into the purchase of U.S. Treasuries and other bonds, helping finance U.S. deficits and underpin demand for other government debt.
-Reid at Deutsche Bank said that since semiconductor-surplus countries in Asia are more closely tied to U.S. tech companies, some chip-export earnings could flow back into U.S. technology stocks, startups and data centers, further helping to finance the AI investment cycle.
-The changing dynamics in global trade could also tilt the mix of global financial flows, Reid said. "So welcome to the chip-dollar era: potentially more growth, more excitement, more volatility, and structurally higher yields" in corporate and government debt.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html",
-    publishedAt: "2026-11-26T17:52:15+00:00",
-    category: "エネルギー",
-    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
-    readTime: 8,
-  },
-  {
-    id: "when-will-poundland-shops-close-five-key-574745a9",
-    title: "When will Poundland shops close? Five key questions answered",
-    titleJa: "When will Poundland shops close? Five key questions answered",
-    summaryJa: "When will Poundland shops close? Five key questions answered- Published",
-    bodyOriginal: `When will Poundland shops close? Five key questions answered
-- Published
-Poundland has collapsed into administration, leaving the jobs of its 11,000 staff in doubt in the run-up to Christmas.
-The company has appointed consultancy Alix Partners to oversee a sale of part or all of the discount retailer, with questions remaining about the future of the company.
-1. When will Poundland shops close?
-This is the question that is most difficult to answer.
-Poundland shops will remain open as usual for now. The firm collapsing has acted as a reset in the process of selling it.
-Administrators are looking to either sell the business as a whole, or to break it up, which is the more likely outcome.
-When Poundland was still a going concern, Irish property firm Martin Property Group made an offer for it. But a source said the group was now "unlikely" to make a fresh bid due to "irreparable harm" to the brand from the administration process.
-Before the collapse, Fortress, which owns rival budget chain Poundstretcher, was interested in buying about 200 of the stores, and wanted to keep those trading under the Poundland brand.
-But Fortress's position at the moment is unclear. The BBC understands it is considering selling Poundstretcher, a move first reported by Bloomberg.
-A decision on Poundstretcher could come before the end of this week. However, Fortress has declined to comment.
-2. Why is Poundland closing down?
-That depends on who you ask.
-When the chain was sold by Pepco last year for £1 it was struggling. It suffered a £68m loss that year.
-Poundland's managing director Barry Williams said Poundland had been seeing a "strong recovery" and recorded a profit by one measure in the first nine months of this year.
-Poundland's management paint a picture of a retailer that was turning a corner until the owner, US investment firm Gordon Brothers, pulled the plug on funding for day-to-day expenses such as buying stock.
-The Usdaw union, which represents shopworkers, claim the owners forced Poundland into administration.
-Labour MP Antonia Bance said she was "pretty appalled" by the conduct of Gordon Brothers over the past few weeks, and that it was going to make much bigger profits by breaking up the business rather than by keeping it going.
-However, Gordon Brothers insisted the business was only turning a profit on paper, and had missed budget forecasts.
-A spokeswoman said while the management team had made £100m in cost reductions, the business had moved from a £70m loss to "around break-even".
-"Break-even is different from generating the cash needed to buy stock, invest, and withstand increasing economic pressures," the spokeswoman said. "A few good weeks do not make a turnaround."
-Poundland repeatedly missed budget targets over the year, the spokeswoman added.
-Gordon Brothers was concerned that as inflation goes up next year, those pressures would have helped to make the business unviable, it said.
-And Julie Palmer, managing partner at insolvency agency Begbies Traynor, said Poundland's collapse "seemed somehow inevitable" due to challenges facing retailers - including higher costs to employ staff.
-3. What will happen to staff?
-Stores are still trading while the administrators work out if the business is viable.
-The funds locked up by Gordon Brothers - at the last count about £70m - have now been released by the administrators.
-This has turned the taps back on, so staff will continue to be paid in the run-up to Christmas, and so will suppliers.
-But here's the catch: the administrators have a legal obligation to maximise value for "secured" creditors. It means the owners, Gordon Brothers, are at the head of the queue for being paid back the loans that were stumbling blocks in the negotiations.
-But more importantly for staff, if the administrators can get more value by breaking up the business than by selling it as a whole, then that is what they have to do, even if the business would be viable.
-If the business is broken up and its stores are sold off, the new owners would not be obliged to keep staff on.
-4. Will shoppers still be able to buy from Poundland?
-In the short term, yes.
-From 26 November you will not get a refund for goods if you change your mind about the purchase. If the item is faulty you will still get a refund.
-The immediate reason Poundland collapsed was that Gordon Brothers locked up funds for the day-to-day running of the business, including to pay suppliers.
-This meant that stock was running low at Poundland.
-But those funds have now been unlocked, meaning suppliers can be paid, and supply chains can be re-established, at least in the short term.
-If an item is on the shelves, then shoppers can buy it.
-5. How will Poundland's collapse change the High Street?
-That depends on what happens next.
-Administrators will have to get the best value for creditors, which could mean selling the business as it stands.
-But if Poundland is broken up, administrators could sell the brand without the stores, or the brand along with some of the stores, or the stores without the Poundland brand, to other retailers.
-As a result there could be fewer discount stores on the High Street, providing less incentive for other retailers to keep prices down.
-"Poundland is a place they go on the High Street to get bargains and... given the cost of living challenges we face, that is of concern to us in government," Wes Streeting, the defence secretary, told the BBC on Thursday.
-Poundland's customers may well turn to rival budget retailers in the hunt for bargains.
-Get in touch
-Are you a Poundland employee? Tell us your story. Get in touch.`,
-    bodyJa: `When will Poundland shops close? Five key questions answered
-- Published
-Poundland has collapsed into administration, leaving the jobs of its 11,000 staff in doubt in the run-up to Christmas.
-The company has appointed consultancy Alix Partners to oversee a sale of part or all of the discount retailer, with questions remaining about the future of the company.
-1. When will Poundland shops close?
-This is the question that is most difficult to answer.
-Poundland shops will remain open as usual for now. The firm collapsing has acted as a reset in the process of selling it.
-Administrators are looking to either sell the business as a whole, or to break it up, which is the more likely outcome.
-When Poundland was still a going concern, Irish property firm Martin Property Group made an offer for it. But a source said the group was now "unlikely" to make a fresh bid due to "irreparable harm" to the brand from the administration process.
-Before the collapse, Fortress, which owns rival budget chain Poundstretcher, was interested in buying about 200 of the stores, and wanted to keep those trading under the Poundland brand.
-But Fortress's position at the moment is unclear. The BBC understands it is considering selling Poundstretcher, a move first reported by Bloomberg.
-A decision on Poundstretcher could come before the end of this week. However, Fortress has declined to comment.
-2. Why is Poundland closing down?
-That depends on who you ask.
-When the chain was sold by Pepco last year for £1 it was struggling. It suffered a £68m loss that year.
-Poundland's managing director Barry Williams said Poundland had been seeing a "strong recovery" and recorded a profit by one measure in the first nine months of this year.
-Poundland's management paint a picture of a retailer that was turning a corner until the owner, US investment firm Gordon Brothers, pulled the plug on funding for day-to-day expenses such as buying stock.
-The Usdaw union, which represents shopworkers, claim the owners forced Poundland into administration.
-Labour MP Antonia Bance said she was "pretty appalled" by the conduct of Gordon Brothers over the past few weeks, and that it was going to make much bigger profits by breaking up the business rather than by keeping it going.
-However, Gordon Brothers insisted the business was only turning a profit on paper, and had missed budget forecasts.
-A spokeswoman said while the management team had made £100m in cost reductions, the business had moved from a £70m loss to "around break-even".
-"Break-even is different from generating the cash needed to buy stock, invest, and withstand increasing economic pressures," the spokeswoman said. "A few good weeks do not make a turnaround."
-Poundland repeatedly missed budget targets over the year, the spokeswoman added.
-Gordon Brothers was concerned that as inflation goes up next year, those pressures would have helped to make the business unviable, it said.
-And Julie Palmer, managing partner at insolvency agency Begbies Traynor, said Poundland's collapse "seemed somehow inevitable" due to challenges facing retailers - including higher costs to employ staff.
-3. What will happen to staff?
-Stores are still trading while the administrators work out if the business is viable.
-The funds locked up by Gordon Brothers - at the last count about £70m - have now been released by the administrators.
-This has turned the taps back on, so staff will continue to be paid in the run-up to Christmas, and so will suppliers.
-But here's the catch: the administrators have a legal obligation to maximise value for "secured" creditors. It means the owners, Gordon Brothers, are at the head of the queue for being paid back the loans that were stumbling blocks in the negotiations.
-But more importantly for staff, if the administrators can get more value by breaking up the business than by selling it as a whole, then that is what they have to do, even if the business would be viable.
-If the business is broken up and its stores are sold off, the new owners would not be obliged to keep staff on.
-4. Will shoppers still be able to buy from Poundland?
-In the short term, yes.
-From 26 November you will not get a refund for goods if you change your mind about the purchase. If the item is faulty you will still get a refund.
-The immediate reason Poundland collapsed was that Gordon Brothers locked up funds for the day-to-day running of the business, including to pay suppliers.
-This meant that stock was running low at Poundland.
-But those funds have now been unlocked, meaning suppliers can be paid, and supply chains can be re-established, at least in the short term.
-If an item is on the shelves, then shoppers can buy it.
-5. How will Poundland's collapse change the High Street?
-That depends on what happens next.
-Administrators will have to get the best value for creditors, which could mean selling the business as it stands.
-But if Poundland is broken up, administrators could sell the brand without the stores, or the brand along with some of the stores, or the stores without the Poundland brand, to other retailers.
-As a result there could be fewer discount stores on the High Street, providing less incentive for other retailers to keep prices down.
-"Poundland is a place they go on the High Street to get bargains and... given the cost of living challenges we face, that is of concern to us in government," Wes Streeting, the defence secretary, told the BBC on Thursday.
-Poundland's customers may well turn to rival budget retailers in the hunt for bargains.
-Get in touch
-Are you a Poundland employee? Tell us your story. Get in touch.`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c6z9d3pv93glo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-11-26T17:21:21+00:00",
-    category: "金融政策",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b760/live/084c3aa0-e9b2-11f1-859a-37130cd3a1d7.jpg",
-    readTime: 10,
-  },
-  {
-    id: "millions-of-people-to-see-average-monthl-8a9be5d6",
-    title: "Millions of people to see average monthly mortgage payments rise by £100",
-    titleJa: "Millions of people to see average monthly mortgage payments rise by £100",
-    summaryJa: "More people face higher mortgage repayments when they roll off a fixed deal than previously estimated.",
-    bodyOriginal: `Millions of people to see average monthly mortgage payments rise by £100
-- Published
-More people face higher mortgage repayments when they roll off a fixed deal than previously estimated, new figures from the the Bank of England show.
-About 6.5 million owners are forecast to see their monthly repayment jump by £100 on average when they move onto their next deal by the end of 2029, new data in its Financial Stability Report reveals.
-That is more the double the £45-a-month hike that the Bank estimated in its last report in July.
-In the shorter term, about one million of those homeowners, who are on mortgage rates below 3% and due to refinance by the end of next year, will see an average £200 increase in their monthly repayments.
-For borrowers, the interest rate on a fixed mortgage does not change until it expires, usually after two or five years, and a new one is chosen to replace it. The vast majority of homeowners and buyers have this kind of mortgage.
-Since the Iran war began, global economic uncertainty has been pushing up the cost of deals, with the average rates on two and five year fixed mortgages at their highest for about three years.
-On Thursday, the average rate on a two-year deal was 5.99%, and at 6% for a five-year deal, according to the financial information service Moneyfacts.
-Analysts have described the situation as "brutal" for homeowners coming to the end of their fixed deals.
-However, the Bank's report points out that the average £100 increase in monthly repayments was half the rise experienced by those refinancing during 2023 and 2024.
-Dawn Fazackerley-King is a Pilates instructor who lives near Ipswich and has previously spoken to the BBC about her struggles with the cost of living.
-She was on a five-year fixed deal at 1.4%, which she took out in January 2022. But the mother-of-two is about to refix for two years and the best deal she can find is a 5.69% loan. That will push her costs up by about £200 a month.
-She is far from alone, with one million homeowners facing a similar increase often because they are coming off deals that were agreed before interest rates began rising in 2022.
-The Bank's report said that households facing higher payments "may need to reduce discretionary spending or draw down savings as higher energy and other essential costs feed through".
-Most had savings buffers but lower-income households, including renters, had less wriggle room owing to spending a greater proportion of their income on essentials.
-Early in November, the Bank raised the benchmark interest rate, which influences borrowing costs for individuals and businesses, for the first time in more than three years, from 3.75% to 4%.
-Some positive signs
-The numbers could change were mortgage rates to fall, primarily if international economic volatility eased.
-Even so, the Bank said around 350,000 were already projected to see monthly mortgage repayments fall when they fixed their next deal within three years.
-The report also suggested there were no signs of an increase in borrowers defaulting on their loans, while UK households remained resilient.
-"We have not seen the scale of mortgage arrears that we saw if you go back to earlier periods, the early 90s, the early 80s, actually even the financial crisis. And we are not seeing the scale of house repossessions, and that has to be a good thing," said the Bank's governor, Andrew Bailey.
-However, separately, the Bank warned that cyber attacks had become a more prominent threat to the UK's financial stability.
-Financial firms needed to "keep pace with the growing scale and sophistication of cyber threats", the report said.
-Get in touch
-Are your mortgage payments rising? Share your experience.
-- Published18 November
-- Published5 November
-- Published4 November`,
-    bodyJa: `Millions of people to see average monthly mortgage payments rise by £100
-- Published
-More people face higher mortgage repayments when they roll off a fixed deal than previously estimated, new figures from the the Bank of England show.
-About 6.5 million owners are forecast to see their monthly repayment jump by £100 on average when they move onto their next deal by the end of 2029, new data in its Financial Stability Report reveals.
-That is more the double the £45-a-month hike that the Bank estimated in its last report in July.
-In the shorter term, about one million of those homeowners, who are on mortgage rates below 3% and due to refinance by the end of next year, will see an average £200 increase in their monthly repayments.
-For borrowers, the interest rate on a fixed mortgage does not change until it expires, usually after two or five years, and a new one is chosen to replace it. The vast majority of homeowners and buyers have this kind of mortgage.
-Since the Iran war began, global economic uncertainty has been pushing up the cost of deals, with the average rates on two and five year fixed mortgages at their highest for about three years.
-On Thursday, the average rate on a two-year deal was 5.99%, and at 6% for a five-year deal, according to the financial information service Moneyfacts.
-Analysts have described the situation as "brutal" for homeowners coming to the end of their fixed deals.
-However, the Bank's report points out that the average £100 increase in monthly repayments was half the rise experienced by those refinancing during 2023 and 2024.
-Dawn Fazackerley-King is a Pilates instructor who lives near Ipswich and has previously spoken to the BBC about her struggles with the cost of living.
-She was on a five-year fixed deal at 1.4%, which she took out in January 2022. But the mother-of-two is about to refix for two years and the best deal she can find is a 5.69% loan. That will push her costs up by about £200 a month.
-She is far from alone, with one million homeowners facing a similar increase often because they are coming off deals that were agreed before interest rates began rising in 2022.
-The Bank's report said that households facing higher payments "may need to reduce discretionary spending or draw down savings as higher energy and other essential costs feed through".
-Most had savings buffers but lower-income households, including renters, had less wriggle room owing to spending a greater proportion of their income on essentials.
-Early in November, the Bank raised the benchmark interest rate, which influences borrowing costs for individuals and businesses, for the first time in more than three years, from 3.75% to 4%.
-Some positive signs
-The numbers could change were mortgage rates to fall, primarily if international economic volatility eased.
-Even so, the Bank said around 350,000 were already projected to see monthly mortgage repayments fall when they fixed their next deal within three years.
-The report also suggested there were no signs of an increase in borrowers defaulting on their loans, while UK households remained resilient.
-"We have not seen the scale of mortgage arrears that we saw if you go back to earlier periods, the early 90s, the early 80s, actually even the financial crisis. And we are not seeing the scale of house repossessions, and that has to be a good thing," said the Bank's governor, Andrew Bailey.
-However, separately, the Bank warned that cyber attacks had become a more prominent threat to the UK's financial stability.
-Financial firms needed to "keep pace with the growing scale and sophistication of cyber threats", the report said.
-Get in touch
-Are your mortgage payments rising? Share your experience.
-- Published18 November
-- Published5 November
-- Published4 November`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cwg5r02zel9qo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-11-26T14:00:20+00:00",
-    category: "エネルギー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0133/live/865c5960-e9a9-11f1-99b6-a35a62fa4264.jpg",
-    readTime: 9,
-  },
-  {
-    id: "simon-jack-is-poundland-s-us-owner-to-bl-3759a77a",
-    title: "Simon Jack: Is Poundland's US owner to blame for its collapse?",
-    titleJa: "Simon Jack: Is Poundland's US owner to blame for its collapse?",
-    summaryJa: "Poundland's management and MPs blame the retailer's owners, Gordon Brothers, but the US firm says without them the chain would have collapsed last year.",
-    bodyOriginal: `Simon Jack: Is Poundland's US owner to blame for its collapse?
-- Published
-The blame game for the demise of Poundland is in full swing.
-The number one target is US-based Gordon Brothers who bought the discount chain for £1 and have taken nearly £20m out of the business already.
-Gordon Brothers stand to get paid back a further £22.5m, as their share of an existing £30m loan is set to be one of the first debts that the administrators will have to pay out of the proceeds of any sale of the business in whole or in part.
-The team running Poundland blame the owners for strangling their ability to turn the business around, saying that their access to Poundland's own cash was restricted, leaving them unable to fully restock ahead of the crucial Christmas period.
-They point to improving sales over recent months as proof the business had a future.
-MPs also laid into the US firm with members of the Business Committee accusing it of "predatory capitalism" and "asset stripping".
-Poundland collapses putting 11,000 jobs at risk
-- Published12 hours ago
-What's gone wrong at Poundland?
-- Published11 hours ago
-No-one appears to dispute the fact that Gordon Brothers' insistence that they get paid most of their £22.5m debt was a major stumbling block to a sale.
-Potential buyers balked at paying out millions on a loan that Gordon Brothers inherited for nothing.
-Martin Property Group offered £5m up front with the balance to be deferred, while Xyra Holdings offered £12.5m up front but, according to sources close to the deal, were thought unable to actually pay.
-Two versions
-Unsurprisingly perhaps, Gordon Brothers dispute a lot of how they have been characterised.
-First, they insist that they lent the business £85m to try to keep it alive for the 17 months since they bought it. Without them, this collapse would have happened in June last year.
-The £20m taken out of the business since then has mostly been interest on that loan.
-Despite brief periods of sales growth compared with a year earlier, Poundland was not generating enough cash to sustain itself. Sales were forecast to be £115m lower than predicted when Gordon Brothers bought the business - more than offsetting a £100m cost-cutting programme.
-Like other retailers Poundland was hit by rising labour costs, employment taxes and business rates.
-In the end, argue Gordon Brothers, none of the potential buyers could meet their terms and prove they had the money and expertise to make a go of it.
-Such is the discrepancy between the two versions that the chair of the Business Committee wants Gordon Brothers and the management back in front of them to get to the truth.
-It is still possible that a bidder may emerge in the coming hours and days to save the business as a whole but most industry observers think that looks unlikely.
-Julie Palmer of insolvency specialists Begbies Traynor told the BBC: "This sort of direction of travel seemed somehow inevitable. Obviously, if one of those interested parties steps up and buys the whole business and assets, that's the best, quickest and cleanest outcome. I think realistically, though, there is a chance now that there will be a breakup."
-Like previous busts such as Woolworths, BHS and Wilko, many of these stores will find new owners and they will need local, experienced staff.
-But none of that will be much comfort to those workers facing grave uncertainty a month before Christmas, when they should be at their busiest and most needed.
-Gordon Brothers specialise in situations of commercial distress. When they take on a distressed company, they try to make sure that the worst possible outcome is still one that makes money for them.
-In this situation, the worst outcome would mean they get paid back £22.5m, earn interest on the loan they provided the company (secured against the company assets) and a few other miscellaneous fees.
-Little wonder then that many people say they had little incentive to strain every sinew to secure a buyer. They argue they kept a business that would have collapsed last June going for another 17 months, which extended employment for thousands of workers.
-But if, as some retail veterans have told the BBC, Gordon Brothers never really intended to turn this business around, why would the previous owners PepCo give them a no-lose gamble? Why didn't they do what Gordon Brothers are doing - profiting with no risk?
-The answer is simple: Pepco have other businesses, which could have got tangled up in the administration of Poundland.
-Get in touch
-Are you a Poundland employee? Tell us your story. Get in touch.`,
-    bodyJa: `Simon Jack: Is Poundland's US owner to blame for its collapse?
-- Published
-The blame game for the demise of Poundland is in full swing.
-The number one target is US-based Gordon Brothers who bought the discount chain for £1 and have taken nearly £20m out of the business already.
-Gordon Brothers stand to get paid back a further £22.5m, as their share of an existing £30m loan is set to be one of the first debts that the administrators will have to pay out of the proceeds of any sale of the business in whole or in part.
-The team running Poundland blame the owners for strangling their ability to turn the business around, saying that their access to Poundland's own cash was restricted, leaving them unable to fully restock ahead of the crucial Christmas period.
-They point to improving sales over recent months as proof the business had a future.
-MPs also laid into the US firm with members of the Business Committee accusing it of "predatory capitalism" and "asset stripping".
-Poundland collapses putting 11,000 jobs at risk
-- Published12 hours ago
-What's gone wrong at Poundland?
-- Published11 hours ago
-No-one appears to dispute the fact that Gordon Brothers' insistence that they get paid most of their £22.5m debt was a major stumbling block to a sale.
-Potential buyers balked at paying out millions on a loan that Gordon Brothers inherited for nothing.
-Martin Property Group offered £5m up front with the balance to be deferred, while Xyra Holdings offered £12.5m up front but, according to sources close to the deal, were thought unable to actually pay.
-Two versions
-Unsurprisingly perhaps, Gordon Brothers dispute a lot of how they have been characterised.
-First, they insist that they lent the business £85m to try to keep it alive for the 17 months since they bought it. Without them, this collapse would have happened in June last year.
-The £20m taken out of the business since then has mostly been interest on that loan.
-Despite brief periods of sales growth compared with a year earlier, Poundland was not generating enough cash to sustain itself. Sales were forecast to be £115m lower than predicted when Gordon Brothers bought the business - more than offsetting a £100m cost-cutting programme.
-Like other retailers Poundland was hit by rising labour costs, employment taxes and business rates.
-In the end, argue Gordon Brothers, none of the potential buyers could meet their terms and prove they had the money and expertise to make a go of it.
-Such is the discrepancy between the two versions that the chair of the Business Committee wants Gordon Brothers and the management back in front of them to get to the truth.
-It is still possible that a bidder may emerge in the coming hours and days to save the business as a whole but most industry observers think that looks unlikely.
-Julie Palmer of insolvency specialists Begbies Traynor told the BBC: "This sort of direction of travel seemed somehow inevitable. Obviously, if one of those interested parties steps up and buys the whole business and assets, that's the best, quickest and cleanest outcome. I think realistically, though, there is a chance now that there will be a breakup."
-Like previous busts such as Woolworths, BHS and Wilko, many of these stores will find new owners and they will need local, experienced staff.
-But none of that will be much comfort to those workers facing grave uncertainty a month before Christmas, when they should be at their busiest and most needed.
-Gordon Brothers specialise in situations of commercial distress. When they take on a distressed company, they try to make sure that the worst possible outcome is still one that makes money for them.
-In this situation, the worst outcome would mean they get paid back £22.5m, earn interest on the loan they provided the company (secured against the company assets) and a few other miscellaneous fees.
-Little wonder then that many people say they had little incentive to strain every sinew to secure a buyer. They argue they kept a business that would have collapsed last June going for another 17 months, which extended employment for thousands of workers.
-But if, as some retail veterans have told the BBC, Gordon Brothers never really intended to turn this business around, why would the previous owners PepCo give them a no-lose gamble? Why didn't they do what Gordon Brothers are doing - profiting with no risk?
-The answer is simple: Pepco have other businesses, which could have got tangled up in the administration of Poundland.
-Get in touch
-Are you a Poundland employee? Tell us your story. Get in touch.`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c62klzxvyzyqo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-11-26T13:40:46+00:00",
-    category: "マクロ経済",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db70/live/c33d5240-e999-11f1-a094-5fdc692f3e33.jpg",
-    readTime: 10,
-  },
-  {
-    id: "new-boss-appointed-to-lead-travelodge-a1442fef",
-    title: "New boss appointed to lead Travelodge",
-    titleJa: "New boss appointed to lead Travelodge",
-    summaryJa: "The new CEO will lead the Thame-based company from 1 December following Jo Boydell's resignation.",
-    bodyOriginal: `New boss appointed to lead Travelodge
-- Published
-Travelodge has appointed a former Tui executive to become its new boss from the start of December.
-The former CEO of the Oxfordshire-based budget hotel chain Jo Boydell quit in the summer after safety issues were raised at many of its sites.
-A woman staying at its Maidenhead hotel was sexually assaulted in December 2022 after a man lied to staff to get a key card to her room. Kyran Smith was jailed for seven-and-a-half years for the attack.
-Peter Krueger will start his new role at Travelodge on Tuesday, replacing interim chief Ray Reidy who has led the company since Boydell quit.
-She left the company after facing significant criticism over the handling of the sexual assault incident and wider safety concerns.
-It prompted former prime minister Sir Keir Starmer to urge her to "seriously engage" with the government on the issue after she cancelled a meeting with MPs.
-An independent review by Paul Greaney KC published in October found the sexual assault victim was treated in a "disgraceful" way and "fundamentally failed" by the hotel chain.
-In an update on Thursday, Reidy said the business is "continuing to make further investments into room security, and the safety and security of our guests remains our top priority".
-Travelodge said it will be making additional investments in room security "over the course of 2027".
-Get in touch
-Your Voice
-- Published1 October`,
-    bodyJa: `New boss appointed to lead Travelodge
-- Published
-Travelodge has appointed a former Tui executive to become its new boss from the start of December.
-The former CEO of the Oxfordshire-based budget hotel chain Jo Boydell quit in the summer after safety issues were raised at many of its sites.
-A woman staying at its Maidenhead hotel was sexually assaulted in December 2022 after a man lied to staff to get a key card to her room. Kyran Smith was jailed for seven-and-a-half years for the attack.
-Peter Krueger will start his new role at Travelodge on Tuesday, replacing interim chief Ray Reidy who has led the company since Boydell quit.
-She left the company after facing significant criticism over the handling of the sexual assault incident and wider safety concerns.
-It prompted former prime minister Sir Keir Starmer to urge her to "seriously engage" with the government on the issue after she cancelled a meeting with MPs.
-An independent review by Paul Greaney KC published in October found the sexual assault victim was treated in a "disgraceful" way and "fundamentally failed" by the hotel chain.
-In an update on Thursday, Reidy said the business is "continuing to make further investments into room security, and the safety and security of our guests remains our top priority".
-Travelodge said it will be making additional investments in room security "over the course of 2027".
-Get in touch
-Your Voice
-- Published1 October`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cqx2wx89kg0eo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-11-26T12:03:49+00:00",
-    category: "マクロ経済",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7c6/live/aeced5c0-e98c-11f1-9d1c-4dcc8fcde666.jpg",
-    readTime: 4,
-  },
-  {
-    id: "new-uk-eu-treaty-has-10-year-termination-072cd8f0",
-    title: "New UK-EU treaty has 10-year termination clause, BBC understands",
-    titleJa: "New UK-EU treaty has 10-year termination clause, BBC understands",
-    summaryJa: "Text of the treaties will be published this afternoon, alongside legislation designed to enact the bulk of the deal.",
-    bodyOriginal: `New UK-EU treaty has 10-year termination clause, BBC understands
-- Published
-The government and the EU are set to publish the texts of two treaties that were agreed last week as part of a post-Brexit reset.
-The treaties will be published on Thursday afternoon, alongside legislation which is designed to enact the bulk of the deal.
-The BBC understands the deal covering food exports has a 10-year termination clause that would mean if one party ended the agreement, they would have to pay to rebuild border checks infrastructure, which will be significantly scaled back as part of the new deal.
-Opposition leader Kemi Badenoch has said she would scrap the deal and Reform UK's Nigel Farage has suggested he would refuse to pay.
-The Brexit reset deal has already sparked debate about its benefits, its costs, and a wider discussion on the long-term UK-EU relationship.
-The deal covers British food exports, emissions trading and a youth experience scheme.
-Two of the three legal texts will be released on Thursday, covering the food trade and emissions trading scheme deals, alongside the government's cost-cutting bill to enact the deal.
-New assessments of the impact of the deal on different sectors and regions of the country are also expected.
-EU offers UK fresh deal on 'Made in Europe' scheme
-- Published15 hours ago
-Badenoch challenges Burnham over university fees for EU students
-- Published15 hours ago
-Farage helps launch new campaign against the UK rejoining the EU
-- Published13 hours ago
-Under the deal, food exporters will be significant beneficiaries from the scrapping of considerable red tape and checks, and dismantling of border facilities. An internal analysis forecasts a 16% boost to agricultural exports.
-The industry and government hope the reduction in costs for food producers and sellers will be passed on to customers, but there may be no clear visible impact at the checkout.
-Privately, industry insiders told the BBC earlier this week that there are too many moving parts in the world economy, in particular the energy price shock resulting from war in the Middle East.
-Regarding the fine detail in the text of one of the treaties relating to the 10-year termination clause, European affairs minister Hamish Falconer said: "The Cutting Costs Bill allows us to implement two major trade agreements."
-"It allows us to eliminate paperwork for our food and drink traders, protect billions of pounds worth of British exports from carbon taxes, and make doing business with our largest trading partner cheaper and easier."
-The BBC understands that a plan to link British and European emissions trading schemes will see more coverage across the UK's aviation and maritime industries.
-The treaty text will also contain finer detail of how the UK will observe, shape but not vote on relevant EU rules.
-Plans to use secondary legislation, including granting direct so-called "Henry VIII powers" to ministers to align UK and EU laws, will also be detailed in the legislation.
-Such powers could enable ministers to make changes to bills with less Parliamentary scrutiny.
-Outlining the agreement with the EU to MPs earlier this week, the prime minister said new agreements with the EU are "pragmatic" and "not a prelude to anything".
-Andy Burnham also said it would be "unthinkable" for the UK to rejoin the bloc without a referendum.
-Several former prime ministers have urged him not to reopen the Brexit debate. Burnham said they are "stuck in the past" and later claimed there would be "no banging on about Europe" from Labour.
-Badenoch said Burnham has "oversold" the deal and was "trying to take Britain back to 2015".`,
-    bodyJa: `New UK-EU treaty has 10-year termination clause, BBC understands
-- Published
-The government and the EU are set to publish the texts of two treaties that were agreed last week as part of a post-Brexit reset.
-The treaties will be published on Thursday afternoon, alongside legislation which is designed to enact the bulk of the deal.
-The BBC understands the deal covering food exports has a 10-year termination clause that would mean if one party ended the agreement, they would have to pay to rebuild border checks infrastructure, which will be significantly scaled back as part of the new deal.
-Opposition leader Kemi Badenoch has said she would scrap the deal and Reform UK's Nigel Farage has suggested he would refuse to pay.
-The Brexit reset deal has already sparked debate about its benefits, its costs, and a wider discussion on the long-term UK-EU relationship.
-The deal covers British food exports, emissions trading and a youth experience scheme.
-Two of the three legal texts will be released on Thursday, covering the food trade and emissions trading scheme deals, alongside the government's cost-cutting bill to enact the deal.
-New assessments of the impact of the deal on different sectors and regions of the country are also expected.
-EU offers UK fresh deal on 'Made in Europe' scheme
-- Published15 hours ago
-Badenoch challenges Burnham over university fees for EU students
-- Published15 hours ago
-Farage helps launch new campaign against the UK rejoining the EU
-- Published13 hours ago
-Under the deal, food exporters will be significant beneficiaries from the scrapping of considerable red tape and checks, and dismantling of border facilities. An internal analysis forecasts a 16% boost to agricultural exports.
-The industry and government hope the reduction in costs for food producers and sellers will be passed on to customers, but there may be no clear visible impact at the checkout.
-Privately, industry insiders told the BBC earlier this week that there are too many moving parts in the world economy, in particular the energy price shock resulting from war in the Middle East.
-Regarding the fine detail in the text of one of the treaties relating to the 10-year termination clause, European affairs minister Hamish Falconer said: "The Cutting Costs Bill allows us to implement two major trade agreements."
-"It allows us to eliminate paperwork for our food and drink traders, protect billions of pounds worth of British exports from carbon taxes, and make doing business with our largest trading partner cheaper and easier."
-The BBC understands that a plan to link British and European emissions trading schemes will see more coverage across the UK's aviation and maritime industries.
-The treaty text will also contain finer detail of how the UK will observe, shape but not vote on relevant EU rules.
-Plans to use secondary legislation, including granting direct so-called "Henry VIII powers" to ministers to align UK and EU laws, will also be detailed in the legislation.
-Such powers could enable ministers to make changes to bills with less Parliamentary scrutiny.
-Outlining the agreement with the EU to MPs earlier this week, the prime minister said new agreements with the EU are "pragmatic" and "not a prelude to anything".
-Andy Burnham also said it would be "unthinkable" for the UK to rejoin the bloc without a referendum.
-Several former prime ministers have urged him not to reopen the Brexit debate. Burnham said they are "stuck in the past" and later claimed there would be "no banging on about Europe" from Labour.
-Badenoch said Burnham has "oversold" the deal and was "trying to take Britain back to 2015".`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c98r7p65edvgo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-11-26T07:40:04+00:00",
-    category: "エネルギー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbe3/live/d6fe8520-e961-11f1-a094-5fdc692f3e33.jpg",
-    readTime: 9,
-  },
-  {
-    id: "wealthy-europeans-look-beyond-stocks-ami-47336685",
-    title: "Wealthy Europeans look beyond stocks amid AI selloff. Here’s where they’re investing",
-    titleJa: "Wealthy Europeans look beyond stocks amid AI selloff. Here’s where they’re investing",
-    summaryJa: "Goldman Sachs Alternatives' inaugural survey of high-net-worth investors found they're increasingly looking to alternatives amid turbulent markets.",
-    bodyOriginal: `Wealthy Europeans are looking to alternative asset classes to build exposure to artificial intelligence themes amid turbulence in public markets.
-Goldman Sachs Alternatives' inaugural survey of high-net-worth and ultra-high-net-worth investors found 47% of European respondents saw alternatives as the best way to gain exposure to AI and future tech growth, compared to just 24% of U.S. investors.
-The survey found a significant gap between the U.S. and Europe in terms of investor knowledge of alternatives, which include assets like private equity, property and infrastructure. Goldman said 82% of European respondents are familiar with the alternative investments market — compared to 50% of U.S. investors.
-Goldman polled 1,000 investors with at least 1 million in investable assets in their local currency across the U.K., France, Germany, Italy and Switzerland. The survey was carried out between June 29 and Aug. 18 this year.
-The report on the findings, published Wednesday, did not specify the proportion of respondents who already have a stake in some kind of alternative investment — but wealthy Europeans appeared particularly bullish on the space.
-Private equity made up the largest proportion of current alternatives holdings. Among wealthy Europeans with alternatives exposure, 62% said they invested in private equity. The second most commonly held asset class was private real estate, which was backed by 51% of European alternatives investors. Hedge funds were held by 37% of European alternatives owners, and private infrastructure was held by 30%.
-One in four respondents who did not already own an alternative investment said they were likely to invest in the market in the coming 12 months. Among those already in the space, 26% said they were likely to increase their allocations over the next year, while just 5% said they planned to decrease their exposure.
-Of the European investors who already owned alternatives, 54% said their assets had performed as expected, while 44% said their assets had exceeded their expectations to the upside. Only 2% said their alternative investments had performed worse than expected.
-"Recent reforms gave individual investors unprecedented access to alternative asset classes like private equity, venture capital, and private credit," Kyle Kniffen, global head of alternatives for third-party wealth at Goldman Sachs Asset Management, said in Wednesday's report.
-He added that wealthy investors "look ready to jump at the opportunity."
-"Our survey shows satisfaction among current alts owners is high and adoption looks set to increase," Kniffen said.
-Alternative investments have increasingly become a staple of high-net-worth individuals' investment portfolios.
-Over the past year, JPMorgan Asset Management's private wealth alternative assets in the Asia-Pacific region have jumped 40%, while BNY Wealth says alternative investments now account for 60% of single-family office portfolios — recently surpassing traditional assets for the first time.
-But investing in alternatives carries risks. Private equity, for example, can lock up capital for long periods, and although the number of exits ticked slightly higher last year, the value of those deals fell.
-Concerns about private credit, meanwhile, have dominated headlines, with JPMorgan CEO Jamie Dimon warning on Oct. 14, 2025, that "cockroaches" were likely to be lurking in private markets.
-— CNBC's Lee Ying Shan contributed to this article.`,
-    bodyJa: `Wealthy Europeans are looking to alternative asset classes to build exposure to artificial intelligence themes amid turbulence in public markets.
-Goldman Sachs Alternatives' inaugural survey of high-net-worth and ultra-high-net-worth investors found 47% of European respondents saw alternatives as the best way to gain exposure to AI and future tech growth, compared to just 24% of U.S. investors.
-The survey found a significant gap between the U.S. and Europe in terms of investor knowledge of alternatives, which include assets like private equity, property and infrastructure. Goldman said 82% of European respondents are familiar with the alternative investments market — compared to 50% of U.S. investors.
-Goldman polled 1,000 investors with at least 1 million in investable assets in their local currency across the U.K., France, Germany, Italy and Switzerland. The survey was carried out between June 29 and Aug. 18 this year.
-The report on the findings, published Wednesday, did not specify the proportion of respondents who already have a stake in some kind of alternative investment — but wealthy Europeans appeared particularly bullish on the space.
-Private equity made up the largest proportion of current alternatives holdings. Among wealthy Europeans with alternatives exposure, 62% said they invested in private equity. The second most commonly held asset class was private real estate, which was backed by 51% of European alternatives investors. Hedge funds were held by 37% of European alternatives owners, and private infrastructure was held by 30%.
-One in four respondents who did not already own an alternative investment said they were likely to invest in the market in the coming 12 months. Among those already in the space, 26% said they were likely to increase their allocations over the next year, while just 5% said they planned to decrease their exposure.
-Of the European investors who already owned alternatives, 54% said their assets had performed as expected, while 44% said their assets had exceeded their expectations to the upside. Only 2% said their alternative investments had performed worse than expected.
-"Recent reforms gave individual investors unprecedented access to alternative asset classes like private equity, venture capital, and private credit," Kyle Kniffen, global head of alternatives for third-party wealth at Goldman Sachs Asset Management, said in Wednesday's report.
-He added that wealthy investors "look ready to jump at the opportunity."
-"Our survey shows satisfaction among current alts owners is high and adoption looks set to increase," Kniffen said.
-Alternative investments have increasingly become a staple of high-net-worth individuals' investment portfolios.
-Over the past year, JPMorgan Asset Management's private wealth alternative assets in the Asia-Pacific region have jumped 40%, while BNY Wealth says alternative investments now account for 60% of single-family office portfolios — recently surpassing traditional assets for the first time.
-But investing in alternatives carries risks. Private equity, for example, can lock up capital for long periods, and although the number of exits ticked slightly higher last year, the value of those deals fell.
-Concerns about private credit, meanwhile, have dominated headlines, with JPMorgan CEO Jamie Dimon warning on Oct. 14, 2025, that "cockroaches" were likely to be lurking in private markets.
-— CNBC's Lee Ying Shan contributed to this article.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/11/26/wealthy-europeans-alternative-investments-ai.html",
-    publishedAt: "2026-11-26T07:23:42+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 9,
   },
 ];
 
