@@ -15,6 +15,670 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: "warren-buffett-the-billionaire-sage-of-i-7f2ed0b9",
+    title: "Warren Buffett, the billionaire sage of investing, dies at age 96",
+    titleJa: "Warren Buffett, the billionaire sage of investing, dies at age 96",
+    summaryJa: "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
+    bodyOriginal: `Warren Buffett, the lovable tycoon and philanthropist who became one of the world's richest and most respected investors, died Tuesday at age 96. His death was announced by Berkshire Hathaway.
+The former chairman and CEO of Berkshire Hathaway amassed a personal fortune worth about $160 billion. He and his late Berkshire partner, Charlie Munger, invested in everything from airlines to American Express, from banks to batteries, from cars to Coca-Cola, not to mention insurance companies, media companies, railroads, real estate and technology.
+Buffett stepped down as CEO at the end of 2025 and was succeeded by Greg Abel, who was Berkshire's vice chairman of noninsurance operations. In September of this year, he stepped down as chairman as well, moving into the chairman emeritus role and remaining on the board. His son Howard Buffett replaced him as chairman.
+"History will record Warren as the greatest investor of all time. Those who knew him, in person or through his letters, will remember something rarer: a man who never stopped learning and teaching," said Abel in a statement.
+"This country gave Warren his opportunities, and he spent a lifetime teaching others to pursue theirs and giving back on a scale few will ever match. He was, in every sense, a great American. All of us at Berkshire will miss him," added Abel.
+Buffett generated a nearly 20% compounded annual return in six decades leading Berkshire, almost double the S&P 500. In August 2024, Berkshire became the first nontechnology company to top a $1 trillion market capitalization. It closed Tuesday worth $1.2 trillion.
+"Today, our family lost a father, grandfather, and great-grandfather whose guidance, humor, and steady presence shaped our lives in ways that extend far beyond his public accomplishments," said his son Howard, in a statement. "After our family and his friends, my father loved nothing more than Berkshire, and he cared deeply about its ability to continue to thrive after he was gone."
+Buffett's genius at investing, along with his jovial wisdom, helped earn him such nicknames as the Oracle, Wizard or Sage of Omaha, Nebraska. His annual Berkshire shareholders meetings typically drew tens of thousands of people to his hometown and were often referred to as the "Woodstock of Capitalism."
+"His greatest gift to society may well be his ability to explain simple investment principles in a homespun manner that investors can easily understand," Vanguard Group's late founder, Jack Bogle, wrote in an essay published in the 2018 book "The Warren Buffett Shareholder."
+After Buffett pledged in 2006 to give away 99% of his fortune to charity, he donated more than $60 billion. In July 2026, he said he planned to accelerate his philanthropy, aiming to distribute all of his Berkshire wealth by 2034 to four family-linked foundations. This past Thanksgiving, he more than quadrupled his annual donations to $5.5 billion.
+Early life
+Warren Edward Buffett was born in Omaha on Aug. 30, 1930, the second of three children of Leila and Howard Buffett. His paternal grandparents had a grocery business. His father was in the investment business and served on the Omaha school board before being elected to Congress in 1942 as a Republican.
+At age 11, Buffett made his first stock purchase — three shares of Cities Service preferred at $38 per share. After the stock plunged and then rose to $40, he quickly sold his holdings, only to see it surge later. That taught him a big lesson — it's not a good idea to try to guess when to buy a stock and when to unload it.
+As a teenager, Buffett delivered newspapers in Washington — half a million over four years, by his own count — earning enough to invest in a Nebraska farm.
+At 17, Buffett enrolled at the University of Pennsylvania's Wharton School and, after transferring, he graduated two years later from the University of Nebraska, Lincoln, with a bachelor's in business administration. He went on to Columbia University, where he earned a master's in economics after being mentored by value-investing guru Benjamin Graham, whose books included "The Intelligent Investor." Buffett considered Graham his greatest teacher aside from his parents.
+"'The Intelligent Investor' changed my life," Buffett told Berkshire shareholders in 2013. "Graham's book gave me a philosophy, a bedrock philosophy on investing that made sense. I mean he taught me how to think about a stock. He taught me how to think about the stock market. And he taught me that the market was there not to instruct me, but to serve me. ... He taught me to think about stocks as pieces of businesses rather than ticker symbols or things you could chart."
+A future partner
+Like Buffett, Munger worked at Buffett's grandfather's grocery store in Omaha as a youth. But the two future partners didn't meet until years later, in 1959, when an investor client of the then-29-year-old Buffett introduced them. Munger, who was 35 at the time, was a California-based lawyer who had returned to his native Omaha to close his late father's legal practice. The two hit it off and stayed in contact despite living half a continent away from each other.
+"We think so much alike that it's spooky," Buffett recalled in a 1977 interview with the Omaha World-Herald a year before Munger became Berkshire vice chairman. "He's as smart and as high-grade a guy as I've ever run into."
+"We have never had an argument in 62 years. Not that we agree on everything, but we've never gotten mad at each other," Buffett said at the May 2021 Berkshire shareholder meeting, held in Los Angeles.
+When Munger died in November 2023, Buffett said the conglomerate "could not have been built to its present status without Charlie's inspiration, wisdom and participation."
+Berkshire Hathaway was a troubled 123-year-old textile manufacturing company in New Bedford, Massachusetts, when Buffett began investing in it in 1962.
+"Buying the stock ... was like picking up a discarded cigar butt that had one puff remaining in it," he wrote in a 2015 letter to commemorate his golden anniversary as Berkshire chief. "Though the stub might be ugly and soggy, the puff would be free. Once that momentary pleasure was enjoyed, however, no more could be expected."
+Two years later, then-CEO Seabury Stanton tried to buy back Buffett's minority stake for $11.50 a share. But in the official tender, Stanton offered 12½ cents a share less, and Buffett said no.
+"I bristled at Stanton's behavior and didn't tender," Buffett wrote in the 2015 letter. "That was a monumentally stupid decision."
+As the textile business was failing, Buffett used Berkshire as a holding company for the many businesses and stocks he would purchase over the following decades.
+Buffett and Munger worked together informally for many years. Munger helped modify Buffett's investment strategy, tweaking Graham's philosophy of buying very underpriced securities and selling them when their prices rose.
+Munger guided Buffett toward buying excellent companies at a fair price and holding on to them. They both cite the 1972 purchase of See's Candies as a turning point.
+Munger persuaded Buffett to sign off on Berkshire's purchase of See's Candies for $25 million, even though the California candy maker had annual pretax earnings of only about $4 million. It has since produced well over $2 billion in income for Berkshire.
+"He weaned me away from the idea of buying very so-so companies at very cheap prices, knowing that there was some small profit in it, and looking for some really wonderful businesses that we could buy in fair prices," Buffett told CNBC in May 2016.
+Or as Munger put it at the 1998 Berkshire shareholder meeting: "It's not that much fun to buy a business where you really hope this sucker liquidates before it goes broke."
+'Buy and hold'
+Buffett became a staunch advocate of the buy-and-hold strategy.
+"I never know what markets are going to do," he told CNBC in early 2016. "They're going to go up. But in terms of what's going to happen in a day or a week or a month or a year even, I never felt that I knew it then and I never felt it was important. I will say that in 10 or 20 or 30 years, I think stocks will be a lot higher than they are now."
+Buffett also applied the strategy to his residences. He lived in the same modest Omaha home he purchased in 1958 for $31,500.
+"I'm happy there," he told the BBC in "The World's Greatest Moneymaker." "I'd move if I thought I'd be happier someplace else."
+He also loved a beach house he purchased in Laguna Beach, California, in 1971 for $150,000. Forty-six years later, in 2017, he put it on the market for $11 million. He sold it a year later for $7.47 million, according to The Orange County Register.
+In his characteristic down-to-earth fashion, he still drove himself to his Berkshire office every day in his Cadillac, even in his 80s. In a 2018 interview on CNBC, Buffett said he was still using a flip phone, despite annual Christmas urgings from former Apple CEO Tim Cook to switch to an iPhone. In early 2020, he said he finally gave in and got an iPhone 11.
+One investment that had a rough ride was Kraft Heinz. After a slide in the stock in August 2019, Berkshire had lost more than $5 billion that year on its investment.
+In another disappointment, Berkshire sold its remaining 31 newspapers, including the Omaha World Herald, to Lee Enterprises in early 2020 for $140 million in cash. Eight years earlier, in a 2012 letter to editors and publishers of newspapers Berkshire was acquiring at the time, Buffett said he "loved newspapers all of my life — and always will," and professed that he read five a day. "Call me an addict," he said. But in 2019, with the precipitous decline in advertising, he called the newspaper industry "toast."
+The billionaire supported Democrats Barack Obama and Hillary Clinton in their White House runs. During the latter's failed 2016 campaign, Buffett even released his own tax returns in an unsuccessful attempt to get Donald Trump to disclose his IRS filings.
+The returns showed Buffett paid federal income taxes of $1.85 million in 2015 on adjusted gross income of $11.56 million and total deductions of $5.48 million. His charitable contributions totaled $2.86 billion, nearly all of which were not taken as deductions.
+"I have paid federal income tax every year since 1944, when I was 13. (Though, being a slow starter, I owed only $7 in tax that year.)," Buffett's statement said, using his down-home middle-American humor.
+Buffett put his money where his mouth was. Three months after Trump's election, he had invested so many billions in stocks in that post-election period that he lost count. "I quit when I got to $20 billion," he told CNBC.
+But during the Covid-19 pandemic, Buffett announced that Berkshire was not making any major investments, given the uncertainty.
+"We have not done anything because we haven't seen anything that attractive," Buffett told the online-only audience of shareholders at the annual meeting on May 2, 2020, where he was joined by Abel but not by his usual sidekick, Munger.
+Buffett opened the meeting with a firm message: "Nothing can stop America when you get right down to it."
+The philanthropist
+In 2010, Buffett, Microsoft co-founder Bill Gates and his then-wife, Melinda Gates, founded The Giving Pledge to encourage wealthy people to donate half their net worth to charity.
+"Some material things make my life more enjoyable; many, however, would not," Buffett said on the organization's website. "I like having an expensive private plane, but owning a half-dozen homes would be a burden. Too often, a vast collection of possessions ends up possessing its owner."
+"The reaction of my family and me to our extraordinary good fortune is not guilt, but rather gratitude," he said. "Were we to use more than 1% of my claim checks on ourselves, neither our happiness nor our well-being would be enhanced. In contrast, that remaining 99% can have a huge effect on the health and welfare of others."
+The Gates Foundation, established by Bill and Melinda Gates, was the largest recipient of Buffett's Berkshire donations, receiving more than $47 billion worth of the company's stock. In 2026, Buffett excluded the foundation from his annual gift. Buffett denied that the revelation of Bill Gates' connection with the late convicted sex offender Jeffrey Epstein was the reason, though he called the association "distasteful."
+One of Buffett's tools for raising money for charity was auctioning a chance to dine with him over lunch. He did it for the 21st and final time in 2022, raising money for the Glide Foundation, which helps homeless people in San Francisco.
+That final lunch garnered a record $19 million bid from an anonymous bidder. The previous record was set in 2019 by a crypto investor, Justin Sun, who paid $4.57 million for the lunch in hopes of changing Buffett's aversion to bitcoin. It didn't change his mind, Buffett told CNBC in 2020.
+Another philanthropic tool was his ukulele. Encouraging the audience at the 2012 Forbes 400 Summit on Philanthropy to remember the needy, he played a ukulele-guitar duo with Jon Bon Jovi. They sang Bette Midler's "The Glory of Love," whose opening line is "You've got to give a little."
+Family life
+Buffett started playing the ukulele as a college student to impress a girlfriend. Instead, he impressed an Omaha mandolin player named Bill Thompson and married Thompson's daughter, Susan, in 1952.
+Although their fathers knew each other, Susie and Warren didn't meet until college. She was introduced to him by her roommate at Northwestern University, Buffett's sister Roberta.
+They married in 1952 and had three children, Susan, Howard and Peter. Buffett and his wife separated in 1977, but they remained on amicable terms.
+During their separation, Buffett remained at the Omaha house while his wife lived in San Francisco pursuing a cabaret singing career. She was on the Berkshire board and was president of the Buffett Foundation.
+"There's no finer human being than who he is," Susie Buffett said in an interview shortly before her death in 2004 at age 72 from a stroke.
+In fact, she introduced him to Astrid Menks, who worked in a cafe where Susie performed. Menks moved in with Buffett in 1978 with his wife's approval. The three sent out Christmas cards signed "Warren, Susie and Astrid," according to The Guardian.
+Menks and Buffett married on Aug. 30, 2006, his 76th birthday. She was 60 at the time.
+"Astrid and my mother were very close — really loved each other," daughter Susan Buffett told The New York Times in a story about the wedding.
+Astrid shared Buffett's frugality. She shopped at thrift stores for clothing, and their wedding reception was at a Bonefish Grill, the casual-dining seafood chain.
+In 2015, Buffett announced that upon his death, his son Howard would become the unpaid nonexecutive chairman of Berkshire's board, but ended up giving him the chairman role earlier this year.
+"On my death, Berkshire's ownership picture will change but not in a disruptive way," he wrote. "None of my stocks will have to be sold to take care of the cash bequests I have made or for taxes. Other assets of mine will take care of these requirements."
+With typical Buffett good humor, he discussed the Berkshire succession in his 2007 chairman's letter. "I've reluctantly discarded the notion of my continuing to manage the portfolio after my death — abandoning my hope to give new meaning to the term 'thinking outside the box.'"
+Buffett is survived by Astrid and his three children.
+— John Melloy, Yun Li and Michele Luhn contributed to this report.`,
+    bodyJa: `Warren Buffett, the lovable tycoon and philanthropist who became one of the world's richest and most respected investors, died Tuesday at age 96. His death was announced by Berkshire Hathaway.
+The former chairman and CEO of Berkshire Hathaway amassed a personal fortune worth about $160 billion. He and his late Berkshire partner, Charlie Munger, invested in everything from airlines to American Express, from banks to batteries, from cars to Coca-Cola, not to mention insurance companies, media companies, railroads, real estate and technology.
+Buffett stepped down as CEO at the end of 2025 and was succeeded by Greg Abel, who was Berkshire's vice chairman of noninsurance operations. In September of this year, he stepped down as chairman as well, moving into the chairman emeritus role and remaining on the board. His son Howard Buffett replaced him as chairman.
+"History will record Warren as the greatest investor of all time. Those who knew him, in person or through his letters, will remember something rarer: a man who never stopped learning and teaching," said Abel in a statement.
+"This country gave Warren his opportunities, and he spent a lifetime teaching others to pursue theirs and giving back on a scale few will ever match. He was, in every sense, a great American. All of us at Berkshire will miss him," added Abel.
+Buffett generated a nearly 20% compounded annual return in six decades leading Berkshire, almost double the S&P 500. In August 2024, Berkshire became the first nontechnology company to top a $1 trillion market capitalization. It closed Tuesday worth $1.2 trillion.
+"Today, our family lost a father, grandfather, and great-grandfather whose guidance, humor, and steady presence shaped our lives in ways that extend far beyond his public accomplishments," said his son Howard, in a statement. "After our family and his friends, my father loved nothing more than Berkshire, and he cared deeply about its ability to continue to thrive after he was gone."
+Buffett's genius at investing, along with his jovial wisdom, helped earn him such nicknames as the Oracle, Wizard or Sage of Omaha, Nebraska. His annual Berkshire shareholders meetings typically drew tens of thousands of people to his hometown and were often referred to as the "Woodstock of Capitalism."
+"His greatest gift to society may well be his ability to explain simple investment principles in a homespun manner that investors can easily understand," Vanguard Group's late founder, Jack Bogle, wrote in an essay published in the 2018 book "The Warren Buffett Shareholder."
+After Buffett pledged in 2006 to give away 99% of his fortune to charity, he donated more than $60 billion. In July 2026, he said he planned to accelerate his philanthropy, aiming to distribute all of his Berkshire wealth by 2034 to four family-linked foundations. This past Thanksgiving, he more than quadrupled his annual donations to $5.5 billion.
+Early life
+Warren Edward Buffett was born in Omaha on Aug. 30, 1930, the second of three children of Leila and Howard Buffett. His paternal grandparents had a grocery business. His father was in the investment business and served on the Omaha school board before being elected to Congress in 1942 as a Republican.
+At age 11, Buffett made his first stock purchase — three shares of Cities Service preferred at $38 per share. After the stock plunged and then rose to $40, he quickly sold his holdings, only to see it surge later. That taught him a big lesson — it's not a good idea to try to guess when to buy a stock and when to unload it.
+As a teenager, Buffett delivered newspapers in Washington — half a million over four years, by his own count — earning enough to invest in a Nebraska farm.
+At 17, Buffett enrolled at the University of Pennsylvania's Wharton School and, after transferring, he graduated two years later from the University of Nebraska, Lincoln, with a bachelor's in business administration. He went on to Columbia University, where he earned a master's in economics after being mentored by value-investing guru Benjamin Graham, whose books included "The Intelligent Investor." Buffett considered Graham his greatest teacher aside from his parents.
+"'The Intelligent Investor' changed my life," Buffett told Berkshire shareholders in 2013. "Graham's book gave me a philosophy, a bedrock philosophy on investing that made sense. I mean he taught me how to think about a stock. He taught me how to think about the stock market. And he taught me that the market was there not to instruct me, but to serve me. ... He taught me to think about stocks as pieces of businesses rather than ticker symbols or things you could chart."
+A future partner
+Like Buffett, Munger worked at Buffett's grandfather's grocery store in Omaha as a youth. But the two future partners didn't meet until years later, in 1959, when an investor client of the then-29-year-old Buffett introduced them. Munger, who was 35 at the time, was a California-based lawyer who had returned to his native Omaha to close his late father's legal practice. The two hit it off and stayed in contact despite living half a continent away from each other.
+"We think so much alike that it's spooky," Buffett recalled in a 1977 interview with the Omaha World-Herald a year before Munger became Berkshire vice chairman. "He's as smart and as high-grade a guy as I've ever run into."
+"We have never had an argument in 62 years. Not that we agree on everything, but we've never gotten mad at each other," Buffett said at the May 2021 Berkshire shareholder meeting, held in Los Angeles.
+When Munger died in November 2023, Buffett said the conglomerate "could not have been built to its present status without Charlie's inspiration, wisdom and participation."
+Berkshire Hathaway was a troubled 123-year-old textile manufacturing company in New Bedford, Massachusetts, when Buffett began investing in it in 1962.
+"Buying the stock ... was like picking up a discarded cigar butt that had one puff remaining in it," he wrote in a 2015 letter to commemorate his golden anniversary as Berkshire chief. "Though the stub might be ugly and soggy, the puff would be free. Once that momentary pleasure was enjoyed, however, no more could be expected."
+Two years later, then-CEO Seabury Stanton tried to buy back Buffett's minority stake for $11.50 a share. But in the official tender, Stanton offered 12½ cents a share less, and Buffett said no.
+"I bristled at Stanton's behavior and didn't tender," Buffett wrote in the 2015 letter. "That was a monumentally stupid decision."
+As the textile business was failing, Buffett used Berkshire as a holding company for the many businesses and stocks he would purchase over the following decades.
+Buffett and Munger worked together informally for many years. Munger helped modify Buffett's investment strategy, tweaking Graham's philosophy of buying very underpriced securities and selling them when their prices rose.
+Munger guided Buffett toward buying excellent companies at a fair price and holding on to them. They both cite the 1972 purchase of See's Candies as a turning point.
+Munger persuaded Buffett to sign off on Berkshire's purchase of See's Candies for $25 million, even though the California candy maker had annual pretax earnings of only about $4 million. It has since produced well over $2 billion in income for Berkshire.
+"He weaned me away from the idea of buying very so-so companies at very cheap prices, knowing that there was some small profit in it, and looking for some really wonderful businesses that we could buy in fair prices," Buffett told CNBC in May 2016.
+Or as Munger put it at the 1998 Berkshire shareholder meeting: "It's not that much fun to buy a business where you really hope this sucker liquidates before it goes broke."
+'Buy and hold'
+Buffett became a staunch advocate of the buy-and-hold strategy.
+"I never know what markets are going to do," he told CNBC in early 2016. "They're going to go up. But in terms of what's going to happen in a day or a week or a month or a year even, I never felt that I knew it then and I never felt it was important. I will say that in 10 or 20 or 30 years, I think stocks will be a lot higher than they are now."
+Buffett also applied the strategy to his residences. He lived in the same modest Omaha home he purchased in 1958 for $31,500.
+"I'm happy there," he told the BBC in "The World's Greatest Moneymaker." "I'd move if I thought I'd be happier someplace else."
+He also loved a beach house he purchased in Laguna Beach, California, in 1971 for $150,000. Forty-six years later, in 2017, he put it on the market for $11 million. He sold it a year later for $7.47 million, according to The Orange County Register.
+In his characteristic down-to-earth fashion, he still drove himself to his Berkshire office every day in his Cadillac, even in his 80s. In a 2018 interview on CNBC, Buffett said he was still using a flip phone, despite annual Christmas urgings from former Apple CEO Tim Cook to switch to an iPhone. In early 2020, he said he finally gave in and got an iPhone 11.
+One investment that had a rough ride was Kraft Heinz. After a slide in the stock in August 2019, Berkshire had lost more than $5 billion that year on its investment.
+In another disappointment, Berkshire sold its remaining 31 newspapers, including the Omaha World Herald, to Lee Enterprises in early 2020 for $140 million in cash. Eight years earlier, in a 2012 letter to editors and publishers of newspapers Berkshire was acquiring at the time, Buffett said he "loved newspapers all of my life — and always will," and professed that he read five a day. "Call me an addict," he said. But in 2019, with the precipitous decline in advertising, he called the newspaper industry "toast."
+The billionaire supported Democrats Barack Obama and Hillary Clinton in their White House runs. During the latter's failed 2016 campaign, Buffett even released his own tax returns in an unsuccessful attempt to get Donald Trump to disclose his IRS filings.
+The returns showed Buffett paid federal income taxes of $1.85 million in 2015 on adjusted gross income of $11.56 million and total deductions of $5.48 million. His charitable contributions totaled $2.86 billion, nearly all of which were not taken as deductions.
+"I have paid federal income tax every year since 1944, when I was 13. (Though, being a slow starter, I owed only $7 in tax that year.)," Buffett's statement said, using his down-home middle-American humor.
+Buffett put his money where his mouth was. Three months after Trump's election, he had invested so many billions in stocks in that post-election period that he lost count. "I quit when I got to $20 billion," he told CNBC.
+But during the Covid-19 pandemic, Buffett announced that Berkshire was not making any major investments, given the uncertainty.
+"We have not done anything because we haven't seen anything that attractive," Buffett told the online-only audience of shareholders at the annual meeting on May 2, 2020, where he was joined by Abel but not by his usual sidekick, Munger.
+Buffett opened the meeting with a firm message: "Nothing can stop America when you get right down to it."
+The philanthropist
+In 2010, Buffett, Microsoft co-founder Bill Gates and his then-wife, Melinda Gates, founded The Giving Pledge to encourage wealthy people to donate half their net worth to charity.
+"Some material things make my life more enjoyable; many, however, would not," Buffett said on the organization's website. "I like having an expensive private plane, but owning a half-dozen homes would be a burden. Too often, a vast collection of possessions ends up possessing its owner."
+"The reaction of my family and me to our extraordinary good fortune is not guilt, but rather gratitude," he said. "Were we to use more than 1% of my claim checks on ourselves, neither our happiness nor our well-being would be enhanced. In contrast, that remaining 99% can have a huge effect on the health and welfare of others."
+The Gates Foundation, established by Bill and Melinda Gates, was the largest recipient of Buffett's Berkshire donations, receiving more than $47 billion worth of the company's stock. In 2026, Buffett excluded the foundation from his annual gift. Buffett denied that the revelation of Bill Gates' connection with the late convicted sex offender Jeffrey Epstein was the reason, though he called the association "distasteful."
+One of Buffett's tools for raising money for charity was auctioning a chance to dine with him over lunch. He did it for the 21st and final time in 2022, raising money for the Glide Foundation, which helps homeless people in San Francisco.
+That final lunch garnered a record $19 million bid from an anonymous bidder. The previous record was set in 2019 by a crypto investor, Justin Sun, who paid $4.57 million for the lunch in hopes of changing Buffett's aversion to bitcoin. It didn't change his mind, Buffett told CNBC in 2020.
+Another philanthropic tool was his ukulele. Encouraging the audience at the 2012 Forbes 400 Summit on Philanthropy to remember the needy, he played a ukulele-guitar duo with Jon Bon Jovi. They sang Bette Midler's "The Glory of Love," whose opening line is "You've got to give a little."
+Family life
+Buffett started playing the ukulele as a college student to impress a girlfriend. Instead, he impressed an Omaha mandolin player named Bill Thompson and married Thompson's daughter, Susan, in 1952.
+Although their fathers knew each other, Susie and Warren didn't meet until college. She was introduced to him by her roommate at Northwestern University, Buffett's sister Roberta.
+They married in 1952 and had three children, Susan, Howard and Peter. Buffett and his wife separated in 1977, but they remained on amicable terms.
+During their separation, Buffett remained at the Omaha house while his wife lived in San Francisco pursuing a cabaret singing career. She was on the Berkshire board and was president of the Buffett Foundation.
+"There's no finer human being than who he is," Susie Buffett said in an interview shortly before her death in 2004 at age 72 from a stroke.
+In fact, she introduced him to Astrid Menks, who worked in a cafe where Susie performed. Menks moved in with Buffett in 1978 with his wife's approval. The three sent out Christmas cards signed "Warren, Susie and Astrid," according to The Guardian.
+Menks and Buffett married on Aug. 30, 2006, his 76th birthday. She was 60 at the time.
+"Astrid and my mother were very close — really loved each other," daughter Susan Buffett told The New York Times in a story about the wedding.
+Astrid shared Buffett's frugality. She shopped at thrift stores for clothing, and their wedding reception was at a Bonefish Grill, the casual-dining seafood chain.
+In 2015, Buffett announced that upon his death, his son Howard would become the unpaid nonexecutive chairman of Berkshire's board, but ended up giving him the chairman role earlier this year.
+"On my death, Berkshire's ownership picture will change but not in a disruptive way," he wrote. "None of my stocks will have to be sold to take care of the cash bequests I have made or for taxes. Other assets of mine will take care of these requirements."
+With typical Buffett good humor, he discussed the Berkshire succession in his 2007 chairman's letter. "I've reluctantly discarded the notion of my continuing to manage the portfolio after my death — abandoning my hope to give new meaning to the term 'thinking outside the box.'"
+Buffett is survived by Astrid and his three children.
+— John Melloy, Yun Li and Michele Luhn contributed to this report.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+    publishedAt: "2026-12-02T01:10:27+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "could-hackers-take-control-of-your-car-b17a34ac",
+    title: "Could hackers take control of your car?",
+    titleJa: "Could hackers take control of your car?",
+    summaryJa: "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
+    bodyOriginal: `Could hackers take control of your car?
+- Published
+Modern cars have more than 100 million lines of code, with computers managing all sorts of features, from anti-lock braking to air conditioning.
+"IT is leaking into automotive," says Tamás Pentz, head of threat intelligence at PCA Cyber Security.
+That level of tech leaves cars increasingly open to hacking, particularly with the help of AI.
+In a survey of automotive software developers, external this year, 83% said they thought it was somewhat, or very likely, that modern vehicles will be a major target for cyberattacks within three years.
+"You have a chain of devices, technologies and software and all have to be secure in order to not have an entry point [for attackers]," says Pentz.
+Vulnerabilities have been discovered.
+Eric McDonald discovered that he could install, external his own software on his Honda Civic's infotainment system by plugging in a USB key. He called the vulnerability "EvilValet" because anyone with temporary access to the vehicle (such as a valet) could compromise it.
+In 2023, security researcher Ian Tabor's car was stolen, external after thieves managed to control its electronics by accessing wires behind the headlight.
+The IT infrastructure of Russian car alarm company Delta was attacked in January, with some car owners reporting that they could not unlock their cars or start their engines with the mobile app.
+PCA conducts security testing on vehicles. Sometimes they're commissioned by carmakers or by car owners with a need for higher security.
+Other times, PCA does its own studies, one of which led to the discovery of the PerfektBlue vulnerability, external. This was a weakness in Bluetooth software used by several leading automotive manufacturers, which has now been fixed.
+An attacker could run their own software on the in-vehicle infotainment (IVI) device, but they needed to pair their phone with the car first, which may have required interaction from someone inside. "It's a one-click attack, but there are ways to trick the user to perform this click," says Gianfranco Vinucci, chief operating officer at PCA.
+Hacking a car's entertainment systems might sound benign, but there could be serious consequences.
+"I think the most scary one is spying on people," says Pentz. "If you have something in your car that's constantly listening, knows your driving routes, how many occupants are in the vehicle: those are all sensitive information. You can actually reroute the car on the GPS, which [enables] a lot of malicious scenarios."
+In a separate study, PCA demonstrated that sometimes it's possible to use the IVI to gain access to critical car elements such as steering.
+"It depends on how separated and secure the entertainment unit is from the rest of the car systems," says Pentz. "It cannot be completely separate because you have a lot of functions like parking assist that has to use the screen and have the ability to control the car."
+There are many ways that data passes in and out of the vehicle, which could be used to mount an attack. In addition to Bluetooth and USB sockets, they include EV charging points, over-the-air (OTA) software updates, and the car vendor's cloud services.
+"Currently, most of [the vulnerabilities] are just demonstrated research," Pentz says. "Criminals are not really using attacks to do this. Sometimes they don't have the means technologically, but sometimes they don't have the motivation because there is no return for wreaking havoc."
+"It's ultimately the [car manufacturer's] responsibility to make sure that their product is secure," says Vinucci. "But to verify every line of the code of each supplier is practically impossible."
+Mike Hawes, chief executive at the Society of Motor Manufacturers and Traders, says: "No sector can guarantee immunity from crime, but manufacturers are working hard to stay ahead of increasingly sophisticated cyber threats, using AI and advanced technologies to identify vulnerabilities earlier, improve monitoring, and respond faster to emerging risks."
+He adds that manufacturers work with the National Cyber Security Centre and comply with international regulation to prevent and address cyber risks throughout a vehicle's lifecycle.
+Dave Kelly is chief commercial officer at Cubic³, which manages connectivity for vehicle manufacturers. He says that while there is more risk associated with connecting anything, connected cars are easier to fix.
+"Historically, a vehicle rolled off the production line and it was never touched again by an auto manufacturer," he says. "If there's a flaw on a vehicle for the life of that vehicle, it becomes a real problem. We've seen few fleet-wide attacks, and what we have seen in those scenarios is that they've been patched by OTA [updates]. You don't have to wait for a recall."
+"The one thing keeping [automotive security professionals] awake at night is the advancements in AI," he says.
+"For some sophisticated attacks, you have to know car repair, IT infrastructure and cloud security as well," says Pentz. "Now the attackers have a much easier way to gather this information. [AI has] lowered the cost of the reconnaissance and planning part [of an attack] dramatically, especially reverse engineering software."
+Martin Thompson is a senior technical specialist at ZF, which supplies advanced components for vehicles, including steering, brakes and safety systems. The company also conducts security testing for automotive manufacturers.
+"It's not an exact science," he says. "There are so many things that can go wrong that it's difficult to say we guarantee that nothing [that can be hacked] gets out there."
+Theft is one reason people might hack vehicles, but Thompson says there's uncertainty about what else could motivate an attack. He points to the surprising recent attack on supermarket fridges and freezers, for which the motive remains unknown.
+"Somebody just having a go [at cars] for fun is one possibility and the other is somebody ransomwaring a set of cars. I can see a nation state motivation to just cause aggro."
+When devices are fitted to cars after the cars leave the factory ("aftermarket devices"), it can increase the cybersecurity risk.
+Researchers at UC San Diego discovered a security flaw, external in a device called KARR, which automotive dealers had installed in an estimated 2.2 million vehicles so they could use a smartphone for remote locking, unlocking, and immobilisation of vehicles on their forecourt. Customers were offered a subscription app to do the same.
+Second-hand car owners might not even know that their car had the device fitted, though.
+The vulnerability enabled unauthorised users to control the doors, immobiliser, lights and horn over Bluetooth.
+"You don't need to physically access anything from within the vehicle," says Jerry Yu. "There's no such thing as a pairing button."
+Yu was one of the researchers on the team, along with Sumanth Rao, Yibo Wei and others.
+The researchers found that vehicles with a subscription were vulnerable to the attack with the engine off, but vehicles without the subscription could only be remotely controlled when the engine is on, or shortly after it has been turned off.
+The team was able to unlock and immobilise Rao's car. "The fact that I was not paying for the service, but was still vulnerable to this was shocking," says Rao. "If you're in Bluetooth range, you can basically unlock the car within 30 or 40 seconds."
+KARR's maker Acrisure has released a software update to address the vulnerability.
+The UC San Diego team looked at several similar devices for anti-theft and remote connectivity. One of them was vulnerable, including the ignition, but Wei says the top consumer-facing products have good security design.
+"We haven't seen a massive number of incidents," says Kelly. "I think the industry is very vigilant. As a car owner, I would be more conscious of aftermarket devices. The other thing I would say is accept your patching and updates as soon as possible on the vehicle."
+Thompson recommends a physical steering lock to prevent theft: "It's something I've got in the boot of my car."
+Acrisure and Honda were approached for comment.
+Technology of Business
+- Published18 November
+- Published6 November
+- Published28 October`,
+    bodyJa: `Could hackers take control of your car?
+- Published
+Modern cars have more than 100 million lines of code, with computers managing all sorts of features, from anti-lock braking to air conditioning.
+"IT is leaking into automotive," says Tamás Pentz, head of threat intelligence at PCA Cyber Security.
+That level of tech leaves cars increasingly open to hacking, particularly with the help of AI.
+In a survey of automotive software developers, external this year, 83% said they thought it was somewhat, or very likely, that modern vehicles will be a major target for cyberattacks within three years.
+"You have a chain of devices, technologies and software and all have to be secure in order to not have an entry point [for attackers]," says Pentz.
+Vulnerabilities have been discovered.
+Eric McDonald discovered that he could install, external his own software on his Honda Civic's infotainment system by plugging in a USB key. He called the vulnerability "EvilValet" because anyone with temporary access to the vehicle (such as a valet) could compromise it.
+In 2023, security researcher Ian Tabor's car was stolen, external after thieves managed to control its electronics by accessing wires behind the headlight.
+The IT infrastructure of Russian car alarm company Delta was attacked in January, with some car owners reporting that they could not unlock their cars or start their engines with the mobile app.
+PCA conducts security testing on vehicles. Sometimes they're commissioned by carmakers or by car owners with a need for higher security.
+Other times, PCA does its own studies, one of which led to the discovery of the PerfektBlue vulnerability, external. This was a weakness in Bluetooth software used by several leading automotive manufacturers, which has now been fixed.
+An attacker could run their own software on the in-vehicle infotainment (IVI) device, but they needed to pair their phone with the car first, which may have required interaction from someone inside. "It's a one-click attack, but there are ways to trick the user to perform this click," says Gianfranco Vinucci, chief operating officer at PCA.
+Hacking a car's entertainment systems might sound benign, but there could be serious consequences.
+"I think the most scary one is spying on people," says Pentz. "If you have something in your car that's constantly listening, knows your driving routes, how many occupants are in the vehicle: those are all sensitive information. You can actually reroute the car on the GPS, which [enables] a lot of malicious scenarios."
+In a separate study, PCA demonstrated that sometimes it's possible to use the IVI to gain access to critical car elements such as steering.
+"It depends on how separated and secure the entertainment unit is from the rest of the car systems," says Pentz. "It cannot be completely separate because you have a lot of functions like parking assist that has to use the screen and have the ability to control the car."
+There are many ways that data passes in and out of the vehicle, which could be used to mount an attack. In addition to Bluetooth and USB sockets, they include EV charging points, over-the-air (OTA) software updates, and the car vendor's cloud services.
+"Currently, most of [the vulnerabilities] are just demonstrated research," Pentz says. "Criminals are not really using attacks to do this. Sometimes they don't have the means technologically, but sometimes they don't have the motivation because there is no return for wreaking havoc."
+"It's ultimately the [car manufacturer's] responsibility to make sure that their product is secure," says Vinucci. "But to verify every line of the code of each supplier is practically impossible."
+Mike Hawes, chief executive at the Society of Motor Manufacturers and Traders, says: "No sector can guarantee immunity from crime, but manufacturers are working hard to stay ahead of increasingly sophisticated cyber threats, using AI and advanced technologies to identify vulnerabilities earlier, improve monitoring, and respond faster to emerging risks."
+He adds that manufacturers work with the National Cyber Security Centre and comply with international regulation to prevent and address cyber risks throughout a vehicle's lifecycle.
+Dave Kelly is chief commercial officer at Cubic³, which manages connectivity for vehicle manufacturers. He says that while there is more risk associated with connecting anything, connected cars are easier to fix.
+"Historically, a vehicle rolled off the production line and it was never touched again by an auto manufacturer," he says. "If there's a flaw on a vehicle for the life of that vehicle, it becomes a real problem. We've seen few fleet-wide attacks, and what we have seen in those scenarios is that they've been patched by OTA [updates]. You don't have to wait for a recall."
+"The one thing keeping [automotive security professionals] awake at night is the advancements in AI," he says.
+"For some sophisticated attacks, you have to know car repair, IT infrastructure and cloud security as well," says Pentz. "Now the attackers have a much easier way to gather this information. [AI has] lowered the cost of the reconnaissance and planning part [of an attack] dramatically, especially reverse engineering software."
+Martin Thompson is a senior technical specialist at ZF, which supplies advanced components for vehicles, including steering, brakes and safety systems. The company also conducts security testing for automotive manufacturers.
+"It's not an exact science," he says. "There are so many things that can go wrong that it's difficult to say we guarantee that nothing [that can be hacked] gets out there."
+Theft is one reason people might hack vehicles, but Thompson says there's uncertainty about what else could motivate an attack. He points to the surprising recent attack on supermarket fridges and freezers, for which the motive remains unknown.
+"Somebody just having a go [at cars] for fun is one possibility and the other is somebody ransomwaring a set of cars. I can see a nation state motivation to just cause aggro."
+When devices are fitted to cars after the cars leave the factory ("aftermarket devices"), it can increase the cybersecurity risk.
+Researchers at UC San Diego discovered a security flaw, external in a device called KARR, which automotive dealers had installed in an estimated 2.2 million vehicles so they could use a smartphone for remote locking, unlocking, and immobilisation of vehicles on their forecourt. Customers were offered a subscription app to do the same.
+Second-hand car owners might not even know that their car had the device fitted, though.
+The vulnerability enabled unauthorised users to control the doors, immobiliser, lights and horn over Bluetooth.
+"You don't need to physically access anything from within the vehicle," says Jerry Yu. "There's no such thing as a pairing button."
+Yu was one of the researchers on the team, along with Sumanth Rao, Yibo Wei and others.
+The researchers found that vehicles with a subscription were vulnerable to the attack with the engine off, but vehicles without the subscription could only be remotely controlled when the engine is on, or shortly after it has been turned off.
+The team was able to unlock and immobilise Rao's car. "The fact that I was not paying for the service, but was still vulnerable to this was shocking," says Rao. "If you're in Bluetooth range, you can basically unlock the car within 30 or 40 seconds."
+KARR's maker Acrisure has released a software update to address the vulnerability.
+The UC San Diego team looked at several similar devices for anti-theft and remote connectivity. One of them was vulnerable, including the ignition, but Wei says the top consumer-facing products have good security design.
+"We haven't seen a massive number of incidents," says Kelly. "I think the industry is very vigilant. As a car owner, I would be more conscious of aftermarket devices. The other thing I would say is accept your patching and updates as soon as possible on the vehicle."
+Thompson recommends a physical steering lock to prevent theft: "It's something I've got in the boot of my car."
+Acrisure and Honda were approached for comment.
+Technology of Business
+- Published18 November
+- Published6 November
+- Published28 October`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-02T00:49:42+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2953/live/f714a640-e3fe-11f1-99a1-253766e7ad8b.jpg",
+    readTime: 10,
+  },
+  {
+    id: "warren-buffett-the-world-s-greatest-inve-1327ff71",
+    title: "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
+    titleJa: "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
+    summaryJa: "The US philanthropist nicknamed the \"Sage of Omaha\" urged fellow billionaires to donate large parts of their wealth.",
+    bodyOriginal: `Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away
+- Published
+The US billionaire business magnate and philanthropist Warren Buffett, who has died at the age of 96, was often described as the world's greatest money-maker.
+He was certainly one of the most successful investors of all time and one of the planet's richest people.
+Born in 1930, he started his investment career at an early age, buying his first shares aged just 11 and filing his first tax return aged 13. He never looked back.
+When he retired in 2026, he was worth $144.6bn (£108bn), according to the US magazine Forbes.
+Based in his hometown of Omaha, Nebraska, Buffett built a huge business empire centred on his firm Berkshire Hathaway.
+The company said on 2 December that Buffett had "passed away peacefully today at the age of 96".
+"On behalf of Berkshire's Board of Directors and its leadership team, we extend our deepest sympathies to the entire Buffett family, as well as Warren's many friends and colleagues around the world, and the millions of people he inspired and engaged," the company wrote in a statement.
+Buffett developed his own way of running his business by focusing on long-term investments, "value investing" and eschewing the rapid buying and selling of shares - something he labelled as "speculation".
+"The less the prudence with which others conduct their affairs, the greater the prudence with which we must conduct our own," he wrote in an annual letter to Berkshire Hathaway shareholders in 2017.
+His ability to pick long-term market winners was legendary, earning him the nickname "the Sage of Omaha", and his investment choices were always closely watched.
+Unlike other more aggressive players in the financial sector, he did not believe in hostile takeovers, where firms try to buy out shareholders directly without support from the target's board.
+He was also sceptical of the undue attention sometimes paid to Wall Street. "The idea that people that move money around are some favoured class strikes me as getting pretty far away from where we should be," he told the BBC in 2009.
+He became a noted philanthropist.
+In 2006, he promised to gradually give away 99% of his fortune and, four years later launched the Giving Pledge with his friend Bill Gates, asking their fellow billionaires to agree to give away half of their wealth to charity.
+Each year Buffett sold some of his shares to fulfil his pledge. In 2019, for instance, he donated $3.6bn to charitable causes, much of it to the Bill and Melinda Gates Foundation.
+In a statement on The Giving Pledge website, Buffett explained his reasoning.
+"Measured by dollars, this commitment is large. In a comparative sense, though, many individuals give more to others every day. Millions of people who regularly contribute to churches, schools, and other organisations thereby relinquish the use of funds that would otherwise benefit their own families.
+"What I can do, however, is to take a pile of Berkshire Hathaway stock... that when converted to cash can command far-ranging resources - and commit them to benefit others who, through the luck of the draw, have received the short straws in life."
+In July 2026, Buffett stopped giving stock to the Gates Foundation and began splitting his donations between philanthropic organisations run by his family.
+Back in the early 1960s, Buffett took over a failing textiles firm, Berkshire Hathaway, and over the years turned it into one of the world's largest conglomerates and holding companies.
+At the time of his retirement, the company had a market capitalisation of some $1.07 trillion (£799bn).
+At his retirement, it had major holdings in freight rail, key insurance companies, property, newspapers and utilities - with investments in firms such as Apple, Bank of America, drinks maker Coca-Cola, financial services firm Wells Fargo and food giant Kraft Heinz.
+In final years as an investor, Buffett altered his investment strategy and began buying some firms outright.
+Berkshire Hathaway scooped up US car insurer Geico, clothing manufacturer Fruit of the Loom, battery manufacturer Duracell, and Northern Powergrid subsidiaries, which serve about 3.9 million customers in the UK.
+The firm and its subsidiaries employ more than 367,000 people globally. Mr Buffett led it for more than six decades, amassing his vast fortune and making him the oldest chief executive of a Fortune 500 company.
+The businessman was not without his critics, who accused Berkshire Hathaway of, from time to time, acting as a financial predator and investing heavily in polluting sectors of the economy.
+But the average annual return for an early investor was around 20% per year, compared with 10% for the S&P 500, the benchmark index of America's largest companies.
+Despite his vast wealth, Buffett lived frugally. He stayed in the same house in Omaha that he bought in 1958 for $31,000 (about $360,000 in today's money). Unlike many others among the global super-rich, he had no interest in owning homes around the world.
+"If I wanted to become a superintendent of housing or something of that sort I could have gone about it as a profession, but I do not want to manage 10 houses, and I really don't even want somebody else to do it for me," he remarked. "I don't know why I'd be happier."
+When it came to cars, he was no less careful. His daughter Susan told the BBC that he often bought vehicles that had been damaged by hail, thus getting a cheaper price, and drove them for as long as possible.
+Buffett often seemed to go against one of the cardinal rules of investing: diversification, making sure you don't put all your money in just one company. But in the 1980s Berkshire Hathaway did just that.
+Having worked out that Coca-Cola shares were a bargain, Buffett and his firm bought huge numbers of Coke shares, putting a third of Berkshire Hathaway's assets into the drinks maker.
+Explaining his reasoning, he later said, "I stick with what I know. If somebody owns 50 stocks, can they like the one they rank as number 50 as well as the one they rank as number one? Can they know it as well? I don't think so."
+Buffett was also able to recognise business acumen in entrepreneurs in other sectors, such as Jay-Z, now hip hop's first billionaire.
+He told Forbes in 2010: "Jay is teaching in a lot bigger classroom than I'll ever teach in. For a young person growing up, he's the guy to learn from."
+In April 2025, the then 94-year-old told his annual shareholder meeting in Omaha that he was handing the role of CEO of Berkshire Hathaway to Greg Abel.
+A year later, he handed the chairmanship of the company to his son Howard, known as "Howie". Buffett remained chairman emeritus and retained a seat on the board, but it was the end of one of the great stories of American capitalism.
+Over six decades, he had transformed a Massachusetts textile company and created a holding corporation so vast that it rivalled the stock market tech giants in size.
+"Buy a stock like you would a house," he once recommended. "Understand and like it such that you'd be content to own it in the absence of any market."
+Buffett will be remembered as a man who refused to flaunt his wealth and who remained humble despite his prodigious success.
+"A lot of people sing a lot better than I can," he always said, "I'm just better at making money than most people."`,
+    bodyJa: `Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away
+- Published
+The US billionaire business magnate and philanthropist Warren Buffett, who has died at the age of 96, was often described as the world's greatest money-maker.
+He was certainly one of the most successful investors of all time and one of the planet's richest people.
+Born in 1930, he started his investment career at an early age, buying his first shares aged just 11 and filing his first tax return aged 13. He never looked back.
+When he retired in 2026, he was worth $144.6bn (£108bn), according to the US magazine Forbes.
+Based in his hometown of Omaha, Nebraska, Buffett built a huge business empire centred on his firm Berkshire Hathaway.
+The company said on 2 December that Buffett had "passed away peacefully today at the age of 96".
+"On behalf of Berkshire's Board of Directors and its leadership team, we extend our deepest sympathies to the entire Buffett family, as well as Warren's many friends and colleagues around the world, and the millions of people he inspired and engaged," the company wrote in a statement.
+Buffett developed his own way of running his business by focusing on long-term investments, "value investing" and eschewing the rapid buying and selling of shares - something he labelled as "speculation".
+"The less the prudence with which others conduct their affairs, the greater the prudence with which we must conduct our own," he wrote in an annual letter to Berkshire Hathaway shareholders in 2017.
+His ability to pick long-term market winners was legendary, earning him the nickname "the Sage of Omaha", and his investment choices were always closely watched.
+Unlike other more aggressive players in the financial sector, he did not believe in hostile takeovers, where firms try to buy out shareholders directly without support from the target's board.
+He was also sceptical of the undue attention sometimes paid to Wall Street. "The idea that people that move money around are some favoured class strikes me as getting pretty far away from where we should be," he told the BBC in 2009.
+He became a noted philanthropist.
+In 2006, he promised to gradually give away 99% of his fortune and, four years later launched the Giving Pledge with his friend Bill Gates, asking their fellow billionaires to agree to give away half of their wealth to charity.
+Each year Buffett sold some of his shares to fulfil his pledge. In 2019, for instance, he donated $3.6bn to charitable causes, much of it to the Bill and Melinda Gates Foundation.
+In a statement on The Giving Pledge website, Buffett explained his reasoning.
+"Measured by dollars, this commitment is large. In a comparative sense, though, many individuals give more to others every day. Millions of people who regularly contribute to churches, schools, and other organisations thereby relinquish the use of funds that would otherwise benefit their own families.
+"What I can do, however, is to take a pile of Berkshire Hathaway stock... that when converted to cash can command far-ranging resources - and commit them to benefit others who, through the luck of the draw, have received the short straws in life."
+In July 2026, Buffett stopped giving stock to the Gates Foundation and began splitting his donations between philanthropic organisations run by his family.
+Back in the early 1960s, Buffett took over a failing textiles firm, Berkshire Hathaway, and over the years turned it into one of the world's largest conglomerates and holding companies.
+At the time of his retirement, the company had a market capitalisation of some $1.07 trillion (£799bn).
+At his retirement, it had major holdings in freight rail, key insurance companies, property, newspapers and utilities - with investments in firms such as Apple, Bank of America, drinks maker Coca-Cola, financial services firm Wells Fargo and food giant Kraft Heinz.
+In final years as an investor, Buffett altered his investment strategy and began buying some firms outright.
+Berkshire Hathaway scooped up US car insurer Geico, clothing manufacturer Fruit of the Loom, battery manufacturer Duracell, and Northern Powergrid subsidiaries, which serve about 3.9 million customers in the UK.
+The firm and its subsidiaries employ more than 367,000 people globally. Mr Buffett led it for more than six decades, amassing his vast fortune and making him the oldest chief executive of a Fortune 500 company.
+The businessman was not without his critics, who accused Berkshire Hathaway of, from time to time, acting as a financial predator and investing heavily in polluting sectors of the economy.
+But the average annual return for an early investor was around 20% per year, compared with 10% for the S&P 500, the benchmark index of America's largest companies.
+Despite his vast wealth, Buffett lived frugally. He stayed in the same house in Omaha that he bought in 1958 for $31,000 (about $360,000 in today's money). Unlike many others among the global super-rich, he had no interest in owning homes around the world.
+"If I wanted to become a superintendent of housing or something of that sort I could have gone about it as a profession, but I do not want to manage 10 houses, and I really don't even want somebody else to do it for me," he remarked. "I don't know why I'd be happier."
+When it came to cars, he was no less careful. His daughter Susan told the BBC that he often bought vehicles that had been damaged by hail, thus getting a cheaper price, and drove them for as long as possible.
+Buffett often seemed to go against one of the cardinal rules of investing: diversification, making sure you don't put all your money in just one company. But in the 1980s Berkshire Hathaway did just that.
+Having worked out that Coca-Cola shares were a bargain, Buffett and his firm bought huge numbers of Coke shares, putting a third of Berkshire Hathaway's assets into the drinks maker.
+Explaining his reasoning, he later said, "I stick with what I know. If somebody owns 50 stocks, can they like the one they rank as number 50 as well as the one they rank as number one? Can they know it as well? I don't think so."
+Buffett was also able to recognise business acumen in entrepreneurs in other sectors, such as Jay-Z, now hip hop's first billionaire.
+He told Forbes in 2010: "Jay is teaching in a lot bigger classroom than I'll ever teach in. For a young person growing up, he's the guy to learn from."
+In April 2025, the then 94-year-old told his annual shareholder meeting in Omaha that he was handing the role of CEO of Berkshire Hathaway to Greg Abel.
+A year later, he handed the chairmanship of the company to his son Howard, known as "Howie". Buffett remained chairman emeritus and retained a seat on the board, but it was the end of one of the great stories of American capitalism.
+Over six decades, he had transformed a Massachusetts textile company and created a holding corporation so vast that it rivalled the stock market tech giants in size.
+"Buy a stock like you would a house," he once recommended. "Understand and like it such that you'd be content to own it in the absence of any market."
+Buffett will be remembered as a man who refused to flaunt his wealth and who remained humble despite his prodigious success.
+"A lot of people sing a lot better than I can," he always said, "I'm just better at making money than most people."`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-02T00:09:36+00:00",
+    category: "金融政策",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b67/live/247d19d0-ede8-11f1-8f7f-9f802976b4bc.jpg",
+    readTime: 10,
+  },
+  {
+    id: "house-passes-baaja-permitting-bill-sough-376da6d4",
+    title: "House passes BAAJA permitting bill sought by energy, tech sectors",
+    titleJa: "House passes BAAJA permitting bill sought by energy, tech sectors",
+    summaryJa: "The bill is highly sought by the energy and technology industries, whose fortunes are linked by the emergence of artificial intelligence.",
+    bodyOriginal: `The House of Representatives on Tuesday passed a long-sought bill to overhaul the nation's environmental permitting laws as Congress attempts to speed the buildout of energy and other critical infrastructure.
+The Bipartisan American Affordability and Jobs Act, known as BAAJA, was approved 249-176 and now heads to President Donald Trump's desk.
+The measure is highly sought by the energy and technology industries, whose fortunes are linked by the emergence of artificial intelligence. Energy producers could see a boon from the bill, which they say would allow them to produce more energy faster by reducing environmental reviews to build or expand power plants. Tech, meanwhile, needs that electricity to feed the power-hungry data centers driving the AI boom.
+Trump has said he supports the measure, which has split Democrats as they prepare to take full control of Congress come January. Some Democrats backed the measure, saying it would lower energy costs after the high cost of living spurred on the largest blue wave this century.
+Other Democrats recoiled from the bill's blunting of longstanding environmental laws, claiming they could have secured a better deal when they retake the majority. They also pointed to tribal opposition to the bill. The bill would curb the National Historic Preservation Act, which Native American tribes say would limit their participation in the permitting process.
+The bill is the result of years of negotiations to speed up the complex environmental permitting process and represents a compromise on thorny issues related to rolling back environmental protections and electric transmission lines that have torpedoed the process in the past.
+It would significantly change existing environmental law, imposing statutory deadlines for reviews and making it harder for entities to sue to block a project. Those changes are favored by the fossil fuel industry, along with Republicans who have long railed against the laws that have in the past blocked projects like pipelines.
+The bill would also overhaul regulations governing the buildout of electricity transmission such as power lines, enacting changes to make it easier to build large power lines that span states. Democrats and clean energy groups that support the changes to transmission regulations say the bill would unleash massive amounts of clean energy. Wind and solar projects are often delayed from being brought online because of a lack of grid connections to transport the energy they produce.
+It also includes a provision to force data centers to pay for their associated energy costs.
+A coalition of clean energy groups, labor unions and fossil fuel groups supports the bill. Environmental groups and tribes lined up against the bill.`,
+    bodyJa: `The House of Representatives on Tuesday passed a long-sought bill to overhaul the nation's environmental permitting laws as Congress attempts to speed the buildout of energy and other critical infrastructure.
+The Bipartisan American Affordability and Jobs Act, known as BAAJA, was approved 249-176 and now heads to President Donald Trump's desk.
+The measure is highly sought by the energy and technology industries, whose fortunes are linked by the emergence of artificial intelligence. Energy producers could see a boon from the bill, which they say would allow them to produce more energy faster by reducing environmental reviews to build or expand power plants. Tech, meanwhile, needs that electricity to feed the power-hungry data centers driving the AI boom.
+Trump has said he supports the measure, which has split Democrats as they prepare to take full control of Congress come January. Some Democrats backed the measure, saying it would lower energy costs after the high cost of living spurred on the largest blue wave this century.
+Other Democrats recoiled from the bill's blunting of longstanding environmental laws, claiming they could have secured a better deal when they retake the majority. They also pointed to tribal opposition to the bill. The bill would curb the National Historic Preservation Act, which Native American tribes say would limit their participation in the permitting process.
+The bill is the result of years of negotiations to speed up the complex environmental permitting process and represents a compromise on thorny issues related to rolling back environmental protections and electric transmission lines that have torpedoed the process in the past.
+It would significantly change existing environmental law, imposing statutory deadlines for reviews and making it harder for entities to sue to block a project. Those changes are favored by the fossil fuel industry, along with Republicans who have long railed against the laws that have in the past blocked projects like pipelines.
+The bill would also overhaul regulations governing the buildout of electricity transmission such as power lines, enacting changes to make it easier to build large power lines that span states. Democrats and clean energy groups that support the changes to transmission regulations say the bill would unleash massive amounts of clean energy. Wind and solar projects are often delayed from being brought online because of a lack of grid connections to transport the energy they produce.
+It also includes a provision to force data centers to pay for their associated energy costs.
+A coalition of clean energy groups, labor unions and fossil fuel groups supports the bill. Environmental groups and tribes lined up against the bill.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
+    publishedAt: "2026-12-01T23:04:20+00:00",
+    category: "エネルギー",
+    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
+    readTime: 7,
+  },
+  {
+    id: "discount-retailer-poundstretcher-up-for-4796735d",
+    title: "Discount retailer Poundstretcher up for sale, boss tells staff",
+    titleJa: "Discount retailer Poundstretcher up for sale, boss tells staff",
+    summaryJa: "The discount chain has been put on the market just days after the collapse of rival Poundland.",
+    bodyOriginal: `Discount retailer Poundstretcher up for sale, boss tells staff
+- Published
+The boss of UK discount retailer Poundstretcher has written to the company's 3,000 staff to tell them the business is for sale, the BBC understands.
+Poundstretcher has 300 shops across the UK and is owned by Fortress Investment Group. The US investment firm has declined to comment.
+The potential sale of Poundstretcher comes days after one of its rivals in the discount sector, Poundland, collapsed into administration.
+Fortress Investment Group had initially expressed an interest in buying Poundland, but had not been present in more recent negotiations, an insider said.
+Poundstretcher staff were told the news that the chain is for sale on Monday morning by chief executive Andy Atkinson, as first reported by ITV, external.
+In a letter, Atkinson announced that Poundstretcher's board had started a process, "in consultation with our shareholder, Fortress, to find a new owner for the business".
+"Like many retailers, we have faced significant pressures this year – rising costs, tighter household budgets and, recently, significant changes to the discount retail trading landscape," he added.
+Its rival Poundland collapsed last week after its owners, US investment firm Gordon Brothers, cut off funding for day-to-day operations.
+No agreement was reached with potential buyers for Poundland, and it is now being operated by administrators Alix Partners.
+Julie Palmer, managing partner at BTG Consulting and an expert in the restructuring of businesses, noted the "striking change of direction" from Fortress Investment Group in ditching interest in Poundland and putting Poundstretcher up for sale instead.
+While Poundstretcher had been under financial pressure, she said, the business was "not in an insolvency process".
+"A sale gives the business a chance to find an owner with the capital and appetite to see the turnaround through. Launching a sale before Christmas, rather than waiting to bank peak trading, suggests the owners want certainty sooner rather than later," she added.
+Catherine Shuttleworth, retail analyst and chief executive of Savvy Marketing, said that although cash-strapped shoppers were looking for value, there was strong competition in the discount sector.
+As well as Poundland, Poundstretcher also has rivals in Home Bargains, B&M and Savers.
+Lewis Browning, who works for Poundstretcher in Crawley, Sussex, said he found out the company was up for sale from news reports.
+"Our store hasn't mentioned anything to us and I certainly haven't been contacted regarding this," the 19-year-old said.
+He said that he has worked for the retailer for more than two years, but had been off work for the past two-and-half-weeks due to an injury.
+"I don't think that being off work has made me lose out on communication as I popped in yesterday to grab a few bits of shopping and I saw my manager and he didn't mention anything to me and neither did the employees," he added.
+'Wafer thin margins'
+Fortress Investment Group acquired Poundstretcher in April 2024. It also owns wine store Majestic and pub group Punch.
+In its latest financial results, external filed during the summer, Poundstretcher said its business was operating against a "highly challenging UK discount-retail landscapе" and that it had undergone a restructuring.
+The discount chain reported losses of £43.8m during its 15-month reporting period to the end of June.
+"The market is very competitive and works off wafer thin margins," Shuttleworth said.
+Palmer said that low margins meant discounter businesses had "very little room to absorb rising labour costs, business rates, rents and supplier price increases".
+When it came to comparisons with Poundland, Palmer added that Poundstretcher's position was "less acute".
+"It has started its process with the business still trading solvently, which is the right time to do it. But the same question applies: is there a buyer and a capital structure that give the business enough runway to prove its recovery?"
+Additional reporting by Kris Bramwell
+Get in touch
+Do you work for Poundstretcher? Are you affected?`,
+    bodyJa: `Discount retailer Poundstretcher up for sale, boss tells staff
+- Published
+The boss of UK discount retailer Poundstretcher has written to the company's 3,000 staff to tell them the business is for sale, the BBC understands.
+Poundstretcher has 300 shops across the UK and is owned by Fortress Investment Group. The US investment firm has declined to comment.
+The potential sale of Poundstretcher comes days after one of its rivals in the discount sector, Poundland, collapsed into administration.
+Fortress Investment Group had initially expressed an interest in buying Poundland, but had not been present in more recent negotiations, an insider said.
+Poundstretcher staff were told the news that the chain is for sale on Monday morning by chief executive Andy Atkinson, as first reported by ITV, external.
+In a letter, Atkinson announced that Poundstretcher's board had started a process, "in consultation with our shareholder, Fortress, to find a new owner for the business".
+"Like many retailers, we have faced significant pressures this year – rising costs, tighter household budgets and, recently, significant changes to the discount retail trading landscape," he added.
+Its rival Poundland collapsed last week after its owners, US investment firm Gordon Brothers, cut off funding for day-to-day operations.
+No agreement was reached with potential buyers for Poundland, and it is now being operated by administrators Alix Partners.
+Julie Palmer, managing partner at BTG Consulting and an expert in the restructuring of businesses, noted the "striking change of direction" from Fortress Investment Group in ditching interest in Poundland and putting Poundstretcher up for sale instead.
+While Poundstretcher had been under financial pressure, she said, the business was "not in an insolvency process".
+"A sale gives the business a chance to find an owner with the capital and appetite to see the turnaround through. Launching a sale before Christmas, rather than waiting to bank peak trading, suggests the owners want certainty sooner rather than later," she added.
+Catherine Shuttleworth, retail analyst and chief executive of Savvy Marketing, said that although cash-strapped shoppers were looking for value, there was strong competition in the discount sector.
+As well as Poundland, Poundstretcher also has rivals in Home Bargains, B&M and Savers.
+Lewis Browning, who works for Poundstretcher in Crawley, Sussex, said he found out the company was up for sale from news reports.
+"Our store hasn't mentioned anything to us and I certainly haven't been contacted regarding this," the 19-year-old said.
+He said that he has worked for the retailer for more than two years, but had been off work for the past two-and-half-weeks due to an injury.
+"I don't think that being off work has made me lose out on communication as I popped in yesterday to grab a few bits of shopping and I saw my manager and he didn't mention anything to me and neither did the employees," he added.
+'Wafer thin margins'
+Fortress Investment Group acquired Poundstretcher in April 2024. It also owns wine store Majestic and pub group Punch.
+In its latest financial results, external filed during the summer, Poundstretcher said its business was operating against a "highly challenging UK discount-retail landscapе" and that it had undergone a restructuring.
+The discount chain reported losses of £43.8m during its 15-month reporting period to the end of June.
+"The market is very competitive and works off wafer thin margins," Shuttleworth said.
+Palmer said that low margins meant discounter businesses had "very little room to absorb rising labour costs, business rates, rents and supplier price increases".
+When it came to comparisons with Poundland, Palmer added that Poundstretcher's position was "less acute".
+"It has started its process with the business still trading solvently, which is the right time to do it. But the same question applies: is there a buyer and a capital structure that give the business enough runway to prove its recovery?"
+Additional reporting by Kris Bramwell
+Get in touch
+Do you work for Poundstretcher? Are you affected?`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-01T22:23:25+00:00",
+    category: "金融政策",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e83/live/06286bc0-ed8d-11f1-97fd-45a1fb62e199.jpg",
+    readTime: 10,
+  },
+  {
+    id: "jensen-huang-tells-us-congress-he-doesn-1cacd357",
+    title: "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+    titleJa: "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+    summaryJa: "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+    bodyOriginal: `Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy
+- Published
+Nvidia chief executive Jensen Huang has said he does not believe he gave information about his company to a suspected Chinese spy with whom he had an affair.
+"I do not believe that I ever provided sensitive or confidential information about Nvidia or anything else to Alice Huang," he said in prepared remarks released ahead of a closed-door hearing with lawmakers on Capitol Hill on Tuesday.
+Huang faces questions from two congressional committees about his company's advanced computer chips possibly ending up in the hands of China.
+It comes after he returned to lead Nvidia after being forced to resign last month following news of extramarital affairs, including that with Alice Huang.
+"I did not believe she [Alice Huang] was a Chinese intelligence asset or a spy, and I never received what is known as a defensive intelligence briefing about her from the US government," Jensen Huang's statement said.
+Alice Huang, who is not related to Jensen Huang, is a former executive at Nvidia's Singapore-based customer Megaspeed and is alleged to have been working with Chinese intelligence.
+China has rejected allegations of a spying operation targeting Jensen Huang, describing these as "groundless speculation".
+Huang said it was his belief that "Nvidia has not sold restricted chips to any customer it believed was diverting or would divert chips to China".
+He added that Megaspeed "did not divert chips to China, to the best of my knowledge", and said Nvidia has complied with all national security and export control laws that apply to the firm.
+Huang in his statement also acknowledged making "serious mistakes in my personal life".
+"I was unfaithful to my wife. My actions hurt her, our children, and our families. I hope they will heal," his statement reads, adding that his extramarital affairs "brought turmoil to the company that my colleagues and I worked so hard to build".
+"I fell short of the standards expected of everyone at Nvidia. I take full responsibility for these mistakes, and I am deeply sorry."
+A hallway packed full of reporters shouted questions at Huang as he walked into the hearing room but he did not respond.
+Asked at the White House about Huang's appearance, President Donald Trump - who intervened to help Huang be reinstated - said he "always felt very good about him" and called him a "great gentleman".
+Regarding Huang's statement, the US president said it "sounded to me to be a very truthful statement."
+"He'll be questioned for a few days, and then, I think, assuming everything's okay, we have to let him get back to business," Trump said.
+Additionally, he said he believed that Huang's reinstatement helped stave off a "market collapse".
+"We're building it up, but it would have been a tremendous, tremendous hit to the market."
+Looking to the future, Trump said the US would "watch pretty carefully" for potential intelligence compromises among tech leaders, although he repeatedly said he believed Huang was himself not compromised by foreign intelligence.
+Speaking to reporters on Tuesday morning, Democratic Representative Ro Khanna said Huang's appearance in front of Congress was about "our national security".
+Lawmakers need to understand "what Jensen knew" and "what the board knew", he said.
+Asked about Huang being reinstated, Secretary of State Marco Rubio said Nvidia "made clear to our folks and to our people in government that they'll fully co-operate with any investigation on whether there was any diversion or how some of their high advanced chips may have wound up in the hands of Chinese entities or banned entities".
+"The most important issue here is the national security of the United States and whether chips are being diverted in a way that harm the national interest of the United States," he said.
+Nvidia, one of the world's most valuable companies, on Monday announced it was expanding its national security and export control compliance programmes to "strengthen oversight of how its technology is sold, deployed and accessed worldwide".
+It also announced new roles – a chief compliance officer and a vice president of global intelligence and national security – both reporting to Jensen Huang.
+Nvidia said it would also implement the Department of Commerce's new remote access rules around the world.
+Huang's statement said his time at Nvidia marked an "American success story", explaining that his parents sent him to the US when he was nine because they believed in the American dream. He said he went on to be a busboy and dishwasher at Denny's restaurant before co-founding Nvidia 33 years ago.
+Nvidia shares surged in Tuesday trading, ending the day up 2.7% as investors reacted positively to Huang's opening statement.
+The company's shares have had a volatile few weeks, falling after the midterm elections and plummeting further as news broke of Huang's affairs and ouster - before soaring on news of his return as chief executive.
+Related topics
+- Published15 hours ago
+- Published12 hours ago`,
+    bodyJa: `Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy
+- Published
+Nvidia chief executive Jensen Huang has said he does not believe he gave information about his company to a suspected Chinese spy with whom he had an affair.
+"I do not believe that I ever provided sensitive or confidential information about Nvidia or anything else to Alice Huang," he said in prepared remarks released ahead of a closed-door hearing with lawmakers on Capitol Hill on Tuesday.
+Huang faces questions from two congressional committees about his company's advanced computer chips possibly ending up in the hands of China.
+It comes after he returned to lead Nvidia after being forced to resign last month following news of extramarital affairs, including that with Alice Huang.
+"I did not believe she [Alice Huang] was a Chinese intelligence asset or a spy, and I never received what is known as a defensive intelligence briefing about her from the US government," Jensen Huang's statement said.
+Alice Huang, who is not related to Jensen Huang, is a former executive at Nvidia's Singapore-based customer Megaspeed and is alleged to have been working with Chinese intelligence.
+China has rejected allegations of a spying operation targeting Jensen Huang, describing these as "groundless speculation".
+Huang said it was his belief that "Nvidia has not sold restricted chips to any customer it believed was diverting or would divert chips to China".
+He added that Megaspeed "did not divert chips to China, to the best of my knowledge", and said Nvidia has complied with all national security and export control laws that apply to the firm.
+Huang in his statement also acknowledged making "serious mistakes in my personal life".
+"I was unfaithful to my wife. My actions hurt her, our children, and our families. I hope they will heal," his statement reads, adding that his extramarital affairs "brought turmoil to the company that my colleagues and I worked so hard to build".
+"I fell short of the standards expected of everyone at Nvidia. I take full responsibility for these mistakes, and I am deeply sorry."
+A hallway packed full of reporters shouted questions at Huang as he walked into the hearing room but he did not respond.
+Asked at the White House about Huang's appearance, President Donald Trump - who intervened to help Huang be reinstated - said he "always felt very good about him" and called him a "great gentleman".
+Regarding Huang's statement, the US president said it "sounded to me to be a very truthful statement."
+"He'll be questioned for a few days, and then, I think, assuming everything's okay, we have to let him get back to business," Trump said.
+Additionally, he said he believed that Huang's reinstatement helped stave off a "market collapse".
+"We're building it up, but it would have been a tremendous, tremendous hit to the market."
+Looking to the future, Trump said the US would "watch pretty carefully" for potential intelligence compromises among tech leaders, although he repeatedly said he believed Huang was himself not compromised by foreign intelligence.
+Speaking to reporters on Tuesday morning, Democratic Representative Ro Khanna said Huang's appearance in front of Congress was about "our national security".
+Lawmakers need to understand "what Jensen knew" and "what the board knew", he said.
+Asked about Huang being reinstated, Secretary of State Marco Rubio said Nvidia "made clear to our folks and to our people in government that they'll fully co-operate with any investigation on whether there was any diversion or how some of their high advanced chips may have wound up in the hands of Chinese entities or banned entities".
+"The most important issue here is the national security of the United States and whether chips are being diverted in a way that harm the national interest of the United States," he said.
+Nvidia, one of the world's most valuable companies, on Monday announced it was expanding its national security and export control compliance programmes to "strengthen oversight of how its technology is sold, deployed and accessed worldwide".
+It also announced new roles – a chief compliance officer and a vice president of global intelligence and national security – both reporting to Jensen Huang.
+Nvidia said it would also implement the Department of Commerce's new remote access rules around the world.
+Huang's statement said his time at Nvidia marked an "American success story", explaining that his parents sent him to the US when he was nine because they believed in the American dream. He said he went on to be a busboy and dishwasher at Denny's restaurant before co-founding Nvidia 33 years ago.
+Nvidia shares surged in Tuesday trading, ending the day up 2.7% as investors reacted positively to Huang's opening statement.
+The company's shares have had a volatile few weeks, falling after the midterm elections and plummeting further as news broke of Huang's affairs and ouster - before soaring on news of his return as chief executive.
+Related topics
+- Published15 hours ago
+- Published12 hours ago`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-01T21:10:26+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png",
+    readTime: 10,
+  },
+  {
+    id: "nvidia-s-jensen-huang-says-he-didn-t-bel-f1c3403c",
+    title: "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+    titleJa: "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+    summaryJa: "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees.",
+    bodyOriginal: `Nvidia CEO Jensen Huang did not believe Megaspeed executive Alice Huang was a Chinese intelligence asset or spy during his "interactions" with her, according to prepared remarks shared before his high-stakes congressional testimony Tuesday morning.
+In a five-page statement, the embattled CEO addressed several key questions about his relationship with Alice Huang and the concerns that Nvidia's most powerful artificial intelligence chips have been diverted to China in violation of export controls.
+"It is my belief that: NVIDIA has complied with all applicable export control and national security laws; NVIDIA has not sold restricted chips to any customer it believed was diverting or would divert chips to China; Megaspeed did not divert chips to China, to the best of my knowledge; and I do not believe that I ever provided sensitive or confidential information about NVIDIA or anything else to Alice Huang," Jensen Huang's opening statement said.
+The statement from Huang, who leads the semiconductor company at the forefront of the global AI race, came minutes before he was set to begin testifying behind closed doors with the heads of the House Foreign Affairs and China Select Committees for a transcribed interview.
+Huang, wearing a suit and tie instead of his signature combination of a leather jacket and dark T-shirt, did not speak as he was ushered through a crush of reporters shouting questions in the crowded hallway of Rayburn House Office Building.
+His statement also said, "During my interactions with Alice Huang, I did not believe she was a Chinese intelligence asset or a spy, and I never received what is known as a defensive intelligence briefing about her from the U.S. government."
+Huang's statement marks his first time acknowledging a relationship with Alice Huang, though it does not explicitly confirm the two had an extramarital affair. However, the written remarks broadly acknowledge and express regret for multiple "affairs" that have harmed Jensen Huang's family and business.
+"I made serious mistakes in my personal life. I was unfaithful to my wife. My actions hurt her, our children, and our families. I hope they will heal. I know it will take time. I am working to repair the damage to my family," Huang's statement said.
+"My affairs brought turmoil to the company that my colleagues and I worked so hard to build. I fell short of the standards expected of everyone at NVIDIA. I take full responsibility for these mistakes, and I am deeply sorry."
+Huang's appearance on Capitol Hill follows a tumultuous, scandal-filled month for the CEO, who faced sudden and intense scrutiny about his relations with Alice Huang, then publicly admitted to an affair and soon after resigned — only to be reinstated by Nvidia's board 11 days later.
+President Donald Trump, who has forged a close alliance with Huang and identifies him as a crucial component of America's push for AI dominance, took credit for convincing the board to reverse itself.
+At the White House later Tuesday, Trump said that Huang's opening statement sounded "very truthful," while suggesting that scrutiny over the CEO should subside if he is cleared of wrongdoing.
+"He'll be questioned for a few days, and then I think, assuming everything's OK, we have to let him get back to business," Trump told reporters in the Oval Office during a meeting with Azerbaijan President Ilham Aliyev.
+Trump also signaled openness to allowing Nvidia to sell China its Blackwell chips, which are more powerful than other chips that the U.S. has authorized the company to export to Beijing.
+"He told me he's got two chips that will be unbelievable, and then Blackwell will be somewhat obsolete or older, and, you know, he'd like to be able to sell to China," Trump said of Huang.
+Trump later added that "a lot of very smart people," including Huang, believe in selling "everything to everybody" in order to dominate the market before competitors such as China develop their own chips.
+"I understand that viewpoint, too. That's Jensen's viewpoint," Trump said.
+But lawmakers from both parties have raised alarms about whether the actions of Huang and his company jeopardized U.S. national security, and many have questioned the Trump administration's handling of concerns about Nvidia and Megaspeed.
+Huang is also set to appear publicly before the Senate Banking Committee on Thursday. Nvidia general counsel Tim Teter is scheduled to testify before the House committees on China and foreign affairs on Wednesday.
+Tuesday's closed-door hearing has been its own source of controversy.
+Democrats lashed out after the House Intelligence Committee was excluded from the proceedings on Monday, accusing their Republican colleagues of attempting a cover-up. They have vowed to expand the Nvidia investigations to encompass key Trump administration officials when they take control of the House and Senate in January.
+"We cannot get to the bottom of this just with Mr. Huang," Rep. Gregory Meeks, D-N.Y., the ranking member of the foreign affairs committee, told CNBC on Tuesday morning before attending the hearing. "We need to hear from the administration."
+Republicans, meanwhile, have said the decision to keep the intelligence committee out of Tuesday's proceedings was a matter of logistics.
+The intelligence committee's Republican chairman, Rep. Rick Crawford of Arkansas, "felt that their questions would be better suited for a classified space, and so he decided they were going to do theirs in a classified setting," Mast said.
+Rep. Jim Himes, D-Conn., the ranking member of the intelligence panel, was seen entering the hearing room midday Tuesday. It was unclear whether he had been invited to join the proceedings.
+Himes later told reporters that he was not in the interview room, and reiterated that he disagreed with the decision to omit his committee from Huang's testimony.
+He also said that a counterintelligence investigation would center on Alice Huang, with additional focus on understanding the "the behavior of the Commerce Department and the government here."
+This is developing news. Please refresh for updates.
+— CNBC's Garrett Downs contributed to this report.`,
+    bodyJa: `Nvidia CEO Jensen Huang did not believe Megaspeed executive Alice Huang was a Chinese intelligence asset or spy during his "interactions" with her, according to prepared remarks shared before his high-stakes congressional testimony Tuesday morning.
+In a five-page statement, the embattled CEO addressed several key questions about his relationship with Alice Huang and the concerns that Nvidia's most powerful artificial intelligence chips have been diverted to China in violation of export controls.
+"It is my belief that: NVIDIA has complied with all applicable export control and national security laws; NVIDIA has not sold restricted chips to any customer it believed was diverting or would divert chips to China; Megaspeed did not divert chips to China, to the best of my knowledge; and I do not believe that I ever provided sensitive or confidential information about NVIDIA or anything else to Alice Huang," Jensen Huang's opening statement said.
+The statement from Huang, who leads the semiconductor company at the forefront of the global AI race, came minutes before he was set to begin testifying behind closed doors with the heads of the House Foreign Affairs and China Select Committees for a transcribed interview.
+Huang, wearing a suit and tie instead of his signature combination of a leather jacket and dark T-shirt, did not speak as he was ushered through a crush of reporters shouting questions in the crowded hallway of Rayburn House Office Building.
+His statement also said, "During my interactions with Alice Huang, I did not believe she was a Chinese intelligence asset or a spy, and I never received what is known as a defensive intelligence briefing about her from the U.S. government."
+Huang's statement marks his first time acknowledging a relationship with Alice Huang, though it does not explicitly confirm the two had an extramarital affair. However, the written remarks broadly acknowledge and express regret for multiple "affairs" that have harmed Jensen Huang's family and business.
+"I made serious mistakes in my personal life. I was unfaithful to my wife. My actions hurt her, our children, and our families. I hope they will heal. I know it will take time. I am working to repair the damage to my family," Huang's statement said.
+"My affairs brought turmoil to the company that my colleagues and I worked so hard to build. I fell short of the standards expected of everyone at NVIDIA. I take full responsibility for these mistakes, and I am deeply sorry."
+Huang's appearance on Capitol Hill follows a tumultuous, scandal-filled month for the CEO, who faced sudden and intense scrutiny about his relations with Alice Huang, then publicly admitted to an affair and soon after resigned — only to be reinstated by Nvidia's board 11 days later.
+President Donald Trump, who has forged a close alliance with Huang and identifies him as a crucial component of America's push for AI dominance, took credit for convincing the board to reverse itself.
+At the White House later Tuesday, Trump said that Huang's opening statement sounded "very truthful," while suggesting that scrutiny over the CEO should subside if he is cleared of wrongdoing.
+"He'll be questioned for a few days, and then I think, assuming everything's OK, we have to let him get back to business," Trump told reporters in the Oval Office during a meeting with Azerbaijan President Ilham Aliyev.
+Trump also signaled openness to allowing Nvidia to sell China its Blackwell chips, which are more powerful than other chips that the U.S. has authorized the company to export to Beijing.
+"He told me he's got two chips that will be unbelievable, and then Blackwell will be somewhat obsolete or older, and, you know, he'd like to be able to sell to China," Trump said of Huang.
+Trump later added that "a lot of very smart people," including Huang, believe in selling "everything to everybody" in order to dominate the market before competitors such as China develop their own chips.
+"I understand that viewpoint, too. That's Jensen's viewpoint," Trump said.
+But lawmakers from both parties have raised alarms about whether the actions of Huang and his company jeopardized U.S. national security, and many have questioned the Trump administration's handling of concerns about Nvidia and Megaspeed.
+Huang is also set to appear publicly before the Senate Banking Committee on Thursday. Nvidia general counsel Tim Teter is scheduled to testify before the House committees on China and foreign affairs on Wednesday.
+Tuesday's closed-door hearing has been its own source of controversy.
+Democrats lashed out after the House Intelligence Committee was excluded from the proceedings on Monday, accusing their Republican colleagues of attempting a cover-up. They have vowed to expand the Nvidia investigations to encompass key Trump administration officials when they take control of the House and Senate in January.
+"We cannot get to the bottom of this just with Mr. Huang," Rep. Gregory Meeks, D-N.Y., the ranking member of the foreign affairs committee, told CNBC on Tuesday morning before attending the hearing. "We need to hear from the administration."
+Republicans, meanwhile, have said the decision to keep the intelligence committee out of Tuesday's proceedings was a matter of logistics.
+The intelligence committee's Republican chairman, Rep. Rick Crawford of Arkansas, "felt that their questions would be better suited for a classified space, and so he decided they were going to do theirs in a classified setting," Mast said.
+Rep. Jim Himes, D-Conn., the ranking member of the intelligence panel, was seen entering the hearing room midday Tuesday. It was unclear whether he had been invited to join the proceedings.
+Himes later told reporters that he was not in the interview room, and reiterated that he disagreed with the decision to omit his committee from Huang's testimony.
+He also said that a counterintelligence investigation would center on Alice Huang, with additional focus on understanding the "the behavior of the Commerce Department and the government here."
+This is developing news. Please refresh for updates.
+— CNBC's Garrett Downs contributed to this report.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+    publishedAt: "2026-12-01T19:51:17+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "ford-to-end-car-production-in-germany-af-fcfe8131",
+    title: "Ford to end car production in Germany after more than 100 years",
+    titleJa: "Ford to end car production in Germany after more than 100 years",
+    summaryJa: "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable.",
+    bodyOriginal: `Ford to end car production in Germany after more than 100 years
+- Published
+Ford has announced plans to stop building cars at its flagship factory in Cologne, Germany, because it cannot see a way to make the site profitable.
+The plant first opened its doors in the 1930s. It has produced a range of classic models, including the Capri, the Granada and the Fiesta, and now makes electric vehicles.
+But the US giant has now decided it costs too much to run, at a time when the European industry is coming under intense pressure from rapidly-growing Chinese brands.
+Some 2,300 jobs are affected by the decision, which ends more than a century of carmaking by Ford in Germany. Production is expected to stop in 2028.
+The Cologne factory itself was set up on the banks of the Rhine before the Second World War. Henry Ford, the company's founder, laid the first foundation stone in 1930.
+It went on to become a centrepiece of the US giant's European operations, a role it held for decades.
+The cancellation of the once hugely popular Ford Fiesta in 2023 prompted a major change at the plant. Ford spent £1.5bn turning it into a state-of-the-art facility for building electric cars.
+At the time, Ford had high ambitions for the factory, which was capable of producing up to 250,000 EVs a year. But an "extensive study", triggered by persistent losses at the company's European business, has concluded that it cannot be made profitable.
+In a statement, Ford said: "High labour, energy and material costs, along with the cost of meeting regulatory requirements, make Germany a highly expensive place to build vehicles.
+"European automakers also face growing competition from Chinese manufacturers that operate at significantly lower cost and receive government support."
+The plant will stop making cars in June 2028, although it will continue to produce parts beyond that date.
+Chinese brands have been expanding rapidly onto the European market, with companies such as BYD and Chery rapidly gaining market share over the past two years. Established manufacturers, meanwhile, have struggled.
+In Germany, the pressures have been particularly acute. Volkswagen ended production at Dresden in late 2025 – its first factory closure in Germany in 88 years. Another four plants face an uncertain future.
+Ford says it wants to maintain "a strong presence in engineering, parts, sales and marketing" at its Merkenich facility in Cologne, which is close to the main factory.
+It is still pushing ahead with plans to make a range of new vehicles for the European market – including a small electric car that is widely tipped to take on the Fiesta name.
+Related topics
+- Published18 May`,
+    bodyJa: `Ford to end car production in Germany after more than 100 years
+- Published
+Ford has announced plans to stop building cars at its flagship factory in Cologne, Germany, because it cannot see a way to make the site profitable.
+The plant first opened its doors in the 1930s. It has produced a range of classic models, including the Capri, the Granada and the Fiesta, and now makes electric vehicles.
+But the US giant has now decided it costs too much to run, at a time when the European industry is coming under intense pressure from rapidly-growing Chinese brands.
+Some 2,300 jobs are affected by the decision, which ends more than a century of carmaking by Ford in Germany. Production is expected to stop in 2028.
+The Cologne factory itself was set up on the banks of the Rhine before the Second World War. Henry Ford, the company's founder, laid the first foundation stone in 1930.
+It went on to become a centrepiece of the US giant's European operations, a role it held for decades.
+The cancellation of the once hugely popular Ford Fiesta in 2023 prompted a major change at the plant. Ford spent £1.5bn turning it into a state-of-the-art facility for building electric cars.
+At the time, Ford had high ambitions for the factory, which was capable of producing up to 250,000 EVs a year. But an "extensive study", triggered by persistent losses at the company's European business, has concluded that it cannot be made profitable.
+In a statement, Ford said: "High labour, energy and material costs, along with the cost of meeting regulatory requirements, make Germany a highly expensive place to build vehicles.
+"European automakers also face growing competition from Chinese manufacturers that operate at significantly lower cost and receive government support."
+The plant will stop making cars in June 2028, although it will continue to produce parts beyond that date.
+Chinese brands have been expanding rapidly onto the European market, with companies such as BYD and Chery rapidly gaining market share over the past two years. Established manufacturers, meanwhile, have struggled.
+In Germany, the pressures have been particularly acute. Volkswagen ended production at Dresden in late 2025 – its first factory closure in Germany in 88 years. Another four plants face an uncertain future.
+Ford says it wants to maintain "a strong presence in engineering, parts, sales and marketing" at its Merkenich facility in Cologne, which is close to the main factory.
+It is still pushing ahead with plans to make a range of new vehicles for the European market – including a small electric car that is widely tipped to take on the Fiesta name.
+Related topics
+- Published18 May`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-01T13:54:09+00:00",
+    category: "エネルギー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa40/live/110a85f0-ed8d-11f1-97fd-45a1fb62e199.jpg",
+    readTime: 7,
+  },
+  {
     id: "china-tightens-grip-on-outbound-investme-10a9222a",
     title: "China tightens grip on outbound investment as firms grow more cautious of going abroad",
     titleJa: "China tightens grip on outbound investment as firms grow more cautious of going abroad",
@@ -1965,506 +2629,6 @@ China is also increasing its crude imports as the situation in the Middle East r
     category: "エネルギー",
     imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
     readTime: 10,
-  },
-  {
-    id: "u-s-denies-iran-claims-over-uss-abraham-fab79dac",
-    title: "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
-    titleJa: "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
-    summaryJa: "Centcom denied a claim by the head of Iran's navy that his country's forces struck the USS Abraham Lincoln aircraft carrier on the first day of the war.",
-    bodyOriginal: `U.S. Central Command denied several claims by the head of Iran's Navy on Saturday over military and commercial shipping during the ongoing war.
-"They stole two of our tankers, but the brave commandos of the Iranian Navy took action and took them back," Iranian state media outlet Tasnim News quoted Navy Commander Amir Shahram Irani as saying. "When our forces entered the ship, the team assigned to protect it was asleep, and our commandos were able to capture them as well."
-Centcom said in a post on X: "Iran no longer has a navy. The entire situation the Iranian military commander described is another fabricated lie."
-The U.S. military command also denied a claim by Irani that the country's forces struck the USS Abraham Lincoln aircraft carrier on the first day of the war on Feb. 28, when the U.S. and Israel launched strikes against Iranian targets.
-"The Abraham Lincoln Carrier Strike Group was well defended and never struck by Iran as a result. In fact, the strike group completed a historically successful combat deployment to the Middle East and safely returned to the United States last month," Centcom said.
-Iran also claimed that the U.S. charges "millions of dollars" for vessels to pass through the Strait of Hormuz.
-'No toll'
-"While U.S. forces and regional partners do control the Strait of Hormuz, there is no toll for passing ships. CENTCOM's efforts have restored freedom of navigation through the international waterway," Centcom said.
-Energy supplies through the strait were severely reduced after the war began, sending global oil prices soaring. Since then, the U.S. has enforced a naval blockade of Iranian ports and last week added a third aircraft carrier, the USS Theodore Roosevelt, in the Middle East.
-Brent oil prices snapped a three-week losing streak on Friday, posting their first weekly gain in November, as attacks on tankers in the Strait of Hormuz and Saudi energy infrastructure fanned concerns over Middle East supplies.
-Brent gained about 3% this week, while West Texas Intermediate lost 0.9%.
-In the latest incident, the United Kingdom Maritime Trade Operations (UKMTO) said Saturday that the master of a cargo ship reported being boarded by "armed unauthorised persons" some 64 nautical miles southwest of Balhaf in Yemen.
-While there was no claim of responsibility, Tehran-backed Houthi fighters have opened a second front in the war, repeatedly attacking shipping in the waters to the south and west of the Arabian Peninsula. The Houthis have also been attacking targets in Saudi Arabia.
-Saudi civil defense forces issued several alerts on Saturday, while the Saudi-led Coalition to Support Legitimacy in Yemen said on X that its air defenses "intercepted and destroyed two ballistic missiles" launched by the Houthis towards southern Saudi Arabia.`,
-    bodyJa: `U.S. Central Command denied several claims by the head of Iran's Navy on Saturday over military and commercial shipping during the ongoing war.
-"They stole two of our tankers, but the brave commandos of the Iranian Navy took action and took them back," Iranian state media outlet Tasnim News quoted Navy Commander Amir Shahram Irani as saying. "When our forces entered the ship, the team assigned to protect it was asleep, and our commandos were able to capture them as well."
-Centcom said in a post on X: "Iran no longer has a navy. The entire situation the Iranian military commander described is another fabricated lie."
-The U.S. military command also denied a claim by Irani that the country's forces struck the USS Abraham Lincoln aircraft carrier on the first day of the war on Feb. 28, when the U.S. and Israel launched strikes against Iranian targets.
-"The Abraham Lincoln Carrier Strike Group was well defended and never struck by Iran as a result. In fact, the strike group completed a historically successful combat deployment to the Middle East and safely returned to the United States last month," Centcom said.
-Iran also claimed that the U.S. charges "millions of dollars" for vessels to pass through the Strait of Hormuz.
-'No toll'
-"While U.S. forces and regional partners do control the Strait of Hormuz, there is no toll for passing ships. CENTCOM's efforts have restored freedom of navigation through the international waterway," Centcom said.
-Energy supplies through the strait were severely reduced after the war began, sending global oil prices soaring. Since then, the U.S. has enforced a naval blockade of Iranian ports and last week added a third aircraft carrier, the USS Theodore Roosevelt, in the Middle East.
-Brent oil prices snapped a three-week losing streak on Friday, posting their first weekly gain in November, as attacks on tankers in the Strait of Hormuz and Saudi energy infrastructure fanned concerns over Middle East supplies.
-Brent gained about 3% this week, while West Texas Intermediate lost 0.9%.
-In the latest incident, the United Kingdom Maritime Trade Operations (UKMTO) said Saturday that the master of a cargo ship reported being boarded by "armed unauthorised persons" some 64 nautical miles southwest of Balhaf in Yemen.
-While there was no claim of responsibility, Tehran-backed Houthi fighters have opened a second front in the war, repeatedly attacking shipping in the waters to the south and west of the Arabian Peninsula. The Houthis have also been attacking targets in Saudi Arabia.
-Saudi civil defense forces issued several alerts on Saturday, while the Saudi-led Coalition to Support Legitimacy in Yemen said on X that its air defenses "intercepted and destroyed two ballistic missiles" launched by the Houthis towards southern Saudi Arabia.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
-    publishedAt: "2026-11-28T14:06:43+00:00",
-    category: "エネルギー",
-    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
-    readTime: 7,
-  },
-  {
-    id: "ai-data-center-boom-strains-construction-2564b034",
-    title: "AI data center boom strains construction labor across the U.S.",
-    titleJa: "AI data center boom strains construction labor across the U.S.",
-    summaryJa: "CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways.",
-    bodyOriginal: `President Donald Trump said last week that American companies will face a "tremendous tax" for building data centers outside of the U.S.
-"We have a lot of places that want them badly, and they're great places. They have energy, and they have everything," Trump said at the end of that week's major tech stock selloff.
-Amid the nationwide public backlash against data centers and the ongoing market turmoil affecting the artificial intelligence industry itself, there's a more pressing problem with Trump's demand — a worker shortage.
-Across the country, tech companies are already competing for a limited pool of electricians, plumbers and other skilled construction workers needed to erect the massive facilities powering the AI boom. Associated Builders and Contractors (ABC) estimates the construction industry needs to attract 349,000 net new workers in 2026 just to keep pace with demand.
-The pressure is hitting home in Abilene, Texas, where thousands of workers have descended on the region to build massive data center projects. RV parks and temporary housing have expanded to accommodate the influx, while local homebuilders and contractors say they're losing skilled workers to data center jobs offering substantially higher pay.
-For Abilene homebuilder Gene Lantrip, the boom has become what he calls "a two-edged sword." Data centers are bringing new business and residents to the city, while making it harder and more expensive to find the workers.
-Skilled laborers have been flocking to Texas in droves since 2025 to construct massive data center facilities like the $500 billion Stargate Project for OpenAI, Oracle and Japan's SoftBank. The vast prairie surrounding Abilene is now adorned with mile-wide construction sites and a collection of RV parks and mobile homes to accommodate the region's new blue-collar residents.
-Tech giants have pitched these gigantic data center facilities as necessary to train and run powerful foundation models. And because these tech firms want data center campuses to come online quickly, they've been luring construction workers around the U.S. with lavish pay packages to settle down in rural places like Richland Parish, Louisiana, which will be home to Meta's over $50 billion Hyperion data center.
-Lantrip said "the economy of Abilene is great because of the data center" and he's busier than ever building houses to accommodate the multitude of new residents. But the overall cost and time to build homes is increasing due in part to having a smaller pool of workers to hire from, he said.
-Scotty Wristen, an Abilene master electrician who works with Lantrip, said that some of his electricians decamped to work on AI data centers because of the better pay. Even the local commercial electrical companies in the area have lost workers to the AI data centers, he said.
-"I know of one company that lost 42 guys in one day," Wristen said. "If I was young and didn't have a wife and kids, I would probably do it too, because they pay at least triple what I can pay."
-Those jobs also include on-the-job training, sponsored by the tech companies.
-To boost the supply of construction workers, tech giants like Meta, Google and Amazon are spending millions of dollars on training programs that place aspiring builders at data center sites for hands-on, paid experience. The ABC is currently partnering with Meta on the social media giant's $115 million American Workforce Academy, pitched as "a nationwide, unprecedented fast-track to a long-term career in a skilled trade."
-Meta's training program has so far "attracted thousands of folks who want to get into construction and learn a trade and to eventually work in data centers," said Joel Thames, an ABC vice president of health safety, environment and workforce development.
-It's unclear what happens to towns like Abilene and the throng of data center construction workers once they finish building the facilities. Tech companies will have a tougher time initiating new data center buildouts in the U.S. following the midterm elections in which voters overwhelmingly supported various restrictions on data center related projects.
-Texas Democratic Gov.-elect Gina Hinojosa has called for a statewide data center moratorium until additional rules are in place giving residents more agency to determine whether new facilities should be built. For data center real estate developers like Anita Verma-Lallian, who has projects in Texas and Arizona, any restrictions placed on new initiatives may speed up the completion of the existing buildout.
-"What's happened in my view, it's just going to make the demand even higher because the supply is going to be so much more constrained," Verma-Lallian, the CEO of Arizona Land Consulting, said. "We're going to see a rush to get those projects built and online as soon as possible."
-Verma-Lallian said that there is "going to be some uncertainty" for potential new data center projects in Texas due to any yet-to-be-known restrictions. She views Arizona as being a more favorable environment to data center development and noted that Democratic incumbent Governor Katie Hobbs is "fairly moderate on data centers."
-If data center construction eventually slows in places like Texas, Verma-Lallian said it's possible that the new labor diaspora "will go to other states or other projects."
-WATCH: CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy.
-CNBC's Jeniece Pettitt and Cameron Costa contributed to this report.`,
-    bodyJa: `President Donald Trump said last week that American companies will face a "tremendous tax" for building data centers outside of the U.S.
-"We have a lot of places that want them badly, and they're great places. They have energy, and they have everything," Trump said at the end of that week's major tech stock selloff.
-Amid the nationwide public backlash against data centers and the ongoing market turmoil affecting the artificial intelligence industry itself, there's a more pressing problem with Trump's demand — a worker shortage.
-Across the country, tech companies are already competing for a limited pool of electricians, plumbers and other skilled construction workers needed to erect the massive facilities powering the AI boom. Associated Builders and Contractors (ABC) estimates the construction industry needs to attract 349,000 net new workers in 2026 just to keep pace with demand.
-The pressure is hitting home in Abilene, Texas, where thousands of workers have descended on the region to build massive data center projects. RV parks and temporary housing have expanded to accommodate the influx, while local homebuilders and contractors say they're losing skilled workers to data center jobs offering substantially higher pay.
-For Abilene homebuilder Gene Lantrip, the boom has become what he calls "a two-edged sword." Data centers are bringing new business and residents to the city, while making it harder and more expensive to find the workers.
-Skilled laborers have been flocking to Texas in droves since 2025 to construct massive data center facilities like the $500 billion Stargate Project for OpenAI, Oracle and Japan's SoftBank. The vast prairie surrounding Abilene is now adorned with mile-wide construction sites and a collection of RV parks and mobile homes to accommodate the region's new blue-collar residents.
-Tech giants have pitched these gigantic data center facilities as necessary to train and run powerful foundation models. And because these tech firms want data center campuses to come online quickly, they've been luring construction workers around the U.S. with lavish pay packages to settle down in rural places like Richland Parish, Louisiana, which will be home to Meta's over $50 billion Hyperion data center.
-Lantrip said "the economy of Abilene is great because of the data center" and he's busier than ever building houses to accommodate the multitude of new residents. But the overall cost and time to build homes is increasing due in part to having a smaller pool of workers to hire from, he said.
-Scotty Wristen, an Abilene master electrician who works with Lantrip, said that some of his electricians decamped to work on AI data centers because of the better pay. Even the local commercial electrical companies in the area have lost workers to the AI data centers, he said.
-"I know of one company that lost 42 guys in one day," Wristen said. "If I was young and didn't have a wife and kids, I would probably do it too, because they pay at least triple what I can pay."
-Those jobs also include on-the-job training, sponsored by the tech companies.
-To boost the supply of construction workers, tech giants like Meta, Google and Amazon are spending millions of dollars on training programs that place aspiring builders at data center sites for hands-on, paid experience. The ABC is currently partnering with Meta on the social media giant's $115 million American Workforce Academy, pitched as "a nationwide, unprecedented fast-track to a long-term career in a skilled trade."
-Meta's training program has so far "attracted thousands of folks who want to get into construction and learn a trade and to eventually work in data centers," said Joel Thames, an ABC vice president of health safety, environment and workforce development.
-It's unclear what happens to towns like Abilene and the throng of data center construction workers once they finish building the facilities. Tech companies will have a tougher time initiating new data center buildouts in the U.S. following the midterm elections in which voters overwhelmingly supported various restrictions on data center related projects.
-Texas Democratic Gov.-elect Gina Hinojosa has called for a statewide data center moratorium until additional rules are in place giving residents more agency to determine whether new facilities should be built. For data center real estate developers like Anita Verma-Lallian, who has projects in Texas and Arizona, any restrictions placed on new initiatives may speed up the completion of the existing buildout.
-"What's happened in my view, it's just going to make the demand even higher because the supply is going to be so much more constrained," Verma-Lallian, the CEO of Arizona Land Consulting, said. "We're going to see a rush to get those projects built and online as soon as possible."
-Verma-Lallian said that there is "going to be some uncertainty" for potential new data center projects in Texas due to any yet-to-be-known restrictions. She views Arizona as being a more favorable environment to data center development and noted that Democratic incumbent Governor Katie Hobbs is "fairly moderate on data centers."
-If data center construction eventually slows in places like Texas, Verma-Lallian said it's possible that the new labor diaspora "will go to other states or other projects."
-WATCH: CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy.
-CNBC's Jeniece Pettitt and Cameron Costa contributed to this report.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-    publishedAt: "2026-11-28T14:00:01+00:00",
-    category: "エネルギー",
-    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "billions-on-the-line-for-berkshire-utili-759992d4",
-    title: "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
-    titleJa: "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
-    summaryJa: "Berkshire Hathaway's PacifiCorp and attorneys for thousands of plaintiffs are welcoming a decision by Oregon's Supreme Court to widen its review of a 2023 lower court trial in which a jury awarded more than one billion in damages over four wildfires in 2020.",
-    bodyOriginal: `(This is the Warren Buffett Watch newsletter, news and analysis on all things Warren Buffett and Berkshire Hathaway. You can sign up here to receive it every Friday evening in your inbox.)
-Billions on the line as Oregon's high court reviews wildfire claims
-Berkshire Hathaway's PacifiCorp and attorneys for thousands of plaintiffs are welcoming a decision by Oregon's Supreme Court to widen its review of a 2023 lower court trial in which a jury awarded more than one billion in damages over four wildfires in 2020.
-The jury found the utility negligently failed to shut down power lines during a powerful windstorm, allowing its equipment to contribute to the fires.
-In April, a state appellate court overturned that verdict, ruling the trial judge incorrectly told jurors evidence presented at the trial, which directly involved a small number of claimants, applied to a class of thousands of other plaintiffs.
-The plaintiffs appealed that decision to the Oregon Court of Appeals Court where oral arguments focused on the jury instructions.
-But now the state's top court will consider all the objections to the original trial that have been raised by both sides, including whether the judge should have allowed it to be a class action suit to begin with.
-If the plaintiffs prevail, PacifiCorp could face tens of billions of dollars in damage claims.
-If the utility wins, all the litigation could go back to square one.
-Either side could potentially try to take the case to the U.S. Supreme Court.
-In a news release, a PacifiCorp official says, "We are encouraged by the Court's decision to undertake a complete review of this litigation."
-"The Court recognizes the litany of missteps in this case, and we remain confident that sound legal principles and facts will prevail."
-Law firms representing the plaintiffs are quoted as saying in a statement, "We are grateful the Supreme Court has accepted the survivors' request for expanded review, and look forward to the Supreme Court's decision."
-The court asked for additional written arguments by mid-January and scheduled oral arguments for early April.
-Berkshire's Bending Spoon buys were negotiated in five-minute phone calls
-Under Warren Buffett as CEO, Berkshire Hathaway would often rapidly close deals, sometimes with just a handshake to start, and no due diligence.
-It appears that hasn't changed, at least in the case of the company's now almost $1.4 billion atypical investment in Italy's Bending Spoons.
-Barron's is highlighting a post on X with what looks like cell phone video of the company's CEO speaking in Italian to a European audience.
-According to the provided translation, Luca Ferrari said both Berkshire's $600 million purchase of shares in the Bending Spoons July IPO, and a subsequent $330 million investment in August, were the result of phone calls lasting no more than five minutes each with Berkshire portfolio manager Ted Weschler.
-Ferrari also praised Berkshire for not making any changes to the company's proposed investment contract, saying it was "the only time in my life" a counterparty had not tried to "get something more" after the initial agreement.
-BUFFETT & BERKSHIRE AROUND THE INTERNET
-Some links may require a subscription:
-HIGHLIGHTS FROM CNBC'S BUFFETT ARCHIVE
-Buffett on what is important and what is knowable (1998)
-Warren Buffett and Charlie Munger explain why they focus on what certain companies will look like over the long term instead of trying to make predictions about where the economy is headed.
-AUDIENCE MEMBER: I have two questions.
-Question one: your view on the world financial business environment in the next decade.
-Question two — (laughter) — U.S. position for economic competition in the next decade. Thank you.
-WARREN BUFFETT: Well, you've asked two big questions, but you're going to get very small answers, I'm afraid. (Laughter)
-And that's no disrespect. But we — we just — we don't have that. We don't think about those things very much.
-We just are looking for decent businesses. And incidentally, our views in the past wouldn't have been any good on those subjects.
-We try to think about two things. We try to think about things that are important and things that are knowable.
-Now, there are things that are important that are not knowable. In our view, those two questions that you raised fall in that.
-There are things that are knowable but not important. We don't want to clutter our minds up with those.
-So we say, "What is important and what is knowable?" And what among the things that fall within those two categories can we translate into some kind of an action that is useful for Berkshire.
-And we really — there are all kinds of important subjects that Charlie and I, we don't know anything about, and therefore we don't think about them.
-So we have — our view about what the world will look like over the next ten years in business or competitive situations, we're just no good.
-We do think we know something about what Coca-Cola's going to look like in ten years, or what Gillette's going to look like in ten years, or what Disney's going to look like in ten years, or what some of our operating subsidiaries are going to look like in ten years.
-We care a lot about that. We think a lot about that. We want to be right about that.
-If we're right about that, the other things get to be — you know, they're just — they're less important. And if we started focusing on those, we would miss a lot of big things.
-I've used this example before, but Coca-Cola went public in, I think, it was 1919. And the first year, one share cost $40. The first year, it went down a little over 50 percent. At the end of the year, it was down to $19. There were some problems with bottler contracts. There's problems with sugar. Various kinds of problems.
-If you'd had perfect foresight, you would have seen the world's greatest depression staring you in the face, when the social order even got questioned.
-You would have seen World War II. You would have seen atomic bombs and hydrogen bombs. You would have seen all kinds of things.
-And you could always find a reason to postpone why you should buy that share of Coca-Cola. But the important thing wasn't to see that. The important thing was to see they were going to be selling a billion eight-ounce servings of beverages a day this year. Or some large number.
-And that the person who could make people happy a billion times a day around the globe ought to make a few bucks off doing it.
-And so that $40, which went down to $19, I think with dividends reinvested, has to be well over $5 million now. And if you developed a view on these other subjects that in any way forestalled you acting on this more important, specific narrow view about the future of the company, you would have missed a great ride. So that's the kind of thing we focus on.
-Charlie?
-CHARLIE MUNGER: Yeah, we're not predicting the currents that will come, just how some things will swim in the currents, whatever they are.
-BERKSHIRE STOCK WATCH
-Four weeks
-Twelve months
-BRK.A stock price: $872,790.00
-BRK.B stock price: $580.79
-BRK.B P/E (TTM): 16.21
-Berkshire market capitalization: $1,234,670,898,979
-Berkshire Cash as of Sept 30: $377.4 billion (Up 3.3% from June 30)
-Excluding Rail Cash and Subtracting T-Bills Payable: $352.3 billion (Down 1.9% from June 30)
-Berkshire repurchased $9.6 billion of its shares in Q3 2026.
-BERKSHIRE'S TOP EQUITY HOLDINGS - Nov. 27, 2026
-Berkshire's top holdings of disclosed publicly traded stocks in the U.S. and Japan, by market value, based on the latest closing prices.
-Holdings are as of September 30, 2026, as reported in Berkshire Hathaway's 13F filing on November 16, 2026, except for:
-- Mitsubishi, which is as of April 30, 2026
-The full list of holdings and current market values is available from CNBC.com's Berkshire Hathaway Portfolio Tracker.
-QUESTIONS OR COMMENTS
-Please send any questions or comments about the newsletter to me at alex.crippen@cnbc.com. (Sorry, but we don't forward questions or comments to Buffett himself.)
-If you aren't already subscribed to this newsletter, you can sign up here.
-Also, Buffett's annual letters to shareholders are highly recommended reading. There are collected here on Berkshire's website.
--- Alex Crippen, Editor, Warren Buffett Watch`,
-    bodyJa: `(This is the Warren Buffett Watch newsletter, news and analysis on all things Warren Buffett and Berkshire Hathaway. You can sign up here to receive it every Friday evening in your inbox.)
-Billions on the line as Oregon's high court reviews wildfire claims
-Berkshire Hathaway's PacifiCorp and attorneys for thousands of plaintiffs are welcoming a decision by Oregon's Supreme Court to widen its review of a 2023 lower court trial in which a jury awarded more than one billion in damages over four wildfires in 2020.
-The jury found the utility negligently failed to shut down power lines during a powerful windstorm, allowing its equipment to contribute to the fires.
-In April, a state appellate court overturned that verdict, ruling the trial judge incorrectly told jurors evidence presented at the trial, which directly involved a small number of claimants, applied to a class of thousands of other plaintiffs.
-The plaintiffs appealed that decision to the Oregon Court of Appeals Court where oral arguments focused on the jury instructions.
-But now the state's top court will consider all the objections to the original trial that have been raised by both sides, including whether the judge should have allowed it to be a class action suit to begin with.
-If the plaintiffs prevail, PacifiCorp could face tens of billions of dollars in damage claims.
-If the utility wins, all the litigation could go back to square one.
-Either side could potentially try to take the case to the U.S. Supreme Court.
-In a news release, a PacifiCorp official says, "We are encouraged by the Court's decision to undertake a complete review of this litigation."
-"The Court recognizes the litany of missteps in this case, and we remain confident that sound legal principles and facts will prevail."
-Law firms representing the plaintiffs are quoted as saying in a statement, "We are grateful the Supreme Court has accepted the survivors' request for expanded review, and look forward to the Supreme Court's decision."
-The court asked for additional written arguments by mid-January and scheduled oral arguments for early April.
-Berkshire's Bending Spoon buys were negotiated in five-minute phone calls
-Under Warren Buffett as CEO, Berkshire Hathaway would often rapidly close deals, sometimes with just a handshake to start, and no due diligence.
-It appears that hasn't changed, at least in the case of the company's now almost $1.4 billion atypical investment in Italy's Bending Spoons.
-Barron's is highlighting a post on X with what looks like cell phone video of the company's CEO speaking in Italian to a European audience.
-According to the provided translation, Luca Ferrari said both Berkshire's $600 million purchase of shares in the Bending Spoons July IPO, and a subsequent $330 million investment in August, were the result of phone calls lasting no more than five minutes each with Berkshire portfolio manager Ted Weschler.
-Ferrari also praised Berkshire for not making any changes to the company's proposed investment contract, saying it was "the only time in my life" a counterparty had not tried to "get something more" after the initial agreement.
-BUFFETT & BERKSHIRE AROUND THE INTERNET
-Some links may require a subscription:
-HIGHLIGHTS FROM CNBC'S BUFFETT ARCHIVE
-Buffett on what is important and what is knowable (1998)
-Warren Buffett and Charlie Munger explain why they focus on what certain companies will look like over the long term instead of trying to make predictions about where the economy is headed.
-AUDIENCE MEMBER: I have two questions.
-Question one: your view on the world financial business environment in the next decade.
-Question two — (laughter) — U.S. position for economic competition in the next decade. Thank you.
-WARREN BUFFETT: Well, you've asked two big questions, but you're going to get very small answers, I'm afraid. (Laughter)
-And that's no disrespect. But we — we just — we don't have that. We don't think about those things very much.
-We just are looking for decent businesses. And incidentally, our views in the past wouldn't have been any good on those subjects.
-We try to think about two things. We try to think about things that are important and things that are knowable.
-Now, there are things that are important that are not knowable. In our view, those two questions that you raised fall in that.
-There are things that are knowable but not important. We don't want to clutter our minds up with those.
-So we say, "What is important and what is knowable?" And what among the things that fall within those two categories can we translate into some kind of an action that is useful for Berkshire.
-And we really — there are all kinds of important subjects that Charlie and I, we don't know anything about, and therefore we don't think about them.
-So we have — our view about what the world will look like over the next ten years in business or competitive situations, we're just no good.
-We do think we know something about what Coca-Cola's going to look like in ten years, or what Gillette's going to look like in ten years, or what Disney's going to look like in ten years, or what some of our operating subsidiaries are going to look like in ten years.
-We care a lot about that. We think a lot about that. We want to be right about that.
-If we're right about that, the other things get to be — you know, they're just — they're less important. And if we started focusing on those, we would miss a lot of big things.
-I've used this example before, but Coca-Cola went public in, I think, it was 1919. And the first year, one share cost $40. The first year, it went down a little over 50 percent. At the end of the year, it was down to $19. There were some problems with bottler contracts. There's problems with sugar. Various kinds of problems.
-If you'd had perfect foresight, you would have seen the world's greatest depression staring you in the face, when the social order even got questioned.
-You would have seen World War II. You would have seen atomic bombs and hydrogen bombs. You would have seen all kinds of things.
-And you could always find a reason to postpone why you should buy that share of Coca-Cola. But the important thing wasn't to see that. The important thing was to see they were going to be selling a billion eight-ounce servings of beverages a day this year. Or some large number.
-And that the person who could make people happy a billion times a day around the globe ought to make a few bucks off doing it.
-And so that $40, which went down to $19, I think with dividends reinvested, has to be well over $5 million now. And if you developed a view on these other subjects that in any way forestalled you acting on this more important, specific narrow view about the future of the company, you would have missed a great ride. So that's the kind of thing we focus on.
-Charlie?
-CHARLIE MUNGER: Yeah, we're not predicting the currents that will come, just how some things will swim in the currents, whatever they are.
-BERKSHIRE STOCK WATCH
-Four weeks
-Twelve months
-BRK.A stock price: $872,790.00
-BRK.B stock price: $580.79
-BRK.B P/E (TTM): 16.21
-Berkshire market capitalization: $1,234,670,898,979
-Berkshire Cash as of Sept 30: $377.4 billion (Up 3.3% from June 30)
-Excluding Rail Cash and Subtracting T-Bills Payable: $352.3 billion (Down 1.9% from June 30)
-Berkshire repurchased $9.6 billion of its shares in Q3 2026.
-BERKSHIRE'S TOP EQUITY HOLDINGS - Nov. 27, 2026
-Berkshire's top holdings of disclosed publicly traded stocks in the U.S. and Japan, by market value, based on the latest closing prices.
-Holdings are as of September 30, 2026, as reported in Berkshire Hathaway's 13F filing on November 16, 2026, except for:
-- Mitsubishi, which is as of April 30, 2026
-The full list of holdings and current market values is available from CNBC.com's Berkshire Hathaway Portfolio Tracker.
-QUESTIONS OR COMMENTS
-Please send any questions or comments about the newsletter to me at alex.crippen@cnbc.com. (Sorry, but we don't forward questions or comments to Buffett himself.)
-If you aren't already subscribed to this newsletter, you can sign up here.
-Also, Buffett's annual letters to shareholders are highly recommended reading. There are collected here on Berkshire's website.
--- Alex Crippen, Editor, Warren Buffett Watch`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html",
-    publishedAt: "2026-11-28T13:46:46+00:00",
-    category: "マクロ経済",
-    imageUrl: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "the-doctor-the-patient-and-the-smartwatc-be8b8304",
-    title: "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment",
-    titleJa: "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment",
-    summaryJa: "Many Americans use a smartwatch or fitness tracker to collect their health data, and doctors say the devices are increasingly becoming part of annual checkups.",
-    bodyOriginal: `A health-tracking device quite literally saved the life of one of Dr. Linda E. Tepper's patients, she says.
-After a heavy snowstorm, the 89-year-old man, who has metastatic prostate cancer, slipped and fell while clearing his backyard with a snow blower, says Tepper, a New York City-based internist at NYU Langone Health. He fractured three bones in his face, had a subdural hematoma and was unconscious in the snow.
-"His Apple Watch detected it and called the police, the ambulance and his daughter," Tepper says, adding: "He would have died out there."
-Wearable health trackers — devices that can measure health metrics ranging from heart rate to sleep and menstrual cycles — are a big business these days. Whoop and Oura, which both sell health wearables, have both announced valuations of more than $10 billion since October 2025. Apple, Google, Samsung and Garmin each sell their own fitness-tracking products, as part of an estimated $71 billion market in 2025.
-And big business often draws skepticism from some consumers, particularly when health is involved. These devices can cost hundreds of dollars. Some require additional monthly subscriptions to analyze all the data they collect. Their accuracy has been questioned in various class-action lawsuits over the past 10-plus years: For example, Oura was sued in August for allegedly inaccurate sleep-stage tracking, a claim the company disputes.
-So as more devices appear on Americans' wrists and biceps, you might wonder: What do actual doctors think of them? In some cases, doctors say wearable health trackers like Oura rings, Whoop bands and Fitbits can help them do their jobs more efficiently. In other cases, inaccurate data points can make patients unnecessarily anxious and present challenges for medical professionals.
-Either way, doctors should get used to interpreting the data they provide, especially as they get "cheaper, more readily accessible, more readily available," says Dr. Neha Vyas, a family physician at Cleveland Clinic.
-Doctors love your wearable health-tracking device, for the most part
-Vyas likes when patients ask her health questions prompted by the data from their wearables, she says. "They actually start a conversation," she says. "If we take the information they have and put it in their clinical picture, I can oftentimes guide them."
-The tech can be beneficial for patients with heart issues, or who want to make sustainable lifestyle changes that could be better supported by using a step tracker or calorie intake tracker, says Vyas. "I only have one data point when I'm in the office. But if I can see what's been going on with someone, whether it's their heart rate, their steps [or] their calorie intake, I'm able to really get a lot of information," she says. "We can really make a profound difference in people's lives for the better."
-Tepper says wearables like Apple Watches are particularly helpful for people with a high risk of falling and injuring themselves. Some of them can even be worn in the shower, she notes. "I think they're remarkable for that," she says.
-On other occasions, devices worn by Tepper's patients have detected atrial fibrillation, an irregular heartbeat that can lead to blood clots, she says: "It was real, and we were able to treat them." Just about anyone can develop atrial fibrillation, according to the American Heart Association, though the risk increases with age and conditions like underlying heart disease or high blood pressure.
-Overall, Vyas and Tepper agree: Wearable health-tracking devices can be helpful and, in some cases, even life-saving.
-...But there are some caveats
-Health-tracking devices can produce a lot of data. Too much, sometimes, says Vyas: "How do we take all this data and actually make it actionable?"
-Some data points that concern patients don't require action, but that doesn't always allay the patients' worries, Tepper says. She highlights sleep tracking as a common example: Some of her patients started taking sleeping pills unnecessarily because they were nervous about their sleep scores, she says. Some sleeping pills can create dependencies and introduce or exacerbate sleep disorders, including some that are potentially life-threatening, according to the Cleveland Clinic.
-"I don't want everybody on a sleeping pill," says Tepper.
-Sometimes, Vyas hears from patients at odd hours of the night because they're anxious about sleep alerts from their fitness trackers, she says. The devices can "create that cycle of health anxiety where they monitor, they get anxious, they need repeated reassurance, and then they keep monitoring just because it's something that's so readily available to them now," she says. "I do have to remember to change the conversation from, 'Hey, what does that data point tell us?' to 'How are you feeling? What are you feeling right now?'"
-If you receive an alert or review some data from your health tech that you find alarming, your first step should be to gauge how your body feels, regardless of what the device told you, Vyas recommends. Then, if you're still worried, present your concern to your doctor before acting on it yourself, she suggests. Always consult with your medical professional before making any major changes that can affect your health.
-"Just as with other forms of technology, it's not going away," Vyas says. Doctors aren't going away either, she notes.`,
-    bodyJa: `A health-tracking device quite literally saved the life of one of Dr. Linda E. Tepper's patients, she says.
-After a heavy snowstorm, the 89-year-old man, who has metastatic prostate cancer, slipped and fell while clearing his backyard with a snow blower, says Tepper, a New York City-based internist at NYU Langone Health. He fractured three bones in his face, had a subdural hematoma and was unconscious in the snow.
-"His Apple Watch detected it and called the police, the ambulance and his daughter," Tepper says, adding: "He would have died out there."
-Wearable health trackers — devices that can measure health metrics ranging from heart rate to sleep and menstrual cycles — are a big business these days. Whoop and Oura, which both sell health wearables, have both announced valuations of more than $10 billion since October 2025. Apple, Google, Samsung and Garmin each sell their own fitness-tracking products, as part of an estimated $71 billion market in 2025.
-And big business often draws skepticism from some consumers, particularly when health is involved. These devices can cost hundreds of dollars. Some require additional monthly subscriptions to analyze all the data they collect. Their accuracy has been questioned in various class-action lawsuits over the past 10-plus years: For example, Oura was sued in August for allegedly inaccurate sleep-stage tracking, a claim the company disputes.
-So as more devices appear on Americans' wrists and biceps, you might wonder: What do actual doctors think of them? In some cases, doctors say wearable health trackers like Oura rings, Whoop bands and Fitbits can help them do their jobs more efficiently. In other cases, inaccurate data points can make patients unnecessarily anxious and present challenges for medical professionals.
-Either way, doctors should get used to interpreting the data they provide, especially as they get "cheaper, more readily accessible, more readily available," says Dr. Neha Vyas, a family physician at Cleveland Clinic.
-Doctors love your wearable health-tracking device, for the most part
-Vyas likes when patients ask her health questions prompted by the data from their wearables, she says. "They actually start a conversation," she says. "If we take the information they have and put it in their clinical picture, I can oftentimes guide them."
-The tech can be beneficial for patients with heart issues, or who want to make sustainable lifestyle changes that could be better supported by using a step tracker or calorie intake tracker, says Vyas. "I only have one data point when I'm in the office. But if I can see what's been going on with someone, whether it's their heart rate, their steps [or] their calorie intake, I'm able to really get a lot of information," she says. "We can really make a profound difference in people's lives for the better."
-Tepper says wearables like Apple Watches are particularly helpful for people with a high risk of falling and injuring themselves. Some of them can even be worn in the shower, she notes. "I think they're remarkable for that," she says.
-On other occasions, devices worn by Tepper's patients have detected atrial fibrillation, an irregular heartbeat that can lead to blood clots, she says: "It was real, and we were able to treat them." Just about anyone can develop atrial fibrillation, according to the American Heart Association, though the risk increases with age and conditions like underlying heart disease or high blood pressure.
-Overall, Vyas and Tepper agree: Wearable health-tracking devices can be helpful and, in some cases, even life-saving.
-...But there are some caveats
-Health-tracking devices can produce a lot of data. Too much, sometimes, says Vyas: "How do we take all this data and actually make it actionable?"
-Some data points that concern patients don't require action, but that doesn't always allay the patients' worries, Tepper says. She highlights sleep tracking as a common example: Some of her patients started taking sleeping pills unnecessarily because they were nervous about their sleep scores, she says. Some sleeping pills can create dependencies and introduce or exacerbate sleep disorders, including some that are potentially life-threatening, according to the Cleveland Clinic.
-"I don't want everybody on a sleeping pill," says Tepper.
-Sometimes, Vyas hears from patients at odd hours of the night because they're anxious about sleep alerts from their fitness trackers, she says. The devices can "create that cycle of health anxiety where they monitor, they get anxious, they need repeated reassurance, and then they keep monitoring just because it's something that's so readily available to them now," she says. "I do have to remember to change the conversation from, 'Hey, what does that data point tell us?' to 'How are you feeling? What are you feeling right now?'"
-If you receive an alert or review some data from your health tech that you find alarming, your first step should be to gauge how your body feels, regardless of what the device told you, Vyas recommends. Then, if you're still worried, present your concern to your doctor before acting on it yourself, she suggests. Always consult with your medical professional before making any major changes that can affect your health.
-"Just as with other forms of technology, it's not going away," Vyas says. Doctors aren't going away either, she notes.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/make-it/2026/11/28/wearable-health-trackers-doctors.html",
-    publishedAt: "2026-11-28T13:00:02+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "saudi-arabia-shifts-vision-2030-spending-66593554",
-    title: "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
-    titleJa: "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
-    summaryJa: "The Kingdom is moving from \"spending and delivery at any cost\" to \"spending and delivery at the right cost,\" Economic Minister Faisal Alibrahim told CNBC.",
-    bodyOriginal: `Saudi Arabia's economic diversification strategy has moved from "spending and delivery at any cost" to "spending and delivery at the right cost," Economy Minister Faisal Alibrahim told CNBC on Friday.
-It comes after the Kingdom scaled back or cut several flagship projects as it endures a sharp economic contraction.
-Alibrahim also said Saudi Arabia would "stop at nothing from realizing long-term sustainable stability in the region" amid ongoing Houthi strikes on civilian and energy infrastructure that have killed and injured dozens and repeatedly rocked oil markets.
-"The phase we're in today is one where every riyal is deployed with greater precision... it was clear that while we want to diversify or restructure our economy to depend less on government spend, there was a lot of catch-up that needed to be done, and for that, you saw government spend leading the way," Alibrahim told CNBC's Dan Murphy.
-"Right now, that is shifting from spending and delivery at any cost to spending and delivering at the right cost. We're moving towards a policy-first approach to many of our policy areas and... objectives. We're also creating a clearer business environment, one that aligns the regulatory environment in the Kingdom with international laws."
-That includes the recent announcement of a 15% minimum effective tax rate on multinational profits, which Alibrahim said would "create a clearer environment for the private sector to operate," as the government looks to attract more external investment.
-Saudi pulls back non-essential spending
-Saudi Arabia has been on a mammoth capital spending spree since it launched its Vision 2030 plan to reduce its dependence on oil revenue in 2016, deploying the resources of its sovereign wealth fund — the Public Investment Fund, or PIF.
-But more recently, it has reassessed the cost and commercial prospects of initiatives such as the new economic region NEOM and the futuristic "The Line" city, withdrawn funding from the LIV Golf tournament and halted construction on a planned giant skyscraper in Riyadh. In January, it said it would postpone hosting the 2029 Asian Winter Games, which had been scheduled for Trojena, a planned part of NEOM.
-Saudi Arabia is meanwhile grappling with the destabilizing effects of ongoing strikes by Iran-backed Houthi militants in Yemen, which have hit targets including the PIF tower, Riyadh Airport and the country's largest oil refinery. The danger forced the Kingdom to call off its big international investor conference, dubbed "Davos in the Desert," which was due to be attended by some of the biggest figures in global finance in November.
-"The human cost of crisis has been real, and so has been the economic cost," Alibrahim told CNBC.
-Alibrahim said infrastructure investments had allowed the Kingdom's energy sector to restore production to near pre-crisis levels. It has meanwhile moved its import and export hub from the east to the west of the country via land-based transport due to the airport strikes, which has restored cargo levels.
-He added that the attacks highlight the importance of diversification to the Saudi economy.
-Real GDP contracted by 3.8% in the third quarter, according to government figures, with oil activities down 20.4% year-on-year partially offset by a 1.9% rise in non-oil activities. Net foreign direct investment inflows dropped 19.5% year-on-year in the second quarter.
-The Saudi Ministry of Finance expects an overall contraction of around 2.1% this year and a rebound of 10.9% next year.
-Advisory group Oxford Economics forecasts a more negative outlook. It sees the Saudi economy shrinking 3.4% this year and by 4% in 2027, amid escalating attacks on energy infrastructure even as a new minimum wage and continued Vision 2030 spending are expected to support incomes and domestic demand.
-Akanksha Samdani, lead economist at Oxford Economics, said Vision 2030 was entering a new phase focused on returns.
-"The government is managing fiscal pressures and shifting budgetary spending towards essential services and strategic priorities, while PIF is becoming more selective in its capital allocation and seeking greater private-sector participation," Samdani said, adding that some giga projects are being scaled back or delayed, while investment continues in sectors such as manufacturing, logistics, tourism, mining and technology.
-"Our forecasts already assume that some of the Vision 2030 targets will be achieved later than originally planned. But the overarching goal of economic diversification remains unchanged," Samdani told CNBC by email.
-Neil Quilliam, managing director of consultancy Azure Strategy, said investors are assessing whether Houthi attacks demonstrate a persistent vulnerability that could increase the cost and complexity of delivering Vision 2030.
-"They have repeatedly demonstrated an ability to target important economic infrastructure and expose weaknesses in Saudi air defences," he told CNBC, with the attacks challenging the "assumption that Saudi Arabia has insulated itself from regional instability."
-The economic impact of the strikes will be less about physical damage and more about whether they affect confidence in Saudi Arabia as a destination for tourism, entertainment and sports, a key part of Vision 2030 and a source of foreign capital and expatriate talent, he added.`,
-    bodyJa: `Saudi Arabia's economic diversification strategy has moved from "spending and delivery at any cost" to "spending and delivery at the right cost," Economy Minister Faisal Alibrahim told CNBC on Friday.
-It comes after the Kingdom scaled back or cut several flagship projects as it endures a sharp economic contraction.
-Alibrahim also said Saudi Arabia would "stop at nothing from realizing long-term sustainable stability in the region" amid ongoing Houthi strikes on civilian and energy infrastructure that have killed and injured dozens and repeatedly rocked oil markets.
-"The phase we're in today is one where every riyal is deployed with greater precision... it was clear that while we want to diversify or restructure our economy to depend less on government spend, there was a lot of catch-up that needed to be done, and for that, you saw government spend leading the way," Alibrahim told CNBC's Dan Murphy.
-"Right now, that is shifting from spending and delivery at any cost to spending and delivering at the right cost. We're moving towards a policy-first approach to many of our policy areas and... objectives. We're also creating a clearer business environment, one that aligns the regulatory environment in the Kingdom with international laws."
-That includes the recent announcement of a 15% minimum effective tax rate on multinational profits, which Alibrahim said would "create a clearer environment for the private sector to operate," as the government looks to attract more external investment.
-Saudi pulls back non-essential spending
-Saudi Arabia has been on a mammoth capital spending spree since it launched its Vision 2030 plan to reduce its dependence on oil revenue in 2016, deploying the resources of its sovereign wealth fund — the Public Investment Fund, or PIF.
-But more recently, it has reassessed the cost and commercial prospects of initiatives such as the new economic region NEOM and the futuristic "The Line" city, withdrawn funding from the LIV Golf tournament and halted construction on a planned giant skyscraper in Riyadh. In January, it said it would postpone hosting the 2029 Asian Winter Games, which had been scheduled for Trojena, a planned part of NEOM.
-Saudi Arabia is meanwhile grappling with the destabilizing effects of ongoing strikes by Iran-backed Houthi militants in Yemen, which have hit targets including the PIF tower, Riyadh Airport and the country's largest oil refinery. The danger forced the Kingdom to call off its big international investor conference, dubbed "Davos in the Desert," which was due to be attended by some of the biggest figures in global finance in November.
-"The human cost of crisis has been real, and so has been the economic cost," Alibrahim told CNBC.
-Alibrahim said infrastructure investments had allowed the Kingdom's energy sector to restore production to near pre-crisis levels. It has meanwhile moved its import and export hub from the east to the west of the country via land-based transport due to the airport strikes, which has restored cargo levels.
-He added that the attacks highlight the importance of diversification to the Saudi economy.
-Real GDP contracted by 3.8% in the third quarter, according to government figures, with oil activities down 20.4% year-on-year partially offset by a 1.9% rise in non-oil activities. Net foreign direct investment inflows dropped 19.5% year-on-year in the second quarter.
-The Saudi Ministry of Finance expects an overall contraction of around 2.1% this year and a rebound of 10.9% next year.
-Advisory group Oxford Economics forecasts a more negative outlook. It sees the Saudi economy shrinking 3.4% this year and by 4% in 2027, amid escalating attacks on energy infrastructure even as a new minimum wage and continued Vision 2030 spending are expected to support incomes and domestic demand.
-Akanksha Samdani, lead economist at Oxford Economics, said Vision 2030 was entering a new phase focused on returns.
-"The government is managing fiscal pressures and shifting budgetary spending towards essential services and strategic priorities, while PIF is becoming more selective in its capital allocation and seeking greater private-sector participation," Samdani said, adding that some giga projects are being scaled back or delayed, while investment continues in sectors such as manufacturing, logistics, tourism, mining and technology.
-"Our forecasts already assume that some of the Vision 2030 targets will be achieved later than originally planned. But the overarching goal of economic diversification remains unchanged," Samdani told CNBC by email.
-Neil Quilliam, managing director of consultancy Azure Strategy, said investors are assessing whether Houthi attacks demonstrate a persistent vulnerability that could increase the cost and complexity of delivering Vision 2030.
-"They have repeatedly demonstrated an ability to target important economic infrastructure and expose weaknesses in Saudi air defences," he told CNBC, with the attacks challenging the "assumption that Saudi Arabia has insulated itself from regional instability."
-The economic impact of the strikes will be less about physical damage and more about whether they affect confidence in Saudi Arabia as a destination for tourism, entertainment and sports, a key part of Vision 2030 and a source of foreign capital and expatriate talent, he added.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
-    publishedAt: "2026-11-28T06:00:01+00:00",
-    category: "エネルギー",
-    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "africa-s-richest-man-is-taking-his-mega-a9091caf",
-    title: "Africa’s richest man is taking his mega-refinery public in a blockbuster IPO",
-    titleJa: "Africa’s richest man is taking his mega-refinery public in a blockbuster IPO",
-    summaryJa: "Dangote Refinery’s IPO could value the company at about $47 billion, in what is expected to be Africa’s biggest stock market listing.",
-    bodyOriginal: `One of the world's largest oil refineries is set to become Africa's biggest public firm in a highly anticipated offering that the continent's richest man has marketed as an "IPO for the people."
-Dangote Petroleum Refinery and Petrochemicals FZE, founded by Nigerian billionaire Aliko Dangote, is expected to begin trading in Lagos on Dec. 1, according to multiple media reports, following regulatory approval. A Dangote Refinery spokesperson did not respond to a CNBC request for comment.
-The IPO of a minority stake in the refinery has reportedly been heavily oversubscribed, with investors from 120 countries and all 54 African countries applying to buy shares, Dangote Refinery said. The shares were offered at 525 naira ($0.39).
-Reuters' calculations put Dangote Refinery's IPO-implied valuation at about $47 billion, based on the offer price and the company's registered share count. That would make it the biggest stock market listing Africa has ever seen.
-The Lagos-based refinery is regarded as a crown jewel of Nigeria's energy industry given the facility's role in transforming the oil-rich country's fuel market since it started operating in 2024.
-"With a minimum subscription of just 10 shares, the offer is designed to give ordinary Nigerians and Africans an opportunity to own a stake in the refinery," Aliko Dangote said at the IPO launch in early September.
-"The IPO is positioned not simply as a capital-raising exercise, but as an opportunity for workers, entrepreneurs and everyday Nigerians to participate in the refinery's future growth," he added.
-Built for around $20 billion, the Dangote Refinery is now one of the largest in the world, with a crude oil distillation capacity of between 650,000 to 700,000 barrels per day.
-It has emerged as a key provider of jet fuel in recent months, with buyers pivoting to West Africa amid Middle Eastern supply disruptions due to the Iran war.
-"In theory, it's a win-win situation," Cyril Widdershoven, a maritime, energy and geopolitical analyst at Blue Water Strategy, told CNBC by phone.
-Dangote Refinery has bolstered its reputation as a key Atlantic Basin facility amid soaring global demand for refined petroleum products, Widdershoven said, and the company intends to double its refining capacity to 1.4 million barrels per day by 2029, which could further strengthen its competitiveness in global markets.
-However, despite the refinery's importance to Nigeria's economy, questions remain over its investment case, Widdershoven said, citing construction costs, commissioning delays, and the possibility that new capacity comes online with weaker margins.
-"Right now it's like Anthropic or Nvidia, you are now buying the hype," Widdershoven said.
-'An extremely strong year'
-The Dangote Refinery has had "an extremely strong year," Mick Strautmann, market analyst at Vortexa, told CNBC by phone.
-Between January and October, Vortexa data showed Dangote's seaborne refined product loadings stood at around 400,000 barrels per day, which is roughly 50% more than the same period last year.
-More recently, however, the facility has seen refined-product loading jump to a record of 575,000 barrels per day through the first three weeks of November, surpassing an October record of 550,000 barrels per day, Strautmann said.
-"It's been able to ramp up quite spectacularly and provide a lot of these products to the market in an extremely high price environment," Strautmann added.
-"So, it's been one of the few places that's adding a lot of fuel supply to the Atlantic Basin, and at the same time, you know, to make West Africa less reliant on imports from other regions, particularly Europe for its gasoline supply," he said.
-David Omojomolo, an emerging market economist focused on Africa at Capital Economics, said the upcoming Dangote Refinery IPO has captured global attention because the facility is seen as a rare example of an industrial policy success story on the African continent.
-"It's been a good news story, and it's been an optimistic one as well," Omojomolo told CNBC.
-"I don't want to be a hostage to fortune and say this time is different … but it does feel like a buzz and it's a question as to does it force other, say, billionaire industrialists to put their money where their mouth is in terms of helping the region's industrialisation prospects," he added.`,
-    bodyJa: `One of the world's largest oil refineries is set to become Africa's biggest public firm in a highly anticipated offering that the continent's richest man has marketed as an "IPO for the people."
-Dangote Petroleum Refinery and Petrochemicals FZE, founded by Nigerian billionaire Aliko Dangote, is expected to begin trading in Lagos on Dec. 1, according to multiple media reports, following regulatory approval. A Dangote Refinery spokesperson did not respond to a CNBC request for comment.
-The IPO of a minority stake in the refinery has reportedly been heavily oversubscribed, with investors from 120 countries and all 54 African countries applying to buy shares, Dangote Refinery said. The shares were offered at 525 naira ($0.39).
-Reuters' calculations put Dangote Refinery's IPO-implied valuation at about $47 billion, based on the offer price and the company's registered share count. That would make it the biggest stock market listing Africa has ever seen.
-The Lagos-based refinery is regarded as a crown jewel of Nigeria's energy industry given the facility's role in transforming the oil-rich country's fuel market since it started operating in 2024.
-"With a minimum subscription of just 10 shares, the offer is designed to give ordinary Nigerians and Africans an opportunity to own a stake in the refinery," Aliko Dangote said at the IPO launch in early September.
-"The IPO is positioned not simply as a capital-raising exercise, but as an opportunity for workers, entrepreneurs and everyday Nigerians to participate in the refinery's future growth," he added.
-Built for around $20 billion, the Dangote Refinery is now one of the largest in the world, with a crude oil distillation capacity of between 650,000 to 700,000 barrels per day.
-It has emerged as a key provider of jet fuel in recent months, with buyers pivoting to West Africa amid Middle Eastern supply disruptions due to the Iran war.
-"In theory, it's a win-win situation," Cyril Widdershoven, a maritime, energy and geopolitical analyst at Blue Water Strategy, told CNBC by phone.
-Dangote Refinery has bolstered its reputation as a key Atlantic Basin facility amid soaring global demand for refined petroleum products, Widdershoven said, and the company intends to double its refining capacity to 1.4 million barrels per day by 2029, which could further strengthen its competitiveness in global markets.
-However, despite the refinery's importance to Nigeria's economy, questions remain over its investment case, Widdershoven said, citing construction costs, commissioning delays, and the possibility that new capacity comes online with weaker margins.
-"Right now it's like Anthropic or Nvidia, you are now buying the hype," Widdershoven said.
-'An extremely strong year'
-The Dangote Refinery has had "an extremely strong year," Mick Strautmann, market analyst at Vortexa, told CNBC by phone.
-Between January and October, Vortexa data showed Dangote's seaborne refined product loadings stood at around 400,000 barrels per day, which is roughly 50% more than the same period last year.
-More recently, however, the facility has seen refined-product loading jump to a record of 575,000 barrels per day through the first three weeks of November, surpassing an October record of 550,000 barrels per day, Strautmann said.
-"It's been able to ramp up quite spectacularly and provide a lot of these products to the market in an extremely high price environment," Strautmann added.
-"So, it's been one of the few places that's adding a lot of fuel supply to the Atlantic Basin, and at the same time, you know, to make West Africa less reliant on imports from other regions, particularly Europe for its gasoline supply," he said.
-David Omojomolo, an emerging market economist focused on Africa at Capital Economics, said the upcoming Dangote Refinery IPO has captured global attention because the facility is seen as a rare example of an industrial policy success story on the African continent.
-"It's been a good news story, and it's been an optimistic one as well," Omojomolo told CNBC.
-"I don't want to be a hostage to fortune and say this time is different … but it does feel like a buzz and it's a question as to does it force other, say, billionaire industrialists to put their money where their mouth is in terms of helping the region's industrialisation prospects," he added.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html",
-    publishedAt: "2026-11-28T06:00:01+00:00",
-    category: "エネルギー",
-    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "eight-killed-in-peruvian-military-helico-a45bd669",
-    title: "Eight killed in Peruvian military helicopter crash",
-    titleJa: "Eight killed in Peruvian military helicopter crash",
-    summaryJa: "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
-    bodyOriginal: `Eight killed in Peruvian military helicopter crash
-- Published
-Eight military personnel have been killed in a helicopter crash in a remote area of Peru known for growing and trafficking drugs.
-Authorities say the aircraft came down near the town of Sanabamba during a mission to evacuate an army patrol in the valley of the Apurimac, Ene, and Mantaro rivers, known by its Spanish acronym VRAEM.
-Often referred to as 'Cocaine Valley', the area is Peru's largest coca-growing valley where gangs and the remnants of the former Shining Path rebel group operate.
-The Peruvian ministry of defence said the pilot was the sole survivor of the crash, the cause of which is still unknown.
-In its statement, the ministry said "search and rescue operations located the aircraft and the nine military personnel who were on board".
-It named the pilot as Enzo Espinoza Roque and said he was evacuated to Lima to "receive specialised medical treatment".
-The aircraft was reported missing on Thursday night after rescuing three army personnel.
-No further information was shared about why the group needed to be rescued, but it was confirmed that they were among those who were killed in the crash.
-Joint Command of the Peruvian Armed Forces posted a tribute online extending "deepest condolences to the family members, friends, and comrades-in-arms of the members of our VRAEM Special Command who lost their lives while carrying out a military mission. May God keep them in His glory".
-In February, a MI-17 helicopter crashed in southern Peru in February killing all 15 on board.
-Peru, along with Colombia, is one of the world's largest producers of coca leaves and cocaine, according to the United Nations.
-Related topics
-- Published23 February
-- Published15 November`,
-    bodyJa: `Eight killed in Peruvian military helicopter crash
-- Published
-Eight military personnel have been killed in a helicopter crash in a remote area of Peru known for growing and trafficking drugs.
-Authorities say the aircraft came down near the town of Sanabamba during a mission to evacuate an army patrol in the valley of the Apurimac, Ene, and Mantaro rivers, known by its Spanish acronym VRAEM.
-Often referred to as 'Cocaine Valley', the area is Peru's largest coca-growing valley where gangs and the remnants of the former Shining Path rebel group operate.
-The Peruvian ministry of defence said the pilot was the sole survivor of the crash, the cause of which is still unknown.
-In its statement, the ministry said "search and rescue operations located the aircraft and the nine military personnel who were on board".
-It named the pilot as Enzo Espinoza Roque and said he was evacuated to Lima to "receive specialised medical treatment".
-The aircraft was reported missing on Thursday night after rescuing three army personnel.
-No further information was shared about why the group needed to be rescued, but it was confirmed that they were among those who were killed in the crash.
-Joint Command of the Peruvian Armed Forces posted a tribute online extending "deepest condolences to the family members, friends, and comrades-in-arms of the members of our VRAEM Special Command who lost their lives while carrying out a military mission. May God keep them in His glory".
-In February, a MI-17 helicopter crashed in southern Peru in February killing all 15 on board.
-Peru, along with Colombia, is one of the world's largest producers of coca leaves and cocaine, according to the United Nations.
-Related topics
-- Published23 February
-- Published15 November`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-11-28T04:19:16+00:00",
-    category: "貿易",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/faea/live/b54be270-eadc-11f1-81da-2ff518b71d00.jpg",
-    readTime: 4,
-  },
-  {
-    id: "turkish-officials-destroyed-pro-oppositi-be6b98f7",
-    title: "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-    titleJa: "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-    summaryJa: "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government.",
-    bodyOriginal: `Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC
-- Published
-Turkish authorities have "destroyed" one of the country's most-watched news channels, its London-based owner has told the BBC.
-Speaking to the BBC's Newshour, Cafer Mahiroğlu said that nine people connected to Halk TV were arrested this week on charges including money laundering, bribery and spreading misleading information.
-Mahiroğlu said that several of his family members were among those arrested when the pro-opposition channel was taken into government control last month, adding that the allegations against him and Halk TV are "completely wrong".
-The Istanbul Chief Public Prosecutor' Office said that two former news anchors of the channel were among the most recent group of people detained.
-In a statement, prosecutors accused the anchors of producing "false reports" in exchange for money.
-Authorities have also issued an arrest warrant for the channel's news coordinator Kürşad Oğuz who is "abroad", the statement said, without specifying where.
-Mahiroğlu told the BBC that he could be sent to prison if he tried to return to Turkey.
-"[The government] wants to be in control of the whole media... I'm more worried about my country and my democracy than my channel," he said.
-The headquarters of Halk TV was raided by Turkish authorities last month, halting the channel's live broadcasts, the latest in a series of crackdowns on news sources deemed to be critical of Turkish President Tayyip Erdoğan and his administration.
-The government subsequently appointed a new administrator to run the channel.
-Erdoğan's government controls much of the country's media, which ranks among the worst globally for press freedom, external, though the government insists that it does not detain media workers for carrying out journalistic activities.
-However, the president has scaled up a crackdown on dissent since his narrow victory in the 2023 presidential election.
-Earlier this month, authorities took control of pro-opposition network Sozcu TV.
-Erdoğan's main challenger, mayor of Istanbul Ekrem Imamoğlu, has been jailed on corruption charges and for violating election laws, which he and his party have fiercely denied.
-Hundreds of Imamoğlu's supporters have faced similar accusations, while the government has also imprisoned other campaigners, lawyers and comedians.
-Related topics
-- Published24 March 2025`,
-    bodyJa: `Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC
-- Published
-Turkish authorities have "destroyed" one of the country's most-watched news channels, its London-based owner has told the BBC.
-Speaking to the BBC's Newshour, Cafer Mahiroğlu said that nine people connected to Halk TV were arrested this week on charges including money laundering, bribery and spreading misleading information.
-Mahiroğlu said that several of his family members were among those arrested when the pro-opposition channel was taken into government control last month, adding that the allegations against him and Halk TV are "completely wrong".
-The Istanbul Chief Public Prosecutor' Office said that two former news anchors of the channel were among the most recent group of people detained.
-In a statement, prosecutors accused the anchors of producing "false reports" in exchange for money.
-Authorities have also issued an arrest warrant for the channel's news coordinator Kürşad Oğuz who is "abroad", the statement said, without specifying where.
-Mahiroğlu told the BBC that he could be sent to prison if he tried to return to Turkey.
-"[The government] wants to be in control of the whole media... I'm more worried about my country and my democracy than my channel," he said.
-The headquarters of Halk TV was raided by Turkish authorities last month, halting the channel's live broadcasts, the latest in a series of crackdowns on news sources deemed to be critical of Turkish President Tayyip Erdoğan and his administration.
-The government subsequently appointed a new administrator to run the channel.
-Erdoğan's government controls much of the country's media, which ranks among the worst globally for press freedom, external, though the government insists that it does not detain media workers for carrying out journalistic activities.
-However, the president has scaled up a crackdown on dissent since his narrow victory in the 2023 presidential election.
-Earlier this month, authorities took control of pro-opposition network Sozcu TV.
-Erdoğan's main challenger, mayor of Istanbul Ekrem Imamoğlu, has been jailed on corruption charges and for violating election laws, which he and his party have fiercely denied.
-Hundreds of Imamoğlu's supporters have faced similar accusations, while the government has also imprisoned other campaigners, lawyers and comedians.
-Related topics
-- Published24 March 2025`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-11-28T04:13:45+00:00",
-    category: "貿易",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3aaf/live/e29d41d0-ead0-11f1-b97f-cdd549897b30.jpg",
-    readTime: 6,
   },
 ];
 
