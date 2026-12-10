@@ -15,6 +15,536 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: "nvidia-cuts-jensen-huang-s-salary-to-1-a-1cb55e06",
+    title: "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+    titleJa: "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+    summaryJa: "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal- Published",
+    bodyOriginal: `Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal
+- Published
+Nvidia has cut Jensen Huang's salary to $1 after reinstating him as chief executive and warned it may face large fines for potential breaches of US export restrictions, new filings show.
+The chip giant said he also forfeited $189m (£145m) worth of share awards when he quit after his extramarital affairs became public, one of which was with a suspected Chinese spy.
+After returning to lead the company he founded, Huang agreed to have his base salary cut down from a previous salary of $1.5m, and receive no bonuses until 2028.
+Nvidia added a warning that it may owe large fines and have to revise its past financial statements as it reviews chip shipments in Taiwan.
+The company's shares rose by around 1% in overnight trade following the announcement.
+In its filing to the US Securities and Exchange Commission (SEC), Nvidia said Huang had agreed "to reduce his annual base salary to $1".
+He "will not participate in any cash incentive plan" up to 2028 "nor receive any new equity awards" during that time, according to the filing.
+But some experts have criticised the announcement.
+The move is designed to "placate critics" and is a show of "optics rather than real meaningful action," said Professor Mak Yuen Teen from the National University of Singapore Business School.
+Most senior executives in the US get their compensation from long-term stock deals, so this would have "little impact" on Huang's personal conduct, especially for someone with his wealth, Mak told the BBC.
+The Nvidia co-founder is worth more than $116bn (£89bn), according to the Forbes Billionaires list.
+"What Nvidia needs to do is to seriously consider whether he should be replaced - not just tweak his compensation," Mak added.
+How Nvidia became a money-making machine worth trillions
+- Published1 December
+Nvidia's stock market value has seen big swings in recent weeks as investors reacted to developments in the saga, including Huang's resignation, reinstatement and testimonies to lawmakers.
+According to the filing, other executives at Nvidia are receiving large retention bonuses of $15m each.
+Those executives include financial chief Colette Kress, who was tapped as interim chief executive when Huang left, and the company's top lawyer Timothy Teter, who was questioned last week before US lawmakers.
+Huang's conduct, particularly his affair with a possible foreign intelligence asset, has led to several US government probes, as well as an ongoing investigation inside of Nvidia.
+The main focus of the government probes involves Nvidia's sales to the Singapore-based company Megaspeed.
+The woman suspected of spying for China was an executive there. Attorney's for the US this week said Megaspeed had worked to illegally divert Nvidia chips to China.
+Most of Nvidia's computer chips are not allowed to be sold to any entity inside of China.
+Nvidia said for the first time in one of Wednesday's filings, which had been delayed, that it had received "a grand jury subpoena" in December 2025 from US attorneys in California "seeking information concerning Megaspeed and related entities and individuals".
+During testimony last week, Huang insisted that he knew little about Megaspeed's business operations, but that he did not believe Megaspeed had ever diverted Nvidia chips to entities in China.
+"We know our customers, and we don't sell to customers who divert, or would divert," he said.
+The executive also said he did not know of any government agency having investigated Nvidia, only acknowledging general "conversations" between Nvidia and the DOJ and the SEC.
+Meanwhile, Teter told lawmakers that Nvidia had decided in October of 2025 to stop selling computer chips to Megaspeed because of concerns over compliance.
+Also in the delayed financial filing Nvidia revealed it is now investigating the possibility that sales of its computer chips to a customer in Taiwan violated US export laws.
+Nvidia said it has under "review certain Taiwan deliveries of controlled products involving one customer to ensure compliance with US export rules and regulations."
+The company added that if the sales were illegal, "we will self-report". Fines related to the Taiwan investigation are possible "and could be material".
+"We cannot estimate a reasonably possible loss or range of loss, given the early stage of this matter and uncertainties."
+Taiwan, which is an island across from China, is a significant region for Nvidia.
+In the most recent quarter, the company pulled in revenue of $30bn from Taiwan alone, roughly a third of its total business.
+Related topics
+- Published25 November
+- Published6 days ago`,
+    bodyJa: `Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal
+- Published
+Nvidia has cut Jensen Huang's salary to $1 after reinstating him as chief executive and warned it may face large fines for potential breaches of US export restrictions, new filings show.
+The chip giant said he also forfeited $189m (£145m) worth of share awards when he quit after his extramarital affairs became public, one of which was with a suspected Chinese spy.
+After returning to lead the company he founded, Huang agreed to have his base salary cut down from a previous salary of $1.5m, and receive no bonuses until 2028.
+Nvidia added a warning that it may owe large fines and have to revise its past financial statements as it reviews chip shipments in Taiwan.
+The company's shares rose by around 1% in overnight trade following the announcement.
+In its filing to the US Securities and Exchange Commission (SEC), Nvidia said Huang had agreed "to reduce his annual base salary to $1".
+He "will not participate in any cash incentive plan" up to 2028 "nor receive any new equity awards" during that time, according to the filing.
+But some experts have criticised the announcement.
+The move is designed to "placate critics" and is a show of "optics rather than real meaningful action," said Professor Mak Yuen Teen from the National University of Singapore Business School.
+Most senior executives in the US get their compensation from long-term stock deals, so this would have "little impact" on Huang's personal conduct, especially for someone with his wealth, Mak told the BBC.
+The Nvidia co-founder is worth more than $116bn (£89bn), according to the Forbes Billionaires list.
+"What Nvidia needs to do is to seriously consider whether he should be replaced - not just tweak his compensation," Mak added.
+How Nvidia became a money-making machine worth trillions
+- Published1 December
+Nvidia's stock market value has seen big swings in recent weeks as investors reacted to developments in the saga, including Huang's resignation, reinstatement and testimonies to lawmakers.
+According to the filing, other executives at Nvidia are receiving large retention bonuses of $15m each.
+Those executives include financial chief Colette Kress, who was tapped as interim chief executive when Huang left, and the company's top lawyer Timothy Teter, who was questioned last week before US lawmakers.
+Huang's conduct, particularly his affair with a possible foreign intelligence asset, has led to several US government probes, as well as an ongoing investigation inside of Nvidia.
+The main focus of the government probes involves Nvidia's sales to the Singapore-based company Megaspeed.
+The woman suspected of spying for China was an executive there. Attorney's for the US this week said Megaspeed had worked to illegally divert Nvidia chips to China.
+Most of Nvidia's computer chips are not allowed to be sold to any entity inside of China.
+Nvidia said for the first time in one of Wednesday's filings, which had been delayed, that it had received "a grand jury subpoena" in December 2025 from US attorneys in California "seeking information concerning Megaspeed and related entities and individuals".
+During testimony last week, Huang insisted that he knew little about Megaspeed's business operations, but that he did not believe Megaspeed had ever diverted Nvidia chips to entities in China.
+"We know our customers, and we don't sell to customers who divert, or would divert," he said.
+The executive also said he did not know of any government agency having investigated Nvidia, only acknowledging general "conversations" between Nvidia and the DOJ and the SEC.
+Meanwhile, Teter told lawmakers that Nvidia had decided in October of 2025 to stop selling computer chips to Megaspeed because of concerns over compliance.
+Also in the delayed financial filing Nvidia revealed it is now investigating the possibility that sales of its computer chips to a customer in Taiwan violated US export laws.
+Nvidia said it has under "review certain Taiwan deliveries of controlled products involving one customer to ensure compliance with US export rules and regulations."
+The company added that if the sales were illegal, "we will self-report". Fines related to the Taiwan investigation are possible "and could be material".
+"We cannot estimate a reasonably possible loss or range of loss, given the early stage of this matter and uncertainties."
+Taiwan, which is an island across from China, is a significant region for Nvidia.
+In the most recent quarter, the company pulled in revenue of $30bn from Taiwan alone, roughly a third of its total business.
+Related topics
+- Published25 November
+- Published6 days ago`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-10T02:21:21+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/320f/live/d064dfd0-f432-11f1-a177-cdd300155b36.jpg",
+    readTime: 10,
+  },
+  {
+    id: "more-teetotallers-more-trade-wars-the-wo-4f119fcb",
+    title: "More teetotallers, more trade wars - the woes facing California's wine industry",
+    titleJa: "More teetotallers, more trade wars - the woes facing California's wine industry",
+    summaryJa: "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
+    bodyOriginal: `More teetotallers, more trade wars - the woes facing California's wine industry
+- Published
+Californian winemaker Martha Stoumen says the impact of President Trump's continuing trade wars on her exports was "immediate, and it definitely hurt".
+In March 2025, in response to US tariffs against Canada, Canadian provinces blocked the sale of American wine. Bottles were removed from shelves, and most Canadians agreed, external with the dramatic move.
+For Stoumen it meant that 10% of her sales disappeared overnight. "People in Quebec were telling me 'we love your wines, but we just can't buy American now'.
+"Today, American wines are still blacklisted in Canada and other countries around the world. It's a real shame for both economies and international relations."
+For the American wine industry the Canadian ban alone resulted in $357m (£275m) of lost sales last year, according to, external industry figures.
+In California, which accounts for 80% of all US wine production, it is part of a continuing perfect storm that had led to falling sales. It has resulted in wineries cutting jobs and even going into bankruptcy protection, while vineyards have been ripped up.
+The most pressing issue is that Americans are drinking less alcohol overall, and less wine specifically.
+Little more than one in two people (54%) now drink in the US, a closely-watched annual survey has found., external The percentage figure for 2026 was the same as for 2025, which was the lowest since 1939.
+Meanwhile, US spending on wine has fallen from a high of $94bn in 2020 to $74.3bn last year, says the State of the US Wine Industry 2026 report., external
+The report blames everything from people aged over 60 having to drink less for health reasons, to young adults either not drinking or choosing beer or other beverages instead.
+At the same time, the continuing cost of living squeeze means that wine lovers in America are having to spend less on their bottles. This has hit sales at producers at the expensive end of the market.
+In recent months, Signorello Estate in Napa, near San Francisco, has been taken over by its bank, and Gundlach Bundschu in neighbouring Sonoma has court-ordered protection from its creditors while it tries to reorganise its finances.
+Yet it is far from all doom and gloom, as a new generation of young winemakers in California are bucking the trend, and seeing their sales rise.
+They are doing this by producing interesting, lighter, more affordable wines, as opposed to the big, glossy, oaky, and very expensive cabernet sauvignon reds that California is particularly known for at the top of the market.
+These up-and-coming winemakers are leasing vineyards and buying in grapes to keep their costs down. This is much cheaper than taking out a huge mortgage to purchase expensive land.
+And they are insisting on organic farming. They then rely on savvy use of social media to tell their story, rather than spending money they don't have on costly marketing campaigns.
+Stoumen is one such producer. Based in the small city of Healdsburg, 70 miles north of San Francisco, she makes a range of organic white, red and rosé wines under her own name, including some from Italian grape varieties that are not typically seen in the US.
+An environmental studies graduate, Stoumen has been making her own wine since 2014. She says she trusted that wine would go in the same direction that food had – towards organic production.
+But when she started out, she says that some established Californian wineries were sceptical. "I was told that natural wine was a ridiculous trend that would go away," she says. "I even had some insults".
+Thankfully Stoumen's hunch has proved to be correct, and her sales continue to grow thanks to excellent reviews, positive word of mouth, and the vocal support of independent wine shops across the US.
+She says she now makes and sells 60,000 bottles a year, and aims to increase that to 120,000. While exports remain on hold, Stoumen says that higher sales across the US have filled the gap.
+Alice Anderson is another young Californian winemaker who is farming organically and says she is enjoying a steady rise in sales. Her small winery and business, Amevive, is based in Santa Barbara County, north of Los Angeles.
+Instead of using chemical insecticides and herbicides she allows sheep and ducks to roam through her vineyards.
+"I don't actually like using the term 'natural wines', as for some it has negative connotations," says Anderson. "I prefer instead to say wines made honestly.
+"But, however you describe them, natural wines have more depth, the grapes are riper, and have better acids, because the soil is allowed to be much healthier."
+She says her sales are continuing to rise thanks to good reviews, and wine fans recommending her bottles to their friends. This is backed by having "pretty content", from visually appealing wine labels that include drawings of animals and other wildlife, to arresting photographs on her website and on social media.
+"And if you are authentic, it makes your story telling much easier," she adds.
+Dawn Davies is a master of wine, which is the highest qualification in the global wine world. She says that small wine producers in California and elsewhere are increasingly able to connect with drinkers because "people are much more willing to go outside their comfort zone than they used to be, and are happy to not just look at big brands".
+Davies adds that some of the famous, established names in Californian wines have increased their prices too much. "Today people are looking at the prices of those brands and saying 'I am not willing to pay that, they are too greedy, it is not worth that'.
+"And people are no longer looking for those big, over oaked styles that made California's Napa region famous in particular."
+Back in Healdsburg, Stoumen explains how her customer base is broken down. "My core customers are millennials [30 to 45-year-olds], and a little bit of gen Z [29 and under].
+"But we do also have a good number of curious boomers [people over 62] who are keen to try something new, fresher, lighter wines."
+Read more global business stories
+- Published26 November
+- Published23 November
+- Published24 September`,
+    bodyJa: `More teetotallers, more trade wars - the woes facing California's wine industry
+- Published
+Californian winemaker Martha Stoumen says the impact of President Trump's continuing trade wars on her exports was "immediate, and it definitely hurt".
+In March 2025, in response to US tariffs against Canada, Canadian provinces blocked the sale of American wine. Bottles were removed from shelves, and most Canadians agreed, external with the dramatic move.
+For Stoumen it meant that 10% of her sales disappeared overnight. "People in Quebec were telling me 'we love your wines, but we just can't buy American now'.
+"Today, American wines are still blacklisted in Canada and other countries around the world. It's a real shame for both economies and international relations."
+For the American wine industry the Canadian ban alone resulted in $357m (£275m) of lost sales last year, according to, external industry figures.
+In California, which accounts for 80% of all US wine production, it is part of a continuing perfect storm that had led to falling sales. It has resulted in wineries cutting jobs and even going into bankruptcy protection, while vineyards have been ripped up.
+The most pressing issue is that Americans are drinking less alcohol overall, and less wine specifically.
+Little more than one in two people (54%) now drink in the US, a closely-watched annual survey has found., external The percentage figure for 2026 was the same as for 2025, which was the lowest since 1939.
+Meanwhile, US spending on wine has fallen from a high of $94bn in 2020 to $74.3bn last year, says the State of the US Wine Industry 2026 report., external
+The report blames everything from people aged over 60 having to drink less for health reasons, to young adults either not drinking or choosing beer or other beverages instead.
+At the same time, the continuing cost of living squeeze means that wine lovers in America are having to spend less on their bottles. This has hit sales at producers at the expensive end of the market.
+In recent months, Signorello Estate in Napa, near San Francisco, has been taken over by its bank, and Gundlach Bundschu in neighbouring Sonoma has court-ordered protection from its creditors while it tries to reorganise its finances.
+Yet it is far from all doom and gloom, as a new generation of young winemakers in California are bucking the trend, and seeing their sales rise.
+They are doing this by producing interesting, lighter, more affordable wines, as opposed to the big, glossy, oaky, and very expensive cabernet sauvignon reds that California is particularly known for at the top of the market.
+These up-and-coming winemakers are leasing vineyards and buying in grapes to keep their costs down. This is much cheaper than taking out a huge mortgage to purchase expensive land.
+And they are insisting on organic farming. They then rely on savvy use of social media to tell their story, rather than spending money they don't have on costly marketing campaigns.
+Stoumen is one such producer. Based in the small city of Healdsburg, 70 miles north of San Francisco, she makes a range of organic white, red and rosé wines under her own name, including some from Italian grape varieties that are not typically seen in the US.
+An environmental studies graduate, Stoumen has been making her own wine since 2014. She says she trusted that wine would go in the same direction that food had – towards organic production.
+But when she started out, she says that some established Californian wineries were sceptical. "I was told that natural wine was a ridiculous trend that would go away," she says. "I even had some insults".
+Thankfully Stoumen's hunch has proved to be correct, and her sales continue to grow thanks to excellent reviews, positive word of mouth, and the vocal support of independent wine shops across the US.
+She says she now makes and sells 60,000 bottles a year, and aims to increase that to 120,000. While exports remain on hold, Stoumen says that higher sales across the US have filled the gap.
+Alice Anderson is another young Californian winemaker who is farming organically and says she is enjoying a steady rise in sales. Her small winery and business, Amevive, is based in Santa Barbara County, north of Los Angeles.
+Instead of using chemical insecticides and herbicides she allows sheep and ducks to roam through her vineyards.
+"I don't actually like using the term 'natural wines', as for some it has negative connotations," says Anderson. "I prefer instead to say wines made honestly.
+"But, however you describe them, natural wines have more depth, the grapes are riper, and have better acids, because the soil is allowed to be much healthier."
+She says her sales are continuing to rise thanks to good reviews, and wine fans recommending her bottles to their friends. This is backed by having "pretty content", from visually appealing wine labels that include drawings of animals and other wildlife, to arresting photographs on her website and on social media.
+"And if you are authentic, it makes your story telling much easier," she adds.
+Dawn Davies is a master of wine, which is the highest qualification in the global wine world. She says that small wine producers in California and elsewhere are increasingly able to connect with drinkers because "people are much more willing to go outside their comfort zone than they used to be, and are happy to not just look at big brands".
+Davies adds that some of the famous, established names in Californian wines have increased their prices too much. "Today people are looking at the prices of those brands and saying 'I am not willing to pay that, they are too greedy, it is not worth that'.
+"And people are no longer looking for those big, over oaked styles that made California's Napa region famous in particular."
+Back in Healdsburg, Stoumen explains how her customer base is broken down. "My core customers are millennials [30 to 45-year-olds], and a little bit of gen Z [29 and under].
+"But we do also have a good number of curious boomers [people over 62] who are keen to try something new, fresher, lighter wines."
+Read more global business stories
+- Published26 November
+- Published23 November
+- Published24 September`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-10T00:00:10+00:00",
+    category: "金融政策",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f60/live/8a4c1b50-f2d7-11f1-99a1-253766e7ad8b.jpg",
+    readTime: 10,
+  },
+  {
+    id: "nvidia-says-in-delayed-10-q-that-sec-doj-d00b9a43",
+    title: "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+    titleJa: "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+    summaryJa: "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
+    bodyOriginal: `Nvidia filed its delayed 10-Q on Wednesday, and disclosed in the report that it's under investigation by the Securities and Exchange Commission, Department of Justice, and Commerce Department, which are looking into ties to various customers, export control compliance and CEO Jensen Huang's relationships and actions.
+The company's finance team was working overnight to meet the latest deadline after Nvidia delayed the filing on Friday, according to a person familiar with the matter who asked not to be named because they weren't authorized to speak publicly.
+In a separate 8-K filing, Nvidia said that after Huang was reinstated, he would take a $1 salary. The report also said that four senior executives, including CFO Colette Kress and general counsel Tim Teter, would each receive $15 million in equity awards.
+Investors had been wary of Nvidia's failure to file the report on time, pushing the stock down further this week. It has plunged 44% since reaching a record in October, and has lost almost all of its gains that followed Huang's return as CEO on Nov. 23. Nvidia shares rose about 1% in extended trading on Wednesday.
+The filing noted that the SEC and multiple state authorities are investigating Nvidia. Entities including the DOJ and Commerce are looking into "matters related to Megaspeed," and other matters, including the board's decisions.
+Nvidia also significantly increased the amount of disclosures related to risks facing the company, including one that noted how important the company's senior staff is.
+"The recent resignation and subsequent reinstatement of our chief executive officer have highlighted these risks and attracted media coverage and shareholder concerns," Nvidia said in its filing, adding that the events could hurt employee morale, investor confidence, and the company's ability to recruit and retain talent.
+The filing also included expanded language about the company's efforts to financially support its customers and the AI infrastructure ecosystem.
+Possible restrictions
+"Investor concerns about the sustainability of spending on AI infrastructure, the ability of our customers to realize returns on their AI investments, and our customers' access to financing to support their spend, may persist or intensify," according to the filing.
+The company also noted that newly issued export controls under the U.S. government could restrict Nvidia sales.
+Nvidia said it's reviewing Taiwan deliveries of its most powerful chips and would self-report any violations of export control rules, viewing potential fines as material. It also said that it would need to conduct additional due diligence and audits on customers, which could result in suspended or cancelled sales.
+"We cannot estimate a reasonably possible loss or range of loss, given the early stage of this matter and uncertainties," Nvidia said in the filing.
+Nvidia said that material weaknesses related to senior management's relationships did not result in a misstatement of previous financials.
+"We have begun implementing measures designed to remediate the material weaknesses," Nvidia said.
+Nvidia noted that one of its investments had a previously unrealized gain of $12.7 billion. That's from the chipmaker's stake in Anthropic, according to a person familiar with the matter. The AI lab went public last month in a record IPO.
+Nvidia typically publishes its quarterly filing alongside its earnings report. But for the latest quarter Nvidia's earnings were on Nov. 17, days after Huang had resigned following news that he'd had an affair with a subordinate and a woman who worked for an Nvidia customer that is alleged to have smuggled chips to China. Nvidia said at the time it planned to file the report "in the coming weeks."
+Huang was reinstated on Nov. 23, and CFO Colette Kress told a banking conference a week later that Nvidia planned to file the 10-Q on time, saying the company was working on its risk factor disclosures.
+But on Friday, Nvidia said it needed a five-day extension in a late-filing notice to the SEC because the company had identified "material weaknesses" in its internal controls over financial reporting.
+It was the first time Nvidia has failed to submit its quarterly filing on time since September 2006, when the board's audit committee was reviewing Nvidia's stock-option rules.
+Nvidia said last week its senior management had failed to "set an appropriate tone at the top" related to self-reporting relationships. It also said it was investigating Ajay Puri, Nvidia's former sales lead, who had been in a relationship with a sales executive at Supermicro, a major Nvidia customer. Puri retired from Nvidia earlier this year.
+Nvidia said that while the material weaknesses didn't result in a restatement of Nvidia's financials, investors could no longer rely on the company auditor's conclusions from its annual report.
+Huang also faced two days of hearings in Washington, D.C. last week on the company's efforts to prevent its chips from being used in China or by Chinese companies. Nvidia said in Wednesday's filing that ongoing government investigations could cost money, disrupt operations, and divert the time and attention of management.
+Nvidia also maintained the way it reports sales by region, even after congressional pressure. Between China (including Hong Kong) and Taiwan, revenue in that region totaled $41.35 billion in the quarter, or 36% of overall sales. Nvidia's top five direct customers in Taiwan presented 91% of regional revenue during the third quarter.
+The U.S. was Nvidia's biggest market during the quarter, with $72.9 billion in sales. Nvidia said its five largest direct customers in the U.S. comprised 76% of its revenue in the region, down from 85% in the same quarter last year.
+The disclosures in Wednesday's filing are likely to be closely examined by the SEC and in lawsuits, given the issues with Nvidia in recent weeks, said Columbia Business School professor Kathryn Harrigan.
+"Missing a deadline like this is pretty significant," Harrigan said in an interview.
+—CNBC's Lora Kolodny contributed to this report.`,
+    bodyJa: `Nvidia filed its delayed 10-Q on Wednesday, and disclosed in the report that it's under investigation by the Securities and Exchange Commission, Department of Justice, and Commerce Department, which are looking into ties to various customers, export control compliance and CEO Jensen Huang's relationships and actions.
+The company's finance team was working overnight to meet the latest deadline after Nvidia delayed the filing on Friday, according to a person familiar with the matter who asked not to be named because they weren't authorized to speak publicly.
+In a separate 8-K filing, Nvidia said that after Huang was reinstated, he would take a $1 salary. The report also said that four senior executives, including CFO Colette Kress and general counsel Tim Teter, would each receive $15 million in equity awards.
+Investors had been wary of Nvidia's failure to file the report on time, pushing the stock down further this week. It has plunged 44% since reaching a record in October, and has lost almost all of its gains that followed Huang's return as CEO on Nov. 23. Nvidia shares rose about 1% in extended trading on Wednesday.
+The filing noted that the SEC and multiple state authorities are investigating Nvidia. Entities including the DOJ and Commerce are looking into "matters related to Megaspeed," and other matters, including the board's decisions.
+Nvidia also significantly increased the amount of disclosures related to risks facing the company, including one that noted how important the company's senior staff is.
+"The recent resignation and subsequent reinstatement of our chief executive officer have highlighted these risks and attracted media coverage and shareholder concerns," Nvidia said in its filing, adding that the events could hurt employee morale, investor confidence, and the company's ability to recruit and retain talent.
+The filing also included expanded language about the company's efforts to financially support its customers and the AI infrastructure ecosystem.
+Possible restrictions
+"Investor concerns about the sustainability of spending on AI infrastructure, the ability of our customers to realize returns on their AI investments, and our customers' access to financing to support their spend, may persist or intensify," according to the filing.
+The company also noted that newly issued export controls under the U.S. government could restrict Nvidia sales.
+Nvidia said it's reviewing Taiwan deliveries of its most powerful chips and would self-report any violations of export control rules, viewing potential fines as material. It also said that it would need to conduct additional due diligence and audits on customers, which could result in suspended or cancelled sales.
+"We cannot estimate a reasonably possible loss or range of loss, given the early stage of this matter and uncertainties," Nvidia said in the filing.
+Nvidia said that material weaknesses related to senior management's relationships did not result in a misstatement of previous financials.
+"We have begun implementing measures designed to remediate the material weaknesses," Nvidia said.
+Nvidia noted that one of its investments had a previously unrealized gain of $12.7 billion. That's from the chipmaker's stake in Anthropic, according to a person familiar with the matter. The AI lab went public last month in a record IPO.
+Nvidia typically publishes its quarterly filing alongside its earnings report. But for the latest quarter Nvidia's earnings were on Nov. 17, days after Huang had resigned following news that he'd had an affair with a subordinate and a woman who worked for an Nvidia customer that is alleged to have smuggled chips to China. Nvidia said at the time it planned to file the report "in the coming weeks."
+Huang was reinstated on Nov. 23, and CFO Colette Kress told a banking conference a week later that Nvidia planned to file the 10-Q on time, saying the company was working on its risk factor disclosures.
+But on Friday, Nvidia said it needed a five-day extension in a late-filing notice to the SEC because the company had identified "material weaknesses" in its internal controls over financial reporting.
+It was the first time Nvidia has failed to submit its quarterly filing on time since September 2006, when the board's audit committee was reviewing Nvidia's stock-option rules.
+Nvidia said last week its senior management had failed to "set an appropriate tone at the top" related to self-reporting relationships. It also said it was investigating Ajay Puri, Nvidia's former sales lead, who had been in a relationship with a sales executive at Supermicro, a major Nvidia customer. Puri retired from Nvidia earlier this year.
+Nvidia said that while the material weaknesses didn't result in a restatement of Nvidia's financials, investors could no longer rely on the company auditor's conclusions from its annual report.
+Huang also faced two days of hearings in Washington, D.C. last week on the company's efforts to prevent its chips from being used in China or by Chinese companies. Nvidia said in Wednesday's filing that ongoing government investigations could cost money, disrupt operations, and divert the time and attention of management.
+Nvidia also maintained the way it reports sales by region, even after congressional pressure. Between China (including Hong Kong) and Taiwan, revenue in that region totaled $41.35 billion in the quarter, or 36% of overall sales. Nvidia's top five direct customers in Taiwan presented 91% of regional revenue during the third quarter.
+The U.S. was Nvidia's biggest market during the quarter, with $72.9 billion in sales. Nvidia said its five largest direct customers in the U.S. comprised 76% of its revenue in the region, down from 85% in the same quarter last year.
+The disclosures in Wednesday's filing are likely to be closely examined by the SEC and in lawsuits, given the issues with Nvidia in recent weeks, said Columbia Business School professor Kathryn Harrigan.
+"Missing a deadline like this is pretty significant," Harrigan said in an interview.
+—CNBC's Lora Kolodny contributed to this report.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+    publishedAt: "2026-12-09T23:53:13+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "here-are-the-five-key-takeaways-from-the-f3890316",
+    title: "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+    titleJa: "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+    summaryJa: "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
+    bodyOriginal: `The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase, and Chairman Kevin Warsh dropped a few clues about his thinking and what's ahead for the central bank.
+Here's a look at five key takeaways from the day's proceedings:
+A hawkish hike surprise: While the rate increase was fully baked into the markets, a nod toward two more hikes in 2027 — and a potential third — was at least a little bit of a surprise given recent labor market softness and a rising conviction that inflation could be on the run.
+Sorry, Mr. President: The decision saw some 11th-hour drama after CNBC broke a story that Natalie Harp, a close confidante of President Donald Trump, emailed members of the Fed Board of Governors — excluding Warsh — to press the case for lower rates. Not only did the Fed hike, it reaffirmed a clear message that presidential pressure does not apply. Warsh, meanwhile, seemed unaffected. "The president, leaders in Congress, the Treasury secretary, they can express their views on a whole range of matters, including monetary policy. It doesn't upset me, trouble me. I'm interested in their views."
+The economy is all good, thank you: Warsh spoke at some pretty serious length in the opening statement of his news conference, and much of the talk touted economic virility. Even with a low level of payroll growth, the chairman said the labor market was doing fine. Warsh said the economy is expanding "at a strong pace," though he did note rising uncertainty "owing in part to geopolitical developments."
+Except for inflation: Indeed, inflation remains economic Public Enemy No. 1 in Warsh's book, and he restated the Fed's pledge to get it under control. Inflation "erodes people's sense of well-being, making it among the most regressive and unfair burdens for our fellow Americans. Well, we at the Fed are working to do something about it," he said.
+Communication breakdown: Warsh has made no secret of his disdain for the way the central bank has traditionally indicated its thinking and broadcast its policy intentions. From his refusal to participate in the "dot plot" of rate expectations to his approach to the post-meeting news conference, Warsh has been a communication critic. Near the end of the parley with reporters Wednesday afternoon, he delivered vague signs of what's to come, declining to commit to regular news conferences in 2027 and noting, "I'll have more to say about communications and that strategy early next year."
+They said it:
+"The Fed did what everyone expected and hiked rates 25 [basis points]. (I say "everyone", but the President was hoping for a rate CUT, especially after he wrote to the FOMC demanding such a move. Traitors!)" — Dario Perkins, managing director of global macro at TS Lombard.
+Warsh "went out of his way this time to say inflation harms Main Street and erodes 'people's sense of well-being.' Warsh appears to be trying to counter President Trump's rhetoric calling for lower rates to help the economy and affordability pressures." — Heather Long, chief economist, Navy Federal Credit Union.
+"Many market participants are drawing parallels to the 2018 hiking cycle and suggesting the Fed could be making a mistake. Markets might decline because of higher rates, but that doesn't mean the Fed has made a mistake. A major difference between now and 2018 is that inflation continues to run well above target, and the Fed failing to act and losing further credibility would be the real mistake and much more costly in the long run." — Lon Erickson, portfolio manager at Thornburg Investment Management.`,
+    bodyJa: `The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase, and Chairman Kevin Warsh dropped a few clues about his thinking and what's ahead for the central bank.
+Here's a look at five key takeaways from the day's proceedings:
+A hawkish hike surprise: While the rate increase was fully baked into the markets, a nod toward two more hikes in 2027 — and a potential third — was at least a little bit of a surprise given recent labor market softness and a rising conviction that inflation could be on the run.
+Sorry, Mr. President: The decision saw some 11th-hour drama after CNBC broke a story that Natalie Harp, a close confidante of President Donald Trump, emailed members of the Fed Board of Governors — excluding Warsh — to press the case for lower rates. Not only did the Fed hike, it reaffirmed a clear message that presidential pressure does not apply. Warsh, meanwhile, seemed unaffected. "The president, leaders in Congress, the Treasury secretary, they can express their views on a whole range of matters, including monetary policy. It doesn't upset me, trouble me. I'm interested in their views."
+The economy is all good, thank you: Warsh spoke at some pretty serious length in the opening statement of his news conference, and much of the talk touted economic virility. Even with a low level of payroll growth, the chairman said the labor market was doing fine. Warsh said the economy is expanding "at a strong pace," though he did note rising uncertainty "owing in part to geopolitical developments."
+Except for inflation: Indeed, inflation remains economic Public Enemy No. 1 in Warsh's book, and he restated the Fed's pledge to get it under control. Inflation "erodes people's sense of well-being, making it among the most regressive and unfair burdens for our fellow Americans. Well, we at the Fed are working to do something about it," he said.
+Communication breakdown: Warsh has made no secret of his disdain for the way the central bank has traditionally indicated its thinking and broadcast its policy intentions. From his refusal to participate in the "dot plot" of rate expectations to his approach to the post-meeting news conference, Warsh has been a communication critic. Near the end of the parley with reporters Wednesday afternoon, he delivered vague signs of what's to come, declining to commit to regular news conferences in 2027 and noting, "I'll have more to say about communications and that strategy early next year."
+They said it:
+"The Fed did what everyone expected and hiked rates 25 [basis points]. (I say "everyone", but the President was hoping for a rate CUT, especially after he wrote to the FOMC demanding such a move. Traitors!)" — Dario Perkins, managing director of global macro at TS Lombard.
+Warsh "went out of his way this time to say inflation harms Main Street and erodes 'people's sense of well-being.' Warsh appears to be trying to counter President Trump's rhetoric calling for lower rates to help the economy and affordability pressures." — Heather Long, chief economist, Navy Federal Credit Union.
+"Many market participants are drawing parallels to the 2018 hiking cycle and suggesting the Fed could be making a mistake. Markets might decline because of higher rates, but that doesn't mean the Fed has made a mistake. A major difference between now and 2018 is that inflation continues to run well above target, and the Fed failing to act and losing further credibility would be the real mistake and much more costly in the long run." — Lon Erickson, portfolio manager at Thornburg Investment Management.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+    publishedAt: "2026-12-09T22:10:57+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
+    readTime: 9,
+  },
+  {
+    id: "federal-reserve-hikes-us-interest-rate-a-75233cfb",
+    title: "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+    titleJa: "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+    summaryJa: "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+    bodyOriginal: `Federal Reserve hikes US interest rate and signals further rises likely in 2027
+- Published
+The US Federal Reserve has hiked interest rates and signalled more increases are likely despite pressure from President Donald Trump to lower them instead.
+It raised rates to between 4% and 4.25% as inflation remains above its target, with Fed chair Kevin Warsh saying the central bank is serious about reducing inflation.
+"We needed more action. That's why we voted unanimously to raise rates," Warsh said.
+Reacting to the rate rise, Trump said the Fed was "doing everything possible to kill the potentially Greatest Economy in the History of America".
+Warsh said the US economy was strong and consumer spending remained resilient despite geopolitical uncertainty, with the jobs market seeing close to full employment.
+A strong economy needs lower inflation, he added.
+"In a vigorous, resilient economy, quite near full employment, our aim is to make this period of expansion longer, more durable, and more far-reaching," he said.
+Higher inflation hurts consumers, eroding their sense of wellbeing and "making it among the most aggressive and unfair burdens for our fellow Americans".
+"Consumers are showing their resilience, and they will be the biggest beneficiaries of lower inflation," Warsh said.
+Prices rose by 3.8% in the year to October - nearly double the Fed's target of 2%.
+Most members of the central bank's Open Market Committee think two or three more rate rises will be needed to bring inflation down.
+Eight of the committee members think interest rates will need to rise as high as 4.75%-5% to get inflation under control next year, according to its latest economic projections, while another nine foresee a peak of 4.5%-4.75%. Just one member has pencilled in cuts.
+Michael Pearce, Oxford Economics' chief US economist, said that while today's increase was expected, the projections for next year were a surprise.
+"In the near term, the key uncertainty is disagreement over how quickly to deliver rate hikes," he says.
+Kit Rees, investment strategist at Quilter, said inflation remains "stuck". She pointed to the AI boom underpinning the strength of the US economy.
+But she said the Fed will look at whether the potential for more regulation of the technology, particularly the rollout of data centres, could hit economic growth.
+"For now, though, the economy remains just about robust enough to keep ploughing on in the face of rate hikes."
+Trump comments don't upset Warsh
+Trump has repeatedly urged the Fed to lower rates.
+Following the rate decision, Trump said lower rates would help the US government pay down debt.
+In a post on Truth Social, Trump said the Fed has got the "inflation 'yips', and don't realise that SUCCESS does not cause Inflation, STUPIDITY does. LET OUR COUNTRY GROW LIKE NEVER BEFORE!"
+Earlier, Trump also shared more direct thoughts with people within the Fed.
+Warsh said several of his colleagues received emails from the US president calling for reductions.
+The Fed chair said the contents of the email reflected what Trump has said publicly and that the decision to hike rates was not intended as a message to the president.
+The Fed chair and the president speak regularly, Warsh said, adding that the pair have a good relationship and he welcomed views from a variety of people.
+"I said that we would be independent in the conduct of monetary policy, and that's exactly what we've been. But I want to maybe offer one other point: independent does not mean isolated," he said.
+"The president, leaders in Congress, the treasury secretary, they can express their views on a whole range of matters, including monetary policy. That doesn't upset me, trouble me. I'm interested in their views."
+- Published5 hours ago`,
+    bodyJa: `Federal Reserve hikes US interest rate and signals further rises likely in 2027
+- Published
+The US Federal Reserve has hiked interest rates and signalled more increases are likely despite pressure from President Donald Trump to lower them instead.
+It raised rates to between 4% and 4.25% as inflation remains above its target, with Fed chair Kevin Warsh saying the central bank is serious about reducing inflation.
+"We needed more action. That's why we voted unanimously to raise rates," Warsh said.
+Reacting to the rate rise, Trump said the Fed was "doing everything possible to kill the potentially Greatest Economy in the History of America".
+Warsh said the US economy was strong and consumer spending remained resilient despite geopolitical uncertainty, with the jobs market seeing close to full employment.
+A strong economy needs lower inflation, he added.
+"In a vigorous, resilient economy, quite near full employment, our aim is to make this period of expansion longer, more durable, and more far-reaching," he said.
+Higher inflation hurts consumers, eroding their sense of wellbeing and "making it among the most aggressive and unfair burdens for our fellow Americans".
+"Consumers are showing their resilience, and they will be the biggest beneficiaries of lower inflation," Warsh said.
+Prices rose by 3.8% in the year to October - nearly double the Fed's target of 2%.
+Most members of the central bank's Open Market Committee think two or three more rate rises will be needed to bring inflation down.
+Eight of the committee members think interest rates will need to rise as high as 4.75%-5% to get inflation under control next year, according to its latest economic projections, while another nine foresee a peak of 4.5%-4.75%. Just one member has pencilled in cuts.
+Michael Pearce, Oxford Economics' chief US economist, said that while today's increase was expected, the projections for next year were a surprise.
+"In the near term, the key uncertainty is disagreement over how quickly to deliver rate hikes," he says.
+Kit Rees, investment strategist at Quilter, said inflation remains "stuck". She pointed to the AI boom underpinning the strength of the US economy.
+But she said the Fed will look at whether the potential for more regulation of the technology, particularly the rollout of data centres, could hit economic growth.
+"For now, though, the economy remains just about robust enough to keep ploughing on in the face of rate hikes."
+Trump comments don't upset Warsh
+Trump has repeatedly urged the Fed to lower rates.
+Following the rate decision, Trump said lower rates would help the US government pay down debt.
+In a post on Truth Social, Trump said the Fed has got the "inflation 'yips', and don't realise that SUCCESS does not cause Inflation, STUPIDITY does. LET OUR COUNTRY GROW LIKE NEVER BEFORE!"
+Earlier, Trump also shared more direct thoughts with people within the Fed.
+Warsh said several of his colleagues received emails from the US president calling for reductions.
+The Fed chair said the contents of the email reflected what Trump has said publicly and that the decision to hike rates was not intended as a message to the president.
+The Fed chair and the president speak regularly, Warsh said, adding that the pair have a good relationship and he welcomed views from a variety of people.
+"I said that we would be independent in the conduct of monetary policy, and that's exactly what we've been. But I want to maybe offer one other point: independent does not mean isolated," he said.
+"The president, leaders in Congress, the treasury secretary, they can express their views on a whole range of matters, including monetary policy. That doesn't upset me, trouble me. I'm interested in their views."
+- Published5 hours ago`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-09T21:02:37+00:00",
+    category: "金融政策",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcf2/live/bf058e30-f41c-11f1-90a5-01f102bdb52c.jpg",
+    readTime: 9,
+  },
+  {
+    id: "ni-numbers-and-account-information-stole-b5de3048",
+    title: "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+    titleJa: "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+    summaryJa: "Other personal information including names and dates of birth was compromised in the incident.",
+    bodyOriginal: `NI numbers and account information stolen in Hargreaves Lansdown cyber-attack
+- Published
+UK financial services giant Hargreaves Lansdown says an unauthorised third party has obtained some client data, including National Insurance (NI) numbers.
+A spokesperson told the BBC that money and investments were "safe". Other personal information of some clients, including names and dates of birth, were accessed.
+Hargreaves Lansdown is the UK's largest direct-to-consumer investment platform, used by people to buy and sell investments such as shares. According to its website, it is used by more than two million people.
+The spokesperson said the investment firm had found "no evidence" that "bank account details, copies of identity documents or client passwords" had been stolen.
+The incident has been "contained and resolved", they added, with "no ongoing unauthorised access". They added that relevant authorities had been notified.
+Clients are being contacted directly with information on how they may have been affected and any steps they should take.
+An email seen by the BBC, sent from Hargreaves Lansdown to an affected customer, said contact information and "account information such as balances of holdings" had also been stolen.
+The email warned customers to be wary of unexpected communication claiming to be from the firm, and that it would never ask them to disclose details such as login credentials or ask for money to be moved to another account.
+It said it had arranged "free access" to an online credit and identity monitoring service for affected clients "to provide additional protection".
+The Information Commissioner's Office confirmed it had received a breach report. It advised customers to check for updates from Hargreaves Lansdown and follow advice from them.
+A spokesperson added: "We understand that these incidents can be concerning for the public."
+Sam Richardson, editor of Which? Money, said it was "deeply worrying that such a well-known financial institution has been the subject of a hack in which personal data has been lost".
+He said it was "essential" for the firm to provide "clear and timely updates to affected customers", adding that clients would "undoubtedly be worried about the impact of their personal data falling into the hands of hackers".
+In March, Hargreaves Lansdown was hit by technical issues which affected thousands of clients trying to use the mobile app and website.
+'Collective action'
+Marijus Briedis, chief technology officer at NordVPN, said the knowledge of how much someone had invested, as well as their personal details, set up a "dream scenario for cybercriminals".
+"Hargreaves Lansdown has reassured people that their money and investments are safe, but stolen information can remain useful to criminals for years," he said.
+"You can change a password, but your date of birth and National Insurance number stay with you for life."
+The news of the incident comes the same day the government announced plans to give police and courts new powers to block cyber-crime suspects from certain online activity.
+Setting out the plan in East London, security minister Dan Jarvis said: "We have seen the cost of cyber-attacks to businesses across the country, from major British brands having to halt operations, to swathes of start-ups crippled before they have a chance to thrive."
+He said the issue was a "shared responsibility that demands collective action".
+On 26 November, the Department of Work and Pensions was hit by a cyber-attack, which Prime Minister Andy Burnham later told MPs was probably carried out using AI tools.
+Millions were without access to online pensions and benefits systems for several days after the government was forced to take platforms offline as a precautionary measure.
+Get in touch
+How have you been affected by the issues raised in this story? Get in touch.
+Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.`,
+    bodyJa: `NI numbers and account information stolen in Hargreaves Lansdown cyber-attack
+- Published
+UK financial services giant Hargreaves Lansdown says an unauthorised third party has obtained some client data, including National Insurance (NI) numbers.
+A spokesperson told the BBC that money and investments were "safe". Other personal information of some clients, including names and dates of birth, were accessed.
+Hargreaves Lansdown is the UK's largest direct-to-consumer investment platform, used by people to buy and sell investments such as shares. According to its website, it is used by more than two million people.
+The spokesperson said the investment firm had found "no evidence" that "bank account details, copies of identity documents or client passwords" had been stolen.
+The incident has been "contained and resolved", they added, with "no ongoing unauthorised access". They added that relevant authorities had been notified.
+Clients are being contacted directly with information on how they may have been affected and any steps they should take.
+An email seen by the BBC, sent from Hargreaves Lansdown to an affected customer, said contact information and "account information such as balances of holdings" had also been stolen.
+The email warned customers to be wary of unexpected communication claiming to be from the firm, and that it would never ask them to disclose details such as login credentials or ask for money to be moved to another account.
+It said it had arranged "free access" to an online credit and identity monitoring service for affected clients "to provide additional protection".
+The Information Commissioner's Office confirmed it had received a breach report. It advised customers to check for updates from Hargreaves Lansdown and follow advice from them.
+A spokesperson added: "We understand that these incidents can be concerning for the public."
+Sam Richardson, editor of Which? Money, said it was "deeply worrying that such a well-known financial institution has been the subject of a hack in which personal data has been lost".
+He said it was "essential" for the firm to provide "clear and timely updates to affected customers", adding that clients would "undoubtedly be worried about the impact of their personal data falling into the hands of hackers".
+In March, Hargreaves Lansdown was hit by technical issues which affected thousands of clients trying to use the mobile app and website.
+'Collective action'
+Marijus Briedis, chief technology officer at NordVPN, said the knowledge of how much someone had invested, as well as their personal details, set up a "dream scenario for cybercriminals".
+"Hargreaves Lansdown has reassured people that their money and investments are safe, but stolen information can remain useful to criminals for years," he said.
+"You can change a password, but your date of birth and National Insurance number stay with you for life."
+The news of the incident comes the same day the government announced plans to give police and courts new powers to block cyber-crime suspects from certain online activity.
+Setting out the plan in East London, security minister Dan Jarvis said: "We have seen the cost of cyber-attacks to businesses across the country, from major British brands having to halt operations, to swathes of start-ups crippled before they have a chance to thrive."
+He said the issue was a "shared responsibility that demands collective action".
+On 26 November, the Department of Work and Pensions was hit by a cyber-attack, which Prime Minister Andy Burnham later told MPs was probably carried out using AI tools.
+Millions were without access to online pensions and benefits systems for several days after the government was forced to take platforms offline as a precautionary measure.
+Get in touch
+How have you been affected by the issues raised in this story? Get in touch.
+Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-09T19:19:54+00:00",
+    category: "金融政策",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9bba/live/ba06fef0-f3ef-11f1-b8ff-c92a45682c89.jpg",
+    readTime: 10,
+  },
+  {
+    id: "businesses-told-to-patch-systems-over-vu-c2bfdd71",
+    title: "Businesses told to patch systems over vulnerability in Microsoft software",
+    titleJa: "Businesses told to patch systems over vulnerability in Microsoft software",
+    summaryJa: "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+    bodyOriginal: `Businesses told to patch systems over vulnerability in Microsoft software
+- Published
+Businesses in the UK have been told to take "immediate action" over a "critical vulnerability" with a Microsoft software platform.
+The National Cyber Security Centre said the weakness with Microsoft .Net Framework could allow malicious actors to remotely execute code on a computer.
+It said it was aware of "active exploitation" of the vulnerability.
+The .Net Framework is a ready-made layer of computer code, allowing developers to more quickly and easily create websites and applications that run online.
+It has been widely used by web developers for years since its release by Microsoft in the early 2000s.
+Microsoft has told customers to apply the latest security update to servers running affected versions of .Net "as soon as possible".
+It said the vulnerability impacted .Net Framework versions 3.5, 4.6.2, 4.7, 4.7.1, 4.7.2, 4.8 and 4.8.1.
+The central fear over the .Net vulnerability is websites and applications being attacked through what's referred to as "code injection".
+That process includes a hacker or another unauthorized entity breaching a web platform or tool and essentially rewriting the code to take control.
+Cyber security firm Huntress said it had seen more than 500 servers across 465 businesses, external impacted by efforts to exploit the flaw.
+And the Internet Storm Center, which monitors cyber threats, raised the threat level to "yellow" - warning it was "extremely dangerous".
+"It is a reminder, not that we need one, of the volume of activity that we are currently experiencing with regard to cyber criminality," security minister Dan Jarvis told Radio 4's PM.
+"The prime minister is particularly keen to use the chairship of the G20 to make sure that collectively with our international allies we are best-placed to guard against the nature of the threat that undoubtedly we are facing and will continue to face in the future."
+Microsoft credited vulnerability researcher Adam Kues with finding the flaw.
+He wrote in a blog post, external that he used OpenAI's frontier AI model Daybreak to identify the issue.
+Kues did not publish a detailed technical explanation of how the vulnerability works due to how "easy-to-exploit" it is, as well as the widespread use of the Microsoft software it targets.
+It comes the day after Microsoft President Brad Smith told the BBC the world was on "borrowed time" with AI safety.
+"When we talk to people who work in the labs, they worry that what they're creating for 2027 is even more powerful than what they created for 2026 and it will be even more difficult to control," he told BBC Radio 4's World at One.
+"I think the fundamental question for all of us is, are we going to wait for something truly catastrophic to happen, or will we act before there is this kind of accident?"
+Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.`,
+    bodyJa: `Businesses told to patch systems over vulnerability in Microsoft software
+- Published
+Businesses in the UK have been told to take "immediate action" over a "critical vulnerability" with a Microsoft software platform.
+The National Cyber Security Centre said the weakness with Microsoft .Net Framework could allow malicious actors to remotely execute code on a computer.
+It said it was aware of "active exploitation" of the vulnerability.
+The .Net Framework is a ready-made layer of computer code, allowing developers to more quickly and easily create websites and applications that run online.
+It has been widely used by web developers for years since its release by Microsoft in the early 2000s.
+Microsoft has told customers to apply the latest security update to servers running affected versions of .Net "as soon as possible".
+It said the vulnerability impacted .Net Framework versions 3.5, 4.6.2, 4.7, 4.7.1, 4.7.2, 4.8 and 4.8.1.
+The central fear over the .Net vulnerability is websites and applications being attacked through what's referred to as "code injection".
+That process includes a hacker or another unauthorized entity breaching a web platform or tool and essentially rewriting the code to take control.
+Cyber security firm Huntress said it had seen more than 500 servers across 465 businesses, external impacted by efforts to exploit the flaw.
+And the Internet Storm Center, which monitors cyber threats, raised the threat level to "yellow" - warning it was "extremely dangerous".
+"It is a reminder, not that we need one, of the volume of activity that we are currently experiencing with regard to cyber criminality," security minister Dan Jarvis told Radio 4's PM.
+"The prime minister is particularly keen to use the chairship of the G20 to make sure that collectively with our international allies we are best-placed to guard against the nature of the threat that undoubtedly we are facing and will continue to face in the future."
+Microsoft credited vulnerability researcher Adam Kues with finding the flaw.
+He wrote in a blog post, external that he used OpenAI's frontier AI model Daybreak to identify the issue.
+Kues did not publish a detailed technical explanation of how the vulnerability works due to how "easy-to-exploit" it is, as well as the widespread use of the Microsoft software it targets.
+It comes the day after Microsoft President Brad Smith told the BBC the world was on "borrowed time" with AI safety.
+"When we talk to people who work in the labs, they worry that what they're creating for 2027 is even more powerful than what they created for 2026 and it will be even more difficult to control," he told BBC Radio 4's World at One.
+"I think the fundamental question for all of us is, are we going to wait for something truly catastrophic to happen, or will we act before there is this kind of accident?"
+Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-09T19:05:08+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/432f/live/05be2300-f3f5-11f1-b8ff-c92a45682c89.jpg",
+    readTime: 7,
+  },
+  {
+    id: "megaspeed-denies-links-to-man-accused-of-f601d82d",
+    title: "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+    titleJa: "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+    summaryJa: "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
+    bodyOriginal: `Megaspeed denies links to man accused of diverting Nvidia chips to China
+- Published
+Megaspeed has denied it has any ties to a man accused of smuggling billions of dollars worth of Nvidia chips into China.
+The Singaporean technology firm is at the centre of the ongoing scandal surrounding Nvidia and its chief executive Jensen Huang - who had an affair with its former executive, a suspected Chinese intelligence asset.
+US federal attorneys on Monday charged a Chinese national, Shuwei "Sam" Shao, with diverting Nvidia chips on behalf of Megaspeed for the benefit of its customers in China.
+Tan Yong Pong, Megaspeed's chairman and chief executive, rejected the claims, saying the firm had "never authorised Shao to act on its behalf in any capacity".
+Pong went on to state: "Any activities conducted by Shao under the name of Megaspeed are entirely unrelated to the company."
+Megaspeed was a little known firm based in Singapore until October, when allegations about Alice Huang working for China and her personal involvement with Jensen Huang became public.
+Jensen Huang has already sat through days of private and public testimony over his extramarital affair with Alice Huang, saying he knew little about her or Megaspeed.
+However, Huang said last week he did not believe Megaspeed had ever diverted Nvidia chips to entities in China.
+"We know our customers, and we don't sell to customers who divert, or would divert," he said.
+US attorneys made clear they disagreed with that assessment, referring to Megaspeed as a company "that purports to provide legitimate cloud computing services but also facilitates the diversion of export-controlled technology to China".
+As for Megaspeed, it had earlier distanced itself from Alice Huang, saying last month that she left the firm in 2025.
+Pong suggested on Tuesday that Megaspeed may pursue its own legal action against Shao, noting the company could "seek remedies against Shao for any losses or damages caused to the Company as a result of his unauthorised or unlawful use of the Company's name".
+"The company is undertaking an internal investigation and is committed to fully cooperating with the US government," Pong added.
+In an unsealed indictment of Shao, US attorneys for the Department of Justice in New York said he had worked since at least 2024 to purchase 1,000 or more computer servers containing Nvidia chips.
+He did so with the help of two other men, Yih-Shyan "Wally" Liaw and Ruei-Tsang "Steven" Chang. Liaw co-founded and was a top executive of Super Micro Computer Inc., a company based in Silicon Valley that manufactures computer servers. Chang was a sales manager in Taiwan for the company.
+The value of the purchases Shao allegedly facilitated was at least $2.5 billion, US attorneys said.
+The Nvidia chips within the servers were barred under US export laws from being sold to any entity within China.
+However, Shao, Liaw and Chang allegedly conspired to make it appear as though the computer servers that had been purchased were to be used in the US.
+They set up "dummy" servers that could pass inspections by representatives of Supermicro, which had previously refused to sell directly to Megaspeed due to compliance issues.
+"In fact the actual servers had already been unlawfully shipped to China," the US attorneys said on Tuesday.
+The US attorneys also claimed that Liaw, the Supermicro executive, admitted in private messages that Megaspeed was the "downstream buyer" of the transactions taking place through Shao.`,
+    bodyJa: `Megaspeed denies links to man accused of diverting Nvidia chips to China
+- Published
+Megaspeed has denied it has any ties to a man accused of smuggling billions of dollars worth of Nvidia chips into China.
+The Singaporean technology firm is at the centre of the ongoing scandal surrounding Nvidia and its chief executive Jensen Huang - who had an affair with its former executive, a suspected Chinese intelligence asset.
+US federal attorneys on Monday charged a Chinese national, Shuwei "Sam" Shao, with diverting Nvidia chips on behalf of Megaspeed for the benefit of its customers in China.
+Tan Yong Pong, Megaspeed's chairman and chief executive, rejected the claims, saying the firm had "never authorised Shao to act on its behalf in any capacity".
+Pong went on to state: "Any activities conducted by Shao under the name of Megaspeed are entirely unrelated to the company."
+Megaspeed was a little known firm based in Singapore until October, when allegations about Alice Huang working for China and her personal involvement with Jensen Huang became public.
+Jensen Huang has already sat through days of private and public testimony over his extramarital affair with Alice Huang, saying he knew little about her or Megaspeed.
+However, Huang said last week he did not believe Megaspeed had ever diverted Nvidia chips to entities in China.
+"We know our customers, and we don't sell to customers who divert, or would divert," he said.
+US attorneys made clear they disagreed with that assessment, referring to Megaspeed as a company "that purports to provide legitimate cloud computing services but also facilitates the diversion of export-controlled technology to China".
+As for Megaspeed, it had earlier distanced itself from Alice Huang, saying last month that she left the firm in 2025.
+Pong suggested on Tuesday that Megaspeed may pursue its own legal action against Shao, noting the company could "seek remedies against Shao for any losses or damages caused to the Company as a result of his unauthorised or unlawful use of the Company's name".
+"The company is undertaking an internal investigation and is committed to fully cooperating with the US government," Pong added.
+In an unsealed indictment of Shao, US attorneys for the Department of Justice in New York said he had worked since at least 2024 to purchase 1,000 or more computer servers containing Nvidia chips.
+He did so with the help of two other men, Yih-Shyan "Wally" Liaw and Ruei-Tsang "Steven" Chang. Liaw co-founded and was a top executive of Super Micro Computer Inc., a company based in Silicon Valley that manufactures computer servers. Chang was a sales manager in Taiwan for the company.
+The value of the purchases Shao allegedly facilitated was at least $2.5 billion, US attorneys said.
+The Nvidia chips within the servers were barred under US export laws from being sold to any entity within China.
+However, Shao, Liaw and Chang allegedly conspired to make it appear as though the computer servers that had been purchased were to be used in the US.
+They set up "dummy" servers that could pass inspections by representatives of Supermicro, which had previously refused to sell directly to Megaspeed due to compliance issues.
+"In fact the actual servers had already been unlawfully shipped to China," the US attorneys said on Tuesday.
+The US attorneys also claimed that Liaw, the Supermicro executive, admitted in private messages that Megaspeed was the "downstream buyer" of the transactions taking place through Shao.`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-09T17:45:48+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/128c/live/34719bb0-f3ef-11f1-b8ff-c92a45682c89.jpg",
+    readTime: 9,
+  },
+  {
     id: "auto-giant-stellantis-shares-hit-lowest-2a4727bd",
     title: "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
     titleJa: "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
@@ -2029,500 +2559,6 @@ Related topics
     category: "金融政策",
     imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c044/live/59b54cc0-ee34-11f1-9d3a-1beaa81e5006.jpg",
     readTime: 7,
-  },
-  {
-    id: "no-evidence-huang-nvidia-committed-a-cri-fd12d868",
-    title: "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
-    titleJa: "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
-    summaryJa: "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
-    bodyOriginal: `Attorney General Todd Blanche said Sunday that Nvidia and its co-founder and CEO Jensen Huang haven't broken any U.S. laws, but an investigation into the chip company's export practices is continuing.
-Federal law enforcement has been looking into the possible diversion of restricted servers containing Nvidia chips to China, Blanche said on CBS News' "Face the Nation."
-"Nvidia up to this point today is a good corporate citizen," Blanche told "Face the Nation." "If we learn that anybody at Nvidia has committed a crime, whether it's their CEO or someone lower, they will be charged, but I don't have that information right now, and neither do the prosecutors that work in the Department of Justice."
-In a separate interview on ABC News' "This Week," the attorney general said the DOJ has "multiple investigations" involving many types of companies that "might be violating our export laws," adding that Nvidia is cooperating in those investigations.
-"We have investigations going into [Huang's] company, not because of potential crimes they've committed, but because of who they are and other companies that they deal with," he said on ABC.
-On Monday, Nvidia announced that it had created a new chief compliance officer role.
-"What we know about Nvidia is that they have a compliance structure in place that is robust and that does what it needs to do," Blanche said on CBS. Nvidia disclosed on Friday that it's re-evaluating shipments of controlled products in Taiwan for compliance.
-Blanche's comments come after Huang was grilled last week in a closed-door House interview and a public Senate Banking Committee hearing. Jensen Huang was asked about his affair with Alice Huang, a suspected Chinese intelligence asset and former executive at Megaspeed, a Singapore-based cloud provider that offers Nvidia products.
-The Nvidia CEO was also pressed about his relationship with the Trump administration and his role running the chip maker. Huang stepped down — and was reinstated days later — after media outlets reported that he had had several extramarital affairs, including with Alice Huang.
-President Donald Trump told CNBC after Huang's reinstatement that he had communicated with Nvidia's board and that Huang "did nothing wrong."
-Blanche on Sunday insisted he doesn't know whether Alice Huang is a Chinese asset.
-"There's assumptions baked into a lot of these inquiries that assume she is a spy," he said on CBS. "That's an assumption that should not be made."
-On Saturday, John Ratcliffe, director of the Central Intelligence Agency, told Fox News host Bret Baier at the Reagan National Defense Forum that the CIA had identified national security concerns and made sure policymakers were aware. Ratcliffe did not say in the interview that Alice Huang was determined to be a spy.
-WATCH: AG Blanche: No reason to say Nvidia is anything but a good corporate citizen`,
-    bodyJa: `Attorney General Todd Blanche said Sunday that Nvidia and its co-founder and CEO Jensen Huang haven't broken any U.S. laws, but an investigation into the chip company's export practices is continuing.
-Federal law enforcement has been looking into the possible diversion of restricted servers containing Nvidia chips to China, Blanche said on CBS News' "Face the Nation."
-"Nvidia up to this point today is a good corporate citizen," Blanche told "Face the Nation." "If we learn that anybody at Nvidia has committed a crime, whether it's their CEO or someone lower, they will be charged, but I don't have that information right now, and neither do the prosecutors that work in the Department of Justice."
-In a separate interview on ABC News' "This Week," the attorney general said the DOJ has "multiple investigations" involving many types of companies that "might be violating our export laws," adding that Nvidia is cooperating in those investigations.
-"We have investigations going into [Huang's] company, not because of potential crimes they've committed, but because of who they are and other companies that they deal with," he said on ABC.
-On Monday, Nvidia announced that it had created a new chief compliance officer role.
-"What we know about Nvidia is that they have a compliance structure in place that is robust and that does what it needs to do," Blanche said on CBS. Nvidia disclosed on Friday that it's re-evaluating shipments of controlled products in Taiwan for compliance.
-Blanche's comments come after Huang was grilled last week in a closed-door House interview and a public Senate Banking Committee hearing. Jensen Huang was asked about his affair with Alice Huang, a suspected Chinese intelligence asset and former executive at Megaspeed, a Singapore-based cloud provider that offers Nvidia products.
-The Nvidia CEO was also pressed about his relationship with the Trump administration and his role running the chip maker. Huang stepped down — and was reinstated days later — after media outlets reported that he had had several extramarital affairs, including with Alice Huang.
-President Donald Trump told CNBC after Huang's reinstatement that he had communicated with Nvidia's board and that Huang "did nothing wrong."
-Blanche on Sunday insisted he doesn't know whether Alice Huang is a Chinese asset.
-"There's assumptions baked into a lot of these inquiries that assume she is a spy," he said on CBS. "That's an assumption that should not be made."
-On Saturday, John Ratcliffe, director of the Central Intelligence Agency, told Fox News host Bret Baier at the Reagan National Defense Forum that the CIA had identified national security concerns and made sure policymakers were aware. Ratcliffe did not say in the interview that Alice Huang was determined to be a spy.
-WATCH: AG Blanche: No reason to say Nvidia is anything but a good corporate citizen`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
-    publishedAt: "2026-12-06T20:21:07+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 7,
-  },
-  {
-    id: "senate-democratic-leader-chuck-schumer-w-902052bf",
-    title: "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
-    titleJa: "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
-    summaryJa: "Schumer's retirement will set off a rare open primary to replace him in New York.",
-    bodyOriginal: `Sen. Chuck Schumer, the longtime Democratic Senate leader who was first elected to the body in 1998, won't run for reelection in 2028, ending nearly a decade at the apex of party power in the chamber on his own terms.
-Schumer, 76, a Democrat of New York, told The New York Times that it is "time to pass the torch" in a story published early Sunday.
-Schumer's decision comes just days after his colleagues elected him Senate Majority Leader, cementing another two years of Democratic leadership after the party just won a 56-seat majority in a tidal-wave midterm election.
-"[T]he time is right to chart a new course and pass the baton to the best generation of new Democratic leaders in a half century," Schumer said in a social media statement Sunday. "Because every time has its season; Iris and I decided 2028 will be our time for a change."
-Schumer handily defeated Sen. Chris Van Hollen, D-Md., as questions mounted over his ability to lead a caucus where progressives are on the rise and voters appear to be calling for a new generation of leadership. His retirement will set off a rare open primary in New York for his seat, where heavy hitters like Rep. Alexandria Ocasio-Cortez, D-N.Y., may jump in.
-It has long been speculated that Schumer, who faces sagging polling in New York, may bow out in 2028 instead of mounting a reelection bid. His choice to retire will also free him from electoral pressure — allowing him to lead the Senate and vote without regard for polling.
-His decision also affects Ocasio-Cortez's choice about whether to run for Senate or the White House. Schumer stepping aside removes the hurdle of a messy Senate primary in which Ocasio-Cortez would be taking on the Democratic leader, should she mount a bid.
-Some Democrats, including Van Hollen, have already publicly endorsed Ocasio-Cortez should she decide to run.
-"She'd be a great United States senator from the state of New York," Van Hollen said on NBC's "Meet the Press." "I think she has the right values, and I would like to see her run."
-Schumer was first elected to federal office in 1980, winning a House seat, where he served until he won a Senate seat in 1998 over incumbent Republican Sen. Alfonse D'Amato. A savvy operator in Congress, Schumer succeeded Democratic leader Harry Reid in 2017.
-Spending the first Trump administration in the minority, Schumer became majority leader in 2021 after Democrats, led by former President Joe Biden, swept the White House, the House and the Senate. Schumer returned as minority leader when Republicans led by President Donald Trump swept in 2024, and now will spend his last two years in office as majority leader — the most powerful position in the Senate — with one of the largest majorities in years.
-In a speech about his coming retirement on Sunday, Schumer laid out his priorities for his last two years.
-"We still have a lot of work to do: Work to end Trumpism, to chart a new course for the future, a new course that proves to the American people that we Democrats are worthy to lead this nation in a new direction with a bold agenda that answers the problems they face day to day," Schumer said.
-His list of priorities includes rewriting the tax code "so that work is rewarded, so those at the top pay their rightful share, and special interest loopholes are eliminated."
-Schumer said Democrats will also "uncover the corruption, the cronyism that rips off taxpayers, raises costs at home, and rigs the system in favor of political friends of the powerful."
-The New Yorker said Democrats will pursue those goals with a clear vision: winning a trifecta of the White House, the House of Representatives, and the Senate in 2029.
-"If we do this, we will pave the way for the trifecta in 2029: a Democratic president, a bigger majority in the Senate and the House, a new, almost Rooseveltian era to make the dramatic changes America so desperately wants and to vanquish the nasty, dour, sour Trump vision," Schumer said.`,
-    bodyJa: `Sen. Chuck Schumer, the longtime Democratic Senate leader who was first elected to the body in 1998, won't run for reelection in 2028, ending nearly a decade at the apex of party power in the chamber on his own terms.
-Schumer, 76, a Democrat of New York, told The New York Times that it is "time to pass the torch" in a story published early Sunday.
-Schumer's decision comes just days after his colleagues elected him Senate Majority Leader, cementing another two years of Democratic leadership after the party just won a 56-seat majority in a tidal-wave midterm election.
-"[T]he time is right to chart a new course and pass the baton to the best generation of new Democratic leaders in a half century," Schumer said in a social media statement Sunday. "Because every time has its season; Iris and I decided 2028 will be our time for a change."
-Schumer handily defeated Sen. Chris Van Hollen, D-Md., as questions mounted over his ability to lead a caucus where progressives are on the rise and voters appear to be calling for a new generation of leadership. His retirement will set off a rare open primary in New York for his seat, where heavy hitters like Rep. Alexandria Ocasio-Cortez, D-N.Y., may jump in.
-It has long been speculated that Schumer, who faces sagging polling in New York, may bow out in 2028 instead of mounting a reelection bid. His choice to retire will also free him from electoral pressure — allowing him to lead the Senate and vote without regard for polling.
-His decision also affects Ocasio-Cortez's choice about whether to run for Senate or the White House. Schumer stepping aside removes the hurdle of a messy Senate primary in which Ocasio-Cortez would be taking on the Democratic leader, should she mount a bid.
-Some Democrats, including Van Hollen, have already publicly endorsed Ocasio-Cortez should she decide to run.
-"She'd be a great United States senator from the state of New York," Van Hollen said on NBC's "Meet the Press." "I think she has the right values, and I would like to see her run."
-Schumer was first elected to federal office in 1980, winning a House seat, where he served until he won a Senate seat in 1998 over incumbent Republican Sen. Alfonse D'Amato. A savvy operator in Congress, Schumer succeeded Democratic leader Harry Reid in 2017.
-Spending the first Trump administration in the minority, Schumer became majority leader in 2021 after Democrats, led by former President Joe Biden, swept the White House, the House and the Senate. Schumer returned as minority leader when Republicans led by President Donald Trump swept in 2024, and now will spend his last two years in office as majority leader — the most powerful position in the Senate — with one of the largest majorities in years.
-In a speech about his coming retirement on Sunday, Schumer laid out his priorities for his last two years.
-"We still have a lot of work to do: Work to end Trumpism, to chart a new course for the future, a new course that proves to the American people that we Democrats are worthy to lead this nation in a new direction with a bold agenda that answers the problems they face day to day," Schumer said.
-His list of priorities includes rewriting the tax code "so that work is rewarded, so those at the top pay their rightful share, and special interest loopholes are eliminated."
-Schumer said Democrats will also "uncover the corruption, the cronyism that rips off taxpayers, raises costs at home, and rigs the system in favor of political friends of the powerful."
-The New Yorker said Democrats will pursue those goals with a clear vision: winning a trifecta of the White House, the House of Representatives, and the Senate in 2029.
-"If we do this, we will pave the way for the trifecta in 2029: a Democratic president, a bigger majority in the Senate and the House, a new, almost Rooseveltian era to make the dramatic changes America so desperately wants and to vanquish the nasty, dour, sour Trump vision," Schumer said.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
-    publishedAt: "2026-12-06T17:21:36+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "business-secretary-warns-against-laws-to-ac839cdb",
-    title: "Business secretary warns against laws to slow AI development",
-    titleJa: "Business secretary warns against laws to slow AI development",
-    summaryJa: "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
-    bodyOriginal: `Business secretary warns against laws to slow AI development
-- Published
-A law to slow AI development would be counterproductive and would see the UK lose access to the newest technology, Business Secretary Jonathan Reynolds has said.
-Speaking to Sunday with Laura Kuenssberg, he said: "Countries proposing systems of regulation when they have no one to regulate – well that's just as bad as having all the players but no one to regulate them."
-It follows a week of warnings about AI, with the boss of MI6 calling for more to be spent on testing the safety of models prior to release.
-Skype co-founder Jaan Tallinn told the BBC there should be a moratorium on further training of AI models, arguing they could be able to expand their capabilities beyond human control.
-"I don't think any government on this planet has now realised what is actually going to happen in the next few years unless they do something about it," he said.
-Asked about the possibility of passing legislation to slow down AI, Reynolds said: "The challenge would be if you were to take a regulatory, a legal step in that regard, and as a result of that, lost access to the frontier models.
-"Given a lot of this… is about great power competition between the US and China, that would be counterproductive."
-He said such a law was "not something any one country could pass in its own regard".
-Tech giants agree to 10 rules for AI development after meeting with the King
-- Published2 days ago
-Burnham warns AI reaching a 'tipping point' as he calls for new safeguards
-- Published5 days ago
-MI6 chief accuses Russia of sabotage, assassinations and cyber attacks
-- Published1 day ago
-He acknowledged calls to halt AI innovation, adding: "Whenever there is new technology, something that is transformative, people will get worried.
-"The test is surely how to make sure this is properly controlled and regulated, rather than necessarily the pace of it.
-"A slow pace where you haven't got the environment right is not going to solve problems."
-He added: "I think people just saying, 'you can pass a law and these risks will go away,' I'm saying it's not as easy as that."
-He also pointed to the potential benefits of AI, citing better cancer diagnoses and boosts to the economy, adding that there were risks to "shutting yourself off" from the technology.
-The growth of AI is increasing the demand for new data centres, warehouses that store the computer chips powering internet activity.
-Asked if he would be happy to have a data centre in his Greater Manchester constituency of Stalybridge, Reynolds replied: "Absolutely."
-He argued that essential British data should be stored in the UK, rather than abroad.
-The UK does not currently have any legislation specifically regulating AI. Instead the technology is governed through existing rules and regulators such as Ofcom and the Information Commissioner's Office.
-Under previous prime minister Sir Keir Starmer, the Labour government suggested, external it would introduce "appropriate legislation to place requirements on those working to develop the most powerful artificial intelligence models". However, a bill has not yet been introduced to Parliament.
-Labour MP and chair of Parliament's business committee Liam Byrne has argued that the UK is not "powerless" to act and called on the government to bring in AI safety laws.
-In a Substack essay,, external he said: "Britain cannot necessarily dictate how American companies develop their technology.
-"But Parliament can determine the conditions under which they sell their technology here. And as mentioned above, that leverage would be considerably greater if we acted in concert with the European Union and the world's middle powers."
-US President Trump has repeatedly expressed opposition to the regulation of AI, saying in September: "We're leading China in AI. We're the most sophisticated country in the world, and frankly I want to keep it that way because whoever wins AI wins."
-China is widely considered to have the second most advanced AI industry in the world and President Xi has called for regulation to strengthen security and "ensure that AI is always under human control".
-Chris Miller, a professor of international history at Tufts University, and the author of Chip War, told the BBC's Talking Business that both countries were using the technology for defence purposes such as "to guide weapons more accurately or to sift through vast volumes of intelligence".
-On Monday, Prime Minister Andy Burnham said AI was "at the tipping point where it could tip into a technology that creates significant harm".
-He said it could also be a "major force for good" provided guardrails were in place and that he would push world leaders to agree new safeguards at next year's G20 summit.
-On Friday, big tech firms including Nvidia and Google agreed 10 principles for guiding artificial intelligence, after meeting King Charles III.
-Tech giants agree to 10 rules for AI development after meeting with the King
-- Published2 days ago
-A backlash over data centres is another threat to the AI juggernaut
-- Published16 September
-Also speaking to Sunday with Laura Kuenssberg, the head of the National Cyber Security Centre Richard Horne said "urgent action" was needed to update tech systems in the face of advancing AI.
-"We've built ourselves on tech on the cheap. We've led technology upon technology upon technology, and not invested in keeping it up to date, keeping it current, and so it's a vulnerable environment."
-However, he also said people should "not interpret events through the lens of our own worst fears".
-"If you're afraid of flying, you get on a plane terrified. If that plane then hits turbulence, to you that's hard evidence that this plane really is going to crash.
-"To an engineer sat next to you, it's evidence that the safety systems, the pilot, air traffic control, the whole system around that plane needs to kick in, needs to take action to safely navigate through. And I think it's like that with us in the times we're in."
-Sign up for our Politics Essential newsletter to keep up with the inner workings of Westminster and beyond.`,
-    bodyJa: `Business secretary warns against laws to slow AI development
-- Published
-A law to slow AI development would be counterproductive and would see the UK lose access to the newest technology, Business Secretary Jonathan Reynolds has said.
-Speaking to Sunday with Laura Kuenssberg, he said: "Countries proposing systems of regulation when they have no one to regulate – well that's just as bad as having all the players but no one to regulate them."
-It follows a week of warnings about AI, with the boss of MI6 calling for more to be spent on testing the safety of models prior to release.
-Skype co-founder Jaan Tallinn told the BBC there should be a moratorium on further training of AI models, arguing they could be able to expand their capabilities beyond human control.
-"I don't think any government on this planet has now realised what is actually going to happen in the next few years unless they do something about it," he said.
-Asked about the possibility of passing legislation to slow down AI, Reynolds said: "The challenge would be if you were to take a regulatory, a legal step in that regard, and as a result of that, lost access to the frontier models.
-"Given a lot of this… is about great power competition between the US and China, that would be counterproductive."
-He said such a law was "not something any one country could pass in its own regard".
-Tech giants agree to 10 rules for AI development after meeting with the King
-- Published2 days ago
-Burnham warns AI reaching a 'tipping point' as he calls for new safeguards
-- Published5 days ago
-MI6 chief accuses Russia of sabotage, assassinations and cyber attacks
-- Published1 day ago
-He acknowledged calls to halt AI innovation, adding: "Whenever there is new technology, something that is transformative, people will get worried.
-"The test is surely how to make sure this is properly controlled and regulated, rather than necessarily the pace of it.
-"A slow pace where you haven't got the environment right is not going to solve problems."
-He added: "I think people just saying, 'you can pass a law and these risks will go away,' I'm saying it's not as easy as that."
-He also pointed to the potential benefits of AI, citing better cancer diagnoses and boosts to the economy, adding that there were risks to "shutting yourself off" from the technology.
-The growth of AI is increasing the demand for new data centres, warehouses that store the computer chips powering internet activity.
-Asked if he would be happy to have a data centre in his Greater Manchester constituency of Stalybridge, Reynolds replied: "Absolutely."
-He argued that essential British data should be stored in the UK, rather than abroad.
-The UK does not currently have any legislation specifically regulating AI. Instead the technology is governed through existing rules and regulators such as Ofcom and the Information Commissioner's Office.
-Under previous prime minister Sir Keir Starmer, the Labour government suggested, external it would introduce "appropriate legislation to place requirements on those working to develop the most powerful artificial intelligence models". However, a bill has not yet been introduced to Parliament.
-Labour MP and chair of Parliament's business committee Liam Byrne has argued that the UK is not "powerless" to act and called on the government to bring in AI safety laws.
-In a Substack essay,, external he said: "Britain cannot necessarily dictate how American companies develop their technology.
-"But Parliament can determine the conditions under which they sell their technology here. And as mentioned above, that leverage would be considerably greater if we acted in concert with the European Union and the world's middle powers."
-US President Trump has repeatedly expressed opposition to the regulation of AI, saying in September: "We're leading China in AI. We're the most sophisticated country in the world, and frankly I want to keep it that way because whoever wins AI wins."
-China is widely considered to have the second most advanced AI industry in the world and President Xi has called for regulation to strengthen security and "ensure that AI is always under human control".
-Chris Miller, a professor of international history at Tufts University, and the author of Chip War, told the BBC's Talking Business that both countries were using the technology for defence purposes such as "to guide weapons more accurately or to sift through vast volumes of intelligence".
-On Monday, Prime Minister Andy Burnham said AI was "at the tipping point where it could tip into a technology that creates significant harm".
-He said it could also be a "major force for good" provided guardrails were in place and that he would push world leaders to agree new safeguards at next year's G20 summit.
-On Friday, big tech firms including Nvidia and Google agreed 10 principles for guiding artificial intelligence, after meeting King Charles III.
-Tech giants agree to 10 rules for AI development after meeting with the King
-- Published2 days ago
-A backlash over data centres is another threat to the AI juggernaut
-- Published16 September
-Also speaking to Sunday with Laura Kuenssberg, the head of the National Cyber Security Centre Richard Horne said "urgent action" was needed to update tech systems in the face of advancing AI.
-"We've built ourselves on tech on the cheap. We've led technology upon technology upon technology, and not invested in keeping it up to date, keeping it current, and so it's a vulnerable environment."
-However, he also said people should "not interpret events through the lens of our own worst fears".
-"If you're afraid of flying, you get on a plane terrified. If that plane then hits turbulence, to you that's hard evidence that this plane really is going to crash.
-"To an engineer sat next to you, it's evidence that the safety systems, the pilot, air traffic control, the whole system around that plane needs to kick in, needs to take action to safely navigate through. And I think it's like that with us in the times we're in."
-Sign up for our Politics Essential newsletter to keep up with the inner workings of Westminster and beyond.`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-06T14:43:37+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ade9/live/391968f0-f16a-11f1-99b6-a35a62fa4264.jpg",
-    readTime: 10,
-  },
-  {
-    id: "u-s-stock-exchanges-begin-23-5-trading-m-137cac61",
-    title: "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
-    titleJa: "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
-    summaryJa: "Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.",
-    bodyOriginal: `Sunday marks a milestone for U.S. equity markets, as Nasdaq and NYSE Arca transition to 23/5 trading, accelerating the shift from traditional daytime trading hours toward a globally accessible, nearly continuous market.
-Historically, U.S. stock exchanges have been built around the 9:30 a.m. ET to 4 p.m. ET trading session, with limited windows for premarket and after-hours trading. The move to 23/5 trading extends those windows significantly, adding an overnight session from 9 p.m. to 4 a.m. ET. Trading will pause from 8 p.m. to 9 p.m. ET for maintenance.
-Overnight trading will then begin at 9 p.m. ET this Sunday.
-"Consumers increasingly expect access on demand," Morgan Stanley analyst Michael Cyprys said in a note this week. "One can order something on Amazon at midnight, send money instantly, or access almost any other digital service when needed, yet financial markets still operate around more limited hours. U.S. equities are beginning to catch up."
-The shift reflects pressure from the 24/7 cryptocurrency market and the longer-term potential of tokenized securities. While 24/7 blockchain-based markets represent a more fundamental change to financial infrastructure, 23/5 trading is a nearer-term evolution within the existing U.S. equity market framework.
-"Crypto has normalized 24/7 access, futures already trade close to around the clock during the week, and newer products (e.g., perpetual futures, prediction markets, and tokenized equities) are increasingly being built around always-on access," Cyprys said. "Brokers have also steadily expanded overnight equity trading via off-exchange venues. Against that backdrop, limiting exchange access largely to U.S. hours increasingly looks dated for an asset class with a global investor base."
-The new schedule should give investors more opportunity to respond to market-moving events like breaking news, corporate earnings and geopolitical developments without waiting for the traditional U.S. market to reopen. In theory, that could support more continuous price discovery and expand the investor base for U.S. stocks.
-And with so many players involved — from exchanges and brokerages to alternative trading systems and liquidity providers – the competition extends beyond who offers the longest trading day to who can attract the investors, liquidity and infrastructure needed to make extended-hours trading sustainable.
-Robinhood has been operating 24-hour, five-day-a-week trading since 2023. Schwab joined with a similar offering last year that came with its integration of TD Ameritrade, which had made overnight trading available in 2018 and was bought by Schwab in 2020. Interactive Brokers began overnight trading on some ETFs in 2022.
-Meanwhile, Fidelity plans to expand its trading hours in phases, targeting 22/5 trading by summer 2027 before moving to 23/5. Vanguard currently offers limited extended-hours trading, but hasn't announced plans to expand its schedule.
-Risks
-The extended trading won't guarantee deeper or more efficient markets, however.
-Overnight liquidity is likely to remain thinner than during regular trading hours, which could result in wider spreads and big price movements on relatively small volumes, ClearStreet analyst Owen Lau said. And while the offering is primarily for retail investors, he said, it could also take time for institutional participation to develop given the operational and staffing requirements of around-the-clock trading.
-Ultimately, the success of 23/5 will depend on whether exchanges can attract meaningful liquidity and expand their client base.
-"The key things I would look at are liquidity, how many shares they trade during that hour and who are the clients that actually trade on these shares," he said. "It could be just one of the first steps for them to expand capabilities."
-Although this plan won't offer retail traders the kind of leverage they can get on a global platform like Hyperliquid, "if they can increase in liquidity and people trading both within and outside the U.S., they may add more products on top of this, like perps, options and futures and other derivatives products," Lau said.`,
-    bodyJa: `Sunday marks a milestone for U.S. equity markets, as Nasdaq and NYSE Arca transition to 23/5 trading, accelerating the shift from traditional daytime trading hours toward a globally accessible, nearly continuous market.
-Historically, U.S. stock exchanges have been built around the 9:30 a.m. ET to 4 p.m. ET trading session, with limited windows for premarket and after-hours trading. The move to 23/5 trading extends those windows significantly, adding an overnight session from 9 p.m. to 4 a.m. ET. Trading will pause from 8 p.m. to 9 p.m. ET for maintenance.
-Overnight trading will then begin at 9 p.m. ET this Sunday.
-"Consumers increasingly expect access on demand," Morgan Stanley analyst Michael Cyprys said in a note this week. "One can order something on Amazon at midnight, send money instantly, or access almost any other digital service when needed, yet financial markets still operate around more limited hours. U.S. equities are beginning to catch up."
-The shift reflects pressure from the 24/7 cryptocurrency market and the longer-term potential of tokenized securities. While 24/7 blockchain-based markets represent a more fundamental change to financial infrastructure, 23/5 trading is a nearer-term evolution within the existing U.S. equity market framework.
-"Crypto has normalized 24/7 access, futures already trade close to around the clock during the week, and newer products (e.g., perpetual futures, prediction markets, and tokenized equities) are increasingly being built around always-on access," Cyprys said. "Brokers have also steadily expanded overnight equity trading via off-exchange venues. Against that backdrop, limiting exchange access largely to U.S. hours increasingly looks dated for an asset class with a global investor base."
-The new schedule should give investors more opportunity to respond to market-moving events like breaking news, corporate earnings and geopolitical developments without waiting for the traditional U.S. market to reopen. In theory, that could support more continuous price discovery and expand the investor base for U.S. stocks.
-And with so many players involved — from exchanges and brokerages to alternative trading systems and liquidity providers – the competition extends beyond who offers the longest trading day to who can attract the investors, liquidity and infrastructure needed to make extended-hours trading sustainable.
-Robinhood has been operating 24-hour, five-day-a-week trading since 2023. Schwab joined with a similar offering last year that came with its integration of TD Ameritrade, which had made overnight trading available in 2018 and was bought by Schwab in 2020. Interactive Brokers began overnight trading on some ETFs in 2022.
-Meanwhile, Fidelity plans to expand its trading hours in phases, targeting 22/5 trading by summer 2027 before moving to 23/5. Vanguard currently offers limited extended-hours trading, but hasn't announced plans to expand its schedule.
-Risks
-The extended trading won't guarantee deeper or more efficient markets, however.
-Overnight liquidity is likely to remain thinner than during regular trading hours, which could result in wider spreads and big price movements on relatively small volumes, ClearStreet analyst Owen Lau said. And while the offering is primarily for retail investors, he said, it could also take time for institutional participation to develop given the operational and staffing requirements of around-the-clock trading.
-Ultimately, the success of 23/5 will depend on whether exchanges can attract meaningful liquidity and expand their client base.
-"The key things I would look at are liquidity, how many shares they trade during that hour and who are the clients that actually trade on these shares," he said. "It could be just one of the first steps for them to expand capabilities."
-Although this plan won't offer retail traders the kind of leverage they can get on a global platform like Hyperliquid, "if they can increase in liquidity and people trading both within and outside the U.S., they may add more products on top of this, like perps, options and futures and other derivatives products," Lau said.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
-    publishedAt: "2026-12-06T14:19:33+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "two-british-men-freed-after-18-years-in-3a689093",
-    title: "Two British men freed after 18 years in Dubai prison",
-    titleJa: "Two British men freed after 18 years in Dubai prison",
-    summaryJa: "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.",
-    bodyOriginal: `Two British men freed after 18 years in Dubai prison
-- Published
-Two British men detained in the United Arab Emirates for the past 18 years have been released from prison and returned to London after intervention from the UK government.
-Property developer Ryan Cornelius, 72, was arrested at Dubai airport in 2008. His business partner Charles Ridley was detained the same year.
-In 2011 the pair were convicted, along with two bank employees, of fraud over a $501m (£372m) loan from Dubai Islamic Bank to fund a property development, and were jailed for 10 years.
-Shortly before they were due to be freed in 2018, a Dubai court extended their detention by 20 years unless a $430m debt to the bank was repaid.
-UAE officials have previously said Cornelius obtained the loan by bribing bank staff and was sentenced after a fair trial.
-He has always disputed the allegations, and his family say the bank had already seized assets worth more than double the debt, during a long campaign for his freedom.
-In 2022 the UN Working Group on Arbitrary Detention found Cornelius and Ridley were being held arbitrarily, noting the extension had been imposed at a closed hearing without a lawyer present. The UAE did not respond to the UN.
-The Global Magnitsky Justice Campaign credited personal interventions from Foreign Secretary Ed Miliband and special envoy Alistair Burt for the breakthrough that led to the pair's release.
-In a social media post, Miliband said he was pleased the men had returned to the UK and thanked their families who "did not give up hope".
-Cornelius landed at Heathrow on Saturday evening and was reunited with his family, said Sir Bill Browder, head of the Magnitsky campaign.
-Sir Bill said Cornelius's case was a "disgraceful miscarriage of justice" and that the UAE had "deprived him and his family of nearly two decades together".
-He added: "Ryan is finally free and will be able to spend Christmas with his family for the first time in 18 years."
-A Foreign, Commonwealth and Development Office spokesperson said: "We are pleased that Ryan Cornelius and Charles Ridley have today returned to the UK, as stated by their families.
-"The Foreign Secretary has personally prioritised this case and worked closely with the UK envoy for complex consular detentions, Alistair Burt."
-- Published26 May`,
-    bodyJa: `Two British men freed after 18 years in Dubai prison
-- Published
-Two British men detained in the United Arab Emirates for the past 18 years have been released from prison and returned to London after intervention from the UK government.
-Property developer Ryan Cornelius, 72, was arrested at Dubai airport in 2008. His business partner Charles Ridley was detained the same year.
-In 2011 the pair were convicted, along with two bank employees, of fraud over a $501m (£372m) loan from Dubai Islamic Bank to fund a property development, and were jailed for 10 years.
-Shortly before they were due to be freed in 2018, a Dubai court extended their detention by 20 years unless a $430m debt to the bank was repaid.
-UAE officials have previously said Cornelius obtained the loan by bribing bank staff and was sentenced after a fair trial.
-He has always disputed the allegations, and his family say the bank had already seized assets worth more than double the debt, during a long campaign for his freedom.
-In 2022 the UN Working Group on Arbitrary Detention found Cornelius and Ridley were being held arbitrarily, noting the extension had been imposed at a closed hearing without a lawyer present. The UAE did not respond to the UN.
-The Global Magnitsky Justice Campaign credited personal interventions from Foreign Secretary Ed Miliband and special envoy Alistair Burt for the breakthrough that led to the pair's release.
-In a social media post, Miliband said he was pleased the men had returned to the UK and thanked their families who "did not give up hope".
-Cornelius landed at Heathrow on Saturday evening and was reunited with his family, said Sir Bill Browder, head of the Magnitsky campaign.
-Sir Bill said Cornelius's case was a "disgraceful miscarriage of justice" and that the UAE had "deprived him and his family of nearly two decades together".
-He added: "Ryan is finally free and will be able to spend Christmas with his family for the first time in 18 years."
-A Foreign, Commonwealth and Development Office spokesperson said: "We are pleased that Ryan Cornelius and Charles Ridley have today returned to the UK, as stated by their families.
-"The Foreign Secretary has personally prioritised this case and worked closely with the UK envoy for complex consular detentions, Alistair Burt."
-- Published26 May`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-06T11:04:08+00:00",
-    category: "金融政策",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bfd2/live/38632200-f14e-11f1-9170-c12af563799c.jpg",
-    readTime: 6,
-  },
-  {
-    id: "from-drugmakers-to-ivf-clinics-cyberatta-e1e99444",
-    title: "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
-    titleJa: "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
-    summaryJa: "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands, even when operations keep running.",
-    bodyOriginal: `From drugmakers to IVF clinics, healthcare companies hold some of the most sensitive information people share, from medical diagnoses to treatment records.
-A growing list of breaches this year shows how often those records can end up in hackers' hands, even when clinics stay open and medicines keep shipping.
-That risk came into focus Friday as Swiss drugmaker Roche said it was investigating a possible cybersecurity incident and a major Australian fertility firm, Monash IVF, said patients' health and treatment information had been stolen.
-The two cases followed a raft of data breaches involving healthcare companies throughout 2026, as cybersecurity breaches have soared across industries in recent weeks.
-IBM's Cost of a Data Breach Report 2026 published in July found that the global average cost of a data breach rose 12% to a record $4.99 million, driven largely by the cost of detecting and responding to breaches and by lost business.
-Healthcare remained the costliest industry for data breaches for a 13th straight year, averaging $6.64 million per incident, as attackers continue to target personally identifiable patient information because it can be used for identity theft, insurance fraud and other financial crimes, the report said.
-Patient data at risk
-Cyberattacks and data theft in healthcare have risen sharply since the Covid-19 pandemic, Saira Ghafur, director for digital health at Imperial College London's Institute of Global Health Innovation, told CNBC.
-"It's an absolutely huge issue," she said. "Everybody sees a doctor at some point or has got healthcare records. You think about how much data is actually collected, and how much personal data is within that data, it's huge."
-Cybercriminals can pressure healthcare providers by threatening to publish patient records before the organization can verify whether data was actually taken, what was exposed or who was affected, she added, noting that some attackers may hold stolen records for years before revealing they have them.
-"You can't create a new password or a new login identity," she said. "That is there, out in the public domain… it's an incredibly serious issue that we're going to have to deal with in a more robust way."
-Identifiable treatment records pose the greatest risk to patients because they can link names and addresses to diagnoses and medications, and criminals could use that information for identity theft, targeted scams, or blackmail by using, for example, sensitive sexual health history, she said.
-Coded clinical trial data carries a lower risk, though patients may still be identifiable if the records contain enough detail. Aggregated or anonymized data generally poses less of a risk to individuals, but a leak can still damage a company's reputation.
-Leaked clinical trial data, even if anonymized, can also give competitors an early look at whether a drug candidate worked, what side effects were reported and where the trial fell short of its goals.
-"It can be used for commercial intelligence and competitive advantages for other companies," Ghafur said.
-A growing number of breaches
-Threat actors fully understand the type of sensitive data they can extract from healthcare companies, Guy Segal, CEO of cybersecurity firm Sygnia, told CNBC on Friday.
-An extortion group's track record can help gauge whether it's bluffing, but the strongest evidence is a sample of the data it claims to have. Groups may share samples or publish screenshots of stolen data with the company to convince it to negotiate, Segal said.
-Threatening to release sensitive data can give criminals enough leverage to demand payment even if the company's systems stay online, he added.
-On Friday, drugmaker Roche said it was investigating a possible cyber breach after Swiss news outlet CH Media reported that hackers had claimed on the dark web to have stolen a large volume of data, including information about patients, employees and healthcare workers, and had threatened to publish it.
-Separately, Australian fertility company Monash IVF said that someone got unauthorized access to patient data through social engineering and a website vulnerability. Preliminary findings indicated that patients' sensitive information, including health and treatment information, had been accessed and copied.
-Social engineering has become "extremely easy in any language," Segal said. Social engineering refers to the use of social manipulation to deceive people into giving away information or unauthorized access.
-"It's an unlimited limitation of possibilities," Segal said, giving examples of email phishing, downloading malware or submitting a form on a website.
-Novo Nordisk said in June it had been the victim of a cyber breach where an unauthorized actor had gained access to personal data stored on internal IT systems. It included certain information related to patients participating in Novo's clinical trials, although it wasn't linked to any directly identifiable information, the company said.
-In July, pharma peer Amgen said proprietary data, patient protected health information stored in the cloud, had been stolen and that it was assessing whether further patient, business or research information had been accessed or extracted.
-Post-quantum fears
-On Wednesday, the U.S. National Security Agency urged businesses to upgrade their systems to better protect against cybersecurity threats, citing recent AI-assisted discoveries.
-"This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information," the agency said.
-Artificial intelligence is already helping cybercriminals to breach digital systems more quickly and with greater sophistication.
-Anthropic said earlier in the week that an internal Claude model helped researchers crack a long-standing mathematics problem underlying post-quantum cryptography, raising concerns about how AI is accelerating the shift to quantum-resistant encryption.
-Public disclosures about recent healthcare cyber incidents have not identified any links to broken encryption.
-But businesses typically rely on cryptography to protect sensitive data, and encrypted data can be "stolen, held, and then decrypted at a later date once the tools and technology to do that are available," cloud security expert at defense and technology firm Thales, Paul Hampton, told CNBC's "Squawk Box Europe" on Friday.
-That matters particularly for healthcare, where patients' medical and genetic records can remain sensitive for decades.
-However, according to Segal, most threat actors, especially non-state actors, "are looking to monetize now, not in an unknown day."`,
-    bodyJa: `From drugmakers to IVF clinics, healthcare companies hold some of the most sensitive information people share, from medical diagnoses to treatment records.
-A growing list of breaches this year shows how often those records can end up in hackers' hands, even when clinics stay open and medicines keep shipping.
-That risk came into focus Friday as Swiss drugmaker Roche said it was investigating a possible cybersecurity incident and a major Australian fertility firm, Monash IVF, said patients' health and treatment information had been stolen.
-The two cases followed a raft of data breaches involving healthcare companies throughout 2026, as cybersecurity breaches have soared across industries in recent weeks.
-IBM's Cost of a Data Breach Report 2026 published in July found that the global average cost of a data breach rose 12% to a record $4.99 million, driven largely by the cost of detecting and responding to breaches and by lost business.
-Healthcare remained the costliest industry for data breaches for a 13th straight year, averaging $6.64 million per incident, as attackers continue to target personally identifiable patient information because it can be used for identity theft, insurance fraud and other financial crimes, the report said.
-Patient data at risk
-Cyberattacks and data theft in healthcare have risen sharply since the Covid-19 pandemic, Saira Ghafur, director for digital health at Imperial College London's Institute of Global Health Innovation, told CNBC.
-"It's an absolutely huge issue," she said. "Everybody sees a doctor at some point or has got healthcare records. You think about how much data is actually collected, and how much personal data is within that data, it's huge."
-Cybercriminals can pressure healthcare providers by threatening to publish patient records before the organization can verify whether data was actually taken, what was exposed or who was affected, she added, noting that some attackers may hold stolen records for years before revealing they have them.
-"You can't create a new password or a new login identity," she said. "That is there, out in the public domain… it's an incredibly serious issue that we're going to have to deal with in a more robust way."
-Identifiable treatment records pose the greatest risk to patients because they can link names and addresses to diagnoses and medications, and criminals could use that information for identity theft, targeted scams, or blackmail by using, for example, sensitive sexual health history, she said.
-Coded clinical trial data carries a lower risk, though patients may still be identifiable if the records contain enough detail. Aggregated or anonymized data generally poses less of a risk to individuals, but a leak can still damage a company's reputation.
-Leaked clinical trial data, even if anonymized, can also give competitors an early look at whether a drug candidate worked, what side effects were reported and where the trial fell short of its goals.
-"It can be used for commercial intelligence and competitive advantages for other companies," Ghafur said.
-A growing number of breaches
-Threat actors fully understand the type of sensitive data they can extract from healthcare companies, Guy Segal, CEO of cybersecurity firm Sygnia, told CNBC on Friday.
-An extortion group's track record can help gauge whether it's bluffing, but the strongest evidence is a sample of the data it claims to have. Groups may share samples or publish screenshots of stolen data with the company to convince it to negotiate, Segal said.
-Threatening to release sensitive data can give criminals enough leverage to demand payment even if the company's systems stay online, he added.
-On Friday, drugmaker Roche said it was investigating a possible cyber breach after Swiss news outlet CH Media reported that hackers had claimed on the dark web to have stolen a large volume of data, including information about patients, employees and healthcare workers, and had threatened to publish it.
-Separately, Australian fertility company Monash IVF said that someone got unauthorized access to patient data through social engineering and a website vulnerability. Preliminary findings indicated that patients' sensitive information, including health and treatment information, had been accessed and copied.
-Social engineering has become "extremely easy in any language," Segal said. Social engineering refers to the use of social manipulation to deceive people into giving away information or unauthorized access.
-"It's an unlimited limitation of possibilities," Segal said, giving examples of email phishing, downloading malware or submitting a form on a website.
-Novo Nordisk said in June it had been the victim of a cyber breach where an unauthorized actor had gained access to personal data stored on internal IT systems. It included certain information related to patients participating in Novo's clinical trials, although it wasn't linked to any directly identifiable information, the company said.
-In July, pharma peer Amgen said proprietary data, patient protected health information stored in the cloud, had been stolen and that it was assessing whether further patient, business or research information had been accessed or extracted.
-Post-quantum fears
-On Wednesday, the U.S. National Security Agency urged businesses to upgrade their systems to better protect against cybersecurity threats, citing recent AI-assisted discoveries.
-"This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information," the agency said.
-Artificial intelligence is already helping cybercriminals to breach digital systems more quickly and with greater sophistication.
-Anthropic said earlier in the week that an internal Claude model helped researchers crack a long-standing mathematics problem underlying post-quantum cryptography, raising concerns about how AI is accelerating the shift to quantum-resistant encryption.
-Public disclosures about recent healthcare cyber incidents have not identified any links to broken encryption.
-But businesses typically rely on cryptography to protect sensitive data, and encrypted data can be "stolen, held, and then decrypted at a later date once the tools and technology to do that are available," cloud security expert at defense and technology firm Thales, Paul Hampton, told CNBC's "Squawk Box Europe" on Friday.
-That matters particularly for healthcare, where patients' medical and genetic records can remain sensitive for decades.
-However, according to Segal, most threat actors, especially non-state actors, "are looking to monetize now, not in an unknown day."`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
-    publishedAt: "2026-12-06T06:00:01+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "ai-is-changing-engineering-s-grunt-work-424c28ee",
-    title: "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
-    titleJa: "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
-    summaryJa: "The increasing use of technologies like AI, drones and digital twins is changing the engineering profession.",
-    bodyOriginal: `Inspecting a bridge used to mean scaffolding, photographs and workers on site. Now, a drone can do most of the work — with artificial intelligence flagging potential cracks.
-It means a human is only needed to decide whether something needs further inspection, according to Mark Coates, U.K.-based head of infrastructure policy advancement at U.S. software company Bentley Systems.
-"We just don't take AI as gospel," Coates told CNBC. "The reason why I can challenge AI: I've made enough mistakes in my career to know what is right and what is wrong, and that's experience."
-AI is changing what it means to be an engineer, Coates said. Engineering is no longer a siloed profession, but is becoming more multidisciplinary, with engineers moving between technical, digital and project-based roles. For many, the hands-on technical tasks have shifted toward overseeing machines.
-When you're standing there in November in your hi-vis vest ... and it's cold, wet and miserable, that does not become attractive in any way, shape or form.Mark CoatesBentley Systems
-At a time when it's struggling to fill jobs, many in the industry hope this evolution could help attract a new generation.
-Engineering skills shortage
-In the U.K.'s Institution of Engineering and Technology's 2025 skills survey, 76% of engineering employers said they struggle to recruit for certain skills. Meanwhile, just 36% of young people said they know a fair amount about what engineers do, according to U.K. nonprofit EngineeringUK.
-The increasing use of technologies such as digital twins — virtual models of physical assets — could also help present the industry in a more exciting light to younger workers, who may have an outdated picture of what engineering looks like, Coates said. Showing schoolchildren how they could use drones on major projects, for example, could help make the profession feel more familiar.
-"When you're standing there in November in your hi-vis vest [on a] housing estate in Dagenham [in east London] and it's cold, wet and miserable, that does not become attractive in any way, shape or form," Coates said. But handing students an Xbox-style controller to fly a drone over a playground or sports field, and telling them that operating it could be part of their job, can make the prospect much more appealing.
-Faster design work
-Pete Wood, director of DesignSpark, an online engineering community run by U.K. industrial distributor RS Group, said AI is also changing how engineers approach projects. Rather than spending hours sourcing components, extracting information from lengthy datasheets or researching possible solutions, engineers can use AI to speed up those tasks and explore different approaches to a problem.
-The biggest change is in the jobs that used to eat up time without needing much judgment.Pete WoodDesignSpark
-"The biggest change is in the jobs that used to eat up time without needing much judgment," Wood told CNBC. For smaller teams, that could mean more time to take on work they previously lacked the capacity for, he said.
-Passing on knowledge
-While AI can take on more "mundane tasks," Bentley's Coates said, he hopes the time it saves will give experienced engineers more opportunities to pass their knowledge on to younger colleagues.
-"What I'm hoping is that the time it gives back is not filled with other work," he said. "The time should be given to mentoring — taking an hour to go back and go through images with the junior engineer saying: 'OK, it didn't pick it up, but do you see this?'"
-The engineering sector is facing a looming loss of experience as senior engineers reach retirement age. While 80% of engineering employers said their organizations are effective at sharing technical knowledge between employees, only 57% said the same about sharing knowledge from retiring workers, according to the IET's 2025 skills survey.
-Cathie Hall, chief product and customer officer at U.K.-based IFS, which develops software for industrial businesses including manufacturers and engineering firms, said the decline in apprenticeships and investment in training began well before generative AI came along.
-How do we get that knowledge into the hands of the young people, into the hands of apprentices? That's where AI can produce a big, big difference.Cathie HallIFS
-According to the IET's latest apprenticeship data analysis, apprenticeship starts in engineering and manufacturing technologies in England fell 23% between 2018–19 and 2024–25.
-Hall worries the technology could become an easy scapegoat for the fact that employers and policymakers have neglected training.
-Instead, she stressed that AI should be used to give apprentices access to retiring workers' expertise, from how equipment operates to diagnosing faults and planning maintenance.
-"How do we get that knowledge into the hands of the young people, into the hands of apprentices?" Hall told CNBC. "That's where AI can produce a big, big difference."
-Still, the judgment needed to assess whether a design will work comes from years of building, testing and troubleshooting, RS Group's Wood said.
-"If an engineer can't explain why a design works, they shouldn't be signing it off, whatever tool helped produce it," he said. "What AI can't do is shortcut the years it takes to build good judgment — that still comes from designing, building and fixing things."`,
-    bodyJa: `Inspecting a bridge used to mean scaffolding, photographs and workers on site. Now, a drone can do most of the work — with artificial intelligence flagging potential cracks.
-It means a human is only needed to decide whether something needs further inspection, according to Mark Coates, U.K.-based head of infrastructure policy advancement at U.S. software company Bentley Systems.
-"We just don't take AI as gospel," Coates told CNBC. "The reason why I can challenge AI: I've made enough mistakes in my career to know what is right and what is wrong, and that's experience."
-AI is changing what it means to be an engineer, Coates said. Engineering is no longer a siloed profession, but is becoming more multidisciplinary, with engineers moving between technical, digital and project-based roles. For many, the hands-on technical tasks have shifted toward overseeing machines.
-When you're standing there in November in your hi-vis vest ... and it's cold, wet and miserable, that does not become attractive in any way, shape or form.Mark CoatesBentley Systems
-At a time when it's struggling to fill jobs, many in the industry hope this evolution could help attract a new generation.
-Engineering skills shortage
-In the U.K.'s Institution of Engineering and Technology's 2025 skills survey, 76% of engineering employers said they struggle to recruit for certain skills. Meanwhile, just 36% of young people said they know a fair amount about what engineers do, according to U.K. nonprofit EngineeringUK.
-The increasing use of technologies such as digital twins — virtual models of physical assets — could also help present the industry in a more exciting light to younger workers, who may have an outdated picture of what engineering looks like, Coates said. Showing schoolchildren how they could use drones on major projects, for example, could help make the profession feel more familiar.
-"When you're standing there in November in your hi-vis vest [on a] housing estate in Dagenham [in east London] and it's cold, wet and miserable, that does not become attractive in any way, shape or form," Coates said. But handing students an Xbox-style controller to fly a drone over a playground or sports field, and telling them that operating it could be part of their job, can make the prospect much more appealing.
-Faster design work
-Pete Wood, director of DesignSpark, an online engineering community run by U.K. industrial distributor RS Group, said AI is also changing how engineers approach projects. Rather than spending hours sourcing components, extracting information from lengthy datasheets or researching possible solutions, engineers can use AI to speed up those tasks and explore different approaches to a problem.
-The biggest change is in the jobs that used to eat up time without needing much judgment.Pete WoodDesignSpark
-"The biggest change is in the jobs that used to eat up time without needing much judgment," Wood told CNBC. For smaller teams, that could mean more time to take on work they previously lacked the capacity for, he said.
-Passing on knowledge
-While AI can take on more "mundane tasks," Bentley's Coates said, he hopes the time it saves will give experienced engineers more opportunities to pass their knowledge on to younger colleagues.
-"What I'm hoping is that the time it gives back is not filled with other work," he said. "The time should be given to mentoring — taking an hour to go back and go through images with the junior engineer saying: 'OK, it didn't pick it up, but do you see this?'"
-The engineering sector is facing a looming loss of experience as senior engineers reach retirement age. While 80% of engineering employers said their organizations are effective at sharing technical knowledge between employees, only 57% said the same about sharing knowledge from retiring workers, according to the IET's 2025 skills survey.
-Cathie Hall, chief product and customer officer at U.K.-based IFS, which develops software for industrial businesses including manufacturers and engineering firms, said the decline in apprenticeships and investment in training began well before generative AI came along.
-How do we get that knowledge into the hands of the young people, into the hands of apprentices? That's where AI can produce a big, big difference.Cathie HallIFS
-According to the IET's latest apprenticeship data analysis, apprenticeship starts in engineering and manufacturing technologies in England fell 23% between 2018–19 and 2024–25.
-Hall worries the technology could become an easy scapegoat for the fact that employers and policymakers have neglected training.
-Instead, she stressed that AI should be used to give apprentices access to retiring workers' expertise, from how equipment operates to diagnosing faults and planning maintenance.
-"How do we get that knowledge into the hands of the young people, into the hands of apprentices?" Hall told CNBC. "That's where AI can produce a big, big difference."
-Still, the judgment needed to assess whether a design will work comes from years of building, testing and troubleshooting, RS Group's Wood said.
-"If an engineer can't explain why a design works, they shouldn't be signing it off, whatever tool helped produce it," he said. "What AI can't do is shortcut the years it takes to build good judgment — that still comes from designing, building and fixing things."`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
-    publishedAt: "2026-12-06T06:00:01+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "three-foreigners-among-eight-killed-in-m-45e07356",
-    title: "Three foreigners among eight killed in militant attack on Pakistan mine",
-    titleJa: "Three foreigners among eight killed in militant attack on Pakistan mine",
-    summaryJa: "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-    bodyOriginal: `Three foreigners among eight killed in militant attack on Pakistan mine
-- Published
-Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in the Balochistan region of Pakistan, the government says.
-One Australian and two South Africans were among the dead, Pakistan's foreign ministry said. Those killed have not been identified.
-Officials said others had been taken hostage, while a further 14 had been wounded in the attack. Seven attackers were killed during a hostage rescue operation, the government said.
-The Balochistan Liberation Front (BLF) claimed responsibility for the attack on the Reko Diq copper mining project, and said it had taken 46 hostages, two of whom were South African and two others Australian.
-The western region of Pakistan is prone to separatist violence, with the BLF among militant groups seeking its independence.
-Those killed had been "murdered in cold blood and haste" after the attackers made "propaganda videos", the government added.
-The Pakistani government said more than 1,000 employees at the mine - operating on one of the largest underdeveloped sites for copper and gold - had been evacuated during a rescue operation.
-It added that one soldier had been killed in the gunfight.
-Pakistan also accused India, its longtime adversary, of sponsoring the network behind the attack. Delhi denied any involvement and said the claim was "baseless".
-The Barrick Mining Corporation, which co-owns the mine with the Pakistani government, said four employees and four contractors had been killed, adding that their families had been notified.
-The firm's president Mark Hill said the company was "working tirelessly" with Pakistan "to secure all our remaining personnel" and that all operations at Reko Diq had been suspended.
-Australia had earlier confirmed "at least two" of its citizens were among around 30 miners seized at the project.
-Australian Foreign Minister Penny Wong said the Pakistani government had confirmed that "a number of other Australians affected by the attack are now safe".
-In a statement on Sunday, Australian Prime Minister Anthony Albanese condemned the attack.
-"Our hearts go out to the family and friends of the Australian killed at the Reko Diq mine in Pakistan," he posted on X.
-Reko Diq lies around 310 miles (500km) west of the provincial capital, Quetta, near Pakistan's borders with Iran and Afghanistan.
-Local government officials initially said the Balochistan Liberation Army (BLA), the region's largest armed separatist group, had been behind the incident.
-It is a proscribed terrorist group in Pakistan and Western countries, including the UK and the US.
-The BLA and other rebel groups have waged a decades-long insurgency and have launched numerous deadly attacks, often targeting police stations, railway lines and highways.
-The BLA and the BLF often co-ordinate attacks, according to the Mapping Militants Project, though there is as-yet no indication they did so for the attack on Reko Diq.
-The BLF released footage appearing to show a group of hostages being held.
-A BLF spokesman said the group's fighters had entered the mining site after using explosives to destroy an entrance gate.
-Balochistan has long grappled with extensive exploitation of its resources and this has been a major catalyst for insurgency and unrest.
-Locals, particularly the Balochs, have blamed the national government for allowing the exploitation of and profiting from Balochistan's resources while neglecting development of the region itself.
-The Pakistani government said attacks like the one on the Reko Diq mine stood "in direct contradiction to the aspirations of the people of Balochistan, who seek peace, opportunity, investment and development".
-The UK Foreign Office advises against all travel to Balochistan.
-Related topics
-- Published12 March 2025`,
-    bodyJa: `Three foreigners among eight killed in militant attack on Pakistan mine
-- Published
-Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in the Balochistan region of Pakistan, the government says.
-One Australian and two South Africans were among the dead, Pakistan's foreign ministry said. Those killed have not been identified.
-Officials said others had been taken hostage, while a further 14 had been wounded in the attack. Seven attackers were killed during a hostage rescue operation, the government said.
-The Balochistan Liberation Front (BLF) claimed responsibility for the attack on the Reko Diq copper mining project, and said it had taken 46 hostages, two of whom were South African and two others Australian.
-The western region of Pakistan is prone to separatist violence, with the BLF among militant groups seeking its independence.
-Those killed had been "murdered in cold blood and haste" after the attackers made "propaganda videos", the government added.
-The Pakistani government said more than 1,000 employees at the mine - operating on one of the largest underdeveloped sites for copper and gold - had been evacuated during a rescue operation.
-It added that one soldier had been killed in the gunfight.
-Pakistan also accused India, its longtime adversary, of sponsoring the network behind the attack. Delhi denied any involvement and said the claim was "baseless".
-The Barrick Mining Corporation, which co-owns the mine with the Pakistani government, said four employees and four contractors had been killed, adding that their families had been notified.
-The firm's president Mark Hill said the company was "working tirelessly" with Pakistan "to secure all our remaining personnel" and that all operations at Reko Diq had been suspended.
-Australia had earlier confirmed "at least two" of its citizens were among around 30 miners seized at the project.
-Australian Foreign Minister Penny Wong said the Pakistani government had confirmed that "a number of other Australians affected by the attack are now safe".
-In a statement on Sunday, Australian Prime Minister Anthony Albanese condemned the attack.
-"Our hearts go out to the family and friends of the Australian killed at the Reko Diq mine in Pakistan," he posted on X.
-Reko Diq lies around 310 miles (500km) west of the provincial capital, Quetta, near Pakistan's borders with Iran and Afghanistan.
-Local government officials initially said the Balochistan Liberation Army (BLA), the region's largest armed separatist group, had been behind the incident.
-It is a proscribed terrorist group in Pakistan and Western countries, including the UK and the US.
-The BLA and other rebel groups have waged a decades-long insurgency and have launched numerous deadly attacks, often targeting police stations, railway lines and highways.
-The BLA and the BLF often co-ordinate attacks, according to the Mapping Militants Project, though there is as-yet no indication they did so for the attack on Reko Diq.
-The BLF released footage appearing to show a group of hostages being held.
-A BLF spokesman said the group's fighters had entered the mining site after using explosives to destroy an entrance gate.
-Balochistan has long grappled with extensive exploitation of its resources and this has been a major catalyst for insurgency and unrest.
-Locals, particularly the Balochs, have blamed the national government for allowing the exploitation of and profiting from Balochistan's resources while neglecting development of the region itself.
-The Pakistani government said attacks like the one on the Reko Diq mine stood "in direct contradiction to the aspirations of the people of Balochistan, who seek peace, opportunity, investment and development".
-The UK Foreign Office advises against all travel to Balochistan.
-Related topics
-- Published12 March 2025`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-06T03:21:21+00:00",
-    category: "貿易",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
-    readTime: 10,
   },
 ];
 
