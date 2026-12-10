@@ -15,6 +15,606 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: "lawmakers-slam-nvidia-ceo-jensen-huang-a-b06202cd",
+    title: "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+    titleJa: "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+    summaryJa: "Lawmakers on the House Intelligence Committee said they didn't like what they hard from Nvidia's Jensen Huang in his closed-door testimony.",
+    bodyOriginal: `Republican House lawmakers on Thursday slammed Nvidia CEO Jensen Huang after a closed-door, classified hearing on Capitol Hill.
+"I'm saddened by his answers," Rep. Pat Fallon, R-Texas, a member of the House Permanent Select Committee on Intelligence, which held the hearing, told reporters as it wrapped up. "I don't think he should be CEO."
+"I was hoping to come out of this and be less concerned, and I'm not less concerned," Rep. Dan Crenshaw, R-Texas, told reporters.
+Huang appeared before the committee as lawmakers hoped to get more answers in a classified setting about his relationship with suspected Chinese spy Alice Huang and the alleged diversion of his company's advanced artificial intelligence chips to China.
+But many said they left the hearing unsatisfied.
+"We still don't know precisely who Alice Huang is. She's called a spy. She had contact apparently with the MSS. The answer to that question is unknown," Rep. Jim Himes, D-Conn., the top Democrat on the House intelligence committee, told reporters, referring to China's spy agency, the Ministry of State Security.
+Thursday was Huang's third appearance before a congressional committee in 10 days, as lawmakers probe his affair with Alice Huang and the alleged diversion of advanced Nvidia chips to China via Megaspeed, the Singapore-based company that formerly employed. Alice Huang.
+"The previous hearings and what we just learned today show us two really important things. Number one, our ability to protect our supply chains, especially in this critical area of chips, is about as leaky as it can get," Himes said.
+Huang apologizes for affair
+In written testimony for the hearing, Huang acknowledged his affair with a suspected Chinese spy was "a serious personal mistake" that "reflected poor judgement about security."
+"So did my handling of my devices. I did not protect them the way the leader of a company like NVIDIA must. I have seen no evidence that they were compromised, but that is not the standard. The standard is that it should never have been a question. I should have been more careful," Huang wrote, according to a copy of the testimony obtained by CNBC.
+In his testimony, Huang also acknowledged he held security clearances in the past — a key point for lawmakers trying to determine what kind of national security secrets Huang might have had access to. In closed door and public testimony, Huang has been vague about whether he currently holds a security clearance and when he last held one.
+"I am working with my team to understand the processes by which they were obtained and maintained. We need to strengthen these processes, and we are committed to getting this right," Huang said.
+House Foreign Affairs Committee ranking member Gregory Meeks, D-N.Y., told MS NOW on Dec. 4 that Huang held a top-secret security clearance until November.
+Huang's written testimony also introduced a new program in which Nvidia would retain the ownership of AI systems used by smaller cloud providers that may have been allowing Chinese companies to rent access in violation of U.S. export controls.
+He said Nvidia planned to adopt an "end-to-end compliance business model" for smaller cloud providers that includes software chip tracking that the company calls Fleet Intelligence.
+"Under this model, NVIDIA will supply complete, integrated computer systems and retain ownership of them for their entire useful life, giving us visibility into where every system is and who is using it," Huang said. These providers would be required to disclose their end customers to Nvidia.
+It's a shift from his previous statements and Nvidia's traditional business model, in which it sells chips to computer makers that build servers to sell outright to the cloud providers, although Nvidia has experimented with alternative business models with chip financing. In July, Chief Financial Officer Colette Kress announced a program in which Nvidia would help finance smaller cloud providers to purchase Nvidia systems in exchange for revenue sharing.
+Huang said in testimony last week, when he appeared before lawmakers twice, that it is difficult to impose chip tracking on end users, but that Nvidia is trying. Nvidia's ownership of the chips could allow it to require the software it needs to track where its GPUs are.
+Lawmakers want answers on national security
+Huang, who in testimony before House committees last week said "I do not recall" nearly 140 times, and "I don't know" more than 120 times, faced new questions following the release of contradictory testimony from Nvidia general counsel Tim Teter, new federal criminal charges related to chip smuggling, and the company's disclosure of multiple government investigations.
+Rep. Raja Krishnamoorthi, a member of the House intelligence panel, said on CNBC's "Squawk Box" Thursday that he hoped for answers on what was said between Huang and Alice Huang, a former Megaspeed executive, about trade and national security secrets. Megaspeed is the Singapore-based company at the heart of the Huang scandal.
+He said he also wants to know whether Alice Huang might have sought to influence President Donald Trump's export control policy through the Nvidia CEO.
+"He was a close advisor to the president as well. That is an area of inquiry that I don't think has yielded a lot of answers at this point, and I think that we have to delve much more deeply into that and figure out what's the damage done from this whole affair to our national security," Krishnamoorthi said.
+— Seema Mody, Karen James Sloan and Irit Skulnik contributed to this report.`,
+    bodyJa: `Republican House lawmakers on Thursday slammed Nvidia CEO Jensen Huang after a closed-door, classified hearing on Capitol Hill.
+"I'm saddened by his answers," Rep. Pat Fallon, R-Texas, a member of the House Permanent Select Committee on Intelligence, which held the hearing, told reporters as it wrapped up. "I don't think he should be CEO."
+"I was hoping to come out of this and be less concerned, and I'm not less concerned," Rep. Dan Crenshaw, R-Texas, told reporters.
+Huang appeared before the committee as lawmakers hoped to get more answers in a classified setting about his relationship with suspected Chinese spy Alice Huang and the alleged diversion of his company's advanced artificial intelligence chips to China.
+But many said they left the hearing unsatisfied.
+"We still don't know precisely who Alice Huang is. She's called a spy. She had contact apparently with the MSS. The answer to that question is unknown," Rep. Jim Himes, D-Conn., the top Democrat on the House intelligence committee, told reporters, referring to China's spy agency, the Ministry of State Security.
+Thursday was Huang's third appearance before a congressional committee in 10 days, as lawmakers probe his affair with Alice Huang and the alleged diversion of advanced Nvidia chips to China via Megaspeed, the Singapore-based company that formerly employed. Alice Huang.
+"The previous hearings and what we just learned today show us two really important things. Number one, our ability to protect our supply chains, especially in this critical area of chips, is about as leaky as it can get," Himes said.
+Huang apologizes for affair
+In written testimony for the hearing, Huang acknowledged his affair with a suspected Chinese spy was "a serious personal mistake" that "reflected poor judgement about security."
+"So did my handling of my devices. I did not protect them the way the leader of a company like NVIDIA must. I have seen no evidence that they were compromised, but that is not the standard. The standard is that it should never have been a question. I should have been more careful," Huang wrote, according to a copy of the testimony obtained by CNBC.
+In his testimony, Huang also acknowledged he held security clearances in the past — a key point for lawmakers trying to determine what kind of national security secrets Huang might have had access to. In closed door and public testimony, Huang has been vague about whether he currently holds a security clearance and when he last held one.
+"I am working with my team to understand the processes by which they were obtained and maintained. We need to strengthen these processes, and we are committed to getting this right," Huang said.
+House Foreign Affairs Committee ranking member Gregory Meeks, D-N.Y., told MS NOW on Dec. 4 that Huang held a top-secret security clearance until November.
+Huang's written testimony also introduced a new program in which Nvidia would retain the ownership of AI systems used by smaller cloud providers that may have been allowing Chinese companies to rent access in violation of U.S. export controls.
+He said Nvidia planned to adopt an "end-to-end compliance business model" for smaller cloud providers that includes software chip tracking that the company calls Fleet Intelligence.
+"Under this model, NVIDIA will supply complete, integrated computer systems and retain ownership of them for their entire useful life, giving us visibility into where every system is and who is using it," Huang said. These providers would be required to disclose their end customers to Nvidia.
+It's a shift from his previous statements and Nvidia's traditional business model, in which it sells chips to computer makers that build servers to sell outright to the cloud providers, although Nvidia has experimented with alternative business models with chip financing. In July, Chief Financial Officer Colette Kress announced a program in which Nvidia would help finance smaller cloud providers to purchase Nvidia systems in exchange for revenue sharing.
+Huang said in testimony last week, when he appeared before lawmakers twice, that it is difficult to impose chip tracking on end users, but that Nvidia is trying. Nvidia's ownership of the chips could allow it to require the software it needs to track where its GPUs are.
+Lawmakers want answers on national security
+Huang, who in testimony before House committees last week said "I do not recall" nearly 140 times, and "I don't know" more than 120 times, faced new questions following the release of contradictory testimony from Nvidia general counsel Tim Teter, new federal criminal charges related to chip smuggling, and the company's disclosure of multiple government investigations.
+Rep. Raja Krishnamoorthi, a member of the House intelligence panel, said on CNBC's "Squawk Box" Thursday that he hoped for answers on what was said between Huang and Alice Huang, a former Megaspeed executive, about trade and national security secrets. Megaspeed is the Singapore-based company at the heart of the Huang scandal.
+He said he also wants to know whether Alice Huang might have sought to influence President Donald Trump's export control policy through the Nvidia CEO.
+"He was a close advisor to the president as well. That is an area of inquiry that I don't think has yielded a lot of answers at this point, and I think that we have to delve much more deeply into that and figure out what's the damage done from this whole affair to our national security," Krishnamoorthi said.
+— Seema Mody, Karen James Sloan and Irit Skulnik contributed to this report.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+    publishedAt: "2026-12-10T22:21:10+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "huang-says-nvidia-will-overhaul-chip-sal-1f654c30",
+    title: "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+    titleJa: "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+    summaryJa: "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+    bodyOriginal: `Huang says Nvidia will overhaul chip sales model amid smuggling concerns
+- Published
+Nvidia plans to overhaul how it supplies AI systems to overseas markets, retaining ownership and monitoring where its chips are used, chief executive Jensen Huang has told US lawmakers.
+"We are making a significant change in how we do business, to stop diversion and better protect our national security," Huang told the House Intelligence Committee on Thursday.
+The statement comes just days after he admitted in a public hearing that the firm's AI chips were smuggled into China, fuelling concerns over national security.
+In his prepared remarks, Huang also apologised for his affair with a woman suspected of being a Chinese spy, and for leaving his devices unmonitored with her in China.
+The biggest revelations of Jensen Huang's week in Washington
+- Published5 days ago
+China has denied allegations that the woman was a spy.
+Huang had stepped down from his job as CEO when his affairs came to light, but was reinstated to the top job just 11 days after leaving.
+Appearing for his third congressional grilling in little more than a week, Huang pledged to ensure Nvidia "does not do business with bad actors" and shared his plans to reduce Beijing's access to his company's chips.
+"Under this model, Nvidia will supply complete, integrated computer systems and retain ownership of them for their entire useful life, giving us visibility into where every system is and who is using it," Huang told members of the House Select Committee on Intelligence in a closed-door, classified briefing.
+Nvidia is at the centre of the AI revolution, with its microchips used to power the technology. The US government has barred the sale of the firm's most advanced chips to entities in China, but Nvidia does sell its chips to legitimate customers, who in some cases appear to have sold them on.
+The overhaul plans shared by Huang are designed to address concerns that Nvidia chips have been redirected to China through intermediary companies.
+"Recent reporting appears to confirm that, regrettably, Nvidia chips have been diverted to China," Huang said in the statement. "The supply chain for chips and computers is vast and complex. That complexity explains how diversion happens. It does not excuse it."
+Nvidia will also in future share intelligence with the US government "to detect unauthorised end use", he told lawmakers.
+US authorities have been investigating Megaspeed, the biggest buyer of Nvidia chips in South East Asia, since 2024 over suspicions it had helped to ship Nvidia's advanced chips to China.
+He previously said Nvidia employees had carried out site visits in Malaysia, where Megaspeed had data centre operations, and had found no evidence of chips being rerouted.
+Nevertheless reports have suggested, and Huang has conceded, that Nvidia chips have made their way to China.
+In addition to his comments about chips, Huang also apologised for what he described as his "poor judgement" in taking electronic devices to China in a potential security breach.
+"I did not protect them the way the leader of a company like NVIDIA must," the tech billionaire said of his electronic devices. "I have seen no evidence that they were compromised, but that is not the standard."
+"The standard is that it should never have been a question. I should have been more careful," he went on to say.
+It is the first time Huang has apologised for the potential security breach that came to light last week when he was on Capitol Hill publicly testifying about chip smuggling and his extramarital affairs.
+Congressional scrutiny of the Nvidia scandal is set to intesify in the coming weeks.
+Next week, Commerce Secretary Howard Lutnick, whose handling of Nvidia export licences has drawn scrutiny, is scheduled to testify before the Senate Banking Committee.
+Lawmakers are also considering issuing subpoenas to the company's board next year.
+Related topics
+- Published1 December
+- Published7 days ago`,
+    bodyJa: `Huang says Nvidia will overhaul chip sales model amid smuggling concerns
+- Published
+Nvidia plans to overhaul how it supplies AI systems to overseas markets, retaining ownership and monitoring where its chips are used, chief executive Jensen Huang has told US lawmakers.
+"We are making a significant change in how we do business, to stop diversion and better protect our national security," Huang told the House Intelligence Committee on Thursday.
+The statement comes just days after he admitted in a public hearing that the firm's AI chips were smuggled into China, fuelling concerns over national security.
+In his prepared remarks, Huang also apologised for his affair with a woman suspected of being a Chinese spy, and for leaving his devices unmonitored with her in China.
+The biggest revelations of Jensen Huang's week in Washington
+- Published5 days ago
+China has denied allegations that the woman was a spy.
+Huang had stepped down from his job as CEO when his affairs came to light, but was reinstated to the top job just 11 days after leaving.
+Appearing for his third congressional grilling in little more than a week, Huang pledged to ensure Nvidia "does not do business with bad actors" and shared his plans to reduce Beijing's access to his company's chips.
+"Under this model, Nvidia will supply complete, integrated computer systems and retain ownership of them for their entire useful life, giving us visibility into where every system is and who is using it," Huang told members of the House Select Committee on Intelligence in a closed-door, classified briefing.
+Nvidia is at the centre of the AI revolution, with its microchips used to power the technology. The US government has barred the sale of the firm's most advanced chips to entities in China, but Nvidia does sell its chips to legitimate customers, who in some cases appear to have sold them on.
+The overhaul plans shared by Huang are designed to address concerns that Nvidia chips have been redirected to China through intermediary companies.
+"Recent reporting appears to confirm that, regrettably, Nvidia chips have been diverted to China," Huang said in the statement. "The supply chain for chips and computers is vast and complex. That complexity explains how diversion happens. It does not excuse it."
+Nvidia will also in future share intelligence with the US government "to detect unauthorised end use", he told lawmakers.
+US authorities have been investigating Megaspeed, the biggest buyer of Nvidia chips in South East Asia, since 2024 over suspicions it had helped to ship Nvidia's advanced chips to China.
+He previously said Nvidia employees had carried out site visits in Malaysia, where Megaspeed had data centre operations, and had found no evidence of chips being rerouted.
+Nevertheless reports have suggested, and Huang has conceded, that Nvidia chips have made their way to China.
+In addition to his comments about chips, Huang also apologised for what he described as his "poor judgement" in taking electronic devices to China in a potential security breach.
+"I did not protect them the way the leader of a company like NVIDIA must," the tech billionaire said of his electronic devices. "I have seen no evidence that they were compromised, but that is not the standard."
+"The standard is that it should never have been a question. I should have been more careful," he went on to say.
+It is the first time Huang has apologised for the potential security breach that came to light last week when he was on Capitol Hill publicly testifying about chip smuggling and his extramarital affairs.
+Congressional scrutiny of the Nvidia scandal is set to intesify in the coming weeks.
+Next week, Commerce Secretary Howard Lutnick, whose handling of Nvidia export licences has drawn scrutiny, is scheduled to testify before the Senate Banking Committee.
+Lawmakers are also considering issuing subpoenas to the company's board next year.
+Related topics
+- Published1 December
+- Published7 days ago`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-10T21:17:19+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg",
+    readTime: 10,
+  },
+  {
+    id: "trump-cyber-director-nominee-kirsten-dav-779dff2a",
+    title: "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
+    titleJa: "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
+    summaryJa: "Kirsten Davies, the nominee to be the top U.S. cybersecurity official, sounded the alarm at her confirmation hearing on threats.",
+    bodyOriginal: `President Donald Trump's nominee for cyber director, Kirsten Davies, on Thursday told senators at her confirmation hearing that the country has "not seen" the level of threats it now faces "ever in history."
+The warning from Davies, the Department of Defense chief information officer, comes as the U.S. faces a massive influx of artificial intelligence-driven cyberattacks that threaten everything from national security to the financial system.
+"I've been doing this for the last 20 years. I think that we have not seen the level of threats that we are seeing right now ever in history," Davies said while under questioning from Sen. Andy Kim, D-N.J. "We have never seen this before."
+Davies would replace Sean Cairncross if she is confirmed in the role. Cairncross, who was reportedly fired after a series of tech outages disrupted banks, flights and communications systems, was a lawyer and political operative before being confirmed as cyber director in 2025.
+Davies would bring a breadth of experience to the role if confirmed, previously serving as the chief information security officer at Unilever, Estée Lauder and Barclays prior to her service in the Pentagon. She was also the founder and CEO of the Institute for Cyber.
+Other members of the panel were similarly concerned about the state of the cybersecurity crisis. Sen. Elissa Slotkin, D-Mich., pressed Davies about the possibility of a "major 9/11-style cyberattack."
+Davies said she is "not sure about a 9/11-style attack," but thinks the "likelihood is higher because we've seen the data showing we have increased attacks and increased capabilities."
+Pressed by Slotkin about the need for increased funding for cybersecurity, Davies vowed to work "directly across interagency and with [the Office of Management and Budget] to assess the level of resourcing, budgeting and all of this."`,
+    bodyJa: `President Donald Trump's nominee for cyber director, Kirsten Davies, on Thursday told senators at her confirmation hearing that the country has "not seen" the level of threats it now faces "ever in history."
+The warning from Davies, the Department of Defense chief information officer, comes as the U.S. faces a massive influx of artificial intelligence-driven cyberattacks that threaten everything from national security to the financial system.
+"I've been doing this for the last 20 years. I think that we have not seen the level of threats that we are seeing right now ever in history," Davies said while under questioning from Sen. Andy Kim, D-N.J. "We have never seen this before."
+Davies would replace Sean Cairncross if she is confirmed in the role. Cairncross, who was reportedly fired after a series of tech outages disrupted banks, flights and communications systems, was a lawyer and political operative before being confirmed as cyber director in 2025.
+Davies would bring a breadth of experience to the role if confirmed, previously serving as the chief information security officer at Unilever, Estée Lauder and Barclays prior to her service in the Pentagon. She was also the founder and CEO of the Institute for Cyber.
+Other members of the panel were similarly concerned about the state of the cybersecurity crisis. Sen. Elissa Slotkin, D-Mich., pressed Davies about the possibility of a "major 9/11-style cyberattack."
+Davies said she is "not sure about a 9/11-style attack," but thinks the "likelihood is higher because we've seen the data showing we have increased attacks and increased capabilities."
+Pressed by Slotkin about the need for increased funding for cybersecurity, Davies vowed to work "directly across interagency and with [the Office of Management and Budget] to assess the level of resourcing, budgeting and all of this."`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
+    publishedAt: "2026-12-10T21:14:53+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 5,
+  },
+  {
+    id: "skydance-strikes-exclusive-partnership-w-00b4fe52",
+    title: "Skydance strikes exclusive partnership with James Cameron’s Lightstorm",
+    titleJa: "Skydance strikes exclusive partnership with James Cameron’s Lightstorm",
+    summaryJa: "Under the agreement, Cameron will write and produce film and television and will direct what Skydance called two \"event-scale theatrical tentpoles.\"",
+    bodyOriginal: `Skydance said Thursday it has inked an exclusive partnership with James Cameron and his production business Lightstorm.
+Under the agreement, Cameron will write and produce film and television and will direct what Skydance called two "event-scale theatrical tentpoles." The deal will bring one of Hollywood's most innovative and commercially successful filmmakers into the Skydance fold as co-CEO and Chairman David Ellison sets out an ambitious film and TV strategy.
+The agreement also gives the director behind films such as "Titanic," "The Terminator" and "Avatar" access to Skydance's film and TV distribution network, both in theaters and on streamers HBO Max and Paramount+. Skydance is the company that resulted from Paramount Skydance's acquisition of Warner Bros. Discovery, which was finalized in October.
+Cameron said that he has a "great working relationship and longstanding friendship" with Ellison, and that the two have been talking about a partnership for a long time.
+"What he plans to do is unlike anything in my lifetime, and I want to be a part of it. I believe it will be a creative and technical environment in which my storytelling will thrive," Cameron said in a statement.
+Notably, Cameron publicly supported Skydance's bid for Warner Bros. Discovery as many in Hollywood said it could harm creatives in the film and TV business.
+Skydance's announcement noted Cameron's commitment to using innovative tools in his films, such as advances in stereoscopic 3D technology used in "Avatar." It also pointed to Lightstorm's current work to develop artificial intelligence tools for production and visual effects.
+"[Ellison] and I share a vision of using technology to serve actors and artists, and preserve their centrality in the filmmaking process, while resourcing rising film-makers to expand the scope of their vision. I've never feared change, but always embraced it, and believe the future is full of promise if you take it head on," Cameron said.
+Under Ellison and co-CEO Ynon Kreiz, Skydance has committed to releasing at least 30 films into theaters annually in 2027 and 2028 and at least 32 films annually in 2029, 2030 and 2031.
+Shares of Skydance were up about 8% Thursday, having gained prior to the Cameron announcement.`,
+    bodyJa: `Skydance said Thursday it has inked an exclusive partnership with James Cameron and his production business Lightstorm.
+Under the agreement, Cameron will write and produce film and television and will direct what Skydance called two "event-scale theatrical tentpoles." The deal will bring one of Hollywood's most innovative and commercially successful filmmakers into the Skydance fold as co-CEO and Chairman David Ellison sets out an ambitious film and TV strategy.
+The agreement also gives the director behind films such as "Titanic," "The Terminator" and "Avatar" access to Skydance's film and TV distribution network, both in theaters and on streamers HBO Max and Paramount+. Skydance is the company that resulted from Paramount Skydance's acquisition of Warner Bros. Discovery, which was finalized in October.
+Cameron said that he has a "great working relationship and longstanding friendship" with Ellison, and that the two have been talking about a partnership for a long time.
+"What he plans to do is unlike anything in my lifetime, and I want to be a part of it. I believe it will be a creative and technical environment in which my storytelling will thrive," Cameron said in a statement.
+Notably, Cameron publicly supported Skydance's bid for Warner Bros. Discovery as many in Hollywood said it could harm creatives in the film and TV business.
+Skydance's announcement noted Cameron's commitment to using innovative tools in his films, such as advances in stereoscopic 3D technology used in "Avatar." It also pointed to Lightstorm's current work to develop artificial intelligence tools for production and visual effects.
+"[Ellison] and I share a vision of using technology to serve actors and artists, and preserve their centrality in the filmmaking process, while resourcing rising film-makers to expand the scope of their vision. I've never feared change, but always embraced it, and believe the future is full of promise if you take it head on," Cameron said.
+Under Ellison and co-CEO Ynon Kreiz, Skydance has committed to releasing at least 30 films into theaters annually in 2027 and 2028 and at least 32 films annually in 2029, 2030 and 2031.
+Shares of Skydance were up about 8% Thursday, having gained prior to the Cameron announcement.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html",
+    publishedAt: "2026-12-10T20:48:22+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 6,
+  },
+  {
+    id: "nvidia-s-china-problem-a-map-through-the-b00d47d9",
+    title: "Nvidia’s China problem: A map through the indictments",
+    titleJa: "Nvidia’s China problem: A map through the indictments",
+    summaryJa: "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijing that sent shockwaves across markets and the tech industry.",
+    bodyOriginal: `Skip Navigation
+Markets
+Pre-Markets
+U.S. Markets
+Currencies
+Prediction Markets
+Cryptocurrency
+Futures & Commodities
+Bonds
+Funds & ETFs
+Business
+Economy
+Finance
+Health & Science
+Media
+Real Estate
+Energy
+Climate
+Transportation
+Investigations
+Industrials
+Retail
+Wealth
+Sports
+Life
+Small Business
+Investing
+Personal Finance
+Fintech
+Financial Advisors
+Options Action
+ETF Street
+Buffett Archive
+Earnings
+Trader Talk
+Tech
+Cybersecurity
+AI
+Enterprise
+Internet
+Media
+Mobile
+Social Media
+CNBC Disruptor 50
+Tech Guide
+Politics & Policy
+White House
+Policy
+Defense
+Congress
+Expanding Opportunity
+Video
+Latest Video
+Full Episodes
+Livestream
+Live Audio
+Live TV Schedule
+CNBC Podcasts
+CEO Interviews
+CNBC Documentaries
+Digital Originals
+Watchlist
+Investing Club
+Trust Portfolio
+Analysis
+Trade Alerts
+Meeting Videos
+Homestretch
+Jim's Columns
+Education
+Subscribe
+PRO
+Pro News
+Josh Brown
+Mike Santoli
+Calls of the Day
+My Portfolio
+Livestream
+Full Episodes
+Stock Screener
+Market Forecast
+Options Investing
+Chart Investing
+Subscribe
+Livestream
+Menu
+Make It
+select
+USA
+INTL
+Livestream
+Search quotes, news & videos
+Livestream
+Watchlist
+SIGN IN
+Create free account
+Markets
+Business
+Investing
+Tech
+Politics & Policy
+Video
+Watchlist
+Investing Club
+PRO
+Livestream
+Menu`,
+    bodyJa: `Skip Navigation
+Markets
+Pre-Markets
+U.S. Markets
+Currencies
+Prediction Markets
+Cryptocurrency
+Futures & Commodities
+Bonds
+Funds & ETFs
+Business
+Economy
+Finance
+Health & Science
+Media
+Real Estate
+Energy
+Climate
+Transportation
+Investigations
+Industrials
+Retail
+Wealth
+Sports
+Life
+Small Business
+Investing
+Personal Finance
+Fintech
+Financial Advisors
+Options Action
+ETF Street
+Buffett Archive
+Earnings
+Trader Talk
+Tech
+Cybersecurity
+AI
+Enterprise
+Internet
+Media
+Mobile
+Social Media
+CNBC Disruptor 50
+Tech Guide
+Politics & Policy
+White House
+Policy
+Defense
+Congress
+Expanding Opportunity
+Video
+Latest Video
+Full Episodes
+Livestream
+Live Audio
+Live TV Schedule
+CNBC Podcasts
+CEO Interviews
+CNBC Documentaries
+Digital Originals
+Watchlist
+Investing Club
+Trust Portfolio
+Analysis
+Trade Alerts
+Meeting Videos
+Homestretch
+Jim's Columns
+Education
+Subscribe
+PRO
+Pro News
+Josh Brown
+Mike Santoli
+Calls of the Day
+My Portfolio
+Livestream
+Full Episodes
+Stock Screener
+Market Forecast
+Options Investing
+Chart Investing
+Subscribe
+Livestream
+Menu
+Make It
+select
+USA
+INTL
+Livestream
+Search quotes, news & videos
+Livestream
+Watchlist
+SIGN IN
+Create free account
+Markets
+Business
+Investing
+Tech
+Politics & Policy
+Video
+Watchlist
+Investing Club
+PRO
+Livestream
+Menu`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
+    publishedAt: "2026-12-10T17:31:32+00:00",
+    category: "エネルギー",
+    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
+    readTime: 3,
+  },
+  {
+    id: "iceland-supermarket-bought-jet-before-bo-bd3fe42b",
+    title: "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
+    titleJa: "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
+    summaryJa: "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar.",
+    bodyOriginal: `Iceland supermarket bought jet before boss was made UK cost-of-living champion
+- Published
+Supermarket chain Iceland splashed out on a private jet shortly before its boss was made the UK government's cost-of-living champion.
+The aircraft, which had a list price of $46m (£35m) in the second quarter of 2025, was bought in December last year, and is due to be delivered by August next year, according to a Companies House filing, external.
+The purchase was made before Iceland boss Lord Richard Walker was appointed Sir Keir Starmer's cost-of-living tsar, external in February.
+Iceland said the jet was "simply a replacement", adding that it had been using executive jets for 40 years.
+The Companies House filing, as first reported by the Financial Times, external, revealed that the jet was a Bombardier Global 5500 aircraft.
+Iceland declined to say how much it paid for the jet, or its running costs.
+However, companies normally negotiate a discount on the list price, and annual operating costs are usually about $5m, or an hourly cost of $12,000, according to Global Air, external.
+Iceland said it had more than 1,000 UK stores, and products supplied to 70 locations worldwide.
+"As our international business grows, we keep the most cost-effective and practical travel options for our senior team under review," the spokesperson said.
+Environmental campaign groups including Oxfam, external and Greenpeace, external have criticised the use of private jets, arguing they create disproportionate greenhouse gas emissions, and that the people most affected by climate change are the ones least likely to be using their own jets, or fly at all.
+However, bosses such as Fraser's Group's Mike Ashley have defended flying to work by helicopter and private plane, with Ashley arguing in a 2016 BBC interview that "it's a reality".
+"When people say 'Oh, be real' - that's how I travel," he said. "I do like to go by private plane because it saves a lot of time, and it's very efficient."
+When Lord Walker was appointed cost-of-living champion, the UK government said he had been a "social advocate" in creating the Iceland Food Club, which provides interest free credit for Iceland purchases.
+He is also chair of Iceland Foods Charitable Foundation, which has raised more than £39m in donations for the causes it supports.
+Lord Walker quit the cost-of-living role in July 2026 after Sir Keir stepped down as prime minister.`,
+    bodyJa: `Iceland supermarket bought jet before boss was made UK cost-of-living champion
+- Published
+Supermarket chain Iceland splashed out on a private jet shortly before its boss was made the UK government's cost-of-living champion.
+The aircraft, which had a list price of $46m (£35m) in the second quarter of 2025, was bought in December last year, and is due to be delivered by August next year, according to a Companies House filing, external.
+The purchase was made before Iceland boss Lord Richard Walker was appointed Sir Keir Starmer's cost-of-living tsar, external in February.
+Iceland said the jet was "simply a replacement", adding that it had been using executive jets for 40 years.
+The Companies House filing, as first reported by the Financial Times, external, revealed that the jet was a Bombardier Global 5500 aircraft.
+Iceland declined to say how much it paid for the jet, or its running costs.
+However, companies normally negotiate a discount on the list price, and annual operating costs are usually about $5m, or an hourly cost of $12,000, according to Global Air, external.
+Iceland said it had more than 1,000 UK stores, and products supplied to 70 locations worldwide.
+"As our international business grows, we keep the most cost-effective and practical travel options for our senior team under review," the spokesperson said.
+Environmental campaign groups including Oxfam, external and Greenpeace, external have criticised the use of private jets, arguing they create disproportionate greenhouse gas emissions, and that the people most affected by climate change are the ones least likely to be using their own jets, or fly at all.
+However, bosses such as Fraser's Group's Mike Ashley have defended flying to work by helicopter and private plane, with Ashley arguing in a 2016 BBC interview that "it's a reality".
+"When people say 'Oh, be real' - that's how I travel," he said. "I do like to go by private plane because it saves a lot of time, and it's very efficient."
+When Lord Walker was appointed cost-of-living champion, the UK government said he had been a "social advocate" in creating the Iceland Food Club, which provides interest free credit for Iceland purchases.
+He is also chair of Iceland Foods Charitable Foundation, which has raised more than £39m in donations for the causes it supports.
+Lord Walker quit the cost-of-living role in July 2026 after Sir Keir stepped down as prime minister.`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-10T14:17:21+00:00",
+    category: "エネルギー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d31e/live/e363a8a0-f4a0-11f1-8195-9b194497d3ab.jpg",
+    readTime: 6,
+  },
+  {
+    id: "hargreaves-lansdown-customers-struggle-t-a3d602e4",
+    title: "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+    titleJa: "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+    summaryJa: "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.",
+    bodyOriginal: `Hargreaves Lansdown customers struggle to access checking service after cyber-attack
+- Published
+Hargreaves Lansdown customers affected by a cyber-attack on the investment platform say they are "extremely worried" and struggling to access extra protections offered by the firm.
+Speaking to the BBC's Your Voice, Tracey Norton, in Lincoln, said she felt "very exposed" after she was told hackers could have details like her date of birth and national insurance number.
+Others said the link to a credit and identity monitoring service provided in an email for affected clients did not work, with many who tried it several times locked out and told to retry in seven days.
+The firm said the incident, disclosed on Wednesday, had been "contained and resolved" with "no ongoing unauthorised access".
+They added that money and investments were "safe" and the investment firm had found "no evidence" that "bank account details, copies of identity documents or client passwords" had been stolen.
+However, personal details such as names and contact information as well as account information including balances of holdings have been obtained.
+Hargreaves Lansdown, based in Bristol, is the UK's largest direct-to-consumer investment platform, used by people to buy and sell investments such as shares. According to its website, it is used by more than two million customers.
+It is not yet known how hackers were able to access the details, though reports that it was through an AI chatbot for Hargreaves Lansdown were incorrect, the company said.
+'Brushed off' with a link
+Affected customers were sent an email from the company outlining details of the cyber-attack, and also provided with a link for "free access" to TrueIdentity, an "online credit and identity monitoring service provided by TransUnion", a consumer credit reference agency.
+It said the service would provide "monitoring alerts" and "email notifications of any changes to your credit file".
+Tony from Winchester told the BBC he received the email but found the system would not let him apply for a TrueIdentity account on either Wednesday or early on Thursday, and "only got a chatbot" when he tried to contact Hargreaves Lansdown over the phone.
+"I am very worried, and I feel Hargreaves Lansdown has brushed me off with a link and a sorry at the end of their email," he said.
+George Henderson in Norwich similarly said he had trouble accessing the link for further protections, only getting "so far before it would crash".
+"Now it's locked me out for too many failed attempts, and I must wait for 7 days to try again.
+"This isn't good enough."
+A TransUnion spokesperson said: "We are currently experiencing an increased demand for some of our TrueIdentity services, which has impacted the availability of our website and online registration of this service for some consumers."
+"Our teams are working to restore normal service as quickly and safely as possible, and we are doing everything we can to minimise disruption."
+Hargreaves Lansdown said there had been some issues with the volume of enquiries but suggested these should be easing and suggested customers contact the firm at uktrueidentity@transunion.com.
+Dr. Luís Costa, research lead at global cybersecurity company Surfshark said - as with many cyber-attacks - the main risk for affected customers was "not necessarily" the breach itself, but "the scams that may follow".
+Customers should be particularly cautious of anyone claiming to be from Hargreaves Lansdown asking them to "verify account details, reset passwords or move money" he said.
+"Anyone affected should enable two-factor authentication, change any reused passwords and keep an eye out for unexpected account activity.
+"If you're contacted unexpectedly, don't click links or use phone numbers provided in the message. Go directly to the official website or app instead," he said.
+Alex Greenland, chief executive and co-founder of Epi Security said it was therefore "not ideal" that Hagreaves Lansdown had provided its free identity protection link in an email, rather than on its main website.
+He suggested using a "good link checker" no matter "how convincing and official the email sounds or the apparent sender".
+Tracey Norton told the BBC despite the email she felt "at risk" and did not feel that Hargreaves Lansdown had done enough to make affected clients feel at ease.
+"They are providing little detail or reassurance about what could happen next," she said.
+Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.`,
+    bodyJa: `Hargreaves Lansdown customers struggle to access checking service after cyber-attack
+- Published
+Hargreaves Lansdown customers affected by a cyber-attack on the investment platform say they are "extremely worried" and struggling to access extra protections offered by the firm.
+Speaking to the BBC's Your Voice, Tracey Norton, in Lincoln, said she felt "very exposed" after she was told hackers could have details like her date of birth and national insurance number.
+Others said the link to a credit and identity monitoring service provided in an email for affected clients did not work, with many who tried it several times locked out and told to retry in seven days.
+The firm said the incident, disclosed on Wednesday, had been "contained and resolved" with "no ongoing unauthorised access".
+They added that money and investments were "safe" and the investment firm had found "no evidence" that "bank account details, copies of identity documents or client passwords" had been stolen.
+However, personal details such as names and contact information as well as account information including balances of holdings have been obtained.
+Hargreaves Lansdown, based in Bristol, is the UK's largest direct-to-consumer investment platform, used by people to buy and sell investments such as shares. According to its website, it is used by more than two million customers.
+It is not yet known how hackers were able to access the details, though reports that it was through an AI chatbot for Hargreaves Lansdown were incorrect, the company said.
+'Brushed off' with a link
+Affected customers were sent an email from the company outlining details of the cyber-attack, and also provided with a link for "free access" to TrueIdentity, an "online credit and identity monitoring service provided by TransUnion", a consumer credit reference agency.
+It said the service would provide "monitoring alerts" and "email notifications of any changes to your credit file".
+Tony from Winchester told the BBC he received the email but found the system would not let him apply for a TrueIdentity account on either Wednesday or early on Thursday, and "only got a chatbot" when he tried to contact Hargreaves Lansdown over the phone.
+"I am very worried, and I feel Hargreaves Lansdown has brushed me off with a link and a sorry at the end of their email," he said.
+George Henderson in Norwich similarly said he had trouble accessing the link for further protections, only getting "so far before it would crash".
+"Now it's locked me out for too many failed attempts, and I must wait for 7 days to try again.
+"This isn't good enough."
+A TransUnion spokesperson said: "We are currently experiencing an increased demand for some of our TrueIdentity services, which has impacted the availability of our website and online registration of this service for some consumers."
+"Our teams are working to restore normal service as quickly and safely as possible, and we are doing everything we can to minimise disruption."
+Hargreaves Lansdown said there had been some issues with the volume of enquiries but suggested these should be easing and suggested customers contact the firm at uktrueidentity@transunion.com.
+Dr. Luís Costa, research lead at global cybersecurity company Surfshark said - as with many cyber-attacks - the main risk for affected customers was "not necessarily" the breach itself, but "the scams that may follow".
+Customers should be particularly cautious of anyone claiming to be from Hargreaves Lansdown asking them to "verify account details, reset passwords or move money" he said.
+"Anyone affected should enable two-factor authentication, change any reused passwords and keep an eye out for unexpected account activity.
+"If you're contacted unexpectedly, don't click links or use phone numbers provided in the message. Go directly to the official website or app instead," he said.
+Alex Greenland, chief executive and co-founder of Epi Security said it was therefore "not ideal" that Hagreaves Lansdown had provided its free identity protection link in an email, rather than on its main website.
+He suggested using a "good link checker" no matter "how convincing and official the email sounds or the apparent sender".
+Tracey Norton told the BBC despite the email she felt "at risk" and did not feel that Hargreaves Lansdown had done enough to make affected clients feel at ease.
+"They are providing little detail or reassurance about what could happen next," she said.
+Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-10T13:26:22+00:00",
+    category: "金融政策",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f3a9/live/b75a9070-f49b-11f1-9cf6-916ee17e48f6.jpg",
+    readTime: 10,
+  },
+  {
+    id: "royal-mail-six-day-delivery-duty-may-nee-21bf81f2",
+    title: "Royal Mail six-day delivery duty may need to change, regulator says",
+    titleJa: "Royal Mail six-day delivery duty may need to change, regulator says",
+    summaryJa: "Royal Mail must currently deliver letters to UK addresses six days a week under its  Universal Service Obligation.",
+    bodyOriginal: `Royal Mail six-day delivery duty may need to change, regulator says
+- Published
+The chairman of postal regulator Ofcom has suggested changes could be needed to the rules governing Royal Mail, which could mean altering its obligation to deliver letters six days a week.
+In a letter to MPs on the Business Committee, Sir Ian Cheshire said "it may become necessary to consider further substantial changes to the nature of the universal service".
+Royal Mail is currently obliged to deliver letters to UK addresses six days a week under the Universal Service Obligation (USO), which is a set of laws governing the firm.
+Sir Ian said the changes reflected a declining letter market as consumers and businesses switch to digital alternatives.
+Any changes to the USO would have to be decided by the government and Parliament, Ofcom said.
+International Distribution Services (IDS) - Royal Mail's parent company - was bought last year by Czech billionaire Daniel Kretinsky.
+Since then the postal service has sought to restructure aspects of the USO.
+In July last year, the regulator allowed a change to the USO permitting Royal Mail to deliver second-class mail on alternate weekdays.
+In Royal Mail's latest quality-of-service report, external, it said 87.2% of second class letters were delivered within three working days in the three months to the end of September, which is less than its ultimate target of 95%.
+For first class post, 82.5% was delivered within the next working day, below its target of 90%.
+"Discussions about service quality must be considered within the broader context of the sustainability of the universal service," said Cheshire.
+"Consumers need both a reliable service today and a sustainable universal service for the future," he added.
+Only three-quarters of first class mail delivered on time
+- Published29 May
+Royal Mail plans to cut 2,500 jobs
+- Published7 October
+His views were addressed in a letter to Liam Byrne, the chair of the Business Committee, which has previously been critical of the postal firm's delivery record.
+"Royal Mail must now demonstrate that it can translate the reformed regulatory requirements that Ofcom has put in place," Cheshire wrote.
+But he acknowledged that lower letter volumes and the growing number of postal addresses has "fundamentally altered the economics of delivering a nationwide postal service".
+Byrne said while he understood the operating environment had changed, "it is not an excuse for failing to innovate and compete and improve".
+An Ofcom spokesperson said: "Progress is now being made, but the real issue at hand is how long it's taking Royal Mail to deliver its improvement plan and implement the universal service reforms we enabled over a year ago.
+"We're clear that any further changes to Royal Mail's obligations – or to our powers – would be a matter for government and Parliament."
+Related topics
+- Published1 September 2025`,
+    bodyJa: `Royal Mail six-day delivery duty may need to change, regulator says
+- Published
+The chairman of postal regulator Ofcom has suggested changes could be needed to the rules governing Royal Mail, which could mean altering its obligation to deliver letters six days a week.
+In a letter to MPs on the Business Committee, Sir Ian Cheshire said "it may become necessary to consider further substantial changes to the nature of the universal service".
+Royal Mail is currently obliged to deliver letters to UK addresses six days a week under the Universal Service Obligation (USO), which is a set of laws governing the firm.
+Sir Ian said the changes reflected a declining letter market as consumers and businesses switch to digital alternatives.
+Any changes to the USO would have to be decided by the government and Parliament, Ofcom said.
+International Distribution Services (IDS) - Royal Mail's parent company - was bought last year by Czech billionaire Daniel Kretinsky.
+Since then the postal service has sought to restructure aspects of the USO.
+In July last year, the regulator allowed a change to the USO permitting Royal Mail to deliver second-class mail on alternate weekdays.
+In Royal Mail's latest quality-of-service report, external, it said 87.2% of second class letters were delivered within three working days in the three months to the end of September, which is less than its ultimate target of 95%.
+For first class post, 82.5% was delivered within the next working day, below its target of 90%.
+"Discussions about service quality must be considered within the broader context of the sustainability of the universal service," said Cheshire.
+"Consumers need both a reliable service today and a sustainable universal service for the future," he added.
+Only three-quarters of first class mail delivered on time
+- Published29 May
+Royal Mail plans to cut 2,500 jobs
+- Published7 October
+His views were addressed in a letter to Liam Byrne, the chair of the Business Committee, which has previously been critical of the postal firm's delivery record.
+"Royal Mail must now demonstrate that it can translate the reformed regulatory requirements that Ofcom has put in place," Cheshire wrote.
+But he acknowledged that lower letter volumes and the growing number of postal addresses has "fundamentally altered the economics of delivering a nationwide postal service".
+Byrne said while he understood the operating environment had changed, "it is not an excuse for failing to innovate and compete and improve".
+An Ofcom spokesperson said: "Progress is now being made, but the real issue at hand is how long it's taking Royal Mail to deliver its improvement plan and implement the universal service reforms we enabled over a year ago.
+"We're clear that any further changes to Royal Mail's obligations – or to our powers – would be a matter for government and Parliament."
+Related topics
+- Published1 September 2025`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-10T12:48:14+00:00",
+    category: "マクロ経済",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d20/live/762d4380-f48d-11f1-95e4-7551c3b45a6e.jpg",
+    readTime: 7,
+  },
+  {
     id: "nvidia-cuts-jensen-huang-s-salary-to-1-a-1cb55e06",
     title: "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
     titleJa: "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
@@ -2057,508 +2657,6 @@ Dan Ives, partner and senior managing director at Yorkville Ives & Co, said Musk
     category: "テクノロジー",
     imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0ad9/live/b9373db0-f240-11f1-a094-5fdc692f3e33.jpg",
     readTime: 6,
-  },
-  {
-    id: "bitcoin-rebounds-past-48-000-as-ai-labs-107cd625",
-    title: "Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead",
-    titleJa: "Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead",
-    summaryJa: "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.",
-    bodyOriginal: `Bitcoin was trading above $48,000 early on Monday, having hit its weakest level in nearly three years on Saturday after a late-week sell-off wiped out more than a quarter of its value from Tuesday's close.
-The cryptocurrency had dropped to a low of about $40,900 on Saturday, ending the day over 9% lower. It rebounded about 7% on Sunday, and continued rising Monday, last trading at $48,040.
-Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week, though choppy trading and a new overhang around AI-driven encryption risks are likely to keep a lid on gains near $60,000.
-Bitcoin's slide accelerated into Friday, sending it below January 2024 levels, after the U.S. National Security Agency issued a warning urging faster adoption of post-quantum cryptography. That sparked more than $4.5 billion in leveraged liquidations alongside viral social-media rumors regarding artificial intelligence breakthroughs that OpenAI researchers subsequently denied.
-Post-quantum security standards are designed to protect systems against attacks from future quantum computers.
-The NSA is also weighing sweeping restrictions on AI-powered cryptography research by AI companies, Reuters reported, citing two people familiar with the matter, amid mounting concern over the ability of AI to find more such weaknesses.
-On Saturday, Anthropic and OpenAI issued a rare joint statement confirming their unreleased models had uncovered mathematical weaknesses in legacy internet cryptography, but stressed the discoveries pose no immediate threat to the public and do not affect National Institute of Standards and Technology post-quantum standards.
-Both labs said they were accelerating internal post-quantum migrations to the first half of 2027 and tightening model safeguards.
-Matthew Maley, chief market strategist at trading firm Miller Tabak + Co., said in a Sunday report that bitcoin's daily relative strength index, a momentum indicator that measures the speed and size of recent price changes on a 0 to 100 scale, plunged below 14 — its most oversold reading on record.
-Meanwhile, bitcoin traded three standard deviations below its 20-week moving average alongside single-digit sentiment readings, creating conditions for a relief bounce. The reassurances from the two frontier AI labs have also helped lift sentiment.
-BTIG Managing Director Jonathan Krinsky flagged downside exhaustion at the $40,875 low in a note Sunday, calling for "backing and filling up towards $60k," even as the broader trend remains bearish.
-Even with immediate panic subsiding, sell-side analysts are beginning to price in a multi-year overhang around how and at what speed a decentralized network can coordinate the migration of millions of bitcoins sitting in legacy wallets.
-In a Friday note downgrading its forecasts, Geoffrey Kendrick, global head of digital assets research at Standard Chartered, slashed his year-end 2026 bitcoin target by 40% to $60,000, and halved his 2027 to 2030 targets.
-While Kendrick emphasized that bitcoin's blockchain itself is secure, echoing statements from crypto experts, he estimated that roughly 2 million bitcoin held in old-style self-custodied addresses with exposed public keys cannot be forcibly migrated under the cryptocurrency's decentralized governance. This will create a two-to-three-year overhang that could weigh on bitcoin's market dominance.
-Heading into Monday's session, $60,000 now marks both the broken technical support level and Standard Chartered's revised year-end anchor, said the note.`,
-    bodyJa: `Bitcoin was trading above $48,000 early on Monday, having hit its weakest level in nearly three years on Saturday after a late-week sell-off wiped out more than a quarter of its value from Tuesday's close.
-The cryptocurrency had dropped to a low of about $40,900 on Saturday, ending the day over 9% lower. It rebounded about 7% on Sunday, and continued rising Monday, last trading at $48,040.
-Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week, though choppy trading and a new overhang around AI-driven encryption risks are likely to keep a lid on gains near $60,000.
-Bitcoin's slide accelerated into Friday, sending it below January 2024 levels, after the U.S. National Security Agency issued a warning urging faster adoption of post-quantum cryptography. That sparked more than $4.5 billion in leveraged liquidations alongside viral social-media rumors regarding artificial intelligence breakthroughs that OpenAI researchers subsequently denied.
-Post-quantum security standards are designed to protect systems against attacks from future quantum computers.
-The NSA is also weighing sweeping restrictions on AI-powered cryptography research by AI companies, Reuters reported, citing two people familiar with the matter, amid mounting concern over the ability of AI to find more such weaknesses.
-On Saturday, Anthropic and OpenAI issued a rare joint statement confirming their unreleased models had uncovered mathematical weaknesses in legacy internet cryptography, but stressed the discoveries pose no immediate threat to the public and do not affect National Institute of Standards and Technology post-quantum standards.
-Both labs said they were accelerating internal post-quantum migrations to the first half of 2027 and tightening model safeguards.
-Matthew Maley, chief market strategist at trading firm Miller Tabak + Co., said in a Sunday report that bitcoin's daily relative strength index, a momentum indicator that measures the speed and size of recent price changes on a 0 to 100 scale, plunged below 14 — its most oversold reading on record.
-Meanwhile, bitcoin traded three standard deviations below its 20-week moving average alongside single-digit sentiment readings, creating conditions for a relief bounce. The reassurances from the two frontier AI labs have also helped lift sentiment.
-BTIG Managing Director Jonathan Krinsky flagged downside exhaustion at the $40,875 low in a note Sunday, calling for "backing and filling up towards $60k," even as the broader trend remains bearish.
-Even with immediate panic subsiding, sell-side analysts are beginning to price in a multi-year overhang around how and at what speed a decentralized network can coordinate the migration of millions of bitcoins sitting in legacy wallets.
-In a Friday note downgrading its forecasts, Geoffrey Kendrick, global head of digital assets research at Standard Chartered, slashed his year-end 2026 bitcoin target by 40% to $60,000, and halved his 2027 to 2030 targets.
-While Kendrick emphasized that bitcoin's blockchain itself is secure, echoing statements from crypto experts, he estimated that roughly 2 million bitcoin held in old-style self-custodied addresses with exposed public keys cannot be forcibly migrated under the cryptocurrency's decentralized governance. This will create a two-to-three-year overhang that could weigh on bitcoin's market dominance.
-Heading into Monday's session, $60,000 now marks both the broken technical support level and Standard Chartered's revised year-end anchor, said the note.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
-    publishedAt: "2026-12-07T07:26:07+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 9,
-  },
-  {
-    id: "wall-street-is-no-longer-going-to-sleep-6ec57a6c",
-    title: "Wall Street is no longer going to sleep. What does that mean for global investors?",
-    titleJa: "Wall Street is no longer going to sleep. What does that mean for global investors?",
-    summaryJa: "The battle for global capital is not confined to traditional market hours anymore, as U.S. stock exchanges extend trading to reach investors across time zones.",
-    bodyOriginal: `The battle for global capital is no longer confined to traditional market hours, as U.S. stock exchanges extend their trading day to reach investors across time zones.
-U.S. stock exchanges have moved toward a near-round-the-clock trading model, in a shift that could impact global capital flows, give Asian investors a greater role in determining U.S. stock prices and intensify competition among the world's financial centers, said market watchers.
-Under the new 23/5 trading model, exchanges will operate an overnight session from 9 p.m. to 4 a.m. Eastern Time, with a one-hour daily closure for operational processing.
-While overnight trading has been available through alternative trading systems and brokerages for years, the participation of traditional exchanges could bring greater liquidity, legitimacy and institutional participation.
-Thomas Peterffy, chairman at financial services firm Interactive Brokers, told CNBC's "Squawk Box Asia" that he expects overnight trading volumes to eventually rival those of the regular U.S. session over the next 10 to 15 years, adding that overnight trading volumes on his platform had doubled over the past year, reaching roughly 2 million shares per session.
-Price takers to price makers
-One of the most consequential implications of this near 23/5 trading is the potential redistribution of influence over the direction of the world's largest equity market.
-Historically, Asian investors have taken their cues from Wall Street's overnight performance. Extended trading could increasingly reshape that dynamic, allowing developments in Asia to be reflected in U.S. equity prices in real time.
-Ultimately, liquidity is driven by investor interest, not by hours open. Just because the store is open doesn't mean you have foot traffic.James Sullivan
-“Over time, this could make price discovery more continuous and geographically diverse, with international investors playing a greater role in influencing U.S. equity prices,” said Billy Leung, senior investment strategist at Global X ETFs.
-Extended trading between 8 p.m. and 4 a.m. Eastern Time accounted for about 0.8% of U.S. dollar value traded in the second quarter of 2026, double the level a year earlier and up from about 0.1% in 2021, according to J.P. Morgan Asset Management.
-A 2025 survey by the Depository Trust & Clearing Corporation suggested that 24/5 overnight trading could account for as much as 10% of total volume by 2028.
-Battle for global capital
-Greater accessibility to U.S. equities could also put pressure on rival exchanges, particularly in Asia, where investors could increasingly start choosing between domestic and American stocks during the same trading hours.
-Hong Kong's stock exchange is already exploring extending its trading day to as long as 15.5 hours.
-“Reducing the practical barriers to accessing U.S. equities could make them incrementally more attractive to international investors, particularly those who have historically been constrained by time-zone differences,” Leung said.
-But longer trading hours alone may not be enough to pull capital away from other markets.
-“Ultimately, liquidity is driven by investor interest, not by hours open. Just because the store is open doesn't mean you have foot traffic,” James Sullivan, co-head of global fundamental research at J.P. Morgan, told CNBC's "Squawk Box Asia."
-The shift could also encourage more international companies to pursue U.S. listings, giving them access to a geographically broader investor base and the world's deepest capital markets.
-More trading, more risk?
-The central question facing investors is whether longer trading hours will create new liquidity or simply spread existing liquidity thin.
-“Just because the restaurant's open doesn't mean I want to have dinner at two in the morning,” Sullivan said. He expects liquidity to be dispersed across more trading hours in the short term, potentially exacerbating volatility and widening bid-ask spreads.
-Overnight bid-ask spreads for S&P 500 stocks are already about 3.1 times wider than during regular trading hours, according to Citadel Securities data cited by J.P. Morgan Asset Management.
-Trading is also highly concentrated, with the 10 most actively traded securities, mostly large-cap technology stocks and leveraged exchange-traded funds, accounting for about half of overnight volume.
-Interactive Brokers' Peterffy advocated using limit orders, which allow investors to specify the price at which they are willing to buy or sell, rather than market orders. “Market orders can really give you very silly prices,” he said.
-The transition could also place additional operational burdens on financial institutions, requiring around-the-clock staffing, surveillance and risk-management capabilities.
-And as traditional stock markets increasingly emulate the accessibility of cryptocurrency markets, the temptation for retail investors to trade more frequently could grow.
-“The ability to trade around the clock does not necessarily mean it is always advantageous to do so,” Leung said.`,
-    bodyJa: `The battle for global capital is no longer confined to traditional market hours, as U.S. stock exchanges extend their trading day to reach investors across time zones.
-U.S. stock exchanges have moved toward a near-round-the-clock trading model, in a shift that could impact global capital flows, give Asian investors a greater role in determining U.S. stock prices and intensify competition among the world's financial centers, said market watchers.
-Under the new 23/5 trading model, exchanges will operate an overnight session from 9 p.m. to 4 a.m. Eastern Time, with a one-hour daily closure for operational processing.
-While overnight trading has been available through alternative trading systems and brokerages for years, the participation of traditional exchanges could bring greater liquidity, legitimacy and institutional participation.
-Thomas Peterffy, chairman at financial services firm Interactive Brokers, told CNBC's "Squawk Box Asia" that he expects overnight trading volumes to eventually rival those of the regular U.S. session over the next 10 to 15 years, adding that overnight trading volumes on his platform had doubled over the past year, reaching roughly 2 million shares per session.
-Price takers to price makers
-One of the most consequential implications of this near 23/5 trading is the potential redistribution of influence over the direction of the world's largest equity market.
-Historically, Asian investors have taken their cues from Wall Street's overnight performance. Extended trading could increasingly reshape that dynamic, allowing developments in Asia to be reflected in U.S. equity prices in real time.
-Ultimately, liquidity is driven by investor interest, not by hours open. Just because the store is open doesn't mean you have foot traffic.James Sullivan
-“Over time, this could make price discovery more continuous and geographically diverse, with international investors playing a greater role in influencing U.S. equity prices,” said Billy Leung, senior investment strategist at Global X ETFs.
-Extended trading between 8 p.m. and 4 a.m. Eastern Time accounted for about 0.8% of U.S. dollar value traded in the second quarter of 2026, double the level a year earlier and up from about 0.1% in 2021, according to J.P. Morgan Asset Management.
-A 2025 survey by the Depository Trust & Clearing Corporation suggested that 24/5 overnight trading could account for as much as 10% of total volume by 2028.
-Battle for global capital
-Greater accessibility to U.S. equities could also put pressure on rival exchanges, particularly in Asia, where investors could increasingly start choosing between domestic and American stocks during the same trading hours.
-Hong Kong's stock exchange is already exploring extending its trading day to as long as 15.5 hours.
-“Reducing the practical barriers to accessing U.S. equities could make them incrementally more attractive to international investors, particularly those who have historically been constrained by time-zone differences,” Leung said.
-But longer trading hours alone may not be enough to pull capital away from other markets.
-“Ultimately, liquidity is driven by investor interest, not by hours open. Just because the store is open doesn't mean you have foot traffic,” James Sullivan, co-head of global fundamental research at J.P. Morgan, told CNBC's "Squawk Box Asia."
-The shift could also encourage more international companies to pursue U.S. listings, giving them access to a geographically broader investor base and the world's deepest capital markets.
-More trading, more risk?
-The central question facing investors is whether longer trading hours will create new liquidity or simply spread existing liquidity thin.
-“Just because the restaurant's open doesn't mean I want to have dinner at two in the morning,” Sullivan said. He expects liquidity to be dispersed across more trading hours in the short term, potentially exacerbating volatility and widening bid-ask spreads.
-Overnight bid-ask spreads for S&P 500 stocks are already about 3.1 times wider than during regular trading hours, according to Citadel Securities data cited by J.P. Morgan Asset Management.
-Trading is also highly concentrated, with the 10 most actively traded securities, mostly large-cap technology stocks and leveraged exchange-traded funds, accounting for about half of overnight volume.
-Interactive Brokers' Peterffy advocated using limit orders, which allow investors to specify the price at which they are willing to buy or sell, rather than market orders. “Market orders can really give you very silly prices,” he said.
-The transition could also place additional operational burdens on financial institutions, requiring around-the-clock staffing, surveillance and risk-management capabilities.
-And as traditional stock markets increasingly emulate the accessibility of cryptocurrency markets, the temptation for retail investors to trade more frequently could grow.
-“The ability to trade around the clock does not necessarily mean it is always advantageous to do so,” Leung said.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html",
-    publishedAt: "2026-12-07T04:36:05+00:00",
-    category: "貿易",
-    imageUrl: "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "new-23-hour-a-day-wall-street-trading-ki-0be19853",
-    title: "New 23-hour-a-day Wall Street trading kicks off in Asia",
-    titleJa: "New 23-hour-a-day Wall Street trading kicks off in Asia",
-    summaryJa: "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
-    bodyOriginal: `New 23-hour-a-day Wall Street trading kicks off in Asia
-- Published
-Near-round-the-clock trading has kicked off for shares on five US stock exchanges, including the technology-heavy Nasdaq.
-Investors are now able to buy and sell shares in some of the world's biggest companies 23 hours a day, five days a week.
-It means it is now easier for investors in key Asian financial hubs - like Tokyo, Shanghai, Seoul and Hong Kong - to trade US shares during their own working day.
-But some investors have warned that the changes could have a negative impact on share markets.
-"It will add a lot of volatility and low liquidity at off hours. I am not a fan," Dan Ives from investment firm Yorkville Ives and Co told the BBC.
-Supporters of the move, however, say it will mean there is more money in the market and will help to ease big swings in share prices overall.
-New York Stock Exchange (NYSE) president Lynn Martin said the increased hours would meet international demand, increase liquidity - money flowing in and out of the market - and minimise volatility.
-While some investors agree the changes will boost the amount of money in the market, they also highlight that the size of the impact remains unclear.
-Shoki Omori, chief strategist at Deutsche Bank in Tokyo, said "The market will obviously benefit in terms of liquidity but it is unclear whether that will change investor behaviour because the main events are still in the US right now".
-Alongside the Nasdaq, the Intercontinental Exchange's NYSE Arca, CBOE EDGX, MEMX and 24X will also adopt the new extended hours.
-"In today's 'always-on' economy, the boundaries of time and geography are disappearing," the Nasdaq's website says.
-The new trading hours began at 21:00 ET on Sunday (02:00 GMT) and will run each week up until Friday 20:00 ET, with a one-hour break every evening for maintenance.
-The main US trading session, with its official opening at 09:30 ET and its close at 16:00 ET, remains in place.
-Their opening ceremonies have also not been changed.
-The extended sessions are intended to make it easier for overseas investors to trade US equities during their own working day without having to wait for US markets to open.
-But for traders with access to investment platforms like Robinhood and Charles Schwab, the changes will not make a big difference.
-Both platforms already allow customers to trade some US equities at any time five days a week.
-But there can be risks to trading after regular hours, including thinner liquidity due to fewer buyers and sellers, meaning it is harder to work out how much a share is really worth.
-The new trading hours come as artificial intelligence-related stock prices have seen big swings in recent weeks over investor concerns about the trillions of dollars being spent on the technology.
-In choppy morning trade on Monday, shares in chip giant Nvidia were as much as 2.7% lower as investors weigh the impact of a scandal engulfing chief executive Jensen Huang.
-Shares in other big tech stocks - including Apple, Microsoft, Tesla and SpaceX - were broadly unchanged.
-Related topics
-- Published2 days ago`,
-    bodyJa: `New 23-hour-a-day Wall Street trading kicks off in Asia
-- Published
-Near-round-the-clock trading has kicked off for shares on five US stock exchanges, including the technology-heavy Nasdaq.
-Investors are now able to buy and sell shares in some of the world's biggest companies 23 hours a day, five days a week.
-It means it is now easier for investors in key Asian financial hubs - like Tokyo, Shanghai, Seoul and Hong Kong - to trade US shares during their own working day.
-But some investors have warned that the changes could have a negative impact on share markets.
-"It will add a lot of volatility and low liquidity at off hours. I am not a fan," Dan Ives from investment firm Yorkville Ives and Co told the BBC.
-Supporters of the move, however, say it will mean there is more money in the market and will help to ease big swings in share prices overall.
-New York Stock Exchange (NYSE) president Lynn Martin said the increased hours would meet international demand, increase liquidity - money flowing in and out of the market - and minimise volatility.
-While some investors agree the changes will boost the amount of money in the market, they also highlight that the size of the impact remains unclear.
-Shoki Omori, chief strategist at Deutsche Bank in Tokyo, said "The market will obviously benefit in terms of liquidity but it is unclear whether that will change investor behaviour because the main events are still in the US right now".
-Alongside the Nasdaq, the Intercontinental Exchange's NYSE Arca, CBOE EDGX, MEMX and 24X will also adopt the new extended hours.
-"In today's 'always-on' economy, the boundaries of time and geography are disappearing," the Nasdaq's website says.
-The new trading hours began at 21:00 ET on Sunday (02:00 GMT) and will run each week up until Friday 20:00 ET, with a one-hour break every evening for maintenance.
-The main US trading session, with its official opening at 09:30 ET and its close at 16:00 ET, remains in place.
-Their opening ceremonies have also not been changed.
-The extended sessions are intended to make it easier for overseas investors to trade US equities during their own working day without having to wait for US markets to open.
-But for traders with access to investment platforms like Robinhood and Charles Schwab, the changes will not make a big difference.
-Both platforms already allow customers to trade some US equities at any time five days a week.
-But there can be risks to trading after regular hours, including thinner liquidity due to fewer buyers and sellers, meaning it is harder to work out how much a share is really worth.
-The new trading hours come as artificial intelligence-related stock prices have seen big swings in recent weeks over investor concerns about the trillions of dollars being spent on the technology.
-In choppy morning trade on Monday, shares in chip giant Nvidia were as much as 2.7% lower as investors weigh the impact of a scandal engulfing chief executive Jensen Huang.
-Shares in other big tech stocks - including Apple, Microsoft, Tesla and SpaceX - were broadly unchanged.
-Related topics
-- Published2 days ago`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-07T04:25:00+00:00",
-    category: "金融政策",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7dff/live/17848fb0-f1ee-11f1-8a6a-99a06e0f920d.png",
-    readTime: 8,
-  },
-  {
-    id: "u-s-says-it-disabled-tanker-trying-to-ru-ff485321",
-    title: "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
-    titleJa: "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
-    summaryJa: "The U.S. disabled a commercial tanker for trying to breach its blockade of Iranian ports, as Gulf mediators struggled to revive stalled peace talks.",
-    bodyOriginal: `The U.S. military said Sunday that it disabled a commercial tanker in the Gulf of Oman for trying to breach its blockade of Iranian ports, as Gulf mediators struggled to revive stalled peace talks.
-U.S. Central Command said the Angola-flagged Fogas had left an Iranian port and repeatedly ignored instructions from U.S. forces. It reported no crew injuries. American forces have redirected 166 commercial vessels and disabled seven that refused to comply with its orders since July, according to a statement Sunday.
-The incident came as Iranian forces have intensified attacks on vessels transiting through the Strait of Hormuz in recent weeks. The conflict over the crucial energy chokepoint between warring powers have escalated to its highest intensity since the summer, The New York Times reported last week.
-Iran's Revolutionary Guard Navy said Saturday that five oil tankers caught fire after explosions in the eastern Strait of Hormuz while carrying out what it called illegal crude oil transfers, according to semi-official news outlet Tasnim.
-The defense group also repeated its warning to tanker owners and vessel operators that "ignoring maritime warnings and safety principles can expose their huge capital, oil cargoes, and lives of the crew to grave and irreparable risks."
-Among the recent attacks, an Indian-flagged crude oil tanker was targeted by an unknown projectile on Saturday off the coast of the United Arab Emirates, according to Indian shipping minister Sarbananda Sonowal.
-The U.S. military's naval blockade has prevented Iran from exporting more than $35 billion worth of crude oil during the blockade enforcement this year, CENTCOM said, adding that the curtailed revenue from oil shipment by sea has constrained Iranian leadership from funding "terrorist activities" against the U.S. and its regional allies.
-In a separate statement Sunday, CENTCOM said a preliminary assessment found that a U.S. fighter jet that went down near Oman had been mistakenly targeted by another American aircraft. The pilot was rescued and remained in good condition, and an investigation was ongoing, it said.
-'Out of hand'
-Tensions are escalating as Washington and Tehran remain locked in a diplomatic stalemate more than nine months after the conflict broke out in late February, with Iran ramping up missile and drone attacks on energy infrastructure in the oil-rich region and the U.S. reinforcing economic pressure on the regime through sanctions and a naval blockade.
-Iran's foreign minister Abbas Araghchi told Qatari Al Araby TV on Sunday that it is awaiting a response from the U.S. regarding the reopening of the Strait of Hormuz and that the country is ready to open the waterway within two days if its demands are met.
-Araghchi told attending leaders at the annual Doha forum on Saturday that the situation with the U.S. remained dangerous unless a certain level of confidence can be established. He also stressed Iran's position to defend itself and that its attacks are focused on U.S. assets in the region, rather than neighboring countries, but "sometimes maybe one rocket goes out of hand," according to Associated Press.
-The Iranian official, after a sideline meeting with Qatari Prime Minister on Saturday, also added that past experiences of engaging with the U.S. had not been "positive," with agreements resulting in either a war or a breach, according to the Al Araby interview.
-An earlier round of Qatari-mediated talks in Doha in early November had ended without a breakthrough, with a draft proposal circulating for feedback.
-Qatari adviser Majed al-Ansari told AP on Sunday that Vice President JD Vance was still in contact with mediators after meeting Qatari and Emirati officials at the White House. The meeting last Thursday was aimed at ensuring messages passed on to Iran through various mediators are accurate and consistent with the Trump administration's position, Axios reported last week, citing two U.S. officials.`,
-    bodyJa: `The U.S. military said Sunday that it disabled a commercial tanker in the Gulf of Oman for trying to breach its blockade of Iranian ports, as Gulf mediators struggled to revive stalled peace talks.
-U.S. Central Command said the Angola-flagged Fogas had left an Iranian port and repeatedly ignored instructions from U.S. forces. It reported no crew injuries. American forces have redirected 166 commercial vessels and disabled seven that refused to comply with its orders since July, according to a statement Sunday.
-The incident came as Iranian forces have intensified attacks on vessels transiting through the Strait of Hormuz in recent weeks. The conflict over the crucial energy chokepoint between warring powers have escalated to its highest intensity since the summer, The New York Times reported last week.
-Iran's Revolutionary Guard Navy said Saturday that five oil tankers caught fire after explosions in the eastern Strait of Hormuz while carrying out what it called illegal crude oil transfers, according to semi-official news outlet Tasnim.
-The defense group also repeated its warning to tanker owners and vessel operators that "ignoring maritime warnings and safety principles can expose their huge capital, oil cargoes, and lives of the crew to grave and irreparable risks."
-Among the recent attacks, an Indian-flagged crude oil tanker was targeted by an unknown projectile on Saturday off the coast of the United Arab Emirates, according to Indian shipping minister Sarbananda Sonowal.
-The U.S. military's naval blockade has prevented Iran from exporting more than $35 billion worth of crude oil during the blockade enforcement this year, CENTCOM said, adding that the curtailed revenue from oil shipment by sea has constrained Iranian leadership from funding "terrorist activities" against the U.S. and its regional allies.
-In a separate statement Sunday, CENTCOM said a preliminary assessment found that a U.S. fighter jet that went down near Oman had been mistakenly targeted by another American aircraft. The pilot was rescued and remained in good condition, and an investigation was ongoing, it said.
-'Out of hand'
-Tensions are escalating as Washington and Tehran remain locked in a diplomatic stalemate more than nine months after the conflict broke out in late February, with Iran ramping up missile and drone attacks on energy infrastructure in the oil-rich region and the U.S. reinforcing economic pressure on the regime through sanctions and a naval blockade.
-Iran's foreign minister Abbas Araghchi told Qatari Al Araby TV on Sunday that it is awaiting a response from the U.S. regarding the reopening of the Strait of Hormuz and that the country is ready to open the waterway within two days if its demands are met.
-Araghchi told attending leaders at the annual Doha forum on Saturday that the situation with the U.S. remained dangerous unless a certain level of confidence can be established. He also stressed Iran's position to defend itself and that its attacks are focused on U.S. assets in the region, rather than neighboring countries, but "sometimes maybe one rocket goes out of hand," according to Associated Press.
-The Iranian official, after a sideline meeting with Qatari Prime Minister on Saturday, also added that past experiences of engaging with the U.S. had not been "positive," with agreements resulting in either a war or a breach, according to the Al Araby interview.
-An earlier round of Qatari-mediated talks in Doha in early November had ended without a breakthrough, with a draft proposal circulating for feedback.
-Qatari adviser Majed al-Ansari told AP on Sunday that Vice President JD Vance was still in contact with mediators after meeting Qatari and Emirati officials at the White House. The meeting last Thursday was aimed at ensuring messages passed on to Iran through various mediators are accurate and consistent with the Trump administration's position, Axios reported last week, citing two U.S. officials.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
-    publishedAt: "2026-12-07T02:47:29+00:00",
-    category: "エネルギー",
-    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "china-s-3-trillion-succession-planning-t-e9fe5dc3",
-    title: "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
-    titleJa: "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
-    summaryJa: "Modern China's first generation of entrepreneurs face a business transition test.",
-    bodyOriginal: `BEIJING — The architects of China's Hurun rich list are now looking at second-generation business leaders "who excel at preserving family wealth and creating new value," reflecting growing national attention on the issue.
-The new rankings, released Nov. 29 with insurance giant AXA, signal a growing urgency in China to ensure stability for an estimated 3 million, largely family-owned, companies set for generational transition in the next five to 10 years.
-Inclusion in the next-generation list was based on factors such as how much value a successor created after taking over, ability to innovate and build new businesses.
-"Most of the large private fortunes were built by one generation of founders who started out in the 1980s and 1990s, and many of them are now in their sixties and seventies," said Ryan Lin of Bayfront Law. "The shift in focus from 'who made the money' to 'who inherits and runs it' shows that the elite is starting to look more like an established class with something to pass on, not just a group of founders."
-"Inherited wealth sits uneasily with a policy goal of narrowing wealth gaps, and China still has no inheritance or estate tax," Lin said.
-Beijing's crackdown on tech companies just over five years ago came as Chinese President Xi Jinping emphasized the need to support moderate wealth for all — or "common prosperity."
-But in a rare meeting with Chinese entrepreneurs including Alibaba's Jack Ma early last year, Xi noted the need for them to emphasize cultivation of business successors. A subsequent private sector promotion law called broadly for improving internal governance.
-Several chaotic inheritance disputes at Chinese companies in recent years have increased interest in succession planning and on reducing risks around a business' ability to survive, said Henry Ji, partner of Zhong Lun Law firm, Beijing, private wealth and tax.
-"If you don't have succession planning within China then your listed company could fall down overnight," Ji said. He noted that state-owned capital may also be invested in the business, giving them an interest in ensuring the companies do well.
-The AXA Hurun China NextGen Report 2026 lists 150 second-generation entrepreneurs, with an average age of 39. Several are even younger. Industrial equipment, chemicals and consumer goods sectors had the highest representation.
-More than 1,300 of entrepreneurs on the Hurun China Rich List are 40 years old or older, and around 300 are 70 or older, Rupert Hoogewerf, chair and chief researcher of Hurun Group, said in a press release.
-"Ideally, I think entrepreneurs should have their succession arrangements in place before they turn 70," he said. "The Hurun China Rich List has chronicled how the first generation built businesses from scratch. The story to watch today is how their successors build on those achievements and go further."
-Hoogewerf expects wealthy Chinese families to pass on 21 trillion yuan ($3.15 trillion) over the next 10 years, add far more in coming decades.
-The top 50 members of the list include Leadmicro Chair Wang Lei, Hengtong Optic-Electric Chair Cui Wei and Sino Biopharmaceutical Chair and Executive Director Theresa Tse, according to Hurun.
-Five decades after China began opening its economy to the private sector, "first generation entrepreneurs are transitioning their wealth, business and wisdom to the next gen," said Mu Chen, CEO of Canopy, a Singapore-based company sells artificial intelligence-powered solutions for family offices.
-He highlighted challenges such as splitting a business among multiple family members, and a difference in culture — many of the families sent their children overseas for education.
-"While the Chinese families can refer to experience of their Western counterparts in some of these challenge, the Confucius values and unique ways of Chinese business require them to explore new transition models," he said.
-The new AXA Hurun report noted that Hong Kong-based families tend to start succession planning early, reflected in how three of them are represented by two entrepreneurs each on this year's list.
-"The challenge of capitalism is that the very forces that generate prosperity also generate inequality and privilege,“ said Yuen Yuen Ang, Alfred Chandler chair professor of political economy at Johns Hopkins University and author of "China's Gilded Age."
-"Inherited wealth adds another dimension to this problem," she said. "The challenge for Beijing is to preserve the dynamism of capitalism without allowing the winners of one generation to foreclose opportunities for the next."`,
-    bodyJa: `BEIJING — The architects of China's Hurun rich list are now looking at second-generation business leaders "who excel at preserving family wealth and creating new value," reflecting growing national attention on the issue.
-The new rankings, released Nov. 29 with insurance giant AXA, signal a growing urgency in China to ensure stability for an estimated 3 million, largely family-owned, companies set for generational transition in the next five to 10 years.
-Inclusion in the next-generation list was based on factors such as how much value a successor created after taking over, ability to innovate and build new businesses.
-"Most of the large private fortunes were built by one generation of founders who started out in the 1980s and 1990s, and many of them are now in their sixties and seventies," said Ryan Lin of Bayfront Law. "The shift in focus from 'who made the money' to 'who inherits and runs it' shows that the elite is starting to look more like an established class with something to pass on, not just a group of founders."
-"Inherited wealth sits uneasily with a policy goal of narrowing wealth gaps, and China still has no inheritance or estate tax," Lin said.
-Beijing's crackdown on tech companies just over five years ago came as Chinese President Xi Jinping emphasized the need to support moderate wealth for all — or "common prosperity."
-But in a rare meeting with Chinese entrepreneurs including Alibaba's Jack Ma early last year, Xi noted the need for them to emphasize cultivation of business successors. A subsequent private sector promotion law called broadly for improving internal governance.
-Several chaotic inheritance disputes at Chinese companies in recent years have increased interest in succession planning and on reducing risks around a business' ability to survive, said Henry Ji, partner of Zhong Lun Law firm, Beijing, private wealth and tax.
-"If you don't have succession planning within China then your listed company could fall down overnight," Ji said. He noted that state-owned capital may also be invested in the business, giving them an interest in ensuring the companies do well.
-The AXA Hurun China NextGen Report 2026 lists 150 second-generation entrepreneurs, with an average age of 39. Several are even younger. Industrial equipment, chemicals and consumer goods sectors had the highest representation.
-More than 1,300 of entrepreneurs on the Hurun China Rich List are 40 years old or older, and around 300 are 70 or older, Rupert Hoogewerf, chair and chief researcher of Hurun Group, said in a press release.
-"Ideally, I think entrepreneurs should have their succession arrangements in place before they turn 70," he said. "The Hurun China Rich List has chronicled how the first generation built businesses from scratch. The story to watch today is how their successors build on those achievements and go further."
-Hoogewerf expects wealthy Chinese families to pass on 21 trillion yuan ($3.15 trillion) over the next 10 years, add far more in coming decades.
-The top 50 members of the list include Leadmicro Chair Wang Lei, Hengtong Optic-Electric Chair Cui Wei and Sino Biopharmaceutical Chair and Executive Director Theresa Tse, according to Hurun.
-Five decades after China began opening its economy to the private sector, "first generation entrepreneurs are transitioning their wealth, business and wisdom to the next gen," said Mu Chen, CEO of Canopy, a Singapore-based company sells artificial intelligence-powered solutions for family offices.
-He highlighted challenges such as splitting a business among multiple family members, and a difference in culture — many of the families sent their children overseas for education.
-"While the Chinese families can refer to experience of their Western counterparts in some of these challenge, the Confucius values and unique ways of Chinese business require them to explore new transition models," he said.
-The new AXA Hurun report noted that Hong Kong-based families tend to start succession planning early, reflected in how three of them are represented by two entrepreneurs each on this year's list.
-"The challenge of capitalism is that the very forces that generate prosperity also generate inequality and privilege,“ said Yuen Yuen Ang, Alfred Chandler chair professor of political economy at Johns Hopkins University and author of "China's Gilded Age."
-"Inherited wealth adds another dimension to this problem," she said. "The challenge for Beijing is to preserve the dynamism of capitalism without allowing the winners of one generation to foreclose opportunities for the next."`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
-    publishedAt: "2026-12-07T00:52:54+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "india-wants-to-be-a-chip-powerhouse-what-2cb1e69c",
-    title: "India wants to be a chip powerhouse. What's standing in its way?",
-    titleJa: "India wants to be a chip powerhouse. What's standing in its way?",
-    summaryJa: "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
-    bodyOriginal: `India wants to be a chip powerhouse. What's standing in its way?
-- Published
-India is attempting something few countries have successfully done: build a semiconductor industry almost from scratch.
-After decades of failed attempts and policy drift, the government launched a $10bn (£7.9bn) semiconductor mission in 2021 to reduce reliance on imported chips and support its ambitions of becoming a global manufacturing hub. Five years on, chip plants are under construction, assembly units have begun production and billions of dollars in fresh investment is flowing into the sector.
-Chips, also known as semiconductors, are the backbone of all modern electronics - from smartphones to tablets and cars to computers. The AI race has significantly increased demand for certain advanced varieties that provide language models like ChatGPT with the compute power to train and process tens of thousands of simultaneous queries.
-South Korea or Taiwan spent decades building these industries. In fact, an AI-led chip frenzy recently sparked an economic boom here, pushing companies like Samsung, TSMC and SK Hynix to post record profits.
-Meanwhile, India's chip-making industry was stymied by decades of neglect - until the government launched its mission five years ago, leading to rapid change.
-The country's aspirations moved from "policy intent to execution", according to a recent report from Jefferies, a brokerage firm.
-With $20bn in investments in at least 12 manufacturing facilities and large fiscal subsidies from the government, India has managed to get a chip fabrication plant off the ground.
-Constructed by the Tata Group in partnership with Taiwan's PSMC, the unit will manufacture mature chips spanning 28nm to 110nm, widely used in cars and industrial equipment. It is expected to come on stream by 2028.
-Several assembly and testing units, run by companies like Micron, Kaynes and CG Power, have also begun commercial production. Funding momentum for local companies has gathered pace too.
-On the back of these developments, Prime Minister Narendra Modi announced details of the second phase , externalof the chip mission with a $13bn outlay in October - a 70% increase in rupee terms over the first phase.
-This round expands India's focus beyond fabrication and assembly units to building capabilities across the complete ecosystem in order to capture a larger share of the value chain surrounding every chip.
-"These are definitely strategically important steps in the right direction, especially for a country like India where domestic consumption of semi-conductors is expected to double to over $100bn by 2030," Manu Gopinath, the president of California-based UST, told the BBC.
-UST provides engineering and technology services to semiconductor companies across the world and has a strategic investment in Kaynes Semicon whose assembly and testing plant Modi inaugurated in the western Indian state of Gujarat earlier this year.
-But while the government's push has allowed India to make strides in a short span, analysts say, the country is unlikely to close the gap with Taiwan or South Korea to emerge as a major global hub for advanced semiconductors in Asia any time soon.
-While its current manufacturing priorities align with the nation's rising demand for electronics and other economic needs, "it cannot compete at the technology frontier", according to Jefferies.
-India has taken a practical approach to this technology - attempting to build strategic autonomy in the mature nodes, which is where 80-90% of demand lies.
-This is also an area where talent is more freely available and manufacturing processes are more standardised, according to Gopinath.
-"Once you capture that, it gives you the strength to build upon those successes - because the complexity rises exponentially as the chips become more advanced," he said.
-India has a distinct competitive advantage in some areas. It accounts for 20% of the world's semiconductor design talent, with 7% of the world's semiconductor-related global capability centres (GCCs) - offshore units of multinational companies - now located in the country.
-But experts point out that the leap from designing chips for global companies to owning intellectual property (IP) and manufacturing the same advanced processors that Taiwan or South Korea produce will require tiding over several challenges.
-Building semiconductor factories is an incredibly complex process that requires a specialised ecosystem of materials and infrastructure as well as enormous capital.
-"India's current manufacturing base does not yet cover the breadth and purity requirements of a mature semiconductor ecosystem," Hitesh Jain of Mumbai-based Yes Securities said in a report on material and semiconductor equipment gaps in the domestic supply chain.
-The lack of dedicated semiconductor research as well as additional government funding remain other major constraints.
-More state capital, including a sovereign fund that can take Indian fabless companies from "prototype" to "commercialisation", will become critically important going forward, Rajeev Chandrasekhar, the country's former junior minister responsible for electronics, wrote in a recent Indian Express opinion piece.
-A bulk of India's approved semiconductor units, he admitted, "are in the lowest-margin, most substitutable, most technologically dated segment of the value chain".
-This is a problem. As Chandrasekhar admits, there is a 10x difference in margins between the stuff India is producing and the cutting-edge IP-owned chip design other Asian giants are producing.
-And these margins are further compressing.
-But this isn't an area where the country can easily leapfrog, says Gopinath.
-For now, with the depth of design talent it has, India can possibly aspire for a lead over Malaysia and Vietnam.
-"But we will have to do the crawl, walk and run," he says, before we can think of competing with Taiwan or South Korea.
-It will be at least a decade, and a synchronised focus on deploying more capital and developing manufacturing talent, before India can play a significantly bigger role in advanced semiconductors, he adds.
-So while the country has taken its first practical steps towards kick-starting an industry from scratch - even facing criticism from some quarters over the huge cost of its chip subsidies, external - the challenge for policymakers now is to ensure India can value-add and produce more sophisticated chips - the chips that not only make India self-reliant but also enable it to capture the huge gains from the global semiconductor boom.
-That's a goal, however, which appears some distance away.
-Follow BBC News India on Instagram, external, YouTube,, external X, external and Facebook, external.`,
-    bodyJa: `India wants to be a chip powerhouse. What's standing in its way?
-- Published
-India is attempting something few countries have successfully done: build a semiconductor industry almost from scratch.
-After decades of failed attempts and policy drift, the government launched a $10bn (£7.9bn) semiconductor mission in 2021 to reduce reliance on imported chips and support its ambitions of becoming a global manufacturing hub. Five years on, chip plants are under construction, assembly units have begun production and billions of dollars in fresh investment is flowing into the sector.
-Chips, also known as semiconductors, are the backbone of all modern electronics - from smartphones to tablets and cars to computers. The AI race has significantly increased demand for certain advanced varieties that provide language models like ChatGPT with the compute power to train and process tens of thousands of simultaneous queries.
-South Korea or Taiwan spent decades building these industries. In fact, an AI-led chip frenzy recently sparked an economic boom here, pushing companies like Samsung, TSMC and SK Hynix to post record profits.
-Meanwhile, India's chip-making industry was stymied by decades of neglect - until the government launched its mission five years ago, leading to rapid change.
-The country's aspirations moved from "policy intent to execution", according to a recent report from Jefferies, a brokerage firm.
-With $20bn in investments in at least 12 manufacturing facilities and large fiscal subsidies from the government, India has managed to get a chip fabrication plant off the ground.
-Constructed by the Tata Group in partnership with Taiwan's PSMC, the unit will manufacture mature chips spanning 28nm to 110nm, widely used in cars and industrial equipment. It is expected to come on stream by 2028.
-Several assembly and testing units, run by companies like Micron, Kaynes and CG Power, have also begun commercial production. Funding momentum for local companies has gathered pace too.
-On the back of these developments, Prime Minister Narendra Modi announced details of the second phase , externalof the chip mission with a $13bn outlay in October - a 70% increase in rupee terms over the first phase.
-This round expands India's focus beyond fabrication and assembly units to building capabilities across the complete ecosystem in order to capture a larger share of the value chain surrounding every chip.
-"These are definitely strategically important steps in the right direction, especially for a country like India where domestic consumption of semi-conductors is expected to double to over $100bn by 2030," Manu Gopinath, the president of California-based UST, told the BBC.
-UST provides engineering and technology services to semiconductor companies across the world and has a strategic investment in Kaynes Semicon whose assembly and testing plant Modi inaugurated in the western Indian state of Gujarat earlier this year.
-But while the government's push has allowed India to make strides in a short span, analysts say, the country is unlikely to close the gap with Taiwan or South Korea to emerge as a major global hub for advanced semiconductors in Asia any time soon.
-While its current manufacturing priorities align with the nation's rising demand for electronics and other economic needs, "it cannot compete at the technology frontier", according to Jefferies.
-India has taken a practical approach to this technology - attempting to build strategic autonomy in the mature nodes, which is where 80-90% of demand lies.
-This is also an area where talent is more freely available and manufacturing processes are more standardised, according to Gopinath.
-"Once you capture that, it gives you the strength to build upon those successes - because the complexity rises exponentially as the chips become more advanced," he said.
-India has a distinct competitive advantage in some areas. It accounts for 20% of the world's semiconductor design talent, with 7% of the world's semiconductor-related global capability centres (GCCs) - offshore units of multinational companies - now located in the country.
-But experts point out that the leap from designing chips for global companies to owning intellectual property (IP) and manufacturing the same advanced processors that Taiwan or South Korea produce will require tiding over several challenges.
-Building semiconductor factories is an incredibly complex process that requires a specialised ecosystem of materials and infrastructure as well as enormous capital.
-"India's current manufacturing base does not yet cover the breadth and purity requirements of a mature semiconductor ecosystem," Hitesh Jain of Mumbai-based Yes Securities said in a report on material and semiconductor equipment gaps in the domestic supply chain.
-The lack of dedicated semiconductor research as well as additional government funding remain other major constraints.
-More state capital, including a sovereign fund that can take Indian fabless companies from "prototype" to "commercialisation", will become critically important going forward, Rajeev Chandrasekhar, the country's former junior minister responsible for electronics, wrote in a recent Indian Express opinion piece.
-A bulk of India's approved semiconductor units, he admitted, "are in the lowest-margin, most substitutable, most technologically dated segment of the value chain".
-This is a problem. As Chandrasekhar admits, there is a 10x difference in margins between the stuff India is producing and the cutting-edge IP-owned chip design other Asian giants are producing.
-And these margins are further compressing.
-But this isn't an area where the country can easily leapfrog, says Gopinath.
-For now, with the depth of design talent it has, India can possibly aspire for a lead over Malaysia and Vietnam.
-"But we will have to do the crawl, walk and run," he says, before we can think of competing with Taiwan or South Korea.
-It will be at least a decade, and a synchronised focus on deploying more capital and developing manufacturing talent, before India can play a significantly bigger role in advanced semiconductors, he adds.
-So while the country has taken its first practical steps towards kick-starting an industry from scratch - even facing criticism from some quarters over the huge cost of its chip subsidies, external - the challenge for policymakers now is to ensure India can value-add and produce more sophisticated chips - the chips that not only make India self-reliant but also enable it to capture the huge gains from the global semiconductor boom.
-That's a goal, however, which appears some distance away.
-Follow BBC News India on Instagram, external, YouTube,, external X, external and Facebook, external.`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-07T00:28:13+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d4f3/live/9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg",
-    readTime: 10,
-  },
-  {
-    id: "will-more-budget-airlines-go-bankrupt-an-cfebf35a",
-    title: "Will more budget airlines go bankrupt and ticket prices go up?",
-    titleJa: "Will more budget airlines go bankrupt and ticket prices go up?",
-    summaryJa: "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the  Middle East conflict.",
-    bodyOriginal: `Will more budget airlines go bankrupt and ticket prices go up?
-- Published
-Norse Atlantic Airways promised its passengers low-cost, no-frills travel from European cities across the Atlantic, as well as to Thailand and South Africa.
-But despite having flown more than 5.5 million passengers in five years, it never made a full-year profit. In late November it suspended operations, before filing for bankruptcy.
-The announcement came suddenly, leaving thousands of travellers stranded far from home and scrambling to make alternative arrangements.
-Norse Atlantic is one of a handful of airlines to stop flying this year. Now experts are warning others could soon follow, while passengers "inevitably" face higher ticket prices.
-The catalyst for Norse Atlantic's failure was a steep and sustained increase in the cost of aviation fuel this year, as a result of the conflict in the Middle East.
-When the US and Israel began their attacks on Iran in late February, refineries in the Gulf were forced to close. This reduced global supplies of aviation fuel, which led to much higher costs.
-Within weeks prices had risen from around $830 (£639) a tonne to more than $1,800. The first major casualty was the US ultra-low-cost carrier Spirit Airlines.
-Already in bankruptcy protection, it was too weak to withstand a sudden and brutal increase in costs. It was forced out of business altogether in May.
-With a fleet of more than 100 aircraft, Spirit had been a significant player in the US and Latin American markets. Its demise sent shockwaves through the industry.
-For airlines, fuel is a major expense, typically accounting for 25-30% of their operating costs. For low-cost carriers, it can be as much as 40%.
-If prices rise, they have to absorb those extra costs, or increase their fares. But push ticket prices too far too soon, and there is a risk people might stop flying.
-Since the conflict in Iran began the cost of fuel has fluctuated, but generally remained 50-100% higher than it was at the start of the year.
-Power Players: Turbulent times for budget airlines
-Rahul Tandon and Will Bain explore what is driving the turbulence and what it could mean for fares, competition and the future of air travel.
-"It's incredibly difficult for all airlines right now," says Vanessa Hudson, chief executive of Australian carrier Qantas. "The fuel price is still much higher than what the revenue environment is enabling us to recover."
-Qantas has already pushed up its own ticket prices as well as having cut capacity, and is holding open the option of doing more of the same next year.
-Not all airlines are affected in the same way, however. Their vulnerability depends both on their business model and on the way in which they buy their fuel.
-"Low-cost carriers pay the same price as full-service carriers for their fuel, but the fuel represents a significantly larger proportion of their total costs," explains Andrew Charlton of consultants Aviation Advocacy. "So a change in the fuel price can have a disproportionate impact on the total operation."
-Warning higher Europe air fares 'inevitable' due to Iran war
-- Published14 May
-Some airlines insure themselves against sudden increases in fuel bills through a process called hedging. This involves using financial contracts known as derivatives to buy crude oil, aviation fuel or related products at a fixed cost in advance.
-Norse Atlantic had not done this, and so had to bear the full brunt of higher prices.
-Many other European carriers, however, entered the current crisis with 60-80% of their fuel hedged, which provided them with short-term protection. Even so, their costs rose substantially, because part of their fuel still had to be bought at prevailing prices.
-IAG, the parent company of British Airways and Iberia, said last month it expects its fuel bill this year to be €8.9bn (£7.4bn), compared with €7.1bn in 2025. Other major carriers have also reported steep increases.
-This situation is expected to worsen over the coming months, as low-price hedging contracts expire. Ryanair, for example, expects its own fuel bill to increase by €2bn in the next financial year.
-Norse Atlantic is not the only European airline to find itself in trouble this year.
-Air Baltic, a Latvian carrier with 45 aircraft, went into Chapter 11 bankruptcy protection in the US in September. It is continuing to fly as it attempts to restructure its operations.
-In Spain, there were two casualties last month alone, as the long-haul carrier Plus Ultra Líneas Aérias and the charter firm AlbaStar both ceased operations.
-The question now is how many others will follow, as weaker carriers lose their battles for survival.
-"There are lots of airlines just hanging on at the moment," says John Grant, senior analyst at aviation intelligence firm OAG. "It's inevitable that when we get to a situation like this… word of mouth and social media highlights the vulnerability of those operations.
-"And that vulnerability becomes a self-fulfilling prophecy in some cases, where people don't book with them because they can't be sure they will still be flying in three to four months' time."
-However, he believes larger players can weather the crisis relatively unscathed, something Qantas boss Hudson agrees with.
-"Our view is that we wouldn't see major airlines going into bankruptcy," she says, although she concedes the current environment is "creating a lot of stress for many airlines… across the globe".
-What seems unavoidable, however, is that travellers face a future of higher ticket prices, as airlines pass on at least part of the increase in costs they are facing, and surplus capacity is trimmed away to save money.
-"It is inevitable that air fares will go up," says Charlton. "That's just a certainty."
-Related topics
-- Published26 November
-- Published14 May`,
-    bodyJa: `Will more budget airlines go bankrupt and ticket prices go up?
-- Published
-Norse Atlantic Airways promised its passengers low-cost, no-frills travel from European cities across the Atlantic, as well as to Thailand and South Africa.
-But despite having flown more than 5.5 million passengers in five years, it never made a full-year profit. In late November it suspended operations, before filing for bankruptcy.
-The announcement came suddenly, leaving thousands of travellers stranded far from home and scrambling to make alternative arrangements.
-Norse Atlantic is one of a handful of airlines to stop flying this year. Now experts are warning others could soon follow, while passengers "inevitably" face higher ticket prices.
-The catalyst for Norse Atlantic's failure was a steep and sustained increase in the cost of aviation fuel this year, as a result of the conflict in the Middle East.
-When the US and Israel began their attacks on Iran in late February, refineries in the Gulf were forced to close. This reduced global supplies of aviation fuel, which led to much higher costs.
-Within weeks prices had risen from around $830 (£639) a tonne to more than $1,800. The first major casualty was the US ultra-low-cost carrier Spirit Airlines.
-Already in bankruptcy protection, it was too weak to withstand a sudden and brutal increase in costs. It was forced out of business altogether in May.
-With a fleet of more than 100 aircraft, Spirit had been a significant player in the US and Latin American markets. Its demise sent shockwaves through the industry.
-For airlines, fuel is a major expense, typically accounting for 25-30% of their operating costs. For low-cost carriers, it can be as much as 40%.
-If prices rise, they have to absorb those extra costs, or increase their fares. But push ticket prices too far too soon, and there is a risk people might stop flying.
-Since the conflict in Iran began the cost of fuel has fluctuated, but generally remained 50-100% higher than it was at the start of the year.
-Power Players: Turbulent times for budget airlines
-Rahul Tandon and Will Bain explore what is driving the turbulence and what it could mean for fares, competition and the future of air travel.
-"It's incredibly difficult for all airlines right now," says Vanessa Hudson, chief executive of Australian carrier Qantas. "The fuel price is still much higher than what the revenue environment is enabling us to recover."
-Qantas has already pushed up its own ticket prices as well as having cut capacity, and is holding open the option of doing more of the same next year.
-Not all airlines are affected in the same way, however. Their vulnerability depends both on their business model and on the way in which they buy their fuel.
-"Low-cost carriers pay the same price as full-service carriers for their fuel, but the fuel represents a significantly larger proportion of their total costs," explains Andrew Charlton of consultants Aviation Advocacy. "So a change in the fuel price can have a disproportionate impact on the total operation."
-Warning higher Europe air fares 'inevitable' due to Iran war
-- Published14 May
-Some airlines insure themselves against sudden increases in fuel bills through a process called hedging. This involves using financial contracts known as derivatives to buy crude oil, aviation fuel or related products at a fixed cost in advance.
-Norse Atlantic had not done this, and so had to bear the full brunt of higher prices.
-Many other European carriers, however, entered the current crisis with 60-80% of their fuel hedged, which provided them with short-term protection. Even so, their costs rose substantially, because part of their fuel still had to be bought at prevailing prices.
-IAG, the parent company of British Airways and Iberia, said last month it expects its fuel bill this year to be €8.9bn (£7.4bn), compared with €7.1bn in 2025. Other major carriers have also reported steep increases.
-This situation is expected to worsen over the coming months, as low-price hedging contracts expire. Ryanair, for example, expects its own fuel bill to increase by €2bn in the next financial year.
-Norse Atlantic is not the only European airline to find itself in trouble this year.
-Air Baltic, a Latvian carrier with 45 aircraft, went into Chapter 11 bankruptcy protection in the US in September. It is continuing to fly as it attempts to restructure its operations.
-In Spain, there were two casualties last month alone, as the long-haul carrier Plus Ultra Líneas Aérias and the charter firm AlbaStar both ceased operations.
-The question now is how many others will follow, as weaker carriers lose their battles for survival.
-"There are lots of airlines just hanging on at the moment," says John Grant, senior analyst at aviation intelligence firm OAG. "It's inevitable that when we get to a situation like this… word of mouth and social media highlights the vulnerability of those operations.
-"And that vulnerability becomes a self-fulfilling prophecy in some cases, where people don't book with them because they can't be sure they will still be flying in three to four months' time."
-However, he believes larger players can weather the crisis relatively unscathed, something Qantas boss Hudson agrees with.
-"Our view is that we wouldn't see major airlines going into bankruptcy," she says, although she concedes the current environment is "creating a lot of stress for many airlines… across the globe".
-What seems unavoidable, however, is that travellers face a future of higher ticket prices, as airlines pass on at least part of the increase in costs they are facing, and surplus capacity is trimmed away to save money.
-"It is inevitable that air fares will go up," says Charlton. "That's just a certainty."
-Related topics
-- Published26 November
-- Published14 May`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-07T00:05:38+00:00",
-    category: "エネルギー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77df/live/530b81d0-f165-11f1-8477-69f8b8f099c0.jpg",
-    readTime: 10,
-  },
-  {
-    id: "dodging-rounds-and-ditching-impulse-buys-43bf5421",
-    title: "Dodging rounds and ditching impulse buys – three ways to save in December",
-    titleJa: "Dodging rounds and ditching impulse buys – three ways to save in December",
-    summaryJa: "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
-    bodyOriginal: `Dodging rounds and ditching impulse buys – three ways to save in December
-- Published
-December is a month of festive fun, but between Christmas presents, work parties and catch-ups with friends, it's easy to spend more than you planned.
-Here, three experts share their tips on how to keep your spending in check.
-1. Pause subscriptions
-December spending isn't always about the obvious costs. According to Lora Rowley, personal finance expert at Starling Bank, it's worth looking at your regular outgoings as well as your Christmas shopping budget.
-"Spending tends to spike in December as we often treat predictable annual costs, such as gifts, travel, hosting and social events as unplanned expenses," she says.
-She recommends reviewing recurring payments - if you have a busy social or work schedule this month, are you really getting value out of your gym membership or streaming services? Pausing subscriptions for a few weeks could free up money to spend elsewhere.
-2. Pay for yourself not others
-One of the easiest ways to overspend during December is feeling obliged to pay for things because everyone else is.
-Whether that's buying another round at the pub or exchanging presents with friends, setting expectations early can help.
-Finance expert Laura Pomfret recommends getting ahead of the conversation when it comes to Christmas gifts - suggest skipping presents altogether, organising a Secret Santa with a spending cap, or simply meeting for a festive coffee instead.
-The same applies to nights out and she advises avoiding getting involved in rounds from the outset.
-"You can be polite and say: 'Actually I'm going to get my own tonight, you guys crack on.' If one person does buy you a drink, it's okay to just buy them one back and just them."
-And if anyone questions your decision, she says: "Laugh back and have the confidence to say: 'Hey, I'm sticking to a budget tonight but you do you.'"
-3. Wait before buying
-A little patience can go a long way when it comes to avoiding unnecessary purchases and consumer expert Martyn James recommends resisting the temptation to check out immediately when shopping online.
-"Put the item in your basket and apply any pop-up discount codes. Then walk away and leave it there. On most occasions, the desire to buy will fade and you'll realise you don't need to make the purchase."
-He adds that some retailers may even offer a further discount to tempt you back, but that doesn't mean you should buy something you don't actually need.
-And if you do regret a purchase, don't panic. James points out that the Consumer Contracts Regulations generally allow you to cancel most online purchases within 14 days, even if there's nothing wrong with the item (although there are exceptions and you may have to pay return postage).
-Related topics
-- Published6 days ago
-- Published11 November
-- Published9 November`,
-    bodyJa: `Dodging rounds and ditching impulse buys – three ways to save in December
-- Published
-December is a month of festive fun, but between Christmas presents, work parties and catch-ups with friends, it's easy to spend more than you planned.
-Here, three experts share their tips on how to keep your spending in check.
-1. Pause subscriptions
-December spending isn't always about the obvious costs. According to Lora Rowley, personal finance expert at Starling Bank, it's worth looking at your regular outgoings as well as your Christmas shopping budget.
-"Spending tends to spike in December as we often treat predictable annual costs, such as gifts, travel, hosting and social events as unplanned expenses," she says.
-She recommends reviewing recurring payments - if you have a busy social or work schedule this month, are you really getting value out of your gym membership or streaming services? Pausing subscriptions for a few weeks could free up money to spend elsewhere.
-2. Pay for yourself not others
-One of the easiest ways to overspend during December is feeling obliged to pay for things because everyone else is.
-Whether that's buying another round at the pub or exchanging presents with friends, setting expectations early can help.
-Finance expert Laura Pomfret recommends getting ahead of the conversation when it comes to Christmas gifts - suggest skipping presents altogether, organising a Secret Santa with a spending cap, or simply meeting for a festive coffee instead.
-The same applies to nights out and she advises avoiding getting involved in rounds from the outset.
-"You can be polite and say: 'Actually I'm going to get my own tonight, you guys crack on.' If one person does buy you a drink, it's okay to just buy them one back and just them."
-And if anyone questions your decision, she says: "Laugh back and have the confidence to say: 'Hey, I'm sticking to a budget tonight but you do you.'"
-3. Wait before buying
-A little patience can go a long way when it comes to avoiding unnecessary purchases and consumer expert Martyn James recommends resisting the temptation to check out immediately when shopping online.
-"Put the item in your basket and apply any pop-up discount codes. Then walk away and leave it there. On most occasions, the desire to buy will fade and you'll realise you don't need to make the purchase."
-He adds that some retailers may even offer a further discount to tempt you back, but that doesn't mean you should buy something you don't actually need.
-And if you do regret a purchase, don't panic. James points out that the Consumer Contracts Regulations generally allow you to cancel most online purchases within 14 days, even if there's nothing wrong with the item (although there are exceptions and you may have to pay return postage).
-Related topics
-- Published6 days ago
-- Published11 November
-- Published9 November`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-07T00:05:33+00:00",
-    category: "金融政策",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c044/live/59b54cc0-ee34-11f1-9d3a-1beaa81e5006.jpg",
-    readTime: 7,
   },
 ];
 
