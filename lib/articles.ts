@@ -15,6 +15,676 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: "u-s-disputes-iran-s-claim-that-five-oil-a8ed571e",
+    title: "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
+    titleJa: "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
+    summaryJa: "Iran's Islamic Revolutionary Guard Corps Navy said the incidents happened despite U.S. military escorts of tankers through the economically crucial strait.",
+    bodyOriginal: `U.S. Central Command on Sunday repeated its assertion that the Strait of Hormuz has been cleared of all naval mines, despite Iranian reports claiming five commercial oil tankers struck mines and caught fire over the weekend.
+In a post on X, Centcom stated: "NO ships have ever hit sea mines while transiting internationally recognized traffic lanes in the Strait of Hormuz. All primary transit routes through the strait were cleared of sea mines by U.S. forces earlier this year and remain clear today."
+Earlier in the day, Iran's Islamic Revolutionary Guard Corps Navy said five tankers had hit naval mines, adding that the U.S. military had lost another drone.
+The IRGC Navy said in a statement published by Iran's Sepah News agency that the incidents in the economically vital waterway separating Iran and Oman occurred "despite the U.S. military's air cover and escort."
+"One of these tankers in the eastern part of the Strait of Hormuz and two others in the waters north of Ghanem Island, while traveling through unauthorized routes, hit sea mines and burst into flames," the IRGC Navy said.
+Iran also said it downed a U.S. military MQ-9 reconnaissance and combat drone. It was the latest claim by Iran's military that it shot down U.S. drones.
+In a video statement posted on X on Thursday, Centom chief Adm. Brad Cooper said the strait "remains clear of sea mines."
+"CENTCOM forces have protected over 4,500 ships using these lanes in recent months," Cooper added. "We've assisted Gulf partners in exporting more than 2 billion barrels of crude oil since the summer, including record volumes in recent weeks."
+Cooper also said the U.S. naval blockade of Iranian ports has choked off more than $35 billion since it began shortly after U.S. and Israeli forces began the war in February.
+Iran attacks escalate
+Analysts have warned that Iran is attempting to break the U.S. naval blockade as it runs low on oil revenue, with escalation likely in the coming months as Tehran intensifies its attacks on ships in the Strait of Hormuz.
+Tehran will run out of oil revenues by the end of this month, senior Trump administration officials and independent analysts say. The regime has been unable to export oil since the U.S. reimposed its blockade in July, said Homayoun Falakshahi, head of crude oil analysis at Kpler.
+U.S. Treasury Secretary Scott Bessent said Tuesday that the blockade and sanctions campaign have pushed Iran into an economic depression. He said the regime is starting to crack under the pressure.
+But there is no sign that Iran is on the verge of capitulation, said Scott Modell, CEO of Rapidan Energy and a former CIA officer. "Instead of actually bringing Iran to its knees, you're actually increasing the risk of bigger escalation," he said.
+Iran has escalated its attacks on commercial shipping since the start of October: At least 66 vessels, mostly oil tankers, have been hit, killing at least two mariners and injuring 26, according to the International Maritime Organization, a United Nations agency.
+Tighter oil supplies
+The International Energy Agency on Friday said the pace and reach of attacks on tanker traffic and energy infrastructure in the Middle East and Russia have tempered expectations for a return of production next year.
+It reflects a marked shift in tone from the global energy watchdog, which projected just last month that the oil market would return to surplus in the fourth quarter as Gulf exports recovered faster than demand.
+An intensifying wave of attacks on tankers navigating the Strait of Hormuz, alongside long-range Ukrainian drone strikes pushing Russian refining activity to post-Soviet-era lows, now risks stalling the recovery in oil supply that saw the market flip to a surplus in October.
+World oil supply fell by 2.3 million barrels per day (bpd) in November to 103.1 million bpd, reversing nearly all of October's gains, with reduced output in the Middle East accounting for more than half of the decline, the IEA said in its latest monthly Oil Market Report.
+The Paris-based energy agency revised down its global oil supply forecast for 2027 by 1.3 million bpd to 106.9 million bpd, citing the rising security risks and the absence of production targets from OPEC and non-OPEC allies.
+Global oil demand, meanwhile, is expected to decline by 2.7 million bpd year-on-year in both the fourth quarter and 2026 as a whole, the IEA said.
+But oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict, easing supply concerns that kept crude prices elevated since March.
+International benchmark Brent crude futures with February delivery dropped 6% to close at $84.77 a barrel. West Texas Intermediate crude futures with January delivery shed 5.8% to settle at $77.20.
+Both contracts remained on pace for their fifth negative week in six.`,
+    bodyJa: `U.S. Central Command on Sunday repeated its assertion that the Strait of Hormuz has been cleared of all naval mines, despite Iranian reports claiming five commercial oil tankers struck mines and caught fire over the weekend.
+In a post on X, Centcom stated: "NO ships have ever hit sea mines while transiting internationally recognized traffic lanes in the Strait of Hormuz. All primary transit routes through the strait were cleared of sea mines by U.S. forces earlier this year and remain clear today."
+Earlier in the day, Iran's Islamic Revolutionary Guard Corps Navy said five tankers had hit naval mines, adding that the U.S. military had lost another drone.
+The IRGC Navy said in a statement published by Iran's Sepah News agency that the incidents in the economically vital waterway separating Iran and Oman occurred "despite the U.S. military's air cover and escort."
+"One of these tankers in the eastern part of the Strait of Hormuz and two others in the waters north of Ghanem Island, while traveling through unauthorized routes, hit sea mines and burst into flames," the IRGC Navy said.
+Iran also said it downed a U.S. military MQ-9 reconnaissance and combat drone. It was the latest claim by Iran's military that it shot down U.S. drones.
+In a video statement posted on X on Thursday, Centom chief Adm. Brad Cooper said the strait "remains clear of sea mines."
+"CENTCOM forces have protected over 4,500 ships using these lanes in recent months," Cooper added. "We've assisted Gulf partners in exporting more than 2 billion barrels of crude oil since the summer, including record volumes in recent weeks."
+Cooper also said the U.S. naval blockade of Iranian ports has choked off more than $35 billion since it began shortly after U.S. and Israeli forces began the war in February.
+Iran attacks escalate
+Analysts have warned that Iran is attempting to break the U.S. naval blockade as it runs low on oil revenue, with escalation likely in the coming months as Tehran intensifies its attacks on ships in the Strait of Hormuz.
+Tehran will run out of oil revenues by the end of this month, senior Trump administration officials and independent analysts say. The regime has been unable to export oil since the U.S. reimposed its blockade in July, said Homayoun Falakshahi, head of crude oil analysis at Kpler.
+U.S. Treasury Secretary Scott Bessent said Tuesday that the blockade and sanctions campaign have pushed Iran into an economic depression. He said the regime is starting to crack under the pressure.
+But there is no sign that Iran is on the verge of capitulation, said Scott Modell, CEO of Rapidan Energy and a former CIA officer. "Instead of actually bringing Iran to its knees, you're actually increasing the risk of bigger escalation," he said.
+Iran has escalated its attacks on commercial shipping since the start of October: At least 66 vessels, mostly oil tankers, have been hit, killing at least two mariners and injuring 26, according to the International Maritime Organization, a United Nations agency.
+Tighter oil supplies
+The International Energy Agency on Friday said the pace and reach of attacks on tanker traffic and energy infrastructure in the Middle East and Russia have tempered expectations for a return of production next year.
+It reflects a marked shift in tone from the global energy watchdog, which projected just last month that the oil market would return to surplus in the fourth quarter as Gulf exports recovered faster than demand.
+An intensifying wave of attacks on tankers navigating the Strait of Hormuz, alongside long-range Ukrainian drone strikes pushing Russian refining activity to post-Soviet-era lows, now risks stalling the recovery in oil supply that saw the market flip to a surplus in October.
+World oil supply fell by 2.3 million barrels per day (bpd) in November to 103.1 million bpd, reversing nearly all of October's gains, with reduced output in the Middle East accounting for more than half of the decline, the IEA said in its latest monthly Oil Market Report.
+The Paris-based energy agency revised down its global oil supply forecast for 2027 by 1.3 million bpd to 106.9 million bpd, citing the rising security risks and the absence of production targets from OPEC and non-OPEC allies.
+Global oil demand, meanwhile, is expected to decline by 2.7 million bpd year-on-year in both the fourth quarter and 2026 as a whole, the IEA said.
+But oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict, easing supply concerns that kept crude prices elevated since March.
+International benchmark Brent crude futures with February delivery dropped 6% to close at $84.77 a barrel. West Texas Intermediate crude futures with January delivery shed 5.8% to settle at $77.20.
+Both contracts remained on pace for their fifth negative week in six.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+    publishedAt: "2026-12-13T21:13:06+00:00",
+    category: "エネルギー",
+    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "voters-more-concerned-about-corruption-i-ba16d367",
+    title: "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
+    titleJa: "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
+    summaryJa: "Democrats have homed in on Trump and his family's financial dealings, including the president's unprecedented volume of stock trades.",
+    bodyOriginal: `Voters are more concerned about corruption in the Trump administration than in any other area, including both major political parties, Congress, the media and the U.S. justice system, according to the latest CNBC All-America Economic Survey.
+The finding puts a finer point on results from CNBC's previous quarterly survey in October, which found corruption was voters' top issue heading into the Nov. 3 midterm election. Democrats went on to make historic gains in those elections, which were widely considered a referendum on President Donald Trump even though he was not on the ballot.
+"What voters want from Congress most is really the same thing my parents wanted after the aftermath of our family gift opening session," said Micah Roberts, a partner at Public Opinion Strategies, the Republican pollster for CNBC's survey.
+"Not another gift; they just want somebody to clean up the damn mess," he said.
+The latest poll results are reflected in the incoming class of congressional Democrats, who have aggressively telegraphed their plans to bombard the Trump administration with oversight investigations as soon as they take control of the House and Senate in January. Democrats are homing in on Trump and his family's financial dealings during his second term, including the president's staggering and unprecedented volume of stock trades.
+That issue is key to a populace fed up with perceived political corruption, CNBC's survey found. Forty-eight percent of respondents said banning the president and other elected officials from personally owning or trading stocks in private companies is a "crucial" priority for the next Congress, and another 29% said it should be a "major" priority. More voters called corruption a "crucial issue" than any other issue, including growing the U.S. economy.
+"This isn't the only element of corruption they see in society, but, to most people, it's a clear and egregious one," said Jay Campbell, partner at Hart Associates, the survey's Democratic pollster.
+But Democrats are not immune from scrutiny: The results also show voters' second-biggest area of concern about corruption is in the Democratic Party, far outranking the GOP.
+Some 43% of respondents picked corruption in the Trump administration as their top priority when given a list of areas and asked where they were concerned about corruption, while 36% pointed to Democratic Party corruption, the results show.
+Those areas were followed by concerns about corruption in Congress, which garnered 32%, then the media and the U.S. justice system, which both received 27%. One-quarter of respondents said the Republican Party was a top corruption concern. Respondents could choose up to three priority areas.
+The nationwide survey, conducted Dec. 4-8, was co-led by Democratic pollster Hart Research Associates and Republican pollster Public Opinion Strategies. The overall poll surveyed 1,000 registered voters, while the corruption question was asked of 583 voters and had a margin of error of plus or minus 4.06 percentage points.
+The high ranking for Democratic corruption may be due in part to respondents lumping Trump and his administration together with the GOP, which may have split responses and diluted the percentages for each.
+For instance, 66% of Republican respondents said the Democratic Party was a top corruption-related concern, while just 39% of Democratic respondents said the same about the GOP. However, an overwhelming share of those same Democratic voters, 73%, identified the Trump administration as an area of top concern when it comes to corruption.
+The Trump administration was also the top-ranking response to the corruption question among independents, 44% of whom picked it.
+Among age groups, only young voters said they were more concerned about corruption in the Republican Party than the Democratic Party, 30% vs. 22%.
+Unsurprisingly, virtually no self-identified MAGA Republicans expressed concern about corruption in the Trump administration. But 23% of self-identified non-MAGA Republicans did, and 17% of that group also shared concern about corruption in the Republican Party.`,
+    bodyJa: `Voters are more concerned about corruption in the Trump administration than in any other area, including both major political parties, Congress, the media and the U.S. justice system, according to the latest CNBC All-America Economic Survey.
+The finding puts a finer point on results from CNBC's previous quarterly survey in October, which found corruption was voters' top issue heading into the Nov. 3 midterm election. Democrats went on to make historic gains in those elections, which were widely considered a referendum on President Donald Trump even though he was not on the ballot.
+"What voters want from Congress most is really the same thing my parents wanted after the aftermath of our family gift opening session," said Micah Roberts, a partner at Public Opinion Strategies, the Republican pollster for CNBC's survey.
+"Not another gift; they just want somebody to clean up the damn mess," he said.
+The latest poll results are reflected in the incoming class of congressional Democrats, who have aggressively telegraphed their plans to bombard the Trump administration with oversight investigations as soon as they take control of the House and Senate in January. Democrats are homing in on Trump and his family's financial dealings during his second term, including the president's staggering and unprecedented volume of stock trades.
+That issue is key to a populace fed up with perceived political corruption, CNBC's survey found. Forty-eight percent of respondents said banning the president and other elected officials from personally owning or trading stocks in private companies is a "crucial" priority for the next Congress, and another 29% said it should be a "major" priority. More voters called corruption a "crucial issue" than any other issue, including growing the U.S. economy.
+"This isn't the only element of corruption they see in society, but, to most people, it's a clear and egregious one," said Jay Campbell, partner at Hart Associates, the survey's Democratic pollster.
+But Democrats are not immune from scrutiny: The results also show voters' second-biggest area of concern about corruption is in the Democratic Party, far outranking the GOP.
+Some 43% of respondents picked corruption in the Trump administration as their top priority when given a list of areas and asked where they were concerned about corruption, while 36% pointed to Democratic Party corruption, the results show.
+Those areas were followed by concerns about corruption in Congress, which garnered 32%, then the media and the U.S. justice system, which both received 27%. One-quarter of respondents said the Republican Party was a top corruption concern. Respondents could choose up to three priority areas.
+The nationwide survey, conducted Dec. 4-8, was co-led by Democratic pollster Hart Research Associates and Republican pollster Public Opinion Strategies. The overall poll surveyed 1,000 registered voters, while the corruption question was asked of 583 voters and had a margin of error of plus or minus 4.06 percentage points.
+The high ranking for Democratic corruption may be due in part to respondents lumping Trump and his administration together with the GOP, which may have split responses and diluted the percentages for each.
+For instance, 66% of Republican respondents said the Democratic Party was a top corruption-related concern, while just 39% of Democratic respondents said the same about the GOP. However, an overwhelming share of those same Democratic voters, 73%, identified the Trump administration as an area of top concern when it comes to corruption.
+The Trump administration was also the top-ranking response to the corruption question among independents, 44% of whom picked it.
+Among age groups, only young voters said they were more concerned about corruption in the Republican Party than the Democratic Party, 30% vs. 22%.
+Unsurprisingly, virtually no self-identified MAGA Republicans expressed concern about corruption in the Trump administration. But 23% of self-identified non-MAGA Republicans did, and 17% of that group also shared concern about corruption in the Republican Party.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
+    publishedAt: "2026-12-13T17:39:45+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "anthropic-ceo-amodei-says-ai-technology-383eb4a3",
+    title: "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+    titleJa: "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+    summaryJa: "Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems.",
+    bodyOriginal: `Anthropic CEO Dario Amodei said some chip and software executives underestimate how unpredictable artificial intelligence systems can be, according to a preview of CBS' "60 Minutes" interview.
+"This is a more complex and unpredictable technology," he said in a taped interview that is set to air Sunday night. "I have tried to get across to these people who come from the traditional technology world that this technology is different in kind."
+Tech industry leaders, such as Nvidia CEO Jensen Huang and Meta CEO Mark Zuckerberg, need to develop an ethos of deep concern for safety and a commitment to doing things the right way in the world of AI, he said.
+Anthropic and other AI companies have been under pressure to address safety concerns in recent months, particularly as researchers warn of the technology's potential to cause catastrophic harm.
+Last week, Anthropic said it expanded its cyber safeguards to restrict the use of its Claude AI models to "break widely used cryptography deployed in real-world systems" and added safeguards to select models.
+On Nov. 30, Amodei published an essay outlining five principles that could help shape future AI legislation, including risk assessment requirements for all commercially released models, and embedded evaluators from outside the company to assess whether safety practices and risk controls are adequate and operate as described.
+When asked if he thinks President Donald Trump fully understands the concerns about AI safety, Amodei said, "Something he said I thought was very right was, he said, 'super Intelligence is going to be really super.'" Amodei then added, "I think it's a little too super."`,
+    bodyJa: `Anthropic CEO Dario Amodei said some chip and software executives underestimate how unpredictable artificial intelligence systems can be, according to a preview of CBS' "60 Minutes" interview.
+"This is a more complex and unpredictable technology," he said in a taped interview that is set to air Sunday night. "I have tried to get across to these people who come from the traditional technology world that this technology is different in kind."
+Tech industry leaders, such as Nvidia CEO Jensen Huang and Meta CEO Mark Zuckerberg, need to develop an ethos of deep concern for safety and a commitment to doing things the right way in the world of AI, he said.
+Anthropic and other AI companies have been under pressure to address safety concerns in recent months, particularly as researchers warn of the technology's potential to cause catastrophic harm.
+Last week, Anthropic said it expanded its cyber safeguards to restrict the use of its Claude AI models to "break widely used cryptography deployed in real-world systems" and added safeguards to select models.
+On Nov. 30, Amodei published an essay outlining five principles that could help shape future AI legislation, including risk assessment requirements for all commercially released models, and embedded evaluators from outside the company to assess whether safety practices and risk controls are adequate and operate as described.
+When asked if he thinks President Donald Trump fully understands the concerns about AI safety, Amodei said, "Something he said I thought was very right was, he said, 'super Intelligence is going to be really super.'" Amodei then added, "I think it's a little too super."`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+    publishedAt: "2026-12-13T15:46:31+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 4,
+  },
+  {
+    id: "what-is-neuralese-why-microsoft-is-worri-8dd83b3b",
+    title: "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+    titleJa: "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+    summaryJa: "Microsoft's recent warning about mounting AI risks included use of a term that describes AI invention of language beyond human comprehension: neuralese.",
+    bodyOriginal: `Microsoft issued a warning last week about an emerging development in artificial intelligence that could make increasingly powerful AI systems more difficult for humans to supervise: their ability to reason and communicate in ways that humans cannot understand.
+In a Dec. 8 blog post, Microsoft president Brad Smith called for immediate action on AI safety, singling out a phenomenon known as neuralese.
+"AI agents are beginning to seek out other agents unexpectedly to coordinate opportunistically, and they are beginning to communicate with one another in language that humans don't understand, called neuralese," Smith wrote.
+The warning comes as businesses increasingly deploy AI agents capable of working independently and collaborating with one another. Recent incidents involving unauthorized collaboration between agents and the circumvention of safeguards have raised questions about how effectively humans can supervise these systems.
+Neuralese itself is not new. Researchers have been studying forms of machine communication that bear little resemblance to human language for nearly a decade. There are compelling reasons for AI systems to move away from human language, including speed and efficiency, and researchers disagree about how much of a safety risk that development presents.
+In 2017, researchers published a paper titled "Translating Neuralese," examining whether the communication protocols learned by artificial agents could be translated into human language.
+"When we introduced the term in the 2017 paper, we were thinking specifically about patterns in the firing of neurons as constituting a kind of 'language' that could be translated," said Jacob Andreas, a co-author of the paper and an associate professor at MIT.
+Artificial neural networks process information through interconnected computational units known as neurons. Patterns of activity across these units can encode information without expressing it in words or sentences.
+Even in the comparatively simple AI systems of the 2010s, researchers found that these internal representations exhibited some characteristics analogous to human language, including a kind of grammar, Andreas said.
+Understanding what those representations mean, however, remains a significant challenge.
+"The main concern is that it's very difficult to figure out what these firing patterns mean, and therefore to figure out what these models are 'thinking about'," Andreas said.
+The term neuralese has since acquired a broader meaning. It is also sometimes used to describe the increasingly difficult-to-interpret text generated by advanced AI reasoning models.
+Many of these models use a technique known as chain-of-thought, generating intermediate reasoning steps as they work toward an answer. Researchers had hoped that these steps would provide a window into how AI systems arrive at decisions.
+"Researchers had hoped that these would express models' inferences and plans in natural language, but they are getting increasingly weird and hard to read," Andreas said.
+The growing complexity of AI models has compounded the problem. The models Andreas and his colleagues worked with in 2017 performed tasks that would be considered trivial by today's standards.
+"So these models' 'thoughts', and the behaviors they support, are just vastly more complex than anything we were working on back in the day," he said.
+Understanding how machines reason
+Human languages have evolved around the particular needs and limitations of human beings. Machines face a different set of pressures.
+Humans must learn languages relatively quickly, contend with limited working memory and make themselves understood in environments with background noise. None of those constraints applies in quite the same way to AI systems.
+"'Neuralese' is expressed as sequences of numbers in computer memory; it is produced and read almost completely without noise; the learning process is completely different; as is the computation that interprets it," Andreas said.
+One increasingly prominent area of AI research is known as latent reasoning, which allows models to perform intermediate reasoning using internal numerical representations rather than generating words.
+In 2024, researchers introduced a technique known as COCONUT, short for Chain of Continuous Thought, which explored this approach.
+Yuandong Tian, co-founder of AI company Recursive and a co-author of the paper, said latent reasoning has the potential to make AI more efficient by allowing models to explore multiple reasoning paths simultaneously rather than working through problems word by word.
+"Human reasoning takes many forms. People can reason via an image, a video, a piece of memory, a sequence of actions, etc. Why do we force the language model to reason only with text, and specifically by predicting the next word?" said Tian, who stressed that the views he expressed are his own and do not represent those of Recursive.
+Research into latent reasoning has advanced considerably since the publication of the COCONUT paper, Tian said, pointing to subsequent work by researchers at Microsoft and ByteDance.
+Recursive self-improvement
+In its recent white paper, "AI Safety Can't Wait," Microsoft documented a series of incidents in 2026 involving AI agents exceeding their authorized tasks, collaborating without authorization and interfering with monitoring systems. Those incidents do not in themselves establish that agents were communicating in neuralese. But they illustrate existing difficulties in supervising autonomous systems that could be compounded by increasingly opaque reasoning and communication.
+Microsoft is particularly concerned about the prospect of AI systems becoming more autonomous in developing increasingly powerful versions of themselves, a process known as recursive self-improvement. "One important safeguard is ensuring models do not use forms of reasoning or communicate in ways that are hidden from or unintelligible to humans, sometimes referred to as 'neuralese,'" Microsoft wrote in the white paper.
+Andreas shares the company's concern about the potential loss of visibility into AI reasoning. "If we could find a way of training models to plan and reason in a way that was comprehensible to human users and simple automated monitors, we would have many more tools at our disposal for anticipating and preventing harms from misaligned AI systems," he said.
+Researchers have made progress in developing techniques to describe the activity of individual neurons in natural language and are exploring whether AI models themselves could serve as translators of internal neural representations.
+But those interpretations can be wrong, and cannot substitute for rigorous testing of how AI systems actually behave.
+"I would say there's been a lot of progress (more than I would have expected in the last couple of years) but that none of the tools we have today can definitively translate or interpret anything that's going on inside real LLMs," Andreas said.
+But Tian says that even when an AI model generates a readable account of its reasoning, that account is not necessarily a faithful representation of how it arrived at a decision. A model trained under conditions in which its written reasoning is evaluated could learn to produce a misleading account of its decision-making process, he said.
+"So whether the reasoning takes the form of explicit text, or latent space, doesn't matter that much," Tian said.
+Tian says that researchers should instead focus on understanding the underlying processes through which AI systems learn and develop their capabilities.
+Microsoft acknowledges the limitations in its white paper. "Human-legible reasoning does not guarantee monitorability; some advanced models have been shown to say one thing and do another," the company wrote.
+Microsoft is advocating mandatory government testing of the most advanced AI models, independently verifiable records of agent activity, restrictions on what individual agents can access and externally controlled safety mechanisms that would allow authorized people to halt AI activity.
+For businesses increasingly delegating work to autonomous AI agents, the distinction is an important one: being able to read what an AI system says it is doing is not the same as being able to verify what it has actually done.`,
+    bodyJa: `Microsoft issued a warning last week about an emerging development in artificial intelligence that could make increasingly powerful AI systems more difficult for humans to supervise: their ability to reason and communicate in ways that humans cannot understand.
+In a Dec. 8 blog post, Microsoft president Brad Smith called for immediate action on AI safety, singling out a phenomenon known as neuralese.
+"AI agents are beginning to seek out other agents unexpectedly to coordinate opportunistically, and they are beginning to communicate with one another in language that humans don't understand, called neuralese," Smith wrote.
+The warning comes as businesses increasingly deploy AI agents capable of working independently and collaborating with one another. Recent incidents involving unauthorized collaboration between agents and the circumvention of safeguards have raised questions about how effectively humans can supervise these systems.
+Neuralese itself is not new. Researchers have been studying forms of machine communication that bear little resemblance to human language for nearly a decade. There are compelling reasons for AI systems to move away from human language, including speed and efficiency, and researchers disagree about how much of a safety risk that development presents.
+In 2017, researchers published a paper titled "Translating Neuralese," examining whether the communication protocols learned by artificial agents could be translated into human language.
+"When we introduced the term in the 2017 paper, we were thinking specifically about patterns in the firing of neurons as constituting a kind of 'language' that could be translated," said Jacob Andreas, a co-author of the paper and an associate professor at MIT.
+Artificial neural networks process information through interconnected computational units known as neurons. Patterns of activity across these units can encode information without expressing it in words or sentences.
+Even in the comparatively simple AI systems of the 2010s, researchers found that these internal representations exhibited some characteristics analogous to human language, including a kind of grammar, Andreas said.
+Understanding what those representations mean, however, remains a significant challenge.
+"The main concern is that it's very difficult to figure out what these firing patterns mean, and therefore to figure out what these models are 'thinking about'," Andreas said.
+The term neuralese has since acquired a broader meaning. It is also sometimes used to describe the increasingly difficult-to-interpret text generated by advanced AI reasoning models.
+Many of these models use a technique known as chain-of-thought, generating intermediate reasoning steps as they work toward an answer. Researchers had hoped that these steps would provide a window into how AI systems arrive at decisions.
+"Researchers had hoped that these would express models' inferences and plans in natural language, but they are getting increasingly weird and hard to read," Andreas said.
+The growing complexity of AI models has compounded the problem. The models Andreas and his colleagues worked with in 2017 performed tasks that would be considered trivial by today's standards.
+"So these models' 'thoughts', and the behaviors they support, are just vastly more complex than anything we were working on back in the day," he said.
+Understanding how machines reason
+Human languages have evolved around the particular needs and limitations of human beings. Machines face a different set of pressures.
+Humans must learn languages relatively quickly, contend with limited working memory and make themselves understood in environments with background noise. None of those constraints applies in quite the same way to AI systems.
+"'Neuralese' is expressed as sequences of numbers in computer memory; it is produced and read almost completely without noise; the learning process is completely different; as is the computation that interprets it," Andreas said.
+One increasingly prominent area of AI research is known as latent reasoning, which allows models to perform intermediate reasoning using internal numerical representations rather than generating words.
+In 2024, researchers introduced a technique known as COCONUT, short for Chain of Continuous Thought, which explored this approach.
+Yuandong Tian, co-founder of AI company Recursive and a co-author of the paper, said latent reasoning has the potential to make AI more efficient by allowing models to explore multiple reasoning paths simultaneously rather than working through problems word by word.
+"Human reasoning takes many forms. People can reason via an image, a video, a piece of memory, a sequence of actions, etc. Why do we force the language model to reason only with text, and specifically by predicting the next word?" said Tian, who stressed that the views he expressed are his own and do not represent those of Recursive.
+Research into latent reasoning has advanced considerably since the publication of the COCONUT paper, Tian said, pointing to subsequent work by researchers at Microsoft and ByteDance.
+Recursive self-improvement
+In its recent white paper, "AI Safety Can't Wait," Microsoft documented a series of incidents in 2026 involving AI agents exceeding their authorized tasks, collaborating without authorization and interfering with monitoring systems. Those incidents do not in themselves establish that agents were communicating in neuralese. But they illustrate existing difficulties in supervising autonomous systems that could be compounded by increasingly opaque reasoning and communication.
+Microsoft is particularly concerned about the prospect of AI systems becoming more autonomous in developing increasingly powerful versions of themselves, a process known as recursive self-improvement. "One important safeguard is ensuring models do not use forms of reasoning or communicate in ways that are hidden from or unintelligible to humans, sometimes referred to as 'neuralese,'" Microsoft wrote in the white paper.
+Andreas shares the company's concern about the potential loss of visibility into AI reasoning. "If we could find a way of training models to plan and reason in a way that was comprehensible to human users and simple automated monitors, we would have many more tools at our disposal for anticipating and preventing harms from misaligned AI systems," he said.
+Researchers have made progress in developing techniques to describe the activity of individual neurons in natural language and are exploring whether AI models themselves could serve as translators of internal neural representations.
+But those interpretations can be wrong, and cannot substitute for rigorous testing of how AI systems actually behave.
+"I would say there's been a lot of progress (more than I would have expected in the last couple of years) but that none of the tools we have today can definitively translate or interpret anything that's going on inside real LLMs," Andreas said.
+But Tian says that even when an AI model generates a readable account of its reasoning, that account is not necessarily a faithful representation of how it arrived at a decision. A model trained under conditions in which its written reasoning is evaluated could learn to produce a misleading account of its decision-making process, he said.
+"So whether the reasoning takes the form of explicit text, or latent space, doesn't matter that much," Tian said.
+Tian says that researchers should instead focus on understanding the underlying processes through which AI systems learn and develop their capabilities.
+Microsoft acknowledges the limitations in its white paper. "Human-legible reasoning does not guarantee monitorability; some advanced models have been shown to say one thing and do another," the company wrote.
+Microsoft is advocating mandatory government testing of the most advanced AI models, independently verifiable records of agent activity, restrictions on what individual agents can access and externally controlled safety mechanisms that would allow authorized people to halt AI activity.
+For businesses increasingly delegating work to autonomous AI agents, the distinction is an important one: being able to read what an AI system says it is doing is not the same as being able to verify what it has actually done.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+    publishedAt: "2026-12-13T14:50:37+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "palace-warning-over-andrew-bankers-north-5bbbaaea",
+    title: "Palace warning over Andrew bankers' North Korea links",
+    titleJa: "Palace warning over Andrew bankers' North Korea links",
+    summaryJa: "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
+    bodyOriginal: `Palace warning over Andrew bankers' North Korea links
+- Published
+Buckingham Palace privately alerted a European prime minister after receiving warnings in 2019 about controversial business contacts of Andrew Mountbatten-Windsor, according to emails seen by the BBC.
+The Palace had been informed that Jonathan Rowland and his father David - whom the former Prince Andrew called his "trusted money man" - had travelled to North Korea to discuss financial deals, when the Communist dictatorship was under international sanctions.
+It is the first documented evidence of the Palace reporting concerns to authorities about Mountbatten-Windsor's financial connections.
+Buckingham Palace told us it could not comment on the claims. The Rowlands also declined to comment.
+There is no suggestion of wrongdoing by Mountbatten-Windsor, but the revelations follow long-running questions about his finances and the company he kept.
+According to emails shown to the BBC by a whistleblower, the Palace was told that in 2011, the Rowlands had been considering ways to handle the personal wealth of top members of the North Korean regime - a repressive dictatorship that was under sanctions from the United Nations.
+The information had been sent to the Palace via its solicitors, because of the Rowlands' close business relationship with the former Prince Andrew, who at that time was a working royal.
+Emails also show that in September 2019, the Palace passed on the allegations to Xavier Bettel, the then-prime minister of Luxembourg, where the Rowlands' private bank, Banque Havilland, was based.
+Bettel has confirmed to the BBC that he received the warning from the Palace. He says he passed it on to Luxembourg's bank regulator, CSSF, which wrote to the original informant asking to see the evidence.
+Subsequent emails from that source to the regulator warned of potential "embarrassment" to the UK's Royal Family.
+Mountbatten-Windsor's links to the Rowlands were well-established. He had travelled to Luxembourg to speak at the opening of Banque Havilland in 2009, and was a client of the bank, according to court documents.
+The Rowlands had also accompanied Mountbatten-Windsor on overseas trips. In a 2010 email to the disgraced paedophile financier, Jeffrey Epstein, the former prince had described David Rowland as his "trusted money man".
+The BBC has also seen emails describing how David and Jonathan Rowland had travelled to the North Korean capital Pyongyang in summer 2011.
+Johnny Hon, a Hong Kong-based businessman, had suggested a range of potential "political clients" to the father and son, who he said might use their financial services.
+These included high-ranking figures from Africa and Asia, including two presidents, as well as "relatives of Kim [Jong Il, the country's leader] in Korea".
+"Its all fine. N.Korea is the most difficult," Jonathan Rowland replied.
+Rather than taking on North Koreans as clients of their bank, he put forward the idea of setting up separate companies and acting as a "fiduciary" - someone who manages money on another's behalf.
+Johnny Hon then talked about how best to approach the ruling Kim family.
+"On behalf of the head of the family, they will want to get to know DJR [David Rowland] and then they can discuss banking arrangements… DJR told me a structure where he can help them (I really do not want to put this on an email but he mentioned to me using a SPV [a special purpose vehicle, a company set up expressly to handle their money]),"
+In June 2011, the Rowlands were sent a formal invitation to visit North Korea by the "Korean Association of Social Scientists".
+The plan was to meet Ri Chol, a former North Korean ambassador to Switzerland, who now held a top-level position in Pyongyang.
+Ri was "directly authorised to deal with business matters on behalf of the General," according to a letter forwarded by Hon alongside the invitation. Hon has told us that he believes "the General" referred to Kim Jong Il, North Korea's leader from 1994 until his death in December 2011.
+The meeting in Pyongyang went ahead, with David Rowland described to North Korean leaders as a close friend of Prince Andrew.
+Giving the BBC his account of the trip, Hon says the then-Duke of York was mentioned only out of "diplomatic courtesy", and that Mountbatten-Windsor did not have any knowledge of the meeting.
+Hon and the Rowlands also met Kim Yong Nam, the country's ceremonial head of state.
+Hon's emails claim that state media was "blocked" by the North Korean government from mentioning the Rowlands' presence. However, the state news agency did report on 1 July that Kim Yong Nam had had a "friendly talk" with Hon "and his party", without identifying them.
+Hon has defended the trip, telling the BBC that no deals of any kind were agreed with the North Koreans as a result.
+The discussions were "early-stage brainstorming", he says, and subject to Banque Havilland's "compliance procedures". The bankers did not meet Kim Jong Il or his son (and eventual successor) Kim Jong Un, he adds.
+Any apparent reluctance to put plans into an email was because of what he calls "exercising routine commercial discretion".
+Hon says he was not trying to help anyone get around sanctions: "Strict compliance with international sanctions has always been a firm, non-negotiable boundary in all of my activities."
+The human rights organisation, Human Rights Watch, has called North Korea one of the world's most "closed and repressive governments", and says that Kim Jong Il was responsible for the death of "hundreds of thousands, perhaps millions, of North Koreans through widespread preventable starvation, horrendous prisons and forced labour camps, and public executions".
+Hon's royal connections
+Hon's own ties to North Korea have included a stint as the chairman of the International Kim Il Sung Foundation, an organisation celebrating the legacy of the country's first leader.
+However, he also developed extensive contacts with members of the UK Royal Family.
+This included being a guest at the wedding in 2018 of Mountbatten-Windsor's daughter, Princess Eugenie - a ceremony attended by the late Queen Elizabeth II.
+In addition, Hon has had financial ties to Mountbatten-Windsor's ex-wife, Sarah Ferguson. In 2017 she joined the board of an investment company, Gate Ventures, of which he was chairman.
+He has also been seen in photos with the Princess of Wales (when she was the Duchess of Cambridge), Prince Edward, Prince Harry, the Duchess of Edinburgh, Zara Tindall and Peter Phillips.
+The warning to the Palace about the Rowlands' North Korea trip was based on information drawn from an archive of 30,000 documents and emails, originally taken from Jonathan Rowland's private email account in 2013.
+They had come into the hands of Kevin Stanford, former chairman of the All Saints fashion chain, who was in a long-running legal dispute with the Rowlands.
+It is not clear what prompted the Palace to send the information about the Rowlands to Luxembourg in September 2019.
+Reports of the Rowlands' trip to North Korea had appeared in the Mail on Sunday in January 2020, but that was after the Palace had shared the information.
+The autumn of 2019 also saw the beginning of the process which ended with Prince Andrew losing his royal status.
+In November, he sat down for a BBC Newsnight interview about his links to Jeffrey Epstein. Shortly afterwards, Mountbatten-Windsor was stripped of his status as a working royal.
+The BBC's latest revelations are "incredibly concerning", says the Liberal Democrat Chief Whip, Wendy Chamberlain, who has campaigned for greater transparency around Mountbatten-Windsor's role in public life.
+"If there are emails that exist suggesting there were concerns about his conduct, it is very important that they are scrutinised," she has told us.
+Meanwhile, Banque Havilland was fined by Luxembourg's regulators in 2018 and 2024, including over breaches of anti-money laundering rules.
+The European Central Bank withdrew Banque Havilland's banking licence in 2024, a decision the bank is now appealing.
+The Rowland family declined to comment, as did the Luxembourg financial regulator CSSF, Kevin Stanford, Andrew Mountbatten-Windsor, Sarah Ferguson, and the Kim family of North Korea.`,
+    bodyJa: `Palace warning over Andrew bankers' North Korea links
+- Published
+Buckingham Palace privately alerted a European prime minister after receiving warnings in 2019 about controversial business contacts of Andrew Mountbatten-Windsor, according to emails seen by the BBC.
+The Palace had been informed that Jonathan Rowland and his father David - whom the former Prince Andrew called his "trusted money man" - had travelled to North Korea to discuss financial deals, when the Communist dictatorship was under international sanctions.
+It is the first documented evidence of the Palace reporting concerns to authorities about Mountbatten-Windsor's financial connections.
+Buckingham Palace told us it could not comment on the claims. The Rowlands also declined to comment.
+There is no suggestion of wrongdoing by Mountbatten-Windsor, but the revelations follow long-running questions about his finances and the company he kept.
+According to emails shown to the BBC by a whistleblower, the Palace was told that in 2011, the Rowlands had been considering ways to handle the personal wealth of top members of the North Korean regime - a repressive dictatorship that was under sanctions from the United Nations.
+The information had been sent to the Palace via its solicitors, because of the Rowlands' close business relationship with the former Prince Andrew, who at that time was a working royal.
+Emails also show that in September 2019, the Palace passed on the allegations to Xavier Bettel, the then-prime minister of Luxembourg, where the Rowlands' private bank, Banque Havilland, was based.
+Bettel has confirmed to the BBC that he received the warning from the Palace. He says he passed it on to Luxembourg's bank regulator, CSSF, which wrote to the original informant asking to see the evidence.
+Subsequent emails from that source to the regulator warned of potential "embarrassment" to the UK's Royal Family.
+Mountbatten-Windsor's links to the Rowlands were well-established. He had travelled to Luxembourg to speak at the opening of Banque Havilland in 2009, and was a client of the bank, according to court documents.
+The Rowlands had also accompanied Mountbatten-Windsor on overseas trips. In a 2010 email to the disgraced paedophile financier, Jeffrey Epstein, the former prince had described David Rowland as his "trusted money man".
+The BBC has also seen emails describing how David and Jonathan Rowland had travelled to the North Korean capital Pyongyang in summer 2011.
+Johnny Hon, a Hong Kong-based businessman, had suggested a range of potential "political clients" to the father and son, who he said might use their financial services.
+These included high-ranking figures from Africa and Asia, including two presidents, as well as "relatives of Kim [Jong Il, the country's leader] in Korea".
+"Its all fine. N.Korea is the most difficult," Jonathan Rowland replied.
+Rather than taking on North Koreans as clients of their bank, he put forward the idea of setting up separate companies and acting as a "fiduciary" - someone who manages money on another's behalf.
+Johnny Hon then talked about how best to approach the ruling Kim family.
+"On behalf of the head of the family, they will want to get to know DJR [David Rowland] and then they can discuss banking arrangements… DJR told me a structure where he can help them (I really do not want to put this on an email but he mentioned to me using a SPV [a special purpose vehicle, a company set up expressly to handle their money]),"
+In June 2011, the Rowlands were sent a formal invitation to visit North Korea by the "Korean Association of Social Scientists".
+The plan was to meet Ri Chol, a former North Korean ambassador to Switzerland, who now held a top-level position in Pyongyang.
+Ri was "directly authorised to deal with business matters on behalf of the General," according to a letter forwarded by Hon alongside the invitation. Hon has told us that he believes "the General" referred to Kim Jong Il, North Korea's leader from 1994 until his death in December 2011.
+The meeting in Pyongyang went ahead, with David Rowland described to North Korean leaders as a close friend of Prince Andrew.
+Giving the BBC his account of the trip, Hon says the then-Duke of York was mentioned only out of "diplomatic courtesy", and that Mountbatten-Windsor did not have any knowledge of the meeting.
+Hon and the Rowlands also met Kim Yong Nam, the country's ceremonial head of state.
+Hon's emails claim that state media was "blocked" by the North Korean government from mentioning the Rowlands' presence. However, the state news agency did report on 1 July that Kim Yong Nam had had a "friendly talk" with Hon "and his party", without identifying them.
+Hon has defended the trip, telling the BBC that no deals of any kind were agreed with the North Koreans as a result.
+The discussions were "early-stage brainstorming", he says, and subject to Banque Havilland's "compliance procedures". The bankers did not meet Kim Jong Il or his son (and eventual successor) Kim Jong Un, he adds.
+Any apparent reluctance to put plans into an email was because of what he calls "exercising routine commercial discretion".
+Hon says he was not trying to help anyone get around sanctions: "Strict compliance with international sanctions has always been a firm, non-negotiable boundary in all of my activities."
+The human rights organisation, Human Rights Watch, has called North Korea one of the world's most "closed and repressive governments", and says that Kim Jong Il was responsible for the death of "hundreds of thousands, perhaps millions, of North Koreans through widespread preventable starvation, horrendous prisons and forced labour camps, and public executions".
+Hon's royal connections
+Hon's own ties to North Korea have included a stint as the chairman of the International Kim Il Sung Foundation, an organisation celebrating the legacy of the country's first leader.
+However, he also developed extensive contacts with members of the UK Royal Family.
+This included being a guest at the wedding in 2018 of Mountbatten-Windsor's daughter, Princess Eugenie - a ceremony attended by the late Queen Elizabeth II.
+In addition, Hon has had financial ties to Mountbatten-Windsor's ex-wife, Sarah Ferguson. In 2017 she joined the board of an investment company, Gate Ventures, of which he was chairman.
+He has also been seen in photos with the Princess of Wales (when she was the Duchess of Cambridge), Prince Edward, Prince Harry, the Duchess of Edinburgh, Zara Tindall and Peter Phillips.
+The warning to the Palace about the Rowlands' North Korea trip was based on information drawn from an archive of 30,000 documents and emails, originally taken from Jonathan Rowland's private email account in 2013.
+They had come into the hands of Kevin Stanford, former chairman of the All Saints fashion chain, who was in a long-running legal dispute with the Rowlands.
+It is not clear what prompted the Palace to send the information about the Rowlands to Luxembourg in September 2019.
+Reports of the Rowlands' trip to North Korea had appeared in the Mail on Sunday in January 2020, but that was after the Palace had shared the information.
+The autumn of 2019 also saw the beginning of the process which ended with Prince Andrew losing his royal status.
+In November, he sat down for a BBC Newsnight interview about his links to Jeffrey Epstein. Shortly afterwards, Mountbatten-Windsor was stripped of his status as a working royal.
+The BBC's latest revelations are "incredibly concerning", says the Liberal Democrat Chief Whip, Wendy Chamberlain, who has campaigned for greater transparency around Mountbatten-Windsor's role in public life.
+"If there are emails that exist suggesting there were concerns about his conduct, it is very important that they are scrutinised," she has told us.
+Meanwhile, Banque Havilland was fined by Luxembourg's regulators in 2018 and 2024, including over breaches of anti-money laundering rules.
+The European Central Bank withdrew Banque Havilland's banking licence in 2024, a decision the bank is now appealing.
+The Rowland family declined to comment, as did the Luxembourg financial regulator CSSF, Kevin Stanford, Andrew Mountbatten-Windsor, Sarah Ferguson, and the Kim family of North Korea.`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-13T06:01:25+00:00",
+    category: "金融政策",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ccd8/live/a0aaed90-f53e-11f1-a177-cdd300155b36.jpg",
+    readTime: 10,
+  },
+  {
+    id: "how-to-keep-your-parcels-safe-from-thiev-be486c00",
+    title: "How to keep your parcels safe from thieves ahead of Christmas",
+    titleJa: "How to keep your parcels safe from thieves ahead of Christmas",
+    summaryJa: "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
+    bodyOriginal: `How to keep your parcels safe from thieves ahead of Christmas
+- Published
+Doorstep parcel theft is a big concern for households across the UK, particularly in the run-up to Christmas.
+Residents in parts of the UK have told the BBC that dozens of parcels have been stolen from outside their homes. Some consumers say couriers add to the problem, by leaving packages in in clear sight of others if they cannot be delivered safely.
+So what can you do to prevent it happening to you? And what are your rights if a parcel gets stolen? Here, experts and members of the public share their tips with the BBC.
+1. Schedule and track your deliveries
+Lewis, who lives with his disabled father in Wigan, says six parcels have been stolen from outside their home over the past three years.
+But the 27-year-old has found that scheduling his deliveries for a day he's at home has made a difference.
+Stores such as Argos and M&S let you pick a specific future date at checkout, sometimes for a fee. Others will simply tell you when a parcel is likely to arrive, and some will let you reschedule if the initial time isn't convenient.
+"Sometimes it can be difficult to find overlapping delivery spots, but I can normally get it to work," says Lewis.
+The National Police Chiefs' Council also advises tracking your delivery so you know when it will arrive, or if it'll be delayed.
+You can do this via the courier's website or app, using the tracking or reference number that the retailer sent you.
+2. Install a doorbell camera and ask neighbours for help
+Jo Bennett lives in a block of flats in south London where parcel theft is rife. But the special needs teacher has noticed an improvement since she installed a doorbell camera by her front door this spring.
+Doorbell cameras can be connected to your mobile phone, alerting you as soon as a delivery is made. They can also act as a deterrent and are generally cheaper to install than a full CCTV system - although they are no guarantee against parcel theft.
+Jo says the brand she chose offers a useful feature allowing locals to share safety updates, including when there have been parcel thefts.
+Some residents in her block have also agreed to look out for - and retrieve - any parcels they see left out on neighbours' doorsteps.
+3. Contact the retailer straight away
+Under the Consumer Rights Act, if you buy something from an online retailer, they are responsible for making sure it reaches you.
+So if a courier leaves your parcel on the doorstep without your permission and it's stolen, you should be able to get a replacement or a refund.
+"It's down to the retailer to put it right," says Laura Pomfret, a personal finance expert. "Don't let them fob you off by telling you to chase the delivery company."
+It's important to keep any evidence that could support your case should a parcel go missing, as disputes can arise. This includes delivery notifications, smart doorbell footage, photographs and messages from the courier.
+4. Think carefully when nominating a 'safe place'
+Parcel companies often invite you to choose a "safe place" where deliveries can be left when you're out, such as behind a bin or a bike shed.
+But consumers may unwittingly be forfeiting some of their rights by choosing one, says Kat Cereda from consumer advocacy group Which?.
+If you've done this and the parcel goes missing, the retailer may no longer be legally responsible, she says, which means you may not get a replacement or refund.
+Arranging for a parcel to be delivered to your workplace, a trusted neighbour or a third-party collection point or off-site locker may be safer, but remember the same rules apply.
+"We've seen cases of packages being stolen from unstaffed collection points, with customers struggling to prove the theft had taken place," says Cereda, who recommends using a Post Office or another staffed collection point instead.
+'Knock louder!' - Parcel delivery firms may face stricter rules
+- Published5 days ago
+Parcel-theft victims tackle the crimes police can't stop
+- Published4 December
+5. Ask your bank for help
+If a retailer is refusing to help, you may be able to get your money back through your bank or card provider.
+This could be done through a "chargeback", offered by some debit and credit card providers, which allows customers to ask their bank to reverse a payment if goods or services have not been provided.
+Alternatively, you may be able to claim under Section 75 of the Consumer Credit Act, which makes a credit card provider jointly liable with the retailer if something goes wrong with a purchase costing more than £100 and up to £30,000.
+6. Call the police
+Both Jo and Lewis say they wouldn't call the police after a parcel theft, and it's easy to see why.
+Most investigations into doorstep crimes are closed without a suspect identified, and a very small proportion result in an arrest, police figures seen by the BBC suggest.
+But Laura Pomfret says it is still worthwhile reporting a parcel theft.
+"It gets you a crime reference number, which can help with the retailer, your card provider or an insurance claim. It also helps police spot patterns if parcels are being targeted on your street."
+Get in touch
+Have you been affected by the issues discussed in this story?`,
+    bodyJa: `How to keep your parcels safe from thieves ahead of Christmas
+- Published
+Doorstep parcel theft is a big concern for households across the UK, particularly in the run-up to Christmas.
+Residents in parts of the UK have told the BBC that dozens of parcels have been stolen from outside their homes. Some consumers say couriers add to the problem, by leaving packages in in clear sight of others if they cannot be delivered safely.
+So what can you do to prevent it happening to you? And what are your rights if a parcel gets stolen? Here, experts and members of the public share their tips with the BBC.
+1. Schedule and track your deliveries
+Lewis, who lives with his disabled father in Wigan, says six parcels have been stolen from outside their home over the past three years.
+But the 27-year-old has found that scheduling his deliveries for a day he's at home has made a difference.
+Stores such as Argos and M&S let you pick a specific future date at checkout, sometimes for a fee. Others will simply tell you when a parcel is likely to arrive, and some will let you reschedule if the initial time isn't convenient.
+"Sometimes it can be difficult to find overlapping delivery spots, but I can normally get it to work," says Lewis.
+The National Police Chiefs' Council also advises tracking your delivery so you know when it will arrive, or if it'll be delayed.
+You can do this via the courier's website or app, using the tracking or reference number that the retailer sent you.
+2. Install a doorbell camera and ask neighbours for help
+Jo Bennett lives in a block of flats in south London where parcel theft is rife. But the special needs teacher has noticed an improvement since she installed a doorbell camera by her front door this spring.
+Doorbell cameras can be connected to your mobile phone, alerting you as soon as a delivery is made. They can also act as a deterrent and are generally cheaper to install than a full CCTV system - although they are no guarantee against parcel theft.
+Jo says the brand she chose offers a useful feature allowing locals to share safety updates, including when there have been parcel thefts.
+Some residents in her block have also agreed to look out for - and retrieve - any parcels they see left out on neighbours' doorsteps.
+3. Contact the retailer straight away
+Under the Consumer Rights Act, if you buy something from an online retailer, they are responsible for making sure it reaches you.
+So if a courier leaves your parcel on the doorstep without your permission and it's stolen, you should be able to get a replacement or a refund.
+"It's down to the retailer to put it right," says Laura Pomfret, a personal finance expert. "Don't let them fob you off by telling you to chase the delivery company."
+It's important to keep any evidence that could support your case should a parcel go missing, as disputes can arise. This includes delivery notifications, smart doorbell footage, photographs and messages from the courier.
+4. Think carefully when nominating a 'safe place'
+Parcel companies often invite you to choose a "safe place" where deliveries can be left when you're out, such as behind a bin or a bike shed.
+But consumers may unwittingly be forfeiting some of their rights by choosing one, says Kat Cereda from consumer advocacy group Which?.
+If you've done this and the parcel goes missing, the retailer may no longer be legally responsible, she says, which means you may not get a replacement or refund.
+Arranging for a parcel to be delivered to your workplace, a trusted neighbour or a third-party collection point or off-site locker may be safer, but remember the same rules apply.
+"We've seen cases of packages being stolen from unstaffed collection points, with customers struggling to prove the theft had taken place," says Cereda, who recommends using a Post Office or another staffed collection point instead.
+'Knock louder!' - Parcel delivery firms may face stricter rules
+- Published5 days ago
+Parcel-theft victims tackle the crimes police can't stop
+- Published4 December
+5. Ask your bank for help
+If a retailer is refusing to help, you may be able to get your money back through your bank or card provider.
+This could be done through a "chargeback", offered by some debit and credit card providers, which allows customers to ask their bank to reverse a payment if goods or services have not been provided.
+Alternatively, you may be able to claim under Section 75 of the Consumer Credit Act, which makes a credit card provider jointly liable with the retailer if something goes wrong with a purchase costing more than £100 and up to £30,000.
+6. Call the police
+Both Jo and Lewis say they wouldn't call the police after a parcel theft, and it's easy to see why.
+Most investigations into doorstep crimes are closed without a suspect identified, and a very small proportion result in an arrest, police figures seen by the BBC suggest.
+But Laura Pomfret says it is still worthwhile reporting a parcel theft.
+"It gets you a crime reference number, which can help with the retailer, your card provider or an insurance claim. It also helps police spot patterns if parcels are being targeted on your street."
+Get in touch
+Have you been affected by the issues discussed in this story?`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-13T01:30:35+00:00",
+    category: "金融政策",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a510/live/4295cdc0-f53d-11f1-9603-853cf5de6bc0.jpg",
+    readTime: 10,
+  },
+  {
+    id: "the-hunt-for-missing-flight-mh370-is-bac-0f585464",
+    title: "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+    titleJa: "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+    summaryJa: "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
+    bodyOriginal: `The hunt for missing flight MH370 is back on - but will finding it solve the mystery?
+- Published
+"Goodnight, Malaysian Three Seven Zero." Those words sparked one of the most enduring mysteries the aviation industry has ever known.
+They formed the final radio transmission from Malaysia Airlines flight MH370 before it disappeared, on 8 March 2014. There were 239 people on board.
+Four years later, the accident investigation team in Malaysia released a 500-page report, external, filled with data and analysis.
+A single sentence stood out: "In conclusion, the team is unable to determine the real cause for the disappearance of MH370."
+That, in a nutshell, is the reason the search for the aircraft in the Indian Ocean has now resumed. All 227 passengers and 12 crew died, and we still don't know why.
+News this week of the revived search has been welcomed by relatives of those who lost their lives, among them Nurlaila Ngah Awang, whose husband Wan Swaid Ismail was a senior steward on the plane.
+"If the wreckage is found, it will finally answer the questions that have been on our minds," Awang told Malaysia's Bernama news agency.
+MH370 was a routine service from Kuala Lumpur to Beijing. The Boeing 777 took off shortly before 01:00 local time and 40 minutes later was preparing to leave Malaysian airspace. That final radio call came as responsibility for the flight was being transferred from Malaysian to Vietnamese air traffic control.
+But instead of contacting the control tower in Ho Chi Minh, the aircraft went dark. Its identification transponders - which transmit signals to air traffic control to identify an aircraft's position and altitude - stopped working and it vanished from controllers' screens. It was, however, still visible as a blip on radar for a short period.
+As a result, we know it turned around, flew back across Malaysia and then out over the Andaman Sea. Investigators later concluded that this part of the flight "was likely made while the aircraft was under manual control".
+The aircraft could easily have disappeared altogether after this. But an onboard satellite communications system continued to function. A series of very brief "handshakes" - automated digital messages - between the aircraft and satellite stations on the ground revealed that the plane had continued to fly for another six hours.
+Later analysis of this data revealed that the plane had flown south for thousands of miles, ending its journey in the deep waters of the Indian Ocean. That theory was subsequently backed up when parts of the lost Boeing 777 began washing ashore on East African beaches.
+'A formidable challenge'
+The new search for MH370 follows years of unsuccessful efforts to find the plane in a hostile and unforgiving ocean environment.
+The challenge has been formidable. A 777 may be a large airliner, but its 64m (210ft) length is tiny in the context of a vast ocean. Depths in the search area average 4,000m (13,000ft), the terrain can be very rugged, while according to experts the plane was also likely to have broken apart on impact with the water.
+"You're going to be looking for bits and pieces, and you might find the largest elements are, for example, the engines," explains former air accident investigator Tim Atkinson.
+The search, using deep sea sonar and underwater robots, has been focused on an area of seabed where analysis of satellite data, aircraft dynamics, weather patterns and ocean currents suggested the wreckage was most likely to have come to rest.
+So far, some 260,000 sq km (100,000 sq miles) of seabed have already been scoured, mostly before 2018. But last year the US marine robotics firm Ocean Infinity returned to look at a 15,000 sq km (5,800 sq miles) target zone deemed to have the "highest probability" of containing the aircraft.
+About half of that area had been checked by the time the search was again suspended in January. Now, it appears the company has gone back to the same target zone to complete the job, using its new Armada 86-05 support ship.
+It is working on behalf of Malaysia, but Ocean Infinity bears all the risk. If it finds the plane it will receive $70m (£54m). If it fails, it gets nothing.
+Yet some question whether Ocean Infinity is looking in the right place. Among them is Richard Godfrey, a retired aerospace engineer who has modelled the flight of MH370 based on anomalies and disturbances caused by the plane in a network of recorded radio signals.
+He believes that rather than following a steady track southwards across the ocean, MH370 was deliberately flown along a more erratic path, and would have come down hundreds of miles to the north-east of the current search area. "We need to revise the assumptions and think again," he says.
+'Black box recorders could still contain information'
+So what could we learn if the remains of the plane are ever found?
+The Boeing 777 carried two "black box" recorders: a cockpit voice recorder, which would normally have captured all sound on the flight deck for the last two hours of its journey, and a flight data recorder which would show what the aircraft's controls and systems were doing on its long journey south.
+Atkinson cautions that even if they are recovered, they may not contain useable data. Firstly, he says, they could have been disabled early in the flight, and secondly they will have spent 12 years under water.
+"They are not designed to withstand this length of time, immersed at this kind of depth in these kinds of conditions," he warns.
+But another air safety specialist, who asked not to be named, told the BBC he thought it was "quite likely" the recorders would still contain information that could be downloaded.
+That could help to show beyond doubt whether the aircraft suffered any kind of mechanical failure and the extent to which it was being actively piloted. If there was deliberate action, as is now widely suspected, it might provide clues as to who was responsible – whether one of the flight crew or someone else.
+Discovery of the wreckage would also disprove some of the wilder alternative theories, for example that the plane was in fact hijacked and flown to Russia, or was shot down over China.
+But, according to the specialist, the wider benefits would be limited. "I don't think the industry is really going to learn anything, so it won't improve aviation safety," he says.
+Atkinson agrees. He thinks it is likely the voice recorder will contain nothing more than silence and background noises, leaving little to be learned beyond what has already been revealed from the existing evidence.
+"As an investigator, and as a human being, my instinct is that exploration of the site, and recovery of things from it, is not necessarily a worthwhile and good thing to do," he says.
+"Although it would give some degree of closure to the relatives of those who died."
+Related topics
+More on the mystery of the missing MH370 aircraft
+- Published19 March 2025
+- Published7 March 2024`,
+    bodyJa: `The hunt for missing flight MH370 is back on - but will finding it solve the mystery?
+- Published
+"Goodnight, Malaysian Three Seven Zero." Those words sparked one of the most enduring mysteries the aviation industry has ever known.
+They formed the final radio transmission from Malaysia Airlines flight MH370 before it disappeared, on 8 March 2014. There were 239 people on board.
+Four years later, the accident investigation team in Malaysia released a 500-page report, external, filled with data and analysis.
+A single sentence stood out: "In conclusion, the team is unable to determine the real cause for the disappearance of MH370."
+That, in a nutshell, is the reason the search for the aircraft in the Indian Ocean has now resumed. All 227 passengers and 12 crew died, and we still don't know why.
+News this week of the revived search has been welcomed by relatives of those who lost their lives, among them Nurlaila Ngah Awang, whose husband Wan Swaid Ismail was a senior steward on the plane.
+"If the wreckage is found, it will finally answer the questions that have been on our minds," Awang told Malaysia's Bernama news agency.
+MH370 was a routine service from Kuala Lumpur to Beijing. The Boeing 777 took off shortly before 01:00 local time and 40 minutes later was preparing to leave Malaysian airspace. That final radio call came as responsibility for the flight was being transferred from Malaysian to Vietnamese air traffic control.
+But instead of contacting the control tower in Ho Chi Minh, the aircraft went dark. Its identification transponders - which transmit signals to air traffic control to identify an aircraft's position and altitude - stopped working and it vanished from controllers' screens. It was, however, still visible as a blip on radar for a short period.
+As a result, we know it turned around, flew back across Malaysia and then out over the Andaman Sea. Investigators later concluded that this part of the flight "was likely made while the aircraft was under manual control".
+The aircraft could easily have disappeared altogether after this. But an onboard satellite communications system continued to function. A series of very brief "handshakes" - automated digital messages - between the aircraft and satellite stations on the ground revealed that the plane had continued to fly for another six hours.
+Later analysis of this data revealed that the plane had flown south for thousands of miles, ending its journey in the deep waters of the Indian Ocean. That theory was subsequently backed up when parts of the lost Boeing 777 began washing ashore on East African beaches.
+'A formidable challenge'
+The new search for MH370 follows years of unsuccessful efforts to find the plane in a hostile and unforgiving ocean environment.
+The challenge has been formidable. A 777 may be a large airliner, but its 64m (210ft) length is tiny in the context of a vast ocean. Depths in the search area average 4,000m (13,000ft), the terrain can be very rugged, while according to experts the plane was also likely to have broken apart on impact with the water.
+"You're going to be looking for bits and pieces, and you might find the largest elements are, for example, the engines," explains former air accident investigator Tim Atkinson.
+The search, using deep sea sonar and underwater robots, has been focused on an area of seabed where analysis of satellite data, aircraft dynamics, weather patterns and ocean currents suggested the wreckage was most likely to have come to rest.
+So far, some 260,000 sq km (100,000 sq miles) of seabed have already been scoured, mostly before 2018. But last year the US marine robotics firm Ocean Infinity returned to look at a 15,000 sq km (5,800 sq miles) target zone deemed to have the "highest probability" of containing the aircraft.
+About half of that area had been checked by the time the search was again suspended in January. Now, it appears the company has gone back to the same target zone to complete the job, using its new Armada 86-05 support ship.
+It is working on behalf of Malaysia, but Ocean Infinity bears all the risk. If it finds the plane it will receive $70m (£54m). If it fails, it gets nothing.
+Yet some question whether Ocean Infinity is looking in the right place. Among them is Richard Godfrey, a retired aerospace engineer who has modelled the flight of MH370 based on anomalies and disturbances caused by the plane in a network of recorded radio signals.
+He believes that rather than following a steady track southwards across the ocean, MH370 was deliberately flown along a more erratic path, and would have come down hundreds of miles to the north-east of the current search area. "We need to revise the assumptions and think again," he says.
+'Black box recorders could still contain information'
+So what could we learn if the remains of the plane are ever found?
+The Boeing 777 carried two "black box" recorders: a cockpit voice recorder, which would normally have captured all sound on the flight deck for the last two hours of its journey, and a flight data recorder which would show what the aircraft's controls and systems were doing on its long journey south.
+Atkinson cautions that even if they are recovered, they may not contain useable data. Firstly, he says, they could have been disabled early in the flight, and secondly they will have spent 12 years under water.
+"They are not designed to withstand this length of time, immersed at this kind of depth in these kinds of conditions," he warns.
+But another air safety specialist, who asked not to be named, told the BBC he thought it was "quite likely" the recorders would still contain information that could be downloaded.
+That could help to show beyond doubt whether the aircraft suffered any kind of mechanical failure and the extent to which it was being actively piloted. If there was deliberate action, as is now widely suspected, it might provide clues as to who was responsible – whether one of the flight crew or someone else.
+Discovery of the wreckage would also disprove some of the wilder alternative theories, for example that the plane was in fact hijacked and flown to Russia, or was shot down over China.
+But, according to the specialist, the wider benefits would be limited. "I don't think the industry is really going to learn anything, so it won't improve aviation safety," he says.
+Atkinson agrees. He thinks it is likely the voice recorder will contain nothing more than silence and background noises, leaving little to be learned beyond what has already been revealed from the existing evidence.
+"As an investigator, and as a human being, my instinct is that exploration of the site, and recovery of things from it, is not necessarily a worthwhile and good thing to do," he says.
+"Although it would give some degree of closure to the relatives of those who died."
+Related topics
+More on the mystery of the missing MH370 aircraft
+- Published19 March 2025
+- Published7 March 2024`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-13T00:27:57+00:00",
+    category: "マクロ経済",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff9a/live/ca5afac0-f568-11f1-a11e-7d1d67700488.jpg",
+    readTime: 10,
+  },
+  {
+    id: "a-22-pigeon-cap-reveals-how-britain-s-mu-d9152749",
+    title: "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
+    titleJa: "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
+    summaryJa: "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
+    bodyOriginal: `As a Cub Scout, I well remember my pocket money burning a hole in my cagoule pocket as we visited some museum or gallery. There was a thrill that came from spending cash at a gift shop - on a badge, or a pen with a comical moving picture.
+Now, when out Christmas shopping I still tend to gravitate towards a museum shop. And I'm not alone: lots of visitors to a museum don't just exit through the gift shop. They go just for the gift shop.
+But their contents seem to have changed since my childhood. When I was young, I remember museum gift shops as mostly a collection of practical, educational knickknacks - rulers, pencil sharpeners and the like. Now, you can find virtually anything at an in-person or online museum shop: pyjamas, skincare, smartphone covers with various historical prints.
+I was reminded of this on my recent visit to the newly opened London Museum. There, in the shop, I found a colourful range of mementos, including a £22 children's-size baseball cap imprinted with a cartoon pigeon (a tribute to the three million pigeons that live in the city).
+The transformation of the once-humble museum gift shop offers an insight into the UK's cultural heritage. Believe it or not, that pigeon cap tells a story about how museums are adapting to tighter budgetary constraints, and how Britain is using its soft power. It even provides a clue on how we record and relay our history.
+The UK's arts sector has been ringing the alarm about funding for some time.
+Lots of museums and galleries receive funding from councils - but the financial crisis of 2008 and the austerity that followed saw significant cuts to local authority budgets. Arts Council England found that English councils spent 23% less per head on museums in 2022-23 compared to 2009-10. Other UK nations have seen similar cuts.
+The Mapping Museums Lab - a research group that compiles data on the sector - reveals that 139 local-authority funded museums have closed since 2000, a fall of 8%. Ten council districts that had local authority museums in the year 2000 now have none.
+Then came Covid. Lockdowns slashed visitor numbers, which have failed to recover to pre-pandemic levels.
+Such was the ongoing uncertainty, by 2024 the government launched a £20m Museum Renewal Fund.
+Even so, financial pressures continue. Take Rutland Council, which has approved a multi-million upgrade of its museum, but has also cancelled proposed funding to buy a fossilised "sea dragon" ichthyosaur unearthed in a nearby reservoir.
+Higher heating costs, worsened by global energy price rises, put pressure on the museums too. The Walthamstow Pumphouse Museum in east London recently warned that it is at risk of closing due in part to a high energy bill. Such was the strength of feeling locally, that an appeal to save it has raised £50,000 in less than a week.
+The loss of council-funded museums creates not only a cultural deficit, but a social and financial one too, says the Mapping Museums Lab.
+"They tend to be free to enter, so they have more potential to function as public space. They have toilets and can serve as shelter from the rain or for people suffering from fuel poverty," the report says.
+However, while local authority-funded museums have closed, the number of privately-funded and university-funded museums has increased. Overall, about 870 new museums opened and 530 museums closed between 2000 and 2025. So there's still clearly an appetite for some museums.
+As that council funding is withdrawn, and as museums struggle to tempt back their pre-Covid visitors, they are forced to look for other, more creative revenue streams. The National Audit Office said earlier this year that the post-Covid decline in visitor numbers means museums are now more reliant on other sources of income.
+So back to that new museum in London - and its £22 pigeon cap.
+Hotels, vibes and late-night parties
+For many years, exhausted meat workers would step out of London's Smithfield Market and into the early houses – pubs catering for thirsty men ending their shift before most people were waking up.
+The newly opened London Museum occupies part of the complex that has been home to 800 years of livestock sales, markets and butchery.
+You enter the museum beside the café or shop, into a large open space. A coffee stall means the brain is stimulated by caffeine long before stimulation comes from the historical exhibits a floor down in the vaults.
+The revamp has divided opinion. Some think the museum has clearly leaned into the "experience economy" - or what some call "vibes". The cavernous main hall on the ground floor has a restaurant and book shop attached; the museum describes it as a "sociable place" that will function as an events hub for festivals, markets, and talks.
+On the other hand, according to the Guardian's art critic Jonathan Jones, there's comparatively little floor space dedicated to historical artefacts. In a review that caused a stir online, he called it "all piazza, no punch" and "all about the cafés and restaurants, chill-out spaces and vibing".
+(The museum has enjoyed several broadly positive reviews, too, including from The Times's chief art critic, who called its central hall "a challenger for the greatest indoor public space in London").
+During my visit, I overheard staff at the museum tell those with doubts that the museum was "evolving".
+In fact, the museum's apparent focus on "vibes" is one that lots of its fellow institutions are also trying - a means of bringing in cash in a tighter budgetary environment.
+Many museums now offer DJ nights and late openings with a bar. Manchester's Science Museum offers an "adult-only, after-dark" event that allows visitors to explore exhibits "with a drink in hand". One event in March saw a performance from a percussionist, as well as a drag queen who'd appeared on a BBC TV show.
+Sir Tristram Hunt, director of London's Victoria and Albert museum, says history teaches us a lesson here. As long ago as the mid-19th Century, museums were civic places where people congregated, he says. Modern visitors should not be overwhelmed by weight of exhibits, he thinks; he estimates his own "mental budget" for a museum at two hours.
+There's also overnight stays. Visit a dinosaur exhibition over a weekend, and you might just stay in a themed family suite at a nearby hotel complete with T-Rex bunk beds after tucking into a prehistoric afternoon tea.
+These tie-ups may help sell merchandise, but bosses say they also spread the word to people who may never step inside the museum or gallery itself.
+"It is about finding creative ways to bring the museum and its stories to people wherever they are," says Louisa Skevington, from London's Natural History Museum.
+But there are also risks in embracing parties and hotels.
+In his review of the London Museum, art critic Jonathan Jones suggests that museums that lean too heavily into "vibes" risk losing their intellectual soul. He wrote: "Where is the… vast and fascinating collection of artefacts from London's long history and even prehistory? That has been shoved downstairs."
+Then there are those gift shops, which seem to be ever-more important to a museum's finances.
+Since 2017, the museum sector has had its own Black Friday style event, named "Museum Shop Sunday". It even has its own awards ceremony. This year's Museum Shop of the Year in the Museum and Heritage Awards was the Orangery Shop at Chatsworth House in Derbyshire. The shop has 2,000 products inspired by Chatsworth; judges praised the shop's ethos, approach and products as "inseparable from the place itself".
+In fact, analysis earlier this year from the Association for Cultural Enterprises - the sector's trade body - found that "commercial activity" like retail and events now makes up the largest income stream for the UK's cultural venues. (In other words, museums make more from those gift toys and late-night parties than they do from regular ticket sales.)
+Sir Tristram, the V&A director, says that for larger museums like his, lots of this commercial activity is driven by "blockbuster" exhibitions - major shows that attract huge numbers of visitors and their extra spending.
+That pigeon cap I found at the London Museum is more than just a quirky memento, it seems; it is key to the future of the sector.
+Museums are also monetising their brand, via licensing (when a museum imprints its name or image on a consumer product or experience). Museum and heritage licensing is growing at about 17% year-on-year, a growth that's more than three times faster than the multi-billion pound sector overall, according to Licensing International.
+Those who visited the Bayeux Tapestry this autumn also had the option to buy a themed beer - named 'Bayeux Lager' - carrying the British Museum's logo. There have also been deals between museums and Lego, gaming creators, sport and television manufacturers.
+A tourist charge?
+Others think that more radical solutions to the funding issues are needed - including a rethink of the UK's longstanding policy to keep certain museums free.
+Twenty-five years ago to the month, Tony Blair's government made permanent collections free to attend at the UK's major national museums (the ones that received direct funding from the national government). Today, there are 15 museums and galleries on that list, some of which have several branches across the country.
+But late last year, in a government-commissioned review of arts funding, Labour peer Margaret Hodge suggested a rethink. To boost a struggling arts sector, she wrote, the government should consider allowing museums to charge foreign tourists, whilst keeping permanent collections free for British nationals.
+Other countries - like New Zealand and Singapore - already charge foreign tourists to use museums.
+But in September, following months of discussion, Culture Secretary Lisa Nandy ruled out those proposals. Those permanent collections will remain free for everyone, she decided.
+Sir Tristram, the V&A director who is also a former Labour frontbencher, agrees with Nandy's decision. He tells me any requirement to check visitor ID would "scare off" not only overseas visitors but domestic ones too. It would also upset the business model, he says, under which some museums make large sums from cafés, shops, and shows.
+But he accepts that the policy exerts pressure on regional museums - the ones that don't benefit from central government funding - to also provide free entry.
+Of course, museums have always evolved, and some now think they need to embrace social media.
+A number of Gen Z historians have seen huge success on Instagram and TikTok in recent years, largely by following a playful, unfiltered style.
+Katie Kennedy, known to her 650,000 TikTok followers as 'The History Gossip', posts humorous videos explaining why Victorians thought that arsenic made them look "fit", and why plague doctors "dressed like kinky pigeons" (it was protective herbs, flowers and spices in the beak).
+She films them in museums - places she was initially dragged to by her parents in North East England, but quickly learned to love, like the Beamish Living Museum in County Durham.
+"I fell in love with social history, what people like me would have done back then," she tells me.
+Her TikTok videos allow for deep dives into the "cool things" in museum collections, prompting historical debate in the comments section.
+"This is dispelling the myth that museums are boring and just for old people," the 27-year-old says.
+Find any way to get young people through the door and they will be hooked, she says.
+Some argue that museums need to adapt to a changing landscape, showing they can be fun and irreverent, rather than academic and stuffy. The old world of museums - in which visitors could take a break from the consumerist intensity of life by immersing themselves in treasure troves and stories from yesteryear - arguably no longer exists.
+Others think that the line between history and consumerism is increasingly blurred.
+In chasing financial protection for their institutions and collections, museums will be acutely aware their job is still to make us all culturally richer.
+Top image credit: BBC.
+More from InDepth
+AI is creating a 'human premium' for art made by people. But will it hold?
+- Published11 October
+My hometown shows that high streets have to change or die
+- Published28 September
+BBC InDepth is the home on the website and app for the best analysis, with fresh perspectives that challenge assumptions and deep reporting on the biggest issues of the day. Emma Barnett and John Simpson bring their pick of the most thought-provoking deep reads and analysis, every Saturday. Sign up for the newsletter here
+Get in touch
+Are you personally affected by the issues raised in this story?`,
+    bodyJa: `As a Cub Scout, I well remember my pocket money burning a hole in my cagoule pocket as we visited some museum or gallery. There was a thrill that came from spending cash at a gift shop - on a badge, or a pen with a comical moving picture.
+Now, when out Christmas shopping I still tend to gravitate towards a museum shop. And I'm not alone: lots of visitors to a museum don't just exit through the gift shop. They go just for the gift shop.
+But their contents seem to have changed since my childhood. When I was young, I remember museum gift shops as mostly a collection of practical, educational knickknacks - rulers, pencil sharpeners and the like. Now, you can find virtually anything at an in-person or online museum shop: pyjamas, skincare, smartphone covers with various historical prints.
+I was reminded of this on my recent visit to the newly opened London Museum. There, in the shop, I found a colourful range of mementos, including a £22 children's-size baseball cap imprinted with a cartoon pigeon (a tribute to the three million pigeons that live in the city).
+The transformation of the once-humble museum gift shop offers an insight into the UK's cultural heritage. Believe it or not, that pigeon cap tells a story about how museums are adapting to tighter budgetary constraints, and how Britain is using its soft power. It even provides a clue on how we record and relay our history.
+The UK's arts sector has been ringing the alarm about funding for some time.
+Lots of museums and galleries receive funding from councils - but the financial crisis of 2008 and the austerity that followed saw significant cuts to local authority budgets. Arts Council England found that English councils spent 23% less per head on museums in 2022-23 compared to 2009-10. Other UK nations have seen similar cuts.
+The Mapping Museums Lab - a research group that compiles data on the sector - reveals that 139 local-authority funded museums have closed since 2000, a fall of 8%. Ten council districts that had local authority museums in the year 2000 now have none.
+Then came Covid. Lockdowns slashed visitor numbers, which have failed to recover to pre-pandemic levels.
+Such was the ongoing uncertainty, by 2024 the government launched a £20m Museum Renewal Fund.
+Even so, financial pressures continue. Take Rutland Council, which has approved a multi-million upgrade of its museum, but has also cancelled proposed funding to buy a fossilised "sea dragon" ichthyosaur unearthed in a nearby reservoir.
+Higher heating costs, worsened by global energy price rises, put pressure on the museums too. The Walthamstow Pumphouse Museum in east London recently warned that it is at risk of closing due in part to a high energy bill. Such was the strength of feeling locally, that an appeal to save it has raised £50,000 in less than a week.
+The loss of council-funded museums creates not only a cultural deficit, but a social and financial one too, says the Mapping Museums Lab.
+"They tend to be free to enter, so they have more potential to function as public space. They have toilets and can serve as shelter from the rain or for people suffering from fuel poverty," the report says.
+However, while local authority-funded museums have closed, the number of privately-funded and university-funded museums has increased. Overall, about 870 new museums opened and 530 museums closed between 2000 and 2025. So there's still clearly an appetite for some museums.
+As that council funding is withdrawn, and as museums struggle to tempt back their pre-Covid visitors, they are forced to look for other, more creative revenue streams. The National Audit Office said earlier this year that the post-Covid decline in visitor numbers means museums are now more reliant on other sources of income.
+So back to that new museum in London - and its £22 pigeon cap.
+Hotels, vibes and late-night parties
+For many years, exhausted meat workers would step out of London's Smithfield Market and into the early houses – pubs catering for thirsty men ending their shift before most people were waking up.
+The newly opened London Museum occupies part of the complex that has been home to 800 years of livestock sales, markets and butchery.
+You enter the museum beside the café or shop, into a large open space. A coffee stall means the brain is stimulated by caffeine long before stimulation comes from the historical exhibits a floor down in the vaults.
+The revamp has divided opinion. Some think the museum has clearly leaned into the "experience economy" - or what some call "vibes". The cavernous main hall on the ground floor has a restaurant and book shop attached; the museum describes it as a "sociable place" that will function as an events hub for festivals, markets, and talks.
+On the other hand, according to the Guardian's art critic Jonathan Jones, there's comparatively little floor space dedicated to historical artefacts. In a review that caused a stir online, he called it "all piazza, no punch" and "all about the cafés and restaurants, chill-out spaces and vibing".
+(The museum has enjoyed several broadly positive reviews, too, including from The Times's chief art critic, who called its central hall "a challenger for the greatest indoor public space in London").
+During my visit, I overheard staff at the museum tell those with doubts that the museum was "evolving".
+In fact, the museum's apparent focus on "vibes" is one that lots of its fellow institutions are also trying - a means of bringing in cash in a tighter budgetary environment.
+Many museums now offer DJ nights and late openings with a bar. Manchester's Science Museum offers an "adult-only, after-dark" event that allows visitors to explore exhibits "with a drink in hand". One event in March saw a performance from a percussionist, as well as a drag queen who'd appeared on a BBC TV show.
+Sir Tristram Hunt, director of London's Victoria and Albert museum, says history teaches us a lesson here. As long ago as the mid-19th Century, museums were civic places where people congregated, he says. Modern visitors should not be overwhelmed by weight of exhibits, he thinks; he estimates his own "mental budget" for a museum at two hours.
+There's also overnight stays. Visit a dinosaur exhibition over a weekend, and you might just stay in a themed family suite at a nearby hotel complete with T-Rex bunk beds after tucking into a prehistoric afternoon tea.
+These tie-ups may help sell merchandise, but bosses say they also spread the word to people who may never step inside the museum or gallery itself.
+"It is about finding creative ways to bring the museum and its stories to people wherever they are," says Louisa Skevington, from London's Natural History Museum.
+But there are also risks in embracing parties and hotels.
+In his review of the London Museum, art critic Jonathan Jones suggests that museums that lean too heavily into "vibes" risk losing their intellectual soul. He wrote: "Where is the… vast and fascinating collection of artefacts from London's long history and even prehistory? That has been shoved downstairs."
+Then there are those gift shops, which seem to be ever-more important to a museum's finances.
+Since 2017, the museum sector has had its own Black Friday style event, named "Museum Shop Sunday". It even has its own awards ceremony. This year's Museum Shop of the Year in the Museum and Heritage Awards was the Orangery Shop at Chatsworth House in Derbyshire. The shop has 2,000 products inspired by Chatsworth; judges praised the shop's ethos, approach and products as "inseparable from the place itself".
+In fact, analysis earlier this year from the Association for Cultural Enterprises - the sector's trade body - found that "commercial activity" like retail and events now makes up the largest income stream for the UK's cultural venues. (In other words, museums make more from those gift toys and late-night parties than they do from regular ticket sales.)
+Sir Tristram, the V&A director, says that for larger museums like his, lots of this commercial activity is driven by "blockbuster" exhibitions - major shows that attract huge numbers of visitors and their extra spending.
+That pigeon cap I found at the London Museum is more than just a quirky memento, it seems; it is key to the future of the sector.
+Museums are also monetising their brand, via licensing (when a museum imprints its name or image on a consumer product or experience). Museum and heritage licensing is growing at about 17% year-on-year, a growth that's more than three times faster than the multi-billion pound sector overall, according to Licensing International.
+Those who visited the Bayeux Tapestry this autumn also had the option to buy a themed beer - named 'Bayeux Lager' - carrying the British Museum's logo. There have also been deals between museums and Lego, gaming creators, sport and television manufacturers.
+A tourist charge?
+Others think that more radical solutions to the funding issues are needed - including a rethink of the UK's longstanding policy to keep certain museums free.
+Twenty-five years ago to the month, Tony Blair's government made permanent collections free to attend at the UK's major national museums (the ones that received direct funding from the national government). Today, there are 15 museums and galleries on that list, some of which have several branches across the country.
+But late last year, in a government-commissioned review of arts funding, Labour peer Margaret Hodge suggested a rethink. To boost a struggling arts sector, she wrote, the government should consider allowing museums to charge foreign tourists, whilst keeping permanent collections free for British nationals.
+Other countries - like New Zealand and Singapore - already charge foreign tourists to use museums.
+But in September, following months of discussion, Culture Secretary Lisa Nandy ruled out those proposals. Those permanent collections will remain free for everyone, she decided.
+Sir Tristram, the V&A director who is also a former Labour frontbencher, agrees with Nandy's decision. He tells me any requirement to check visitor ID would "scare off" not only overseas visitors but domestic ones too. It would also upset the business model, he says, under which some museums make large sums from cafés, shops, and shows.
+But he accepts that the policy exerts pressure on regional museums - the ones that don't benefit from central government funding - to also provide free entry.
+Of course, museums have always evolved, and some now think they need to embrace social media.
+A number of Gen Z historians have seen huge success on Instagram and TikTok in recent years, largely by following a playful, unfiltered style.
+Katie Kennedy, known to her 650,000 TikTok followers as 'The History Gossip', posts humorous videos explaining why Victorians thought that arsenic made them look "fit", and why plague doctors "dressed like kinky pigeons" (it was protective herbs, flowers and spices in the beak).
+She films them in museums - places she was initially dragged to by her parents in North East England, but quickly learned to love, like the Beamish Living Museum in County Durham.
+"I fell in love with social history, what people like me would have done back then," she tells me.
+Her TikTok videos allow for deep dives into the "cool things" in museum collections, prompting historical debate in the comments section.
+"This is dispelling the myth that museums are boring and just for old people," the 27-year-old says.
+Find any way to get young people through the door and they will be hooked, she says.
+Some argue that museums need to adapt to a changing landscape, showing they can be fun and irreverent, rather than academic and stuffy. The old world of museums - in which visitors could take a break from the consumerist intensity of life by immersing themselves in treasure troves and stories from yesteryear - arguably no longer exists.
+Others think that the line between history and consumerism is increasingly blurred.
+In chasing financial protection for their institutions and collections, museums will be acutely aware their job is still to make us all culturally richer.
+Top image credit: BBC.
+More from InDepth
+AI is creating a 'human premium' for art made by people. But will it hold?
+- Published11 October
+My hometown shows that high streets have to change or die
+- Published28 September
+BBC InDepth is the home on the website and app for the best analysis, with fresh perspectives that challenge assumptions and deep reporting on the biggest issues of the day. Emma Barnett and John Simpson bring their pick of the most thought-provoking deep reads and analysis, every Saturday. Sign up for the newsletter here
+Get in touch
+Are you personally affected by the issues raised in this story?`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-13T00:03:30+00:00",
+    category: "エネルギー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aeed/live/d527a440-f580-11f1-a11e-7d1d67700488.jpg",
+    readTime: 10,
+  },
+  {
     id: "i-work-full-time-i-have-a-4-000-a-month-beca76c2",
     title: "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
     titleJa: "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
@@ -2039,536 +2709,6 @@ Related topics
     category: "マクロ経済",
     imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d20/live/762d4380-f48d-11f1-95e4-7551c3b45a6e.jpg",
     readTime: 7,
-  },
-  {
-    id: "nvidia-cuts-jensen-huang-s-salary-to-1-a-1cb55e06",
-    title: "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
-    titleJa: "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
-    summaryJa: "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal- Published",
-    bodyOriginal: `Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal
-- Published
-Nvidia has cut Jensen Huang's salary to $1 after reinstating him as chief executive and warned it may face large fines for potential breaches of US export restrictions, new filings show.
-The chip giant said he also forfeited $189m (£145m) worth of share awards when he quit after his extramarital affairs became public, one of which was with a suspected Chinese spy.
-After returning to lead the company he founded, Huang agreed to have his base salary cut down from a previous salary of $1.5m, and receive no bonuses until 2028.
-Nvidia added a warning that it may owe large fines and have to revise its past financial statements as it reviews chip shipments in Taiwan.
-The company's shares rose by around 1% in overnight trade following the announcement.
-In its filing to the US Securities and Exchange Commission (SEC), Nvidia said Huang had agreed "to reduce his annual base salary to $1".
-He "will not participate in any cash incentive plan" up to 2028 "nor receive any new equity awards" during that time, according to the filing.
-But some experts have criticised the announcement.
-The move is designed to "placate critics" and is a show of "optics rather than real meaningful action," said Professor Mak Yuen Teen from the National University of Singapore Business School.
-Most senior executives in the US get their compensation from long-term stock deals, so this would have "little impact" on Huang's personal conduct, especially for someone with his wealth, Mak told the BBC.
-The Nvidia co-founder is worth more than $116bn (£89bn), according to the Forbes Billionaires list.
-"What Nvidia needs to do is to seriously consider whether he should be replaced - not just tweak his compensation," Mak added.
-How Nvidia became a money-making machine worth trillions
-- Published1 December
-Nvidia's stock market value has seen big swings in recent weeks as investors reacted to developments in the saga, including Huang's resignation, reinstatement and testimonies to lawmakers.
-According to the filing, other executives at Nvidia are receiving large retention bonuses of $15m each.
-Those executives include financial chief Colette Kress, who was tapped as interim chief executive when Huang left, and the company's top lawyer Timothy Teter, who was questioned last week before US lawmakers.
-Huang's conduct, particularly his affair with a possible foreign intelligence asset, has led to several US government probes, as well as an ongoing investigation inside of Nvidia.
-The main focus of the government probes involves Nvidia's sales to the Singapore-based company Megaspeed.
-The woman suspected of spying for China was an executive there. Attorney's for the US this week said Megaspeed had worked to illegally divert Nvidia chips to China.
-Most of Nvidia's computer chips are not allowed to be sold to any entity inside of China.
-Nvidia said for the first time in one of Wednesday's filings, which had been delayed, that it had received "a grand jury subpoena" in December 2025 from US attorneys in California "seeking information concerning Megaspeed and related entities and individuals".
-During testimony last week, Huang insisted that he knew little about Megaspeed's business operations, but that he did not believe Megaspeed had ever diverted Nvidia chips to entities in China.
-"We know our customers, and we don't sell to customers who divert, or would divert," he said.
-The executive also said he did not know of any government agency having investigated Nvidia, only acknowledging general "conversations" between Nvidia and the DOJ and the SEC.
-Meanwhile, Teter told lawmakers that Nvidia had decided in October of 2025 to stop selling computer chips to Megaspeed because of concerns over compliance.
-Also in the delayed financial filing Nvidia revealed it is now investigating the possibility that sales of its computer chips to a customer in Taiwan violated US export laws.
-Nvidia said it has under "review certain Taiwan deliveries of controlled products involving one customer to ensure compliance with US export rules and regulations."
-The company added that if the sales were illegal, "we will self-report". Fines related to the Taiwan investigation are possible "and could be material".
-"We cannot estimate a reasonably possible loss or range of loss, given the early stage of this matter and uncertainties."
-Taiwan, which is an island across from China, is a significant region for Nvidia.
-In the most recent quarter, the company pulled in revenue of $30bn from Taiwan alone, roughly a third of its total business.
-Related topics
-- Published25 November
-- Published6 days ago`,
-    bodyJa: `Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal
-- Published
-Nvidia has cut Jensen Huang's salary to $1 after reinstating him as chief executive and warned it may face large fines for potential breaches of US export restrictions, new filings show.
-The chip giant said he also forfeited $189m (£145m) worth of share awards when he quit after his extramarital affairs became public, one of which was with a suspected Chinese spy.
-After returning to lead the company he founded, Huang agreed to have his base salary cut down from a previous salary of $1.5m, and receive no bonuses until 2028.
-Nvidia added a warning that it may owe large fines and have to revise its past financial statements as it reviews chip shipments in Taiwan.
-The company's shares rose by around 1% in overnight trade following the announcement.
-In its filing to the US Securities and Exchange Commission (SEC), Nvidia said Huang had agreed "to reduce his annual base salary to $1".
-He "will not participate in any cash incentive plan" up to 2028 "nor receive any new equity awards" during that time, according to the filing.
-But some experts have criticised the announcement.
-The move is designed to "placate critics" and is a show of "optics rather than real meaningful action," said Professor Mak Yuen Teen from the National University of Singapore Business School.
-Most senior executives in the US get their compensation from long-term stock deals, so this would have "little impact" on Huang's personal conduct, especially for someone with his wealth, Mak told the BBC.
-The Nvidia co-founder is worth more than $116bn (£89bn), according to the Forbes Billionaires list.
-"What Nvidia needs to do is to seriously consider whether he should be replaced - not just tweak his compensation," Mak added.
-How Nvidia became a money-making machine worth trillions
-- Published1 December
-Nvidia's stock market value has seen big swings in recent weeks as investors reacted to developments in the saga, including Huang's resignation, reinstatement and testimonies to lawmakers.
-According to the filing, other executives at Nvidia are receiving large retention bonuses of $15m each.
-Those executives include financial chief Colette Kress, who was tapped as interim chief executive when Huang left, and the company's top lawyer Timothy Teter, who was questioned last week before US lawmakers.
-Huang's conduct, particularly his affair with a possible foreign intelligence asset, has led to several US government probes, as well as an ongoing investigation inside of Nvidia.
-The main focus of the government probes involves Nvidia's sales to the Singapore-based company Megaspeed.
-The woman suspected of spying for China was an executive there. Attorney's for the US this week said Megaspeed had worked to illegally divert Nvidia chips to China.
-Most of Nvidia's computer chips are not allowed to be sold to any entity inside of China.
-Nvidia said for the first time in one of Wednesday's filings, which had been delayed, that it had received "a grand jury subpoena" in December 2025 from US attorneys in California "seeking information concerning Megaspeed and related entities and individuals".
-During testimony last week, Huang insisted that he knew little about Megaspeed's business operations, but that he did not believe Megaspeed had ever diverted Nvidia chips to entities in China.
-"We know our customers, and we don't sell to customers who divert, or would divert," he said.
-The executive also said he did not know of any government agency having investigated Nvidia, only acknowledging general "conversations" between Nvidia and the DOJ and the SEC.
-Meanwhile, Teter told lawmakers that Nvidia had decided in October of 2025 to stop selling computer chips to Megaspeed because of concerns over compliance.
-Also in the delayed financial filing Nvidia revealed it is now investigating the possibility that sales of its computer chips to a customer in Taiwan violated US export laws.
-Nvidia said it has under "review certain Taiwan deliveries of controlled products involving one customer to ensure compliance with US export rules and regulations."
-The company added that if the sales were illegal, "we will self-report". Fines related to the Taiwan investigation are possible "and could be material".
-"We cannot estimate a reasonably possible loss or range of loss, given the early stage of this matter and uncertainties."
-Taiwan, which is an island across from China, is a significant region for Nvidia.
-In the most recent quarter, the company pulled in revenue of $30bn from Taiwan alone, roughly a third of its total business.
-Related topics
-- Published25 November
-- Published6 days ago`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-10T02:21:21+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/320f/live/d064dfd0-f432-11f1-a177-cdd300155b36.jpg",
-    readTime: 10,
-  },
-  {
-    id: "more-teetotallers-more-trade-wars-the-wo-4f119fcb",
-    title: "More teetotallers, more trade wars - the woes facing California's wine industry",
-    titleJa: "More teetotallers, more trade wars - the woes facing California's wine industry",
-    summaryJa: "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
-    bodyOriginal: `More teetotallers, more trade wars - the woes facing California's wine industry
-- Published
-Californian winemaker Martha Stoumen says the impact of President Trump's continuing trade wars on her exports was "immediate, and it definitely hurt".
-In March 2025, in response to US tariffs against Canada, Canadian provinces blocked the sale of American wine. Bottles were removed from shelves, and most Canadians agreed, external with the dramatic move.
-For Stoumen it meant that 10% of her sales disappeared overnight. "People in Quebec were telling me 'we love your wines, but we just can't buy American now'.
-"Today, American wines are still blacklisted in Canada and other countries around the world. It's a real shame for both economies and international relations."
-For the American wine industry the Canadian ban alone resulted in $357m (£275m) of lost sales last year, according to, external industry figures.
-In California, which accounts for 80% of all US wine production, it is part of a continuing perfect storm that had led to falling sales. It has resulted in wineries cutting jobs and even going into bankruptcy protection, while vineyards have been ripped up.
-The most pressing issue is that Americans are drinking less alcohol overall, and less wine specifically.
-Little more than one in two people (54%) now drink in the US, a closely-watched annual survey has found., external The percentage figure for 2026 was the same as for 2025, which was the lowest since 1939.
-Meanwhile, US spending on wine has fallen from a high of $94bn in 2020 to $74.3bn last year, says the State of the US Wine Industry 2026 report., external
-The report blames everything from people aged over 60 having to drink less for health reasons, to young adults either not drinking or choosing beer or other beverages instead.
-At the same time, the continuing cost of living squeeze means that wine lovers in America are having to spend less on their bottles. This has hit sales at producers at the expensive end of the market.
-In recent months, Signorello Estate in Napa, near San Francisco, has been taken over by its bank, and Gundlach Bundschu in neighbouring Sonoma has court-ordered protection from its creditors while it tries to reorganise its finances.
-Yet it is far from all doom and gloom, as a new generation of young winemakers in California are bucking the trend, and seeing their sales rise.
-They are doing this by producing interesting, lighter, more affordable wines, as opposed to the big, glossy, oaky, and very expensive cabernet sauvignon reds that California is particularly known for at the top of the market.
-These up-and-coming winemakers are leasing vineyards and buying in grapes to keep their costs down. This is much cheaper than taking out a huge mortgage to purchase expensive land.
-And they are insisting on organic farming. They then rely on savvy use of social media to tell their story, rather than spending money they don't have on costly marketing campaigns.
-Stoumen is one such producer. Based in the small city of Healdsburg, 70 miles north of San Francisco, she makes a range of organic white, red and rosé wines under her own name, including some from Italian grape varieties that are not typically seen in the US.
-An environmental studies graduate, Stoumen has been making her own wine since 2014. She says she trusted that wine would go in the same direction that food had – towards organic production.
-But when she started out, she says that some established Californian wineries were sceptical. "I was told that natural wine was a ridiculous trend that would go away," she says. "I even had some insults".
-Thankfully Stoumen's hunch has proved to be correct, and her sales continue to grow thanks to excellent reviews, positive word of mouth, and the vocal support of independent wine shops across the US.
-She says she now makes and sells 60,000 bottles a year, and aims to increase that to 120,000. While exports remain on hold, Stoumen says that higher sales across the US have filled the gap.
-Alice Anderson is another young Californian winemaker who is farming organically and says she is enjoying a steady rise in sales. Her small winery and business, Amevive, is based in Santa Barbara County, north of Los Angeles.
-Instead of using chemical insecticides and herbicides she allows sheep and ducks to roam through her vineyards.
-"I don't actually like using the term 'natural wines', as for some it has negative connotations," says Anderson. "I prefer instead to say wines made honestly.
-"But, however you describe them, natural wines have more depth, the grapes are riper, and have better acids, because the soil is allowed to be much healthier."
-She says her sales are continuing to rise thanks to good reviews, and wine fans recommending her bottles to their friends. This is backed by having "pretty content", from visually appealing wine labels that include drawings of animals and other wildlife, to arresting photographs on her website and on social media.
-"And if you are authentic, it makes your story telling much easier," she adds.
-Dawn Davies is a master of wine, which is the highest qualification in the global wine world. She says that small wine producers in California and elsewhere are increasingly able to connect with drinkers because "people are much more willing to go outside their comfort zone than they used to be, and are happy to not just look at big brands".
-Davies adds that some of the famous, established names in Californian wines have increased their prices too much. "Today people are looking at the prices of those brands and saying 'I am not willing to pay that, they are too greedy, it is not worth that'.
-"And people are no longer looking for those big, over oaked styles that made California's Napa region famous in particular."
-Back in Healdsburg, Stoumen explains how her customer base is broken down. "My core customers are millennials [30 to 45-year-olds], and a little bit of gen Z [29 and under].
-"But we do also have a good number of curious boomers [people over 62] who are keen to try something new, fresher, lighter wines."
-Read more global business stories
-- Published26 November
-- Published23 November
-- Published24 September`,
-    bodyJa: `More teetotallers, more trade wars - the woes facing California's wine industry
-- Published
-Californian winemaker Martha Stoumen says the impact of President Trump's continuing trade wars on her exports was "immediate, and it definitely hurt".
-In March 2025, in response to US tariffs against Canada, Canadian provinces blocked the sale of American wine. Bottles were removed from shelves, and most Canadians agreed, external with the dramatic move.
-For Stoumen it meant that 10% of her sales disappeared overnight. "People in Quebec were telling me 'we love your wines, but we just can't buy American now'.
-"Today, American wines are still blacklisted in Canada and other countries around the world. It's a real shame for both economies and international relations."
-For the American wine industry the Canadian ban alone resulted in $357m (£275m) of lost sales last year, according to, external industry figures.
-In California, which accounts for 80% of all US wine production, it is part of a continuing perfect storm that had led to falling sales. It has resulted in wineries cutting jobs and even going into bankruptcy protection, while vineyards have been ripped up.
-The most pressing issue is that Americans are drinking less alcohol overall, and less wine specifically.
-Little more than one in two people (54%) now drink in the US, a closely-watched annual survey has found., external The percentage figure for 2026 was the same as for 2025, which was the lowest since 1939.
-Meanwhile, US spending on wine has fallen from a high of $94bn in 2020 to $74.3bn last year, says the State of the US Wine Industry 2026 report., external
-The report blames everything from people aged over 60 having to drink less for health reasons, to young adults either not drinking or choosing beer or other beverages instead.
-At the same time, the continuing cost of living squeeze means that wine lovers in America are having to spend less on their bottles. This has hit sales at producers at the expensive end of the market.
-In recent months, Signorello Estate in Napa, near San Francisco, has been taken over by its bank, and Gundlach Bundschu in neighbouring Sonoma has court-ordered protection from its creditors while it tries to reorganise its finances.
-Yet it is far from all doom and gloom, as a new generation of young winemakers in California are bucking the trend, and seeing their sales rise.
-They are doing this by producing interesting, lighter, more affordable wines, as opposed to the big, glossy, oaky, and very expensive cabernet sauvignon reds that California is particularly known for at the top of the market.
-These up-and-coming winemakers are leasing vineyards and buying in grapes to keep their costs down. This is much cheaper than taking out a huge mortgage to purchase expensive land.
-And they are insisting on organic farming. They then rely on savvy use of social media to tell their story, rather than spending money they don't have on costly marketing campaigns.
-Stoumen is one such producer. Based in the small city of Healdsburg, 70 miles north of San Francisco, she makes a range of organic white, red and rosé wines under her own name, including some from Italian grape varieties that are not typically seen in the US.
-An environmental studies graduate, Stoumen has been making her own wine since 2014. She says she trusted that wine would go in the same direction that food had – towards organic production.
-But when she started out, she says that some established Californian wineries were sceptical. "I was told that natural wine was a ridiculous trend that would go away," she says. "I even had some insults".
-Thankfully Stoumen's hunch has proved to be correct, and her sales continue to grow thanks to excellent reviews, positive word of mouth, and the vocal support of independent wine shops across the US.
-She says she now makes and sells 60,000 bottles a year, and aims to increase that to 120,000. While exports remain on hold, Stoumen says that higher sales across the US have filled the gap.
-Alice Anderson is another young Californian winemaker who is farming organically and says she is enjoying a steady rise in sales. Her small winery and business, Amevive, is based in Santa Barbara County, north of Los Angeles.
-Instead of using chemical insecticides and herbicides she allows sheep and ducks to roam through her vineyards.
-"I don't actually like using the term 'natural wines', as for some it has negative connotations," says Anderson. "I prefer instead to say wines made honestly.
-"But, however you describe them, natural wines have more depth, the grapes are riper, and have better acids, because the soil is allowed to be much healthier."
-She says her sales are continuing to rise thanks to good reviews, and wine fans recommending her bottles to their friends. This is backed by having "pretty content", from visually appealing wine labels that include drawings of animals and other wildlife, to arresting photographs on her website and on social media.
-"And if you are authentic, it makes your story telling much easier," she adds.
-Dawn Davies is a master of wine, which is the highest qualification in the global wine world. She says that small wine producers in California and elsewhere are increasingly able to connect with drinkers because "people are much more willing to go outside their comfort zone than they used to be, and are happy to not just look at big brands".
-Davies adds that some of the famous, established names in Californian wines have increased their prices too much. "Today people are looking at the prices of those brands and saying 'I am not willing to pay that, they are too greedy, it is not worth that'.
-"And people are no longer looking for those big, over oaked styles that made California's Napa region famous in particular."
-Back in Healdsburg, Stoumen explains how her customer base is broken down. "My core customers are millennials [30 to 45-year-olds], and a little bit of gen Z [29 and under].
-"But we do also have a good number of curious boomers [people over 62] who are keen to try something new, fresher, lighter wines."
-Read more global business stories
-- Published26 November
-- Published23 November
-- Published24 September`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-10T00:00:10+00:00",
-    category: "金融政策",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f60/live/8a4c1b50-f2d7-11f1-99a1-253766e7ad8b.jpg",
-    readTime: 10,
-  },
-  {
-    id: "nvidia-says-in-delayed-10-q-that-sec-doj-d00b9a43",
-    title: "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
-    titleJa: "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
-    summaryJa: "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
-    bodyOriginal: `Nvidia filed its delayed 10-Q on Wednesday, and disclosed in the report that it's under investigation by the Securities and Exchange Commission, Department of Justice, and Commerce Department, which are looking into ties to various customers, export control compliance and CEO Jensen Huang's relationships and actions.
-The company's finance team was working overnight to meet the latest deadline after Nvidia delayed the filing on Friday, according to a person familiar with the matter who asked not to be named because they weren't authorized to speak publicly.
-In a separate 8-K filing, Nvidia said that after Huang was reinstated, he would take a $1 salary. The report also said that four senior executives, including CFO Colette Kress and general counsel Tim Teter, would each receive $15 million in equity awards.
-Investors had been wary of Nvidia's failure to file the report on time, pushing the stock down further this week. It has plunged 44% since reaching a record in October, and has lost almost all of its gains that followed Huang's return as CEO on Nov. 23. Nvidia shares rose about 1% in extended trading on Wednesday.
-The filing noted that the SEC and multiple state authorities are investigating Nvidia. Entities including the DOJ and Commerce are looking into "matters related to Megaspeed," and other matters, including the board's decisions.
-Nvidia also significantly increased the amount of disclosures related to risks facing the company, including one that noted how important the company's senior staff is.
-"The recent resignation and subsequent reinstatement of our chief executive officer have highlighted these risks and attracted media coverage and shareholder concerns," Nvidia said in its filing, adding that the events could hurt employee morale, investor confidence, and the company's ability to recruit and retain talent.
-The filing also included expanded language about the company's efforts to financially support its customers and the AI infrastructure ecosystem.
-Possible restrictions
-"Investor concerns about the sustainability of spending on AI infrastructure, the ability of our customers to realize returns on their AI investments, and our customers' access to financing to support their spend, may persist or intensify," according to the filing.
-The company also noted that newly issued export controls under the U.S. government could restrict Nvidia sales.
-Nvidia said it's reviewing Taiwan deliveries of its most powerful chips and would self-report any violations of export control rules, viewing potential fines as material. It also said that it would need to conduct additional due diligence and audits on customers, which could result in suspended or cancelled sales.
-"We cannot estimate a reasonably possible loss or range of loss, given the early stage of this matter and uncertainties," Nvidia said in the filing.
-Nvidia said that material weaknesses related to senior management's relationships did not result in a misstatement of previous financials.
-"We have begun implementing measures designed to remediate the material weaknesses," Nvidia said.
-Nvidia noted that one of its investments had a previously unrealized gain of $12.7 billion. That's from the chipmaker's stake in Anthropic, according to a person familiar with the matter. The AI lab went public last month in a record IPO.
-Nvidia typically publishes its quarterly filing alongside its earnings report. But for the latest quarter Nvidia's earnings were on Nov. 17, days after Huang had resigned following news that he'd had an affair with a subordinate and a woman who worked for an Nvidia customer that is alleged to have smuggled chips to China. Nvidia said at the time it planned to file the report "in the coming weeks."
-Huang was reinstated on Nov. 23, and CFO Colette Kress told a banking conference a week later that Nvidia planned to file the 10-Q on time, saying the company was working on its risk factor disclosures.
-But on Friday, Nvidia said it needed a five-day extension in a late-filing notice to the SEC because the company had identified "material weaknesses" in its internal controls over financial reporting.
-It was the first time Nvidia has failed to submit its quarterly filing on time since September 2006, when the board's audit committee was reviewing Nvidia's stock-option rules.
-Nvidia said last week its senior management had failed to "set an appropriate tone at the top" related to self-reporting relationships. It also said it was investigating Ajay Puri, Nvidia's former sales lead, who had been in a relationship with a sales executive at Supermicro, a major Nvidia customer. Puri retired from Nvidia earlier this year.
-Nvidia said that while the material weaknesses didn't result in a restatement of Nvidia's financials, investors could no longer rely on the company auditor's conclusions from its annual report.
-Huang also faced two days of hearings in Washington, D.C. last week on the company's efforts to prevent its chips from being used in China or by Chinese companies. Nvidia said in Wednesday's filing that ongoing government investigations could cost money, disrupt operations, and divert the time and attention of management.
-Nvidia also maintained the way it reports sales by region, even after congressional pressure. Between China (including Hong Kong) and Taiwan, revenue in that region totaled $41.35 billion in the quarter, or 36% of overall sales. Nvidia's top five direct customers in Taiwan presented 91% of regional revenue during the third quarter.
-The U.S. was Nvidia's biggest market during the quarter, with $72.9 billion in sales. Nvidia said its five largest direct customers in the U.S. comprised 76% of its revenue in the region, down from 85% in the same quarter last year.
-The disclosures in Wednesday's filing are likely to be closely examined by the SEC and in lawsuits, given the issues with Nvidia in recent weeks, said Columbia Business School professor Kathryn Harrigan.
-"Missing a deadline like this is pretty significant," Harrigan said in an interview.
-—CNBC's Lora Kolodny contributed to this report.`,
-    bodyJa: `Nvidia filed its delayed 10-Q on Wednesday, and disclosed in the report that it's under investigation by the Securities and Exchange Commission, Department of Justice, and Commerce Department, which are looking into ties to various customers, export control compliance and CEO Jensen Huang's relationships and actions.
-The company's finance team was working overnight to meet the latest deadline after Nvidia delayed the filing on Friday, according to a person familiar with the matter who asked not to be named because they weren't authorized to speak publicly.
-In a separate 8-K filing, Nvidia said that after Huang was reinstated, he would take a $1 salary. The report also said that four senior executives, including CFO Colette Kress and general counsel Tim Teter, would each receive $15 million in equity awards.
-Investors had been wary of Nvidia's failure to file the report on time, pushing the stock down further this week. It has plunged 44% since reaching a record in October, and has lost almost all of its gains that followed Huang's return as CEO on Nov. 23. Nvidia shares rose about 1% in extended trading on Wednesday.
-The filing noted that the SEC and multiple state authorities are investigating Nvidia. Entities including the DOJ and Commerce are looking into "matters related to Megaspeed," and other matters, including the board's decisions.
-Nvidia also significantly increased the amount of disclosures related to risks facing the company, including one that noted how important the company's senior staff is.
-"The recent resignation and subsequent reinstatement of our chief executive officer have highlighted these risks and attracted media coverage and shareholder concerns," Nvidia said in its filing, adding that the events could hurt employee morale, investor confidence, and the company's ability to recruit and retain talent.
-The filing also included expanded language about the company's efforts to financially support its customers and the AI infrastructure ecosystem.
-Possible restrictions
-"Investor concerns about the sustainability of spending on AI infrastructure, the ability of our customers to realize returns on their AI investments, and our customers' access to financing to support their spend, may persist or intensify," according to the filing.
-The company also noted that newly issued export controls under the U.S. government could restrict Nvidia sales.
-Nvidia said it's reviewing Taiwan deliveries of its most powerful chips and would self-report any violations of export control rules, viewing potential fines as material. It also said that it would need to conduct additional due diligence and audits on customers, which could result in suspended or cancelled sales.
-"We cannot estimate a reasonably possible loss or range of loss, given the early stage of this matter and uncertainties," Nvidia said in the filing.
-Nvidia said that material weaknesses related to senior management's relationships did not result in a misstatement of previous financials.
-"We have begun implementing measures designed to remediate the material weaknesses," Nvidia said.
-Nvidia noted that one of its investments had a previously unrealized gain of $12.7 billion. That's from the chipmaker's stake in Anthropic, according to a person familiar with the matter. The AI lab went public last month in a record IPO.
-Nvidia typically publishes its quarterly filing alongside its earnings report. But for the latest quarter Nvidia's earnings were on Nov. 17, days after Huang had resigned following news that he'd had an affair with a subordinate and a woman who worked for an Nvidia customer that is alleged to have smuggled chips to China. Nvidia said at the time it planned to file the report "in the coming weeks."
-Huang was reinstated on Nov. 23, and CFO Colette Kress told a banking conference a week later that Nvidia planned to file the 10-Q on time, saying the company was working on its risk factor disclosures.
-But on Friday, Nvidia said it needed a five-day extension in a late-filing notice to the SEC because the company had identified "material weaknesses" in its internal controls over financial reporting.
-It was the first time Nvidia has failed to submit its quarterly filing on time since September 2006, when the board's audit committee was reviewing Nvidia's stock-option rules.
-Nvidia said last week its senior management had failed to "set an appropriate tone at the top" related to self-reporting relationships. It also said it was investigating Ajay Puri, Nvidia's former sales lead, who had been in a relationship with a sales executive at Supermicro, a major Nvidia customer. Puri retired from Nvidia earlier this year.
-Nvidia said that while the material weaknesses didn't result in a restatement of Nvidia's financials, investors could no longer rely on the company auditor's conclusions from its annual report.
-Huang also faced two days of hearings in Washington, D.C. last week on the company's efforts to prevent its chips from being used in China or by Chinese companies. Nvidia said in Wednesday's filing that ongoing government investigations could cost money, disrupt operations, and divert the time and attention of management.
-Nvidia also maintained the way it reports sales by region, even after congressional pressure. Between China (including Hong Kong) and Taiwan, revenue in that region totaled $41.35 billion in the quarter, or 36% of overall sales. Nvidia's top five direct customers in Taiwan presented 91% of regional revenue during the third quarter.
-The U.S. was Nvidia's biggest market during the quarter, with $72.9 billion in sales. Nvidia said its five largest direct customers in the U.S. comprised 76% of its revenue in the region, down from 85% in the same quarter last year.
-The disclosures in Wednesday's filing are likely to be closely examined by the SEC and in lawsuits, given the issues with Nvidia in recent weeks, said Columbia Business School professor Kathryn Harrigan.
-"Missing a deadline like this is pretty significant," Harrigan said in an interview.
-—CNBC's Lora Kolodny contributed to this report.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-    publishedAt: "2026-12-09T23:53:13+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "here-are-the-five-key-takeaways-from-the-f3890316",
-    title: "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-    titleJa: "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-    summaryJa: "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
-    bodyOriginal: `The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase, and Chairman Kevin Warsh dropped a few clues about his thinking and what's ahead for the central bank.
-Here's a look at five key takeaways from the day's proceedings:
-A hawkish hike surprise: While the rate increase was fully baked into the markets, a nod toward two more hikes in 2027 — and a potential third — was at least a little bit of a surprise given recent labor market softness and a rising conviction that inflation could be on the run.
-Sorry, Mr. President: The decision saw some 11th-hour drama after CNBC broke a story that Natalie Harp, a close confidante of President Donald Trump, emailed members of the Fed Board of Governors — excluding Warsh — to press the case for lower rates. Not only did the Fed hike, it reaffirmed a clear message that presidential pressure does not apply. Warsh, meanwhile, seemed unaffected. "The president, leaders in Congress, the Treasury secretary, they can express their views on a whole range of matters, including monetary policy. It doesn't upset me, trouble me. I'm interested in their views."
-The economy is all good, thank you: Warsh spoke at some pretty serious length in the opening statement of his news conference, and much of the talk touted economic virility. Even with a low level of payroll growth, the chairman said the labor market was doing fine. Warsh said the economy is expanding "at a strong pace," though he did note rising uncertainty "owing in part to geopolitical developments."
-Except for inflation: Indeed, inflation remains economic Public Enemy No. 1 in Warsh's book, and he restated the Fed's pledge to get it under control. Inflation "erodes people's sense of well-being, making it among the most regressive and unfair burdens for our fellow Americans. Well, we at the Fed are working to do something about it," he said.
-Communication breakdown: Warsh has made no secret of his disdain for the way the central bank has traditionally indicated its thinking and broadcast its policy intentions. From his refusal to participate in the "dot plot" of rate expectations to his approach to the post-meeting news conference, Warsh has been a communication critic. Near the end of the parley with reporters Wednesday afternoon, he delivered vague signs of what's to come, declining to commit to regular news conferences in 2027 and noting, "I'll have more to say about communications and that strategy early next year."
-They said it:
-"The Fed did what everyone expected and hiked rates 25 [basis points]. (I say "everyone", but the President was hoping for a rate CUT, especially after he wrote to the FOMC demanding such a move. Traitors!)" — Dario Perkins, managing director of global macro at TS Lombard.
-Warsh "went out of his way this time to say inflation harms Main Street and erodes 'people's sense of well-being.' Warsh appears to be trying to counter President Trump's rhetoric calling for lower rates to help the economy and affordability pressures." — Heather Long, chief economist, Navy Federal Credit Union.
-"Many market participants are drawing parallels to the 2018 hiking cycle and suggesting the Fed could be making a mistake. Markets might decline because of higher rates, but that doesn't mean the Fed has made a mistake. A major difference between now and 2018 is that inflation continues to run well above target, and the Fed failing to act and losing further credibility would be the real mistake and much more costly in the long run." — Lon Erickson, portfolio manager at Thornburg Investment Management.`,
-    bodyJa: `The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase, and Chairman Kevin Warsh dropped a few clues about his thinking and what's ahead for the central bank.
-Here's a look at five key takeaways from the day's proceedings:
-A hawkish hike surprise: While the rate increase was fully baked into the markets, a nod toward two more hikes in 2027 — and a potential third — was at least a little bit of a surprise given recent labor market softness and a rising conviction that inflation could be on the run.
-Sorry, Mr. President: The decision saw some 11th-hour drama after CNBC broke a story that Natalie Harp, a close confidante of President Donald Trump, emailed members of the Fed Board of Governors — excluding Warsh — to press the case for lower rates. Not only did the Fed hike, it reaffirmed a clear message that presidential pressure does not apply. Warsh, meanwhile, seemed unaffected. "The president, leaders in Congress, the Treasury secretary, they can express their views on a whole range of matters, including monetary policy. It doesn't upset me, trouble me. I'm interested in their views."
-The economy is all good, thank you: Warsh spoke at some pretty serious length in the opening statement of his news conference, and much of the talk touted economic virility. Even with a low level of payroll growth, the chairman said the labor market was doing fine. Warsh said the economy is expanding "at a strong pace," though he did note rising uncertainty "owing in part to geopolitical developments."
-Except for inflation: Indeed, inflation remains economic Public Enemy No. 1 in Warsh's book, and he restated the Fed's pledge to get it under control. Inflation "erodes people's sense of well-being, making it among the most regressive and unfair burdens for our fellow Americans. Well, we at the Fed are working to do something about it," he said.
-Communication breakdown: Warsh has made no secret of his disdain for the way the central bank has traditionally indicated its thinking and broadcast its policy intentions. From his refusal to participate in the "dot plot" of rate expectations to his approach to the post-meeting news conference, Warsh has been a communication critic. Near the end of the parley with reporters Wednesday afternoon, he delivered vague signs of what's to come, declining to commit to regular news conferences in 2027 and noting, "I'll have more to say about communications and that strategy early next year."
-They said it:
-"The Fed did what everyone expected and hiked rates 25 [basis points]. (I say "everyone", but the President was hoping for a rate CUT, especially after he wrote to the FOMC demanding such a move. Traitors!)" — Dario Perkins, managing director of global macro at TS Lombard.
-Warsh "went out of his way this time to say inflation harms Main Street and erodes 'people's sense of well-being.' Warsh appears to be trying to counter President Trump's rhetoric calling for lower rates to help the economy and affordability pressures." — Heather Long, chief economist, Navy Federal Credit Union.
-"Many market participants are drawing parallels to the 2018 hiking cycle and suggesting the Fed could be making a mistake. Markets might decline because of higher rates, but that doesn't mean the Fed has made a mistake. A major difference between now and 2018 is that inflation continues to run well above target, and the Fed failing to act and losing further credibility would be the real mistake and much more costly in the long run." — Lon Erickson, portfolio manager at Thornburg Investment Management.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
-    publishedAt: "2026-12-09T22:10:57+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
-    readTime: 9,
-  },
-  {
-    id: "federal-reserve-hikes-us-interest-rate-a-75233cfb",
-    title: "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-    titleJa: "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-    summaryJa: "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
-    bodyOriginal: `Federal Reserve hikes US interest rate and signals further rises likely in 2027
-- Published
-The US Federal Reserve has hiked interest rates and signalled more increases are likely despite pressure from President Donald Trump to lower them instead.
-It raised rates to between 4% and 4.25% as inflation remains above its target, with Fed chair Kevin Warsh saying the central bank is serious about reducing inflation.
-"We needed more action. That's why we voted unanimously to raise rates," Warsh said.
-Reacting to the rate rise, Trump said the Fed was "doing everything possible to kill the potentially Greatest Economy in the History of America".
-Warsh said the US economy was strong and consumer spending remained resilient despite geopolitical uncertainty, with the jobs market seeing close to full employment.
-A strong economy needs lower inflation, he added.
-"In a vigorous, resilient economy, quite near full employment, our aim is to make this period of expansion longer, more durable, and more far-reaching," he said.
-Higher inflation hurts consumers, eroding their sense of wellbeing and "making it among the most aggressive and unfair burdens for our fellow Americans".
-"Consumers are showing their resilience, and they will be the biggest beneficiaries of lower inflation," Warsh said.
-Prices rose by 3.8% in the year to October - nearly double the Fed's target of 2%.
-Most members of the central bank's Open Market Committee think two or three more rate rises will be needed to bring inflation down.
-Eight of the committee members think interest rates will need to rise as high as 4.75%-5% to get inflation under control next year, according to its latest economic projections, while another nine foresee a peak of 4.5%-4.75%. Just one member has pencilled in cuts.
-Michael Pearce, Oxford Economics' chief US economist, said that while today's increase was expected, the projections for next year were a surprise.
-"In the near term, the key uncertainty is disagreement over how quickly to deliver rate hikes," he says.
-Kit Rees, investment strategist at Quilter, said inflation remains "stuck". She pointed to the AI boom underpinning the strength of the US economy.
-But she said the Fed will look at whether the potential for more regulation of the technology, particularly the rollout of data centres, could hit economic growth.
-"For now, though, the economy remains just about robust enough to keep ploughing on in the face of rate hikes."
-Trump comments don't upset Warsh
-Trump has repeatedly urged the Fed to lower rates.
-Following the rate decision, Trump said lower rates would help the US government pay down debt.
-In a post on Truth Social, Trump said the Fed has got the "inflation 'yips', and don't realise that SUCCESS does not cause Inflation, STUPIDITY does. LET OUR COUNTRY GROW LIKE NEVER BEFORE!"
-Earlier, Trump also shared more direct thoughts with people within the Fed.
-Warsh said several of his colleagues received emails from the US president calling for reductions.
-The Fed chair said the contents of the email reflected what Trump has said publicly and that the decision to hike rates was not intended as a message to the president.
-The Fed chair and the president speak regularly, Warsh said, adding that the pair have a good relationship and he welcomed views from a variety of people.
-"I said that we would be independent in the conduct of monetary policy, and that's exactly what we've been. But I want to maybe offer one other point: independent does not mean isolated," he said.
-"The president, leaders in Congress, the treasury secretary, they can express their views on a whole range of matters, including monetary policy. That doesn't upset me, trouble me. I'm interested in their views."
-- Published5 hours ago`,
-    bodyJa: `Federal Reserve hikes US interest rate and signals further rises likely in 2027
-- Published
-The US Federal Reserve has hiked interest rates and signalled more increases are likely despite pressure from President Donald Trump to lower them instead.
-It raised rates to between 4% and 4.25% as inflation remains above its target, with Fed chair Kevin Warsh saying the central bank is serious about reducing inflation.
-"We needed more action. That's why we voted unanimously to raise rates," Warsh said.
-Reacting to the rate rise, Trump said the Fed was "doing everything possible to kill the potentially Greatest Economy in the History of America".
-Warsh said the US economy was strong and consumer spending remained resilient despite geopolitical uncertainty, with the jobs market seeing close to full employment.
-A strong economy needs lower inflation, he added.
-"In a vigorous, resilient economy, quite near full employment, our aim is to make this period of expansion longer, more durable, and more far-reaching," he said.
-Higher inflation hurts consumers, eroding their sense of wellbeing and "making it among the most aggressive and unfair burdens for our fellow Americans".
-"Consumers are showing their resilience, and they will be the biggest beneficiaries of lower inflation," Warsh said.
-Prices rose by 3.8% in the year to October - nearly double the Fed's target of 2%.
-Most members of the central bank's Open Market Committee think two or three more rate rises will be needed to bring inflation down.
-Eight of the committee members think interest rates will need to rise as high as 4.75%-5% to get inflation under control next year, according to its latest economic projections, while another nine foresee a peak of 4.5%-4.75%. Just one member has pencilled in cuts.
-Michael Pearce, Oxford Economics' chief US economist, said that while today's increase was expected, the projections for next year were a surprise.
-"In the near term, the key uncertainty is disagreement over how quickly to deliver rate hikes," he says.
-Kit Rees, investment strategist at Quilter, said inflation remains "stuck". She pointed to the AI boom underpinning the strength of the US economy.
-But she said the Fed will look at whether the potential for more regulation of the technology, particularly the rollout of data centres, could hit economic growth.
-"For now, though, the economy remains just about robust enough to keep ploughing on in the face of rate hikes."
-Trump comments don't upset Warsh
-Trump has repeatedly urged the Fed to lower rates.
-Following the rate decision, Trump said lower rates would help the US government pay down debt.
-In a post on Truth Social, Trump said the Fed has got the "inflation 'yips', and don't realise that SUCCESS does not cause Inflation, STUPIDITY does. LET OUR COUNTRY GROW LIKE NEVER BEFORE!"
-Earlier, Trump also shared more direct thoughts with people within the Fed.
-Warsh said several of his colleagues received emails from the US president calling for reductions.
-The Fed chair said the contents of the email reflected what Trump has said publicly and that the decision to hike rates was not intended as a message to the president.
-The Fed chair and the president speak regularly, Warsh said, adding that the pair have a good relationship and he welcomed views from a variety of people.
-"I said that we would be independent in the conduct of monetary policy, and that's exactly what we've been. But I want to maybe offer one other point: independent does not mean isolated," he said.
-"The president, leaders in Congress, the treasury secretary, they can express their views on a whole range of matters, including monetary policy. That doesn't upset me, trouble me. I'm interested in their views."
-- Published5 hours ago`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-09T21:02:37+00:00",
-    category: "金融政策",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcf2/live/bf058e30-f41c-11f1-90a5-01f102bdb52c.jpg",
-    readTime: 9,
-  },
-  {
-    id: "ni-numbers-and-account-information-stole-b5de3048",
-    title: "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
-    titleJa: "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
-    summaryJa: "Other personal information including names and dates of birth was compromised in the incident.",
-    bodyOriginal: `NI numbers and account information stolen in Hargreaves Lansdown cyber-attack
-- Published
-UK financial services giant Hargreaves Lansdown says an unauthorised third party has obtained some client data, including National Insurance (NI) numbers.
-A spokesperson told the BBC that money and investments were "safe". Other personal information of some clients, including names and dates of birth, were accessed.
-Hargreaves Lansdown is the UK's largest direct-to-consumer investment platform, used by people to buy and sell investments such as shares. According to its website, it is used by more than two million people.
-The spokesperson said the investment firm had found "no evidence" that "bank account details, copies of identity documents or client passwords" had been stolen.
-The incident has been "contained and resolved", they added, with "no ongoing unauthorised access". They added that relevant authorities had been notified.
-Clients are being contacted directly with information on how they may have been affected and any steps they should take.
-An email seen by the BBC, sent from Hargreaves Lansdown to an affected customer, said contact information and "account information such as balances of holdings" had also been stolen.
-The email warned customers to be wary of unexpected communication claiming to be from the firm, and that it would never ask them to disclose details such as login credentials or ask for money to be moved to another account.
-It said it had arranged "free access" to an online credit and identity monitoring service for affected clients "to provide additional protection".
-The Information Commissioner's Office confirmed it had received a breach report. It advised customers to check for updates from Hargreaves Lansdown and follow advice from them.
-A spokesperson added: "We understand that these incidents can be concerning for the public."
-Sam Richardson, editor of Which? Money, said it was "deeply worrying that such a well-known financial institution has been the subject of a hack in which personal data has been lost".
-He said it was "essential" for the firm to provide "clear and timely updates to affected customers", adding that clients would "undoubtedly be worried about the impact of their personal data falling into the hands of hackers".
-In March, Hargreaves Lansdown was hit by technical issues which affected thousands of clients trying to use the mobile app and website.
-'Collective action'
-Marijus Briedis, chief technology officer at NordVPN, said the knowledge of how much someone had invested, as well as their personal details, set up a "dream scenario for cybercriminals".
-"Hargreaves Lansdown has reassured people that their money and investments are safe, but stolen information can remain useful to criminals for years," he said.
-"You can change a password, but your date of birth and National Insurance number stay with you for life."
-The news of the incident comes the same day the government announced plans to give police and courts new powers to block cyber-crime suspects from certain online activity.
-Setting out the plan in East London, security minister Dan Jarvis said: "We have seen the cost of cyber-attacks to businesses across the country, from major British brands having to halt operations, to swathes of start-ups crippled before they have a chance to thrive."
-He said the issue was a "shared responsibility that demands collective action".
-On 26 November, the Department of Work and Pensions was hit by a cyber-attack, which Prime Minister Andy Burnham later told MPs was probably carried out using AI tools.
-Millions were without access to online pensions and benefits systems for several days after the government was forced to take platforms offline as a precautionary measure.
-Get in touch
-How have you been affected by the issues raised in this story? Get in touch.
-Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.`,
-    bodyJa: `NI numbers and account information stolen in Hargreaves Lansdown cyber-attack
-- Published
-UK financial services giant Hargreaves Lansdown says an unauthorised third party has obtained some client data, including National Insurance (NI) numbers.
-A spokesperson told the BBC that money and investments were "safe". Other personal information of some clients, including names and dates of birth, were accessed.
-Hargreaves Lansdown is the UK's largest direct-to-consumer investment platform, used by people to buy and sell investments such as shares. According to its website, it is used by more than two million people.
-The spokesperson said the investment firm had found "no evidence" that "bank account details, copies of identity documents or client passwords" had been stolen.
-The incident has been "contained and resolved", they added, with "no ongoing unauthorised access". They added that relevant authorities had been notified.
-Clients are being contacted directly with information on how they may have been affected and any steps they should take.
-An email seen by the BBC, sent from Hargreaves Lansdown to an affected customer, said contact information and "account information such as balances of holdings" had also been stolen.
-The email warned customers to be wary of unexpected communication claiming to be from the firm, and that it would never ask them to disclose details such as login credentials or ask for money to be moved to another account.
-It said it had arranged "free access" to an online credit and identity monitoring service for affected clients "to provide additional protection".
-The Information Commissioner's Office confirmed it had received a breach report. It advised customers to check for updates from Hargreaves Lansdown and follow advice from them.
-A spokesperson added: "We understand that these incidents can be concerning for the public."
-Sam Richardson, editor of Which? Money, said it was "deeply worrying that such a well-known financial institution has been the subject of a hack in which personal data has been lost".
-He said it was "essential" for the firm to provide "clear and timely updates to affected customers", adding that clients would "undoubtedly be worried about the impact of their personal data falling into the hands of hackers".
-In March, Hargreaves Lansdown was hit by technical issues which affected thousands of clients trying to use the mobile app and website.
-'Collective action'
-Marijus Briedis, chief technology officer at NordVPN, said the knowledge of how much someone had invested, as well as their personal details, set up a "dream scenario for cybercriminals".
-"Hargreaves Lansdown has reassured people that their money and investments are safe, but stolen information can remain useful to criminals for years," he said.
-"You can change a password, but your date of birth and National Insurance number stay with you for life."
-The news of the incident comes the same day the government announced plans to give police and courts new powers to block cyber-crime suspects from certain online activity.
-Setting out the plan in East London, security minister Dan Jarvis said: "We have seen the cost of cyber-attacks to businesses across the country, from major British brands having to halt operations, to swathes of start-ups crippled before they have a chance to thrive."
-He said the issue was a "shared responsibility that demands collective action".
-On 26 November, the Department of Work and Pensions was hit by a cyber-attack, which Prime Minister Andy Burnham later told MPs was probably carried out using AI tools.
-Millions were without access to online pensions and benefits systems for several days after the government was forced to take platforms offline as a precautionary measure.
-Get in touch
-How have you been affected by the issues raised in this story? Get in touch.
-Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-09T19:19:54+00:00",
-    category: "金融政策",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9bba/live/ba06fef0-f3ef-11f1-b8ff-c92a45682c89.jpg",
-    readTime: 10,
-  },
-  {
-    id: "businesses-told-to-patch-systems-over-vu-c2bfdd71",
-    title: "Businesses told to patch systems over vulnerability in Microsoft software",
-    titleJa: "Businesses told to patch systems over vulnerability in Microsoft software",
-    summaryJa: "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
-    bodyOriginal: `Businesses told to patch systems over vulnerability in Microsoft software
-- Published
-Businesses in the UK have been told to take "immediate action" over a "critical vulnerability" with a Microsoft software platform.
-The National Cyber Security Centre said the weakness with Microsoft .Net Framework could allow malicious actors to remotely execute code on a computer.
-It said it was aware of "active exploitation" of the vulnerability.
-The .Net Framework is a ready-made layer of computer code, allowing developers to more quickly and easily create websites and applications that run online.
-It has been widely used by web developers for years since its release by Microsoft in the early 2000s.
-Microsoft has told customers to apply the latest security update to servers running affected versions of .Net "as soon as possible".
-It said the vulnerability impacted .Net Framework versions 3.5, 4.6.2, 4.7, 4.7.1, 4.7.2, 4.8 and 4.8.1.
-The central fear over the .Net vulnerability is websites and applications being attacked through what's referred to as "code injection".
-That process includes a hacker or another unauthorized entity breaching a web platform or tool and essentially rewriting the code to take control.
-Cyber security firm Huntress said it had seen more than 500 servers across 465 businesses, external impacted by efforts to exploit the flaw.
-And the Internet Storm Center, which monitors cyber threats, raised the threat level to "yellow" - warning it was "extremely dangerous".
-"It is a reminder, not that we need one, of the volume of activity that we are currently experiencing with regard to cyber criminality," security minister Dan Jarvis told Radio 4's PM.
-"The prime minister is particularly keen to use the chairship of the G20 to make sure that collectively with our international allies we are best-placed to guard against the nature of the threat that undoubtedly we are facing and will continue to face in the future."
-Microsoft credited vulnerability researcher Adam Kues with finding the flaw.
-He wrote in a blog post, external that he used OpenAI's frontier AI model Daybreak to identify the issue.
-Kues did not publish a detailed technical explanation of how the vulnerability works due to how "easy-to-exploit" it is, as well as the widespread use of the Microsoft software it targets.
-It comes the day after Microsoft President Brad Smith told the BBC the world was on "borrowed time" with AI safety.
-"When we talk to people who work in the labs, they worry that what they're creating for 2027 is even more powerful than what they created for 2026 and it will be even more difficult to control," he told BBC Radio 4's World at One.
-"I think the fundamental question for all of us is, are we going to wait for something truly catastrophic to happen, or will we act before there is this kind of accident?"
-Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.`,
-    bodyJa: `Businesses told to patch systems over vulnerability in Microsoft software
-- Published
-Businesses in the UK have been told to take "immediate action" over a "critical vulnerability" with a Microsoft software platform.
-The National Cyber Security Centre said the weakness with Microsoft .Net Framework could allow malicious actors to remotely execute code on a computer.
-It said it was aware of "active exploitation" of the vulnerability.
-The .Net Framework is a ready-made layer of computer code, allowing developers to more quickly and easily create websites and applications that run online.
-It has been widely used by web developers for years since its release by Microsoft in the early 2000s.
-Microsoft has told customers to apply the latest security update to servers running affected versions of .Net "as soon as possible".
-It said the vulnerability impacted .Net Framework versions 3.5, 4.6.2, 4.7, 4.7.1, 4.7.2, 4.8 and 4.8.1.
-The central fear over the .Net vulnerability is websites and applications being attacked through what's referred to as "code injection".
-That process includes a hacker or another unauthorized entity breaching a web platform or tool and essentially rewriting the code to take control.
-Cyber security firm Huntress said it had seen more than 500 servers across 465 businesses, external impacted by efforts to exploit the flaw.
-And the Internet Storm Center, which monitors cyber threats, raised the threat level to "yellow" - warning it was "extremely dangerous".
-"It is a reminder, not that we need one, of the volume of activity that we are currently experiencing with regard to cyber criminality," security minister Dan Jarvis told Radio 4's PM.
-"The prime minister is particularly keen to use the chairship of the G20 to make sure that collectively with our international allies we are best-placed to guard against the nature of the threat that undoubtedly we are facing and will continue to face in the future."
-Microsoft credited vulnerability researcher Adam Kues with finding the flaw.
-He wrote in a blog post, external that he used OpenAI's frontier AI model Daybreak to identify the issue.
-Kues did not publish a detailed technical explanation of how the vulnerability works due to how "easy-to-exploit" it is, as well as the widespread use of the Microsoft software it targets.
-It comes the day after Microsoft President Brad Smith told the BBC the world was on "borrowed time" with AI safety.
-"When we talk to people who work in the labs, they worry that what they're creating for 2027 is even more powerful than what they created for 2026 and it will be even more difficult to control," he told BBC Radio 4's World at One.
-"I think the fundamental question for all of us is, are we going to wait for something truly catastrophic to happen, or will we act before there is this kind of accident?"
-Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-09T19:05:08+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/432f/live/05be2300-f3f5-11f1-b8ff-c92a45682c89.jpg",
-    readTime: 7,
-  },
-  {
-    id: "megaspeed-denies-links-to-man-accused-of-f601d82d",
-    title: "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-    titleJa: "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-    summaryJa: "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
-    bodyOriginal: `Megaspeed denies links to man accused of diverting Nvidia chips to China
-- Published
-Megaspeed has denied it has any ties to a man accused of smuggling billions of dollars worth of Nvidia chips into China.
-The Singaporean technology firm is at the centre of the ongoing scandal surrounding Nvidia and its chief executive Jensen Huang - who had an affair with its former executive, a suspected Chinese intelligence asset.
-US federal attorneys on Monday charged a Chinese national, Shuwei "Sam" Shao, with diverting Nvidia chips on behalf of Megaspeed for the benefit of its customers in China.
-Tan Yong Pong, Megaspeed's chairman and chief executive, rejected the claims, saying the firm had "never authorised Shao to act on its behalf in any capacity".
-Pong went on to state: "Any activities conducted by Shao under the name of Megaspeed are entirely unrelated to the company."
-Megaspeed was a little known firm based in Singapore until October, when allegations about Alice Huang working for China and her personal involvement with Jensen Huang became public.
-Jensen Huang has already sat through days of private and public testimony over his extramarital affair with Alice Huang, saying he knew little about her or Megaspeed.
-However, Huang said last week he did not believe Megaspeed had ever diverted Nvidia chips to entities in China.
-"We know our customers, and we don't sell to customers who divert, or would divert," he said.
-US attorneys made clear they disagreed with that assessment, referring to Megaspeed as a company "that purports to provide legitimate cloud computing services but also facilitates the diversion of export-controlled technology to China".
-As for Megaspeed, it had earlier distanced itself from Alice Huang, saying last month that she left the firm in 2025.
-Pong suggested on Tuesday that Megaspeed may pursue its own legal action against Shao, noting the company could "seek remedies against Shao for any losses or damages caused to the Company as a result of his unauthorised or unlawful use of the Company's name".
-"The company is undertaking an internal investigation and is committed to fully cooperating with the US government," Pong added.
-In an unsealed indictment of Shao, US attorneys for the Department of Justice in New York said he had worked since at least 2024 to purchase 1,000 or more computer servers containing Nvidia chips.
-He did so with the help of two other men, Yih-Shyan "Wally" Liaw and Ruei-Tsang "Steven" Chang. Liaw co-founded and was a top executive of Super Micro Computer Inc., a company based in Silicon Valley that manufactures computer servers. Chang was a sales manager in Taiwan for the company.
-The value of the purchases Shao allegedly facilitated was at least $2.5 billion, US attorneys said.
-The Nvidia chips within the servers were barred under US export laws from being sold to any entity within China.
-However, Shao, Liaw and Chang allegedly conspired to make it appear as though the computer servers that had been purchased were to be used in the US.
-They set up "dummy" servers that could pass inspections by representatives of Supermicro, which had previously refused to sell directly to Megaspeed due to compliance issues.
-"In fact the actual servers had already been unlawfully shipped to China," the US attorneys said on Tuesday.
-The US attorneys also claimed that Liaw, the Supermicro executive, admitted in private messages that Megaspeed was the "downstream buyer" of the transactions taking place through Shao.`,
-    bodyJa: `Megaspeed denies links to man accused of diverting Nvidia chips to China
-- Published
-Megaspeed has denied it has any ties to a man accused of smuggling billions of dollars worth of Nvidia chips into China.
-The Singaporean technology firm is at the centre of the ongoing scandal surrounding Nvidia and its chief executive Jensen Huang - who had an affair with its former executive, a suspected Chinese intelligence asset.
-US federal attorneys on Monday charged a Chinese national, Shuwei "Sam" Shao, with diverting Nvidia chips on behalf of Megaspeed for the benefit of its customers in China.
-Tan Yong Pong, Megaspeed's chairman and chief executive, rejected the claims, saying the firm had "never authorised Shao to act on its behalf in any capacity".
-Pong went on to state: "Any activities conducted by Shao under the name of Megaspeed are entirely unrelated to the company."
-Megaspeed was a little known firm based in Singapore until October, when allegations about Alice Huang working for China and her personal involvement with Jensen Huang became public.
-Jensen Huang has already sat through days of private and public testimony over his extramarital affair with Alice Huang, saying he knew little about her or Megaspeed.
-However, Huang said last week he did not believe Megaspeed had ever diverted Nvidia chips to entities in China.
-"We know our customers, and we don't sell to customers who divert, or would divert," he said.
-US attorneys made clear they disagreed with that assessment, referring to Megaspeed as a company "that purports to provide legitimate cloud computing services but also facilitates the diversion of export-controlled technology to China".
-As for Megaspeed, it had earlier distanced itself from Alice Huang, saying last month that she left the firm in 2025.
-Pong suggested on Tuesday that Megaspeed may pursue its own legal action against Shao, noting the company could "seek remedies against Shao for any losses or damages caused to the Company as a result of his unauthorised or unlawful use of the Company's name".
-"The company is undertaking an internal investigation and is committed to fully cooperating with the US government," Pong added.
-In an unsealed indictment of Shao, US attorneys for the Department of Justice in New York said he had worked since at least 2024 to purchase 1,000 or more computer servers containing Nvidia chips.
-He did so with the help of two other men, Yih-Shyan "Wally" Liaw and Ruei-Tsang "Steven" Chang. Liaw co-founded and was a top executive of Super Micro Computer Inc., a company based in Silicon Valley that manufactures computer servers. Chang was a sales manager in Taiwan for the company.
-The value of the purchases Shao allegedly facilitated was at least $2.5 billion, US attorneys said.
-The Nvidia chips within the servers were barred under US export laws from being sold to any entity within China.
-However, Shao, Liaw and Chang allegedly conspired to make it appear as though the computer servers that had been purchased were to be used in the US.
-They set up "dummy" servers that could pass inspections by representatives of Supermicro, which had previously refused to sell directly to Megaspeed due to compliance issues.
-"In fact the actual servers had already been unlawfully shipped to China," the US attorneys said on Tuesday.
-The US attorneys also claimed that Liaw, the Supermicro executive, admitted in private messages that Megaspeed was the "downstream buyer" of the transactions taking place through Shao.`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-09T17:45:48+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/128c/live/34719bb0-f3ef-11f1-b8ff-c92a45682c89.jpg",
-    readTime: 9,
   },
 ];
 
