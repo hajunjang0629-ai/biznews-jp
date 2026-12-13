@@ -15,6 +15,278 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: "i-work-full-time-i-have-a-4-000-a-month-beca76c2",
+    title: "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+    titleJa: "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+    summaryJa: "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+    bodyOriginal: `“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”`,
+    bodyJa: `“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”`,
+    source: "MarketWatch",
+    sourceUrl: "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+    publishedAt: "2026-12-12T23:00:00+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.mktw.net/im-83587290",
+    readTime: 2,
+  },
+  {
+    id: "trump-signs-funding-bill-to-avoid-govern-4de259d7",
+    title: "Trump signs funding bill to avoid government shutdown",
+    titleJa: "Trump signs funding bill to avoid government shutdown",
+    summaryJa: "President Donald Trump signed a stopgap measure to fund many government agencies through mid-March.",
+    bodyOriginal: `President Donald Trump signed a stopgap bill on Saturday to prevent a U.S. government shutdown.
+The law provides full-year fiscal 2027 funding for the legislative branch, military construction and Veterans Affairs. It also includes temporary funding for most other federal agencies through March 19.
+The bill avoided what would have been the third partial or full government shutdown in 2026. It comes as lawmakers continue to clash over their policy priorities, including the Iran war and the fate of several agricultural and food programs, raising concerns about another shutdown.
+Lawmakers pivoted to the stopgap measure after Senate Democrats blocked a broader "shell bill" put forth by Republican Senate Majority Leader John Thune, R-S.D.
+The bill passed in the Senate 82-14 on Friday.
+The bill didn't include an amendment Democrats have called for, known as a continuing resolution, that would end funding for offensive military operations in Iran. Sen. Tammy Duckworth, D-Ill., led an effort to force a vote on the amendment, but Republicans blocked it.
+Senate Minority Leader Chuck Schumer, D-N.Y., said Democrats would reintroduce Duckworth's measure when they take control of Congress in January.
+"If Republicans refuse to allow us to take this vote, our new majority will move quickly after Jan. 3 and use every tool at our disposal to stop Trump's blunder in Iran," Schumer said.
+The legislation passed on Friday also did not include several add-on provisions Senate leaders had hoped to tack on, including an extension of defense authorization, a farm bill, a proposal to make daylight saving time permanent, or measures to strengthen export controls, which have come under growing scrutiny in the wake of concerns about Nvidia's export control compliance and its CEO Jensen Huang's extramarital relationships and actions.
+— CNBC's Justin Papp contributed to this report.`,
+    bodyJa: `President Donald Trump signed a stopgap bill on Saturday to prevent a U.S. government shutdown.
+The law provides full-year fiscal 2027 funding for the legislative branch, military construction and Veterans Affairs. It also includes temporary funding for most other federal agencies through March 19.
+The bill avoided what would have been the third partial or full government shutdown in 2026. It comes as lawmakers continue to clash over their policy priorities, including the Iran war and the fate of several agricultural and food programs, raising concerns about another shutdown.
+Lawmakers pivoted to the stopgap measure after Senate Democrats blocked a broader "shell bill" put forth by Republican Senate Majority Leader John Thune, R-S.D.
+The bill passed in the Senate 82-14 on Friday.
+The bill didn't include an amendment Democrats have called for, known as a continuing resolution, that would end funding for offensive military operations in Iran. Sen. Tammy Duckworth, D-Ill., led an effort to force a vote on the amendment, but Republicans blocked it.
+Senate Minority Leader Chuck Schumer, D-N.Y., said Democrats would reintroduce Duckworth's measure when they take control of Congress in January.
+"If Republicans refuse to allow us to take this vote, our new majority will move quickly after Jan. 3 and use every tool at our disposal to stop Trump's blunder in Iran," Schumer said.
+The legislation passed on Friday also did not include several add-on provisions Senate leaders had hoped to tack on, including an extension of defense authorization, a farm bill, a proposal to make daylight saving time permanent, or measures to strengthen export controls, which have come under growing scrutiny in the wake of concerns about Nvidia's export control compliance and its CEO Jensen Huang's extramarital relationships and actions.
+— CNBC's Justin Papp contributed to this report.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+    publishedAt: "2026-12-12T22:01:53+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 5,
+  },
+  {
+    id: "trump-expected-to-sign-vietnam-trade-dea-782a57b0",
+    title: "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+    titleJa: "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+    summaryJa: "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
+    bodyOriginal: `President Donald Trump is expected to sign a trade deal with Vietnam and meet with global leaders, including Chinese President Xi Jinping, during the 2026 G20 Leaders' Summit next week in Florida.
+The signing is expected Monday after Trump welcomes G20 leaders and leads a group discussion on growth and deregulation, the White House said Saturday when discussing the president's schedule for the two-day event. Details of the expected deal were not disclosed.
+Trump's meeting with Xi is expected to be a dinner Tuesday evening, hosted at the president's Miami-area golf course. It will be their fourth face-to-face meeting this year, including a lunch last month in Shenzhen, China.
+The Tuesday meeting comes amid rising tensions between the U.S. and China over trade, tariffs, export controls, and other issues, including congressional hearings and investigations into chip giant Nvidia, its CEO Jensen Huang, and revelations that the Communist country has obtained advanced artificial intelligence chips made by the company.
+Senior U.S. officials who spoke on condition of anonymity Saturday under terms stipulated by the White House told reporters that the Nvidia scandal and export controls are a "domestic matter" and not expected to be discussed.
+They said the meeting is expected to be a relatively high-level discussion including the current trade situation. Officials said no major negotiations were expected.
+"The two leaders will continue to set the tone for a fair and reciprocal economic relationship between our two countries. Just like at Shenzhen, we are not expecting any announcements from this event," White House principal deputy press secretary Anna Kelly said Saturday.
+One official said a comprehensive trade deal with Beijing was not feasible given the differences between their economies. Instead, the official said, the U.S. is seeking a stable relationship, which it sees as more possible.
+Trump has said Xi and he would like to extend a trade truce that runs out on Jan. 10.
+In addition to signing a deal with Vietnam, White House officials said an announcement related to trade talks with India could be made during the event. The officials do not expect a trade announcement involving Canada or Mexico during the event, though they said that doesn't mean officials aren't continuing constructive conversations.
+Ahead of Tuesday's dinner with Xi, Trump is expected to have a full schedule, including a multilateral declaration signing event with Armenia, Azerbaijan, Uzbekistan, and Kazakhstan on building peace and prosperity across Central Asia and the South Caucasus.
+Trump, who is expected to talk with leaders on the sidelines of the summit, is also expected to lead group discussions Tuesday with leaders about increasing energy production and the innovation and acceleration of AI, or "super intelligence," Kelly said.`,
+    bodyJa: `President Donald Trump is expected to sign a trade deal with Vietnam and meet with global leaders, including Chinese President Xi Jinping, during the 2026 G20 Leaders' Summit next week in Florida.
+The signing is expected Monday after Trump welcomes G20 leaders and leads a group discussion on growth and deregulation, the White House said Saturday when discussing the president's schedule for the two-day event. Details of the expected deal were not disclosed.
+Trump's meeting with Xi is expected to be a dinner Tuesday evening, hosted at the president's Miami-area golf course. It will be their fourth face-to-face meeting this year, including a lunch last month in Shenzhen, China.
+The Tuesday meeting comes amid rising tensions between the U.S. and China over trade, tariffs, export controls, and other issues, including congressional hearings and investigations into chip giant Nvidia, its CEO Jensen Huang, and revelations that the Communist country has obtained advanced artificial intelligence chips made by the company.
+Senior U.S. officials who spoke on condition of anonymity Saturday under terms stipulated by the White House told reporters that the Nvidia scandal and export controls are a "domestic matter" and not expected to be discussed.
+They said the meeting is expected to be a relatively high-level discussion including the current trade situation. Officials said no major negotiations were expected.
+"The two leaders will continue to set the tone for a fair and reciprocal economic relationship between our two countries. Just like at Shenzhen, we are not expecting any announcements from this event," White House principal deputy press secretary Anna Kelly said Saturday.
+One official said a comprehensive trade deal with Beijing was not feasible given the differences between their economies. Instead, the official said, the U.S. is seeking a stable relationship, which it sees as more possible.
+Trump has said Xi and he would like to extend a trade truce that runs out on Jan. 10.
+In addition to signing a deal with Vietnam, White House officials said an announcement related to trade talks with India could be made during the event. The officials do not expect a trade announcement involving Canada or Mexico during the event, though they said that doesn't mean officials aren't continuing constructive conversations.
+Ahead of Tuesday's dinner with Xi, Trump is expected to have a full schedule, including a multilateral declaration signing event with Armenia, Azerbaijan, Uzbekistan, and Kazakhstan on building peace and prosperity across Central Asia and the South Caucasus.
+Trump, who is expected to talk with leaders on the sidelines of the summit, is also expected to lead group discussions Tuesday with leaders about increasing energy production and the innovation and acceleration of AI, or "super intelligence," Kelly said.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+    publishedAt: "2026-12-12T20:28:14+00:00",
+    category: "エネルギー",
+    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
+    readTime: 7,
+  },
+  {
+    id: "the-iran-war-is-costing-american-familie-836af3b8",
+    title: "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+    titleJa: "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+    summaryJa: "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
+    bodyOriginal: `Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.`,
+    bodyJa: `Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.`,
+    source: "MarketWatch",
+    sourceUrl: "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+    publishedAt: "2026-12-12T19:50:00+00:00",
+    category: "エネルギー",
+    imageUrl: "https://images.mktw.net/im-16896310",
+    readTime: 2,
+  },
+  {
+    id: "not-crawl-under-your-desk-situation-but-08ad2219",
+    title: "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+    titleJa: "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+    summaryJa: "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
+    bodyOriginal: `The bull market may be showing signs of late-cycle behavior, according to Janus Henderson Investors' Michael Contopoulos.
+The firm's head of multi-asset macro investing warns a dilemma may be unfolding for the Federal Reserve: They may be forced to raise interest rates right as market conditions turn against them.
+"What concerns me is that you have earnings growth that's peaking and is about to start to slow from very high levels. This is not crawl under your desk... the fetal position type stuff here," he told CNBC's "Fast Money" on Wednesday. "But it's starting to slow next year at the same time as the Fed is going to hike."
+Contopoulos' assessment came after the Fed raised its benchmark interest rate by a quarter percentage point for the second time this year.
+Despite the Fed's tightening policy, Contopoulos contends rates may still be too low to keep rising prices in check.
+"I found it very curious that the Fed went from pricing zero hikes or expecting zero hikes after today to expecting two," he added. "Yet, they upgraded their inflation forecast and their growth forecast. So implicitly, they're saying they are still too easy, and they're not going to be able to wrangle inflation to the extent that they thought they were going to be able to. And, that's concerning."
+He points to a steady rise in the Fed's preferred inflation gauge. Contopoulos notes the personal consumption expenditures price index has steadily increased over the past two years.
+"It's becoming increasingly clear that the Fed's cuts in 2024 and 2025 were a mistake," Contopoulos said in a separate note to CNBC. "The problem now is that rather than having flexibility to cut rates from a relatively high level as earnings growth slows, the Fed may find itself forced to hike into a deteriorating earning environment in 2027."
+'No easy solutions'
+RiskReversal Media co-founder and "Fast Money" trader Guy Adami also suggests the Fed is in a catch-22.
+"I don't think there's an elegant way out for the Fed," Adami said in the same interview. 'We're at a point now where there are no easy solutions."
+"Fast Money" trader Tim Seymour, founder and chief investment officer of Seymour Asset Management, is also concerned — suggesting the market backdrop shares similarities to prior tightening cycles.
+"We've seen this before. This playbook is the Fed goes way too hard, and actually it turns into a growth scare," said Seymour.
+Join us in-person for a special 20th anniversary Fast Money LIVE event on Thursday, March 4, 2027, at the Nasdaq MarketSite in Times Square! Purchase tickets here.`,
+    bodyJa: `The bull market may be showing signs of late-cycle behavior, according to Janus Henderson Investors' Michael Contopoulos.
+The firm's head of multi-asset macro investing warns a dilemma may be unfolding for the Federal Reserve: They may be forced to raise interest rates right as market conditions turn against them.
+"What concerns me is that you have earnings growth that's peaking and is about to start to slow from very high levels. This is not crawl under your desk... the fetal position type stuff here," he told CNBC's "Fast Money" on Wednesday. "But it's starting to slow next year at the same time as the Fed is going to hike."
+Contopoulos' assessment came after the Fed raised its benchmark interest rate by a quarter percentage point for the second time this year.
+Despite the Fed's tightening policy, Contopoulos contends rates may still be too low to keep rising prices in check.
+"I found it very curious that the Fed went from pricing zero hikes or expecting zero hikes after today to expecting two," he added. "Yet, they upgraded their inflation forecast and their growth forecast. So implicitly, they're saying they are still too easy, and they're not going to be able to wrangle inflation to the extent that they thought they were going to be able to. And, that's concerning."
+He points to a steady rise in the Fed's preferred inflation gauge. Contopoulos notes the personal consumption expenditures price index has steadily increased over the past two years.
+"It's becoming increasingly clear that the Fed's cuts in 2024 and 2025 were a mistake," Contopoulos said in a separate note to CNBC. "The problem now is that rather than having flexibility to cut rates from a relatively high level as earnings growth slows, the Fed may find itself forced to hike into a deteriorating earning environment in 2027."
+'No easy solutions'
+RiskReversal Media co-founder and "Fast Money" trader Guy Adami also suggests the Fed is in a catch-22.
+"I don't think there's an elegant way out for the Fed," Adami said in the same interview. 'We're at a point now where there are no easy solutions."
+"Fast Money" trader Tim Seymour, founder and chief investment officer of Seymour Asset Management, is also concerned — suggesting the market backdrop shares similarities to prior tightening cycles.
+"We've seen this before. This playbook is the Fed goes way too hard, and actually it turns into a growth scare," said Seymour.
+Join us in-person for a special 20th anniversary Fast Money LIVE event on Thursday, March 4, 2027, at the Nasdaq MarketSite in Times Square! Purchase tickets here.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+    publishedAt: "2026-12-12T18:00:01+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
+    readTime: 6,
+  },
+  {
+    id: "amazon-s-fauna-wants-to-build-robots-for-9dc8a03f",
+    title: "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
+    titleJa: "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
+    summaryJa: "Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home.",
+    bodyOriginal: `Rob Cochran, the CEO of Fauna Robotics, tells one of his Sprout humanoid robots to fetch him a Red Bull from a lineup of three drinks sitting on a table.
+The 3.5-foot-tall, 50-pound robot walks nimbly across the room and reaches with its grippers for a can of La Colombe coffee instead. Sprout steps a few feet backward and seems to ponder its next move. Then it drops the can, which hits the floor with a thud.
+"This is clearly early days of robotics," Cochran said during a demo earlier this week at Fauna's office in New York. "You want everything to be general, faster, not drop your can of soda as it moves."
+Fauna has been focused on building "approachable" robots since 2024, but it got a shot in the arm when Amazon acquired the startup in March. Terms of the deal weren't disclosed.
+Amazon has a rich history in robotics, primarily inside warehouses, but it's increasingly turned its attention to the home. Before acquiring Fauna, the company launched Astro, a $1,450 roving robot targeted for homes and business, but that product never made it out of beta and shipped to just a few thousand customers.
+CNBC reported last month that Amazon has formed a team working on a "new-to-world robot product," and has looked to hire staffers to "define what it feels like to live with a Fauna robot."
+For now, Fauna is only available to developers and labs. Its first customers include Nvidia and Disney, as well as researchers at Stanford, Massachusetts Institute of Technology and Carnegie Mellon. The company provides users with hardware and a software development kit that they can access to expand Sprout's capabilities.
+The company's "north star" is to have a robot in every home, said Cochran, who previously worked at Goldman Sachs and Meta's Reality Labs before co-founding Fauna. Tesla CEO Elon Musk is so bullish on the future of his forthcoming Optimus humanoid robots that he's said they'll eventually account for 80% of the automaker's value.
+Morgan Stanley sees the nascent industry turning into a giant one, but its projections go out decades. The bank predicted in a report last year that the humanoid market could surpass $5 trillion by 2050, "including sales from supply chains and networks for repair, maintenance and support."
+Unlike Tesla, Amazon isn't currently placing a bet-the-house wager on humanoids. But Cochran does envision Sprout providing significant utility when it comes to handling daily chores, like tidying a room, or playing alongside his twin sons.
+"I think you have to build to get there," Cochran said. "So what we wanted to do with Sprout was create something that gave people a picture of this sort of optimistic, fun version of a robot that could live alongside you that feels more sidekick than chore task utility robot, and that was really our starting point."
+He described Sprout as being "less like Terminator," and "more like Baymax," referring to the Marvel character known for its gentle qualities.
+Sprout has cameras in its eyes that enable it to see and perceive depth, as well as sensors on its body that help it detect surrounding objects, Cochran said. A directional microphone in its head allows users to talk to Sprout and give it commands.
+The robot can walk autonomously, or be teleoperated via a game controller or a virtual reality headset. Fauna demonstrated Sprout walking, kneeling, jumping and climbing up and down stairs without it falling over.
+Earlier this year, Cochran and his team let Sprout loose at Amazon's Seattle headquarters, where it climbed up 38 floors of an office tower.
+Around Fauna's New York office are stacks of wooden crates filled with robot parts, stamped with the company's logo. It's where the company carries out "final acceptance testing" for Sprout, Cochran said, or the last quality checks before products are shipped out to customers.
+Many employees have child-sized plush chairs next to their desks where Sprout robots sit dormant.
+Prior to the Amazon acquisition, Fauna was selling Sprout for $50,000. It will likely have to come down significantly to appeal to mainstream consumers.
+Cochran expects the cost of building Sprout to fall as the company scales up manufacturing and its supply chain. Fauna has so far built hundreds of units, giving many of them New York-themed names like Astoria, Bleecker, Houston and Javits.
+"I'm very optimistic that we will be able to push down cost curves to something that is compelling as a product for customers," he said.`,
+    bodyJa: `Rob Cochran, the CEO of Fauna Robotics, tells one of his Sprout humanoid robots to fetch him a Red Bull from a lineup of three drinks sitting on a table.
+The 3.5-foot-tall, 50-pound robot walks nimbly across the room and reaches with its grippers for a can of La Colombe coffee instead. Sprout steps a few feet backward and seems to ponder its next move. Then it drops the can, which hits the floor with a thud.
+"This is clearly early days of robotics," Cochran said during a demo earlier this week at Fauna's office in New York. "You want everything to be general, faster, not drop your can of soda as it moves."
+Fauna has been focused on building "approachable" robots since 2024, but it got a shot in the arm when Amazon acquired the startup in March. Terms of the deal weren't disclosed.
+Amazon has a rich history in robotics, primarily inside warehouses, but it's increasingly turned its attention to the home. Before acquiring Fauna, the company launched Astro, a $1,450 roving robot targeted for homes and business, but that product never made it out of beta and shipped to just a few thousand customers.
+CNBC reported last month that Amazon has formed a team working on a "new-to-world robot product," and has looked to hire staffers to "define what it feels like to live with a Fauna robot."
+For now, Fauna is only available to developers and labs. Its first customers include Nvidia and Disney, as well as researchers at Stanford, Massachusetts Institute of Technology and Carnegie Mellon. The company provides users with hardware and a software development kit that they can access to expand Sprout's capabilities.
+The company's "north star" is to have a robot in every home, said Cochran, who previously worked at Goldman Sachs and Meta's Reality Labs before co-founding Fauna. Tesla CEO Elon Musk is so bullish on the future of his forthcoming Optimus humanoid robots that he's said they'll eventually account for 80% of the automaker's value.
+Morgan Stanley sees the nascent industry turning into a giant one, but its projections go out decades. The bank predicted in a report last year that the humanoid market could surpass $5 trillion by 2050, "including sales from supply chains and networks for repair, maintenance and support."
+Unlike Tesla, Amazon isn't currently placing a bet-the-house wager on humanoids. But Cochran does envision Sprout providing significant utility when it comes to handling daily chores, like tidying a room, or playing alongside his twin sons.
+"I think you have to build to get there," Cochran said. "So what we wanted to do with Sprout was create something that gave people a picture of this sort of optimistic, fun version of a robot that could live alongside you that feels more sidekick than chore task utility robot, and that was really our starting point."
+He described Sprout as being "less like Terminator," and "more like Baymax," referring to the Marvel character known for its gentle qualities.
+Sprout has cameras in its eyes that enable it to see and perceive depth, as well as sensors on its body that help it detect surrounding objects, Cochran said. A directional microphone in its head allows users to talk to Sprout and give it commands.
+The robot can walk autonomously, or be teleoperated via a game controller or a virtual reality headset. Fauna demonstrated Sprout walking, kneeling, jumping and climbing up and down stairs without it falling over.
+Earlier this year, Cochran and his team let Sprout loose at Amazon's Seattle headquarters, where it climbed up 38 floors of an office tower.
+Around Fauna's New York office are stacks of wooden crates filled with robot parts, stamped with the company's logo. It's where the company carries out "final acceptance testing" for Sprout, Cochran said, or the last quality checks before products are shipped out to customers.
+Many employees have child-sized plush chairs next to their desks where Sprout robots sit dormant.
+Prior to the Amazon acquisition, Fauna was selling Sprout for $50,000. It will likely have to come down significantly to appeal to mainstream consumers.
+Cochran expects the cost of building Sprout to fall as the company scales up manufacturing and its supply chain. Fauna has so far built hundreds of units, giving many of them New York-themed names like Astoria, Bleecker, Houston and Javits.
+"I'm very optimistic that we will be able to push down cost curves to something that is compelling as a product for customers," he said.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
+    publishedAt: "2026-12-12T13:00:01+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "why-the-largest-used-car-auction-in-the-ddd29a4d",
+    title: "Why the largest used car auction in the U.S. isn't worried about Carvana",
+    titleJa: "Why the largest used car auction in the U.S. isn't worried about Carvana",
+    summaryJa: "Nearly 12 million used cars will flow through auctions in 2026. The industry's biggest player, Manheim, is investing to fend off rivals.",
+    bodyOriginal: `The wholesale used auction market is a somewhat hidden but crucial piece of the automotive retail industry. It's increasingly facing challenges from online auctions such as Openlane and players like Carvana.
+But Manheim, the largest wholesale car auction company in the U.S., said it's not worried about newer contenders and is leveraging its physical footprint and investments to continue to thrive.
+"I think the scale we have already, the expertise we have already, it's not something that anyone can just replicate tomorrow," said Grace Huang, president of Cox Automotive's Inventory Solutions, which includes the auction business.
+Huang gave the comments during a media tour of Manheim's Bordentown, New Jersey, auction site — one of the company's five largest U.S. locations.
+Cox Automotive forecasters expect about 38.5 million used cars to sell in 2026, compared with an expected 16.1 million new cars. It's a massive, but fragmented market. Nearly half of transactions are private-party sales, from one person to another.
+Wholesale auctions are a major pipeline for used sales, but they aren't open to ordinary car buyers; only dealers and other companies are allowed to participate.
+The sales are huge: About 11.8 million vehicles are expected to go through that market in 2026, up from a 2022 low of 8.4 million, according to Cox Automotive. Dealers bring unwanted trade-ins, rental companies auction older vehicles, and banks and automaker finance divisions unload off-lease vehicles and repossessions.
+Manheim is a division of Cox Automotive, which in turn is owned by privately held Cox Enterprises. It doesn't disclose finances. But it has around half of the share of the wholesale auction market, according to Stephens analyst Jeff Lick.
+"Manheim is clearly the biggest fish," he said. "There's no question about that."
+Manheim's auctions
+The company started in 1945 in Manheim, Pennsylvania — still its largest location. Cox acquired it in 1968 and expanded the business to 84 locations in U.S. and 29 in other countries.
+Properties are often vast. The one in Bordentown is 350 acres.
+The auction is the centerpiece. In Bordentown, it is a long building with 24 lanes where handlers drive vehicles up to an auctioneer, bidders and screens. Manheim has relationships with several financial institutions and automakers, including Ally Financial, BMW, Capital One, Nissan, Honda, Hyundai and Rivian. Some even have their own shops on the property for reconditioning vehicles.
+Manheim said it handles about 7 million vehicles per year across all its locations, though they don't all go through auction lanes.
+On the property are its own mechanical, paint and body services, primarily for clients who might want to fix or touch up vehicles before auctions.
+It also has a large fixed-imaging tunnel on the property, which is a tent-like structure filled with cameras that can capture a folder of high-resolution images in a matter of seconds. These images are critical for the growing number of online transactions that have become standard for the industry.
+Moving online and facing competition
+Manheim said about 70% of its transactions are online — up from about 30% to 40% a decade ago. Each lane is "simulcast" over the internet, and the company also hosts totally online auctions, where sellers auction vehicles from their own lots.
+These moves parallel steps taken by rivals.
+One such competitor is Openlane. All of its auctions are online, and dealers sell vehicles right from their own lots. Openlane's bet is that an auction company doesn't need to maintain large swaths of land for physical auctions.
+"We're trying to solve the space conundrum, if you like, through speed," said Openlane CEO Peter Kelly. "If it's a dealer-to-dealer vehicle, we can sell it off the dealer's back lot very quickly. Average days to sell is a day."
+Openlane reported that vehicles sold to U.S. dealers on its marketplace rose 22% year over year in the third quarter of 2026.
+Despite the online shift, land remains one of Manheim's key strengths, Huang said.
+"The marketplace itself, where all the buying and selling is probably going to be all quote unquote digital, but the cars still have to be somewhere. Dealers do not have enough physical space to house all these vehicles," she said.
+It's also not easy to come by, Stephens analyst Lick said. He likened the challenge of securing land to the community opposition to building data centers.
+"The land is a large barrier to entry," Lick said. "You'd basically have to go buy another auction provider."
+Other competitors have done just that.
+Online used car seller Carvana acquired 56 physical auction locations in 2022, making it the second-largest physical auction business in the country.
+The acquisition has given Carvana a greater physical footprint for storing and reconditioning cars it wants to retail, a wholesale pipeline for its retail inventory, and a place to offload trade-ins it doesn't want to sell direct to consumers, said Carvana President of Special Projects Tom Taira. The deal also gives Carvana the ability to buy fleets of vehicles and then funnel them into either retail or auctions.
+Lick said the used market is so large, there is likely room for multiple businesses with different approaches.
+"I don't think Manheim is facing any existential threat," he said. "It's a business that's probably going to get smaller. But it makes a lot of money and they look at it from the big picture."
+Lick also said Manheim benefits from being part of the larger Cox Automotive portfolio, which gives it leverage to negotiate with customers. Cox businesses such as Autotrader, an online marketplace for dealer listings, and dealer inventory software are "mission critical" for dealerships, Lick said.
+Cox can package these different products for dealers together in ways that ensure Manheim gets auction volume.
+In addition, Manheim's sheer size and investments in facilities, equipment and training give it a lead over competitors, Huang said. Its land holdings allow it to provide other services outside of auctions. Its shops will fix recalled vehicles or perform warranty service for fleets.
+She added that the company was also early to investments in electric vehicles, which are entering the used market in greater numbers. Manheim spent more than $500 million upgrading sites with infrastructure and training for electric vehicles.
+"You can't just drop chargers onto a lot these days," she said. "It's a two-year wait in some places. These are things that we've gotten ahead of early so that we can service all the EVs. We started planning years ago."`,
+    bodyJa: `The wholesale used auction market is a somewhat hidden but crucial piece of the automotive retail industry. It's increasingly facing challenges from online auctions such as Openlane and players like Carvana.
+But Manheim, the largest wholesale car auction company in the U.S., said it's not worried about newer contenders and is leveraging its physical footprint and investments to continue to thrive.
+"I think the scale we have already, the expertise we have already, it's not something that anyone can just replicate tomorrow," said Grace Huang, president of Cox Automotive's Inventory Solutions, which includes the auction business.
+Huang gave the comments during a media tour of Manheim's Bordentown, New Jersey, auction site — one of the company's five largest U.S. locations.
+Cox Automotive forecasters expect about 38.5 million used cars to sell in 2026, compared with an expected 16.1 million new cars. It's a massive, but fragmented market. Nearly half of transactions are private-party sales, from one person to another.
+Wholesale auctions are a major pipeline for used sales, but they aren't open to ordinary car buyers; only dealers and other companies are allowed to participate.
+The sales are huge: About 11.8 million vehicles are expected to go through that market in 2026, up from a 2022 low of 8.4 million, according to Cox Automotive. Dealers bring unwanted trade-ins, rental companies auction older vehicles, and banks and automaker finance divisions unload off-lease vehicles and repossessions.
+Manheim is a division of Cox Automotive, which in turn is owned by privately held Cox Enterprises. It doesn't disclose finances. But it has around half of the share of the wholesale auction market, according to Stephens analyst Jeff Lick.
+"Manheim is clearly the biggest fish," he said. "There's no question about that."
+Manheim's auctions
+The company started in 1945 in Manheim, Pennsylvania — still its largest location. Cox acquired it in 1968 and expanded the business to 84 locations in U.S. and 29 in other countries.
+Properties are often vast. The one in Bordentown is 350 acres.
+The auction is the centerpiece. In Bordentown, it is a long building with 24 lanes where handlers drive vehicles up to an auctioneer, bidders and screens. Manheim has relationships with several financial institutions and automakers, including Ally Financial, BMW, Capital One, Nissan, Honda, Hyundai and Rivian. Some even have their own shops on the property for reconditioning vehicles.
+Manheim said it handles about 7 million vehicles per year across all its locations, though they don't all go through auction lanes.
+On the property are its own mechanical, paint and body services, primarily for clients who might want to fix or touch up vehicles before auctions.
+It also has a large fixed-imaging tunnel on the property, which is a tent-like structure filled with cameras that can capture a folder of high-resolution images in a matter of seconds. These images are critical for the growing number of online transactions that have become standard for the industry.
+Moving online and facing competition
+Manheim said about 70% of its transactions are online — up from about 30% to 40% a decade ago. Each lane is "simulcast" over the internet, and the company also hosts totally online auctions, where sellers auction vehicles from their own lots.
+These moves parallel steps taken by rivals.
+One such competitor is Openlane. All of its auctions are online, and dealers sell vehicles right from their own lots. Openlane's bet is that an auction company doesn't need to maintain large swaths of land for physical auctions.
+"We're trying to solve the space conundrum, if you like, through speed," said Openlane CEO Peter Kelly. "If it's a dealer-to-dealer vehicle, we can sell it off the dealer's back lot very quickly. Average days to sell is a day."
+Openlane reported that vehicles sold to U.S. dealers on its marketplace rose 22% year over year in the third quarter of 2026.
+Despite the online shift, land remains one of Manheim's key strengths, Huang said.
+"The marketplace itself, where all the buying and selling is probably going to be all quote unquote digital, but the cars still have to be somewhere. Dealers do not have enough physical space to house all these vehicles," she said.
+It's also not easy to come by, Stephens analyst Lick said. He likened the challenge of securing land to the community opposition to building data centers.
+"The land is a large barrier to entry," Lick said. "You'd basically have to go buy another auction provider."
+Other competitors have done just that.
+Online used car seller Carvana acquired 56 physical auction locations in 2022, making it the second-largest physical auction business in the country.
+The acquisition has given Carvana a greater physical footprint for storing and reconditioning cars it wants to retail, a wholesale pipeline for its retail inventory, and a place to offload trade-ins it doesn't want to sell direct to consumers, said Carvana President of Special Projects Tom Taira. The deal also gives Carvana the ability to buy fleets of vehicles and then funnel them into either retail or auctions.
+Lick said the used market is so large, there is likely room for multiple businesses with different approaches.
+"I don't think Manheim is facing any existential threat," he said. "It's a business that's probably going to get smaller. But it makes a lot of money and they look at it from the big picture."
+Lick also said Manheim benefits from being part of the larger Cox Automotive portfolio, which gives it leverage to negotiate with customers. Cox businesses such as Autotrader, an online marketplace for dealer listings, and dealer inventory software are "mission critical" for dealerships, Lick said.
+Cox can package these different products for dealers together in ways that ensure Manheim gets auction volume.
+In addition, Manheim's sheer size and investments in facilities, equipment and training give it a lead over competitors, Huang said. Its land holdings allow it to provide other services outside of auctions. Its shops will fix recalled vehicles or perform warranty service for fleets.
+She added that the company was also early to investments in electric vehicles, which are entering the used market in greater numbers. Manheim spent more than $500 million upgrading sites with infrastructure and training for electric vehicles.
+"You can't just drop chargers onto a lot these days," she said. "It's a two-year wait in some places. These are things that we've gotten ahead of early so that we can service all the EVs. We started planning years ago."`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
+    publishedAt: "2026-12-12T12:00:01+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 10,
+  },
+  {
     id: "ryanair-and-jet2-hit-by-data-breach-on-5-1bbc58f4",
     title: "Ryanair and Jet2 hit by data breach on 575,000 passengers",
     titleJa: "Ryanair and Jet2 hit by data breach on 575,000 passengers",
@@ -113,6 +385,70 @@ Additional reporting by Greg McKenzie, news correspondent.`,
     category: "テクノロジー",
     imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
     readTime: 10,
+  },
+  {
+    id: "lego-owner-set-to-take-over-uk-theme-par-ff866dd8",
+    title: "Lego owner set to take over UK theme park giant",
+    titleJa: "Lego owner set to take over UK theme park giant",
+    summaryJa: "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own.",
+    bodyOriginal: `Lego owner set to take over UK theme park giant
+- Published
+Lego parent company Kirkbi has announced a deal to take full control of some of the UK's biggest attractions, including Alton Towers, Cadbury World, Warwick Castle, Legoland and Thorpe Park.
+The firm, which owns Lego Holding, has been a shareholder in Merlin Entertainments since 2005 and announced on Friday it was set to acquire the 52.5% of shares it did not already own.
+Merlin Entertainments operates attractions in 20 countries, including Legoland resorts and theme parks, attracting more than 60 million visitors a year.
+Fourth-generation Lego owner and chair, Thomas Kirk Kristiansen, said he was excited about creating "even more playful experiences" across the group's attractions.
+"We have been part of Merlin's journey for more than 20 years, and the Legoland Resorts have always been particularly close to our hearts," he said.
+"They bring the Lego brand to life in a unique way, creating experiences that families can enjoy together and remember for years to come."
+More stories from the West Midlands
+The search is on for a £1m Lotto prize winner
+- Published1 day ago
+A45 to close this weekend for HS2 works
+- Published1 day ago
+How Ocean Colour Scene's second album enabled band to 'be free'
+- Published1 day ago
+Once the deal is completed, Merlin Entertainments will be fully owned by Lego Holding.
+"We see significant potential for the future," said Niels B. Christiansen, CEO of LEGO Holding and Lego Group.
+"The Merlin team is passionate about creating fantastic experiences, and we look forward to working together to accelerate the transformation of the business."
+He said they were particularly excited about bringing the Legoland and Lego brands closer together.
+The transaction is subject to merger control and foreign investment clearances, and is expected to complete in the first half of 2027.
+Get in touch
+Tell us which stories we should cover in Staffordshire
+Follow BBC Stoke & Staffordshire on BBC Sounds, Facebook, external, X, external and Instagram, external.
+- Published4 days ago
+- Published3 November
+- Published27 January`,
+    bodyJa: `Lego owner set to take over UK theme park giant
+- Published
+Lego parent company Kirkbi has announced a deal to take full control of some of the UK's biggest attractions, including Alton Towers, Cadbury World, Warwick Castle, Legoland and Thorpe Park.
+The firm, which owns Lego Holding, has been a shareholder in Merlin Entertainments since 2005 and announced on Friday it was set to acquire the 52.5% of shares it did not already own.
+Merlin Entertainments operates attractions in 20 countries, including Legoland resorts and theme parks, attracting more than 60 million visitors a year.
+Fourth-generation Lego owner and chair, Thomas Kirk Kristiansen, said he was excited about creating "even more playful experiences" across the group's attractions.
+"We have been part of Merlin's journey for more than 20 years, and the Legoland Resorts have always been particularly close to our hearts," he said.
+"They bring the Lego brand to life in a unique way, creating experiences that families can enjoy together and remember for years to come."
+More stories from the West Midlands
+The search is on for a £1m Lotto prize winner
+- Published1 day ago
+A45 to close this weekend for HS2 works
+- Published1 day ago
+How Ocean Colour Scene's second album enabled band to 'be free'
+- Published1 day ago
+Once the deal is completed, Merlin Entertainments will be fully owned by Lego Holding.
+"We see significant potential for the future," said Niels B. Christiansen, CEO of LEGO Holding and Lego Group.
+"The Merlin team is passionate about creating fantastic experiences, and we look forward to working together to accelerate the transformation of the business."
+He said they were particularly excited about bringing the Legoland and Lego brands closer together.
+The transaction is subject to merger control and foreign investment clearances, and is expected to complete in the first half of 2027.
+Get in touch
+Tell us which stories we should cover in Staffordshire
+Follow BBC Stoke & Staffordshire on BBC Sounds, Facebook, external, X, external and Instagram, external.
+- Published4 days ago
+- Published3 November
+- Published27 January`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-12T07:25:38+00:00",
+    category: "マクロ経済",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cf4e/live/b6f9ab00-c5a4-11f1-a64c-550be9e3c66b.jpg",
+    readTime: 5,
   },
   {
     id: "europe-is-betting-on-homegrown-energy-st-c8e18410",
@@ -2233,522 +2569,6 @@ The US attorneys also claimed that Liaw, the Supermicro executive, admitted in p
     category: "テクノロジー",
     imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/128c/live/34719bb0-f3ef-11f1-b8ff-c92a45682c89.jpg",
     readTime: 9,
-  },
-  {
-    id: "auto-giant-stellantis-shares-hit-lowest-2a4727bd",
-    title: "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
-    titleJa: "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
-    summaryJa: "Moody’s recently lowered its outlook on Stellantis’ bond ratings to negative, warning that continued cash burn in 2027 could strain its balance sheet.",
-    bodyOriginal: `Shares of auto giant Stellantis have fallen to their lowest level since the formation of the group in early 2021, as analysts cast serious doubt over its 60-billion-euro ($65 billion) turnaround plan to restore profitability.
-Milan-listed shares of Stellantis fell 1% on Wednesday morning, reversing earlier gains and notching fresh record lows.
-The stock, which is down nearly 70% so far this year, closed 5.6% lower in the previous session, hitting its lowest level since the company was formed via the merger of Fiat Chrysler Automobiles and Groupe PSA in January 2021.
-The multinational conglomerate, which owns household names including Jeep, Dodge, Fiat, Chrysler and Peugeot, has been under growing pressure in recent weeks, following a flurry of downgrades from banks and rating agencies.
-Moody's Ratings lowered the outlook on Stellantis' bond ratings to negative earlier this week, citing risks that the company will not be able to contain its cash burn into next year, negatively affecting its balance sheet and potentially further delaying its comeback.
-UBS and Oddo both previously downgraded their ratings for the stock, according to multiple media reports.
-Stellantis' turnaround plan, announced in May, includes a 36-billion-euro investment in its portfolio of automotive brands, with 60% of the cash earmarked for its struggling North America unit. It also plans to introduce new vehicles, refresh models, and incorporate new technologies in its products.
-Speaking to investors in late October, Stellantis CEO Antonio Filosa said the company's turnaround plan was ahead of schedule, adding that he expects the group to exceed its previously announced cost-cutting target of 6 billion euros by 2028.
-The company also reconfirmed its 2026 guidance and target to achieve positive free cash flow next year, a key focus for investors.
-Robust competition
-Speaking to CNBC in an interview recorded ahead of the Paris Motor Show in October, Stellantis' Filosa called on the European Commission, the EU's executive arm, to help establish a "real level playing field" for automotive manufacturers as Chinese car brands continue to hoover up market share.
-"What does it mean? That in concrete terms means to work on true regulation. CO2 emission number one. Number two, Made in Europe," Filosa told CNBC's Charlotte Reed.
-The proposed Made in Europe legislation, part of the EU's Industrial Accelerator Act, is designed to protect the bloc's industries from unfair international competition by prioritizing European-made goods.
-Filosa said the legislation should be designed to incentivize, reward and protect companies that design, engineer and produce cars in Europe.
-Western car giants are currently battling crises on multiple fronts, with rising production costs, intense competition from China, and a bumpy electric vehicle transition all showing their strain.
-Staff at German luxury car manufacturer Mercedes-Benz Group, for example, recently agreed to work an additional 2.5 hours per week without pay as part of a labor deal designed to keep its German factories from closure. The negotiated deal remains subject to approval by relevant bodies.
-— CNBC's Michael Wayland and Sawdah Bhaimiya both contributed to this report.`,
-    bodyJa: `Shares of auto giant Stellantis have fallen to their lowest level since the formation of the group in early 2021, as analysts cast serious doubt over its 60-billion-euro ($65 billion) turnaround plan to restore profitability.
-Milan-listed shares of Stellantis fell 1% on Wednesday morning, reversing earlier gains and notching fresh record lows.
-The stock, which is down nearly 70% so far this year, closed 5.6% lower in the previous session, hitting its lowest level since the company was formed via the merger of Fiat Chrysler Automobiles and Groupe PSA in January 2021.
-The multinational conglomerate, which owns household names including Jeep, Dodge, Fiat, Chrysler and Peugeot, has been under growing pressure in recent weeks, following a flurry of downgrades from banks and rating agencies.
-Moody's Ratings lowered the outlook on Stellantis' bond ratings to negative earlier this week, citing risks that the company will not be able to contain its cash burn into next year, negatively affecting its balance sheet and potentially further delaying its comeback.
-UBS and Oddo both previously downgraded their ratings for the stock, according to multiple media reports.
-Stellantis' turnaround plan, announced in May, includes a 36-billion-euro investment in its portfolio of automotive brands, with 60% of the cash earmarked for its struggling North America unit. It also plans to introduce new vehicles, refresh models, and incorporate new technologies in its products.
-Speaking to investors in late October, Stellantis CEO Antonio Filosa said the company's turnaround plan was ahead of schedule, adding that he expects the group to exceed its previously announced cost-cutting target of 6 billion euros by 2028.
-The company also reconfirmed its 2026 guidance and target to achieve positive free cash flow next year, a key focus for investors.
-Robust competition
-Speaking to CNBC in an interview recorded ahead of the Paris Motor Show in October, Stellantis' Filosa called on the European Commission, the EU's executive arm, to help establish a "real level playing field" for automotive manufacturers as Chinese car brands continue to hoover up market share.
-"What does it mean? That in concrete terms means to work on true regulation. CO2 emission number one. Number two, Made in Europe," Filosa told CNBC's Charlotte Reed.
-The proposed Made in Europe legislation, part of the EU's Industrial Accelerator Act, is designed to protect the bloc's industries from unfair international competition by prioritizing European-made goods.
-Filosa said the legislation should be designed to incentivize, reward and protect companies that design, engineer and produce cars in Europe.
-Western car giants are currently battling crises on multiple fronts, with rising production costs, intense competition from China, and a bumpy electric vehicle transition all showing their strain.
-Staff at German luxury car manufacturer Mercedes-Benz Group, for example, recently agreed to work an additional 2.5 hours per week without pay as part of a labor deal designed to keep its German factories from closure. The negotiated deal remains subject to approval by relevant bodies.
-— CNBC's Michael Wayland and Sawdah Bhaimiya both contributed to this report.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html",
-    publishedAt: "2026-12-09T10:48:36+00:00",
-    category: "自動車",
-    imageUrl: "https://images.unsplash.com/photo-1560958089-b8a1929cea89?w=800&q=80",
-    readTime: 8,
-  },
-  {
-    id: "spotify-to-cut-5-of-its-workforce-sees-m-739521e2",
-    title: "Spotify to cut 5% of its workforce, sees more reductions in 2027",
-    titleJa: "Spotify to cut 5% of its workforce, sees more reductions in 2027",
-    summaryJa: "Spotify is set to reduce its workforce by about 5%, as part of a broader shake-up of its organization which could see further cuts next year.",
-    bodyOriginal: `Spotify said Wednesday it plans to reduce its workforce by about 5% as part of a broader shake-up that could see its Netherlands office close, with further cuts expected next year.
-The music giant is reorganizing its leadership and "simplifying" how the company operates, Spotify co-CEOs Alex Norström and Gustav Söderström announced in a joint statement.
-"Today, that means saying goodbye to approximately 5% of our workforce, around 400 colleagues," Norström and Söderström said. "This is the hardest kind of decision we make."
-"We are also proposing changes in some countries, subject to workers council consultation, that may affect around 250 roles in 2027," they added.
-The company cited the industry's "biggest shift since piracy and the move to mobile" for the cuts, saying it needs "clearer ownership and resourceful teams that decide and act quickly."
-Shares in the digital streaming service were up 1% in extended trading, having closed 1.07% higher on Tuesday.
-Artificial intelligence has sparked major disruption in the music industry as labels struggle to protect artists from copyright issues as AI-generated music imitating singers floods social media platforms.
-Spotify announced a deal with Universal Music Group in May that will let users create covers and remixes using the voices of artists and songwriters who agree.
-Earlier this year, Spotify reduced contractors, closed some open roles, and saved money on real estate, software, and vendors, in order to reduce the number of job cuts.
-The company laid off 2% of its workforce, or 200 employees, in 2023 as part of a pivot in its podcasting unit.
-Spotify is also planning to reduce its engineering footprint in Germany so its R&D missions can be concentrated in fewer locations, such as key cities like London, São Paulo, New York, Singapore and Los Angeles.
-The digital streaming service saw revenue rise 16% to 4.97 billion euros ($5.4 billion) in the third quarter. Premium subscribers rose 9% year-on-year to 306 million, it said in an October statement.
-— Hugh Leask contributed to this report`,
-    bodyJa: `Spotify said Wednesday it plans to reduce its workforce by about 5% as part of a broader shake-up that could see its Netherlands office close, with further cuts expected next year.
-The music giant is reorganizing its leadership and "simplifying" how the company operates, Spotify co-CEOs Alex Norström and Gustav Söderström announced in a joint statement.
-"Today, that means saying goodbye to approximately 5% of our workforce, around 400 colleagues," Norström and Söderström said. "This is the hardest kind of decision we make."
-"We are also proposing changes in some countries, subject to workers council consultation, that may affect around 250 roles in 2027," they added.
-The company cited the industry's "biggest shift since piracy and the move to mobile" for the cuts, saying it needs "clearer ownership and resourceful teams that decide and act quickly."
-Shares in the digital streaming service were up 1% in extended trading, having closed 1.07% higher on Tuesday.
-Artificial intelligence has sparked major disruption in the music industry as labels struggle to protect artists from copyright issues as AI-generated music imitating singers floods social media platforms.
-Spotify announced a deal with Universal Music Group in May that will let users create covers and remixes using the voices of artists and songwriters who agree.
-Earlier this year, Spotify reduced contractors, closed some open roles, and saved money on real estate, software, and vendors, in order to reduce the number of job cuts.
-The company laid off 2% of its workforce, or 200 employees, in 2023 as part of a pivot in its podcasting unit.
-Spotify is also planning to reduce its engineering footprint in Germany so its R&D missions can be concentrated in fewer locations, such as key cities like London, São Paulo, New York, Singapore and Los Angeles.
-The digital streaming service saw revenue rise 16% to 4.97 billion euros ($5.4 billion) in the third quarter. Premium subscribers rose 9% year-on-year to 306 million, it said in an October statement.
-— Hugh Leask contributed to this report`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
-    publishedAt: "2026-12-09T10:33:14+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 5,
-  },
-  {
-    id: "ferrari-boss-says-controversial-ev-was-l-805c21fb",
-    title: "Ferrari boss says controversial EV was launched in wrong colour",
-    titleJa: "Ferrari boss says controversial EV was launched in wrong colour",
-    summaryJa: "The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.",
-    bodyOriginal: `Ferrari boss says controversial EV was launched in wrong colour
-- Published
-The Ferrari Luce, the supercar maker's first electric vehicle, was released in the wrong colour, the firm's boss Benedetto Vigna has said.
-The firm faced a fierce backlash in May after it unveiled a light-blue version of the $600,000 (£460,820) Luce, the work of Apple iPhone designer Jony Ive.
-"We got that wrong. Full stop," Vigna told Italian newspaper Il Sole 24 Ore on Tuesday. "I would have chosen darker, more elegant shades."
-Without a petrol engine or the sleek profile of typical Ferraris, the Luce is unlike most models produced by the luxury brand, leading to a slew of criticism and memes mocking the car.
-It marked a departure from Ferrari's previous decision to rule out the production of electric cars to focus on hybrid vehicles powered by both petrol and electricity.
-The Luce also lacks the distinctive engine noise and low-sitting profile of a traditional petrol-powered Ferrari sportscar, frustrating some fans.
-Pictures of the car in light blue, a shade the firm calls Azzurro La Plata, no longer appear on the Luce's main page on Ferrari's website.
-The BBC has contacted Ferrari for comment.
-In the interview, the Ferrari boss said the light-blue Luce may have been popular in some markets around the world - like California, China, and India - but did not work in the company's home country, Italy.
-"Around here, how many people do you see dressed like that?" Vigna said.
-The shade of blue is inspired by Argentinian racing teams from the 1950s and has for years been used for many Ferrari sports cars.
-The traditional Ferrari red is known as Rosso Corsa (race red). It was originally the national racing colour for Italian cars, used by the likes of Alfa Romeo and Maserati as well as Ferrari.
-Vigna said the days that followed the Luce's launch were "challenging" but continued to defend the Luce, citing "strong interest" from buyers.
-"True innovation is never consensual, people need time to understand it," Vigna said.
-But not all Ferrari fans are convinced. Australia-based luxury car dealer Shaun Baker told the BBC: "It doesn't matter what colour you make that car."
-"It will still be ugly and it will still be electric which would still cause Enzo [Ferrari] to roll in his grave," Baker said, referring to the firm's founder.
-The high-profile launch of the Luce in May included a viewing by Pope Leo XIV.
-Investors and even politicians weighed in with their opinions about the car, which is Italian for "light".
-"This is supposed to be innovation? I wonder what Enzo Ferrari would say," Italy's deputy prime minister and transport minister Matteo Salvini said.
-Former Ferrari chairman Luca Cordero di Montezemolo said earlier this year that the Luce risks "the destruction of a legend" and the firm should remove its iconic badge from the car.
-Ferrari's shares fell by 8% the day after its unveiling.
-The firm's chief marketing and commercial officer, Enrico Galliera, left the company just weeks after the Luce's launch.
-The executive had worked at Ferrari for 16 years, though there was no mention of the car's launch in the statement about Galliera's departure.
-Despite the backlash, Ferrari said in October that its order books for the Luce had already been filled for the whole of 2027.
-A white version of the car fetched $40m at a charity sale in August, setting a record for a new vehicle sold at auction.
-Related topics
-- Published27 May`,
-    bodyJa: `Ferrari boss says controversial EV was launched in wrong colour
-- Published
-The Ferrari Luce, the supercar maker's first electric vehicle, was released in the wrong colour, the firm's boss Benedetto Vigna has said.
-The firm faced a fierce backlash in May after it unveiled a light-blue version of the $600,000 (£460,820) Luce, the work of Apple iPhone designer Jony Ive.
-"We got that wrong. Full stop," Vigna told Italian newspaper Il Sole 24 Ore on Tuesday. "I would have chosen darker, more elegant shades."
-Without a petrol engine or the sleek profile of typical Ferraris, the Luce is unlike most models produced by the luxury brand, leading to a slew of criticism and memes mocking the car.
-It marked a departure from Ferrari's previous decision to rule out the production of electric cars to focus on hybrid vehicles powered by both petrol and electricity.
-The Luce also lacks the distinctive engine noise and low-sitting profile of a traditional petrol-powered Ferrari sportscar, frustrating some fans.
-Pictures of the car in light blue, a shade the firm calls Azzurro La Plata, no longer appear on the Luce's main page on Ferrari's website.
-The BBC has contacted Ferrari for comment.
-In the interview, the Ferrari boss said the light-blue Luce may have been popular in some markets around the world - like California, China, and India - but did not work in the company's home country, Italy.
-"Around here, how many people do you see dressed like that?" Vigna said.
-The shade of blue is inspired by Argentinian racing teams from the 1950s and has for years been used for many Ferrari sports cars.
-The traditional Ferrari red is known as Rosso Corsa (race red). It was originally the national racing colour for Italian cars, used by the likes of Alfa Romeo and Maserati as well as Ferrari.
-Vigna said the days that followed the Luce's launch were "challenging" but continued to defend the Luce, citing "strong interest" from buyers.
-"True innovation is never consensual, people need time to understand it," Vigna said.
-But not all Ferrari fans are convinced. Australia-based luxury car dealer Shaun Baker told the BBC: "It doesn't matter what colour you make that car."
-"It will still be ugly and it will still be electric which would still cause Enzo [Ferrari] to roll in his grave," Baker said, referring to the firm's founder.
-The high-profile launch of the Luce in May included a viewing by Pope Leo XIV.
-Investors and even politicians weighed in with their opinions about the car, which is Italian for "light".
-"This is supposed to be innovation? I wonder what Enzo Ferrari would say," Italy's deputy prime minister and transport minister Matteo Salvini said.
-Former Ferrari chairman Luca Cordero di Montezemolo said earlier this year that the Luce risks "the destruction of a legend" and the firm should remove its iconic badge from the car.
-Ferrari's shares fell by 8% the day after its unveiling.
-The firm's chief marketing and commercial officer, Enrico Galliera, left the company just weeks after the Luce's launch.
-The executive had worked at Ferrari for 16 years, though there was no mention of the car's launch in the statement about Galliera's departure.
-Despite the backlash, Ferrari said in October that its order books for the Luce had already been filled for the whole of 2027.
-A white version of the car fetched $40m at a charity sale in August, setting a record for a new vehicle sold at auction.
-Related topics
-- Published27 May`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-09T09:57:07+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d750/live/61a08e50-f388-11f1-b1cc-9feef72b348a.jpg",
-    readTime: 9,
-  },
-  {
-    id: "anthropic-tries-to-block-claude-ai-from-71f560df",
-    title: "Anthropic tries to block Claude AI from being used to crack security systems",
-    titleJa: "Anthropic tries to block Claude AI from being used to crack security systems",
-    summaryJa: "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-    bodyOriginal: `Anthropic tries to block Claude AI from being used to crack security systems
-- Published
-Artificial intelligence (AI) giant Anthropic has announced safety measures to try to stop its Claude models from being used to find ways to break into crucial digital security systems.
-Anthropic and rival OpenAI have both recently warned that AI could be used to target newly discovered vulnerabilities across the internet and called for urgent action.
-Sam McCandlish, Anthropic's chief architect, said that AI's capabilities in maths and cryptography were "improving rapidly" and its safeguards "need to keep pace".
-Cryptography uses complex maths to protect data from unauthorised access, including information stored or transmitted by banking apps and online databases.
-McCandlish said: "Our goal is to make Claude as hard as possible to misuse while putting increasingly powerful AI in the hands of defenders."
-His comments came after Microsoft president Brad Smith told the BBC that the world is on "borrowed time" as he called for global action to address AI's risks.
-Writing on social media platform X, McCandlish said Anthropic had expanded its cyber-security safeguards for AI models Claude Fable 5.2, Claude Opus 5.5, and Claude Mythos 5.2 and has also updated the firm's usage policy.
-He added: "We aim to stop Claude from being used to advance methods to break the cryptography that the world's digital infrastructure depends on."
-Last week the US National Security Agency (NSA) issued a warning that recent but undisclosed findings by leading AI companies could pose "a significant threat" to digital systems that contain sensitive information.
-While there was no "immediate and widespread threat", the agency said, it is "incumbent upon industry and the government to work together" to address the issues.
-OpenAI and Anthropic later said they were responsible for discoveries that prompted the NSA's warning.
-They added that they had been working with the government on "what to disclose and when, while emphasising the need to move responsibly and quickly".
-Speaking to the BBC Radio 4's World at One, Smith warned that left unchecked, AI could create problems like a cyber-attack on a city's water supply as soon as 2027.
-He said his biggest concern was the next stage of AI development, when the technology could learn to improve itself, potentially creating greater risks.
-"I think the fundamental question for all of us is, are we going to wait for something truly catastrophic to happen, or will we act before there is this kind of accident?"
-In June, Anthropic suspended some of its AI platforms after US authorities imposed an export ban on its most advanced models over concerns that they could be used by hackers to target computer systems.
-The restrictions were lifted several weeks later after the US Department of Commerce said Anthropic had addressed the risks.
-Other major tech firms, including Amazon and Google, that are all competing to develop increasingly advanced AI models, have also called for stronger guardrails.
-Industry experts have also raised concerns that the technology could pose an existential threat to humanity.
-What is the threat to online security and how worried should we be?
-- Published5 days ago
-Tech companies issue urgent call for advanced security over AI threat
-- Published5 days ago
-Tech companies are racing to develop advanced AI models while, at the same time, raising concerns.
-Some critics have said it benefits AI companies to keep people focused on potential risks to distract from other worries about the technology.
-Others have also said that some warnings could be "PR and marketing" for AI giants to boost investments and show how powerful their models are.
-The NSA has urged firms, especially critical infrastructure operators, to turn to a new generation of cyber-security systems - called post-quantum cryptography - as a way to address the threat "before outdated systems can be exploited".
-There have been fears that next-generation quantum computers could eventually be powerful enough to break into systems guarding bank transfers and online conversations.
-AI told the BBC how to build and detonate a bomb
-- Published19 hours ago
-Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.`,
-    bodyJa: `Anthropic tries to block Claude AI from being used to crack security systems
-- Published
-Artificial intelligence (AI) giant Anthropic has announced safety measures to try to stop its Claude models from being used to find ways to break into crucial digital security systems.
-Anthropic and rival OpenAI have both recently warned that AI could be used to target newly discovered vulnerabilities across the internet and called for urgent action.
-Sam McCandlish, Anthropic's chief architect, said that AI's capabilities in maths and cryptography were "improving rapidly" and its safeguards "need to keep pace".
-Cryptography uses complex maths to protect data from unauthorised access, including information stored or transmitted by banking apps and online databases.
-McCandlish said: "Our goal is to make Claude as hard as possible to misuse while putting increasingly powerful AI in the hands of defenders."
-His comments came after Microsoft president Brad Smith told the BBC that the world is on "borrowed time" as he called for global action to address AI's risks.
-Writing on social media platform X, McCandlish said Anthropic had expanded its cyber-security safeguards for AI models Claude Fable 5.2, Claude Opus 5.5, and Claude Mythos 5.2 and has also updated the firm's usage policy.
-He added: "We aim to stop Claude from being used to advance methods to break the cryptography that the world's digital infrastructure depends on."
-Last week the US National Security Agency (NSA) issued a warning that recent but undisclosed findings by leading AI companies could pose "a significant threat" to digital systems that contain sensitive information.
-While there was no "immediate and widespread threat", the agency said, it is "incumbent upon industry and the government to work together" to address the issues.
-OpenAI and Anthropic later said they were responsible for discoveries that prompted the NSA's warning.
-They added that they had been working with the government on "what to disclose and when, while emphasising the need to move responsibly and quickly".
-Speaking to the BBC Radio 4's World at One, Smith warned that left unchecked, AI could create problems like a cyber-attack on a city's water supply as soon as 2027.
-He said his biggest concern was the next stage of AI development, when the technology could learn to improve itself, potentially creating greater risks.
-"I think the fundamental question for all of us is, are we going to wait for something truly catastrophic to happen, or will we act before there is this kind of accident?"
-In June, Anthropic suspended some of its AI platforms after US authorities imposed an export ban on its most advanced models over concerns that they could be used by hackers to target computer systems.
-The restrictions were lifted several weeks later after the US Department of Commerce said Anthropic had addressed the risks.
-Other major tech firms, including Amazon and Google, that are all competing to develop increasingly advanced AI models, have also called for stronger guardrails.
-Industry experts have also raised concerns that the technology could pose an existential threat to humanity.
-What is the threat to online security and how worried should we be?
-- Published5 days ago
-Tech companies issue urgent call for advanced security over AI threat
-- Published5 days ago
-Tech companies are racing to develop advanced AI models while, at the same time, raising concerns.
-Some critics have said it benefits AI companies to keep people focused on potential risks to distract from other worries about the technology.
-Others have also said that some warnings could be "PR and marketing" for AI giants to boost investments and show how powerful their models are.
-The NSA has urged firms, especially critical infrastructure operators, to turn to a new generation of cyber-security systems - called post-quantum cryptography - as a way to address the threat "before outdated systems can be exploited".
-There have been fears that next-generation quantum computers could eventually be powerful enough to break into systems guarding bank transfers and online conversations.
-AI told the BBC how to build and detonate a bomb
-- Published19 hours ago
-Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-09T09:49:37+00:00",
-    category: "金融政策",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg",
-    readTime: 10,
-  },
-  {
-    id: "jcb-boss-called-before-mps-over-claims-i-5148ccbb",
-    title: "JCB boss called before MPs over claims its diggers are being sold to Russia",
-    titleJa: "JCB boss called before MPs over claims its diggers are being sold to Russia",
-    summaryJa: "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
-    bodyOriginal: `JCB boss called before MPs over claims its diggers are being sold to Russia
-- Published
-The boss of construction giant JCB has been called before MPs over allegations its machinery is being shipped to Russia and used in its war against Ukraine.
-Business Committee chair Liam Byrne has written to Graeme Macdonald demanding his urgent appearance before the committee and saying the public will "rightly be outraged" by the claims
-It follows a Channel 4 News report, external claiming Russia has received £200m worth of JCB equipment since sanctions were imposed after the 2022 invasion.
-The British digger maker said: "We take these issues extremely seriously and utterly reject any suggestion that we have not obeyed both the letter and the spirit of the law."
-Channel 4's report, which was based on leaked customs data, said more than 2,000 JCB construction vehicles, as well as 15,000 shipments of parts, have been supplied to Russia since sanctions were imposed after its full-scale invasion of Ukraine in 2022.
-The report added that JCB machines have been used to build a weapons factory, dig trenches, clear the rubble of destroyed Ukrainian settlements and clear up after mass killings.
-Responding to the report, a JCB spokesperson said: "JCB stands resolutely with Ukraine. We have done so since the very beginning of the Russian invasion which we unequivocally condemn.
-"We supply equipment to Ukraine as part of its efforts to resist Russian attacks and attempts to rebuild its infrastructure."
-The company said it has fully complied with its own policies banning trade with Russia and all UK sanctions. It added that it has been in regular contact with the UK's sanctions watchdog "to ensure that we remain compliant at all times".
-"We will continue to work with the UK Government to ensure the sanctions regime is as robust as it can possibly be and of course continue to enforce our own compliance and due diligence protocols," the spokesman said.
-Byrne said the public "will rightly be outraged at the suggestion that a British company has contributed, knowingly or unknowingly, to Vladimir Putin's atrocities".
-He added: "These JCB products have reportedly materially contributed to the illegal Russian war in Ukraine, including being used directly by the Russian military."
-The committee asked trade minister Lord Sarwar and the Office of Trade Sanctions Implementation to appear on the same day in January.`,
-    bodyJa: `JCB boss called before MPs over claims its diggers are being sold to Russia
-- Published
-The boss of construction giant JCB has been called before MPs over allegations its machinery is being shipped to Russia and used in its war against Ukraine.
-Business Committee chair Liam Byrne has written to Graeme Macdonald demanding his urgent appearance before the committee and saying the public will "rightly be outraged" by the claims
-It follows a Channel 4 News report, external claiming Russia has received £200m worth of JCB equipment since sanctions were imposed after the 2022 invasion.
-The British digger maker said: "We take these issues extremely seriously and utterly reject any suggestion that we have not obeyed both the letter and the spirit of the law."
-Channel 4's report, which was based on leaked customs data, said more than 2,000 JCB construction vehicles, as well as 15,000 shipments of parts, have been supplied to Russia since sanctions were imposed after its full-scale invasion of Ukraine in 2022.
-The report added that JCB machines have been used to build a weapons factory, dig trenches, clear the rubble of destroyed Ukrainian settlements and clear up after mass killings.
-Responding to the report, a JCB spokesperson said: "JCB stands resolutely with Ukraine. We have done so since the very beginning of the Russian invasion which we unequivocally condemn.
-"We supply equipment to Ukraine as part of its efforts to resist Russian attacks and attempts to rebuild its infrastructure."
-The company said it has fully complied with its own policies banning trade with Russia and all UK sanctions. It added that it has been in regular contact with the UK's sanctions watchdog "to ensure that we remain compliant at all times".
-"We will continue to work with the UK Government to ensure the sanctions regime is as robust as it can possibly be and of course continue to enforce our own compliance and due diligence protocols," the spokesman said.
-Byrne said the public "will rightly be outraged at the suggestion that a British company has contributed, knowingly or unknowingly, to Vladimir Putin's atrocities".
-He added: "These JCB products have reportedly materially contributed to the illegal Russian war in Ukraine, including being used directly by the Russian military."
-The committee asked trade minister Lord Sarwar and the Office of Trade Sanctions Implementation to appear on the same day in January.`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-09T07:34:38+00:00",
-    category: "貿易",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db56/live/bfd01190-f355-11f1-8968-a1a462b8c8fa.jpg",
-    readTime: 6,
-  },
-  {
-    id: "trump-aide-natalie-harp-emailed-fed-boar-ac944174",
-    title: "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
-    titleJa: "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
-    summaryJa: "Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.",
-    bodyOriginal: `Natalie Harp, an aide to President Donald Trump, emailed members of the Federal Reserve's Board of Governors over the weekend to convey a message from Trump demanding that the Fed lower interest rates, two people familiar with the email said.
-The unusual direct email to members of the Fed's top governing body — sent days before a Fed meeting — is an escalation of Trump's efforts to push the central bank to cut interest rates, even as inflation remains well above the Fed's 2% target. Fed Chairman Kevin Warsh is widely expected to announce a quarter-point increase to the federal funds rate on Wednesday afternoon.
-Harp is an assistant to Trump who has garnered attention during his second term for her closeness with him, including often being physically present in the Oval Office and with the president during travel. She was the subject of a New York Magazine article published Monday and was discussed in the book "Regime Change" by journalists Maggie Haberman and Jonathan Swan that came out in June.
-A White House official, who spoke on condition of anonymity to discuss the private correspondence, when asked by CNBC about Harp's email said, "The Fed is totally political. They should know the facts."
-A spokesperson for the Fed declined to comment.
-The Fed's independent ability to set interest rates based on its own judgements about the economy is core to the functioning of the central bank. Economists have found that independent central banks are generally associated with lower inflation.
-Harp's email, which was described to CNBC by the sources, was sent after Trump has pressed Warsh and the Fed to cut rates, revisiting a theme he has hit repeatedly throughout his terms in the White House.
-CNBC couldn't determine the precise contents of the emails sent to the governors. One person said it was similar to a post Trump shared Tuesday evening on Truth Social. Addressing "Members of the Federal Reserve Board," Trump said the U.S. should have the lowest interest rate in the world.
-The Fed's policy rate is currently at 3.75-4.0% and is expected to rise by 25 basis points Wednesday. The Fed sets its rate with the dual goal of ensuring stable prices and maximum employment.
-Trump added in Tuesday's post that the U.S. could raise its growth rate from the most recent reading of 4.3% to 20-25% if only the U.S. had lower interest rates. The post included a graphic comparing the U.S.'s interest rates with those of other countries. One of CNBC's sources said the email from Harp included that graphic.
-Trump appointed four of the seven members of the Fed's Board of Governors, including Warsh and his predecessor, Jerome Powell. But Trump has long been at odds with Powell, who remains on the Fed's board after stepping down from the chairmanship in the spring.
-Trump has accused the board of being hostile, but has generally defended Warsh.
-The board's members make up seven of the 12 votes on the Federal Open Market Committee. The other votes are cast by the president of the New York Fed and a rotating group of other presidents of regional reserve banks.
-Trump on Thursday said he had spoken with Warsh. Trump said Warsh had called him "just to say hello."
-There is no law forbidding contact between the president and Fed chairman, or other Fed officials, but it has historically been rare. Congress designed the Fed to make interest-rate decisions independently of political considerations, because politicians often want lower interest rates, even if that might hurt the economy.
-According to internal Fed policy, officials in the week before the meeting and for two days after are in a "blackout period" where they are not allowed to discuss monetary-policy issues publicly.
-Warsh was asked in his confirmation hearing in April about Trump's frequent public demands for lower interest rates.
-"Now, the president, as you might know, much like virtually all presidents I've either known or studied, presidents tend to be for cutting rates," Warsh said.
-"I think the difference is President Trump expresses it quite publicly without surrogates or subterfuge, but presidents want lower rates."
-It is up to the Fed to make independent decisions, Warsh said.
-— Eamon Javers contributed to this report.`,
-    bodyJa: `Natalie Harp, an aide to President Donald Trump, emailed members of the Federal Reserve's Board of Governors over the weekend to convey a message from Trump demanding that the Fed lower interest rates, two people familiar with the email said.
-The unusual direct email to members of the Fed's top governing body — sent days before a Fed meeting — is an escalation of Trump's efforts to push the central bank to cut interest rates, even as inflation remains well above the Fed's 2% target. Fed Chairman Kevin Warsh is widely expected to announce a quarter-point increase to the federal funds rate on Wednesday afternoon.
-Harp is an assistant to Trump who has garnered attention during his second term for her closeness with him, including often being physically present in the Oval Office and with the president during travel. She was the subject of a New York Magazine article published Monday and was discussed in the book "Regime Change" by journalists Maggie Haberman and Jonathan Swan that came out in June.
-A White House official, who spoke on condition of anonymity to discuss the private correspondence, when asked by CNBC about Harp's email said, "The Fed is totally political. They should know the facts."
-A spokesperson for the Fed declined to comment.
-The Fed's independent ability to set interest rates based on its own judgements about the economy is core to the functioning of the central bank. Economists have found that independent central banks are generally associated with lower inflation.
-Harp's email, which was described to CNBC by the sources, was sent after Trump has pressed Warsh and the Fed to cut rates, revisiting a theme he has hit repeatedly throughout his terms in the White House.
-CNBC couldn't determine the precise contents of the emails sent to the governors. One person said it was similar to a post Trump shared Tuesday evening on Truth Social. Addressing "Members of the Federal Reserve Board," Trump said the U.S. should have the lowest interest rate in the world.
-The Fed's policy rate is currently at 3.75-4.0% and is expected to rise by 25 basis points Wednesday. The Fed sets its rate with the dual goal of ensuring stable prices and maximum employment.
-Trump added in Tuesday's post that the U.S. could raise its growth rate from the most recent reading of 4.3% to 20-25% if only the U.S. had lower interest rates. The post included a graphic comparing the U.S.'s interest rates with those of other countries. One of CNBC's sources said the email from Harp included that graphic.
-Trump appointed four of the seven members of the Fed's Board of Governors, including Warsh and his predecessor, Jerome Powell. But Trump has long been at odds with Powell, who remains on the Fed's board after stepping down from the chairmanship in the spring.
-Trump has accused the board of being hostile, but has generally defended Warsh.
-The board's members make up seven of the 12 votes on the Federal Open Market Committee. The other votes are cast by the president of the New York Fed and a rotating group of other presidents of regional reserve banks.
-Trump on Thursday said he had spoken with Warsh. Trump said Warsh had called him "just to say hello."
-There is no law forbidding contact between the president and Fed chairman, or other Fed officials, but it has historically been rare. Congress designed the Fed to make interest-rate decisions independently of political considerations, because politicians often want lower interest rates, even if that might hurt the economy.
-According to internal Fed policy, officials in the week before the meeting and for two days after are in a "blackout period" where they are not allowed to discuss monetary-policy issues publicly.
-Warsh was asked in his confirmation hearing in April about Trump's frequent public demands for lower interest rates.
-"Now, the president, as you might know, much like virtually all presidents I've either known or studied, presidents tend to be for cutting rates," Warsh said.
-"I think the difference is President Trump expresses it quite publicly without surrogates or subterfuge, but presidents want lower rates."
-It is up to the Fed to make independent decisions, Warsh said.
-— Eamon Javers contributed to this report.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-    publishedAt: "2026-12-09T03:01:08+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "are-you-one-of-the-millions-who-will-get-1095531d",
-    title: "Are you one of the millions who will get a £10 Christmas bonus?",
-    titleJa: "Are you one of the millions who will get a £10 Christmas bonus?",
-    summaryJa: "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.",
-    bodyOriginal: `Are you one of the millions who will get a £10 Christmas bonus?
-- Published
-Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.
-It's the £10 Christmas bonus that was introduced in 1972 by the then-Prime Minister Edward Heath.
-The same amount is still paid today.
-But how do you know if you're eligible and when will you receive it?
-Who gets it?
-In order to qualify for the payment you need to be in receipt of one of around 24 benefits in the first full week of December - this year that's the week commencing Monday 7 December.
-These include the state pension and pension credit but also some disability benefits like Personal Independence Payment, Attendance Allowance, Carer's Allowance and their Scottish equivalents, as well as War Pensions of various sorts, and widow's benefits.
-You can find the full list here, external.
-It is just one payment of £10 even if you receive multiple benefits but it's tax-free and doesn't affect any of those other benefits.
-When will I get it and what should I do if I don't receive it?
-People who qualify for it don't need to claim as the Department for Work and Pensions (DWP) will pay the money automatically into their normal bank account alongside their regular benefit.
-Payments will start to be made this week.
-If you think you should receive it but have not done so by 1 January, the government advises you to contact the Jobcentre Plus office that deals with your payments or the Pension Service.
-Why hasn't it gone up with inflation?
-While any tax-free money would no doubt be welcomed by many people, if the £10 had gone up with inflation the Christmas bonus would now be worth nearly £125, according to the Bank of England inflation calculator.
-The Social Security Advisory Committee has described the Christmas bonus as an example of "functional obsolescence", external in the benefits system, saying "its present value is too low to perform any substantial version of its original seasonal income-support function".
-So why, after all these years, has it not been increased?
-The DWP told the BBC: "This bonus is a long-standing annual, tax-free payment to pensioners and working-age people in receipt of certain benefits.
-"There are no plans to revise the current arrangement."
-Get in touch
-Are you affected by issues covered in this story?`,
-    bodyJa: `Are you one of the millions who will get a £10 Christmas bonus?
-- Published
-Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.
-It's the £10 Christmas bonus that was introduced in 1972 by the then-Prime Minister Edward Heath.
-The same amount is still paid today.
-But how do you know if you're eligible and when will you receive it?
-Who gets it?
-In order to qualify for the payment you need to be in receipt of one of around 24 benefits in the first full week of December - this year that's the week commencing Monday 7 December.
-These include the state pension and pension credit but also some disability benefits like Personal Independence Payment, Attendance Allowance, Carer's Allowance and their Scottish equivalents, as well as War Pensions of various sorts, and widow's benefits.
-You can find the full list here, external.
-It is just one payment of £10 even if you receive multiple benefits but it's tax-free and doesn't affect any of those other benefits.
-When will I get it and what should I do if I don't receive it?
-People who qualify for it don't need to claim as the Department for Work and Pensions (DWP) will pay the money automatically into their normal bank account alongside their regular benefit.
-Payments will start to be made this week.
-If you think you should receive it but have not done so by 1 January, the government advises you to contact the Jobcentre Plus office that deals with your payments or the Pension Service.
-Why hasn't it gone up with inflation?
-While any tax-free money would no doubt be welcomed by many people, if the £10 had gone up with inflation the Christmas bonus would now be worth nearly £125, according to the Bank of England inflation calculator.
-The Social Security Advisory Committee has described the Christmas bonus as an example of "functional obsolescence", external in the benefits system, saying "its present value is too low to perform any substantial version of its original seasonal income-support function".
-So why, after all these years, has it not been increased?
-The DWP told the BBC: "This bonus is a long-standing annual, tax-free payment to pensioners and working-age people in receipt of certain benefits.
-"There are no plans to revise the current arrangement."
-Get in touch
-Are you affected by issues covered in this story?`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-09T00:00:11+00:00",
-    category: "金融政策",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ded3/live/f4782b60-f352-11f1-8968-a1a462b8c8fa.jpg",
-    readTime: 6,
-  },
-  {
-    id: "a-resurgence-for-the-soap-that-grows-on-8311f521",
-    title: "A resurgence for the soap that grows on trees",
-    titleJa: "A resurgence for the soap that grows on trees",
-    summaryJa: "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
-    bodyOriginal: `A resurgence for the soap that grows on trees
-- Published
-For years Malini Seetharamaya did the washing using regular shop-bought cleaning products.
-"Slowly, I realised that my hands were reacting badly to them. They would burn like they were on fire after washing clothes or utensils, I would have to apply coconut oil to get some relief. I knew I had to find another way," says Malini, who is based in the southern Indian city of Bengaluru.
-For relief she turned to a product familiar to her mother and grandmother - soapnuts.
-Soapnuts are the fruit of the Sapindus species of trees and shrubs, which grow in parts of India and Nepal.
-The shell of the fruit contains saponins, which foam when mixed with water and have been used for hundreds of years for washing.
-Over the last few years it has changed the way Malini cleans.
-"Today, I use soapnut for almost everything. I wash my clothes with it, clean my utensils, scrub my bathroom tiles and clean my toilets. I even make my own shampoo using soapnut."
-While soapnuts might not be strong enough for the dirtiest jobs, they've become popular with people like Malini who react badly to regular cleaning products.
-And Indian entrepreneurs believe there's a bigger market out there.
-"We have seen increasing interest in natural cleaning products in Europe, partly influenced by changing regulations around detergent ingredients. In India too, awareness of household chemicals and alternative cleaning products has increased," says Manas Nanda, the founder of Harvest Wild. Based in Bengaluru, it makes cleaning products derived from soapnut extracts.
-Others have also noticed a rise in interest in the fruit.
-Balwinder Singh Saini, from Faridabad in the north of India, is the founder of Natural Herb, which exports soapnuts.
-"The international market is increasingly interested in soapnut as a plant-based source of saponins," he says.
-But expanding the production of soapnuts to meet that demand is not straightforward.
-"At present, much of India's soapnut supply comes from naturally growing trees in forest areas. There is very little organised commercial cultivation," says Rajesh Panduranga Gunaga, associate professor, at the College of Forestry, Navsari Agricultural University, in Gujarat.
-As a result, the industry depends on seasonal collection and a variable supply, he says.
-To raise productivity, Gunaga and his team are examining the genetic variation among soapnut trees.
-"The objective is to identify superior genetic material that can eventually support commercial production," he says.
-"A tree that produces a higher quantity of fruit with a higher concentration of saponin could have much greater commercial value."
-But his work will take time.
-"One of the challenges with tree crops is the time required before they start producing fruit. Trees raised from seeds take approximately eight to 10 years to reach the fruiting stage," says Gunaga.
-In the meantime, there are other routes to raising supply.
-Chandrashekhar Biradar is a scientist who has been studying food production and land use for 30 years.
-"Soapnut has enormous potential, but for years we have treated it largely as a forest product rather than an economic crop," says Biradar, who is based in Bengaluru.
-He is encouraging farmers to grows soapnut trees alongside coffee, black pepper and nutmeg, where it can provide shade and attract honeybees and other pollinators.
-"Farmers are already experimenting with plots ranging from five to 12 acres, integrating soapnut with other commercially valuable crops. The approach is designed to diversify farm income while improving the ecological value of agricultural land," says Biradar.
-Innovation is also needed in the way soapnuts are harvested and processed.
-"One of the biggest challenges with soapnut is preserving it after harvesting. The fruit is seasonal, and its shells absorb moisture very easily. If they are not dried properly and stored in controlled conditions, moisture can affect their quality and encourage deterioration," says Saina.
-For wholesalers like Saina, storage in remote and humid areas is a big problem.
-The next step in the soapnut journey is separating the valuable shell from the seed inside, is also challenging.
-It's a job mostly done by hand - slow and labour intensive work.
-"I sit for hours breaking soapnuts one by one with a wooden tool. Sometimes it takes me nearly an hour to break just half a kilo. My hands start hurting, my fingers ache, and by the end of the day I am exhausted," she Lalita Raby, who has been processing soapnuts in Delhi for three years.
-Indian engineers have been working on ways to automate that work.
-Researchers at Tamil Nadu Agricultural University (TNAU) developed a machine which they say can shell 60kg of soapnuts an hour, using a rotating metal drum.
-But such machines have not been widely adopted yet.
-Raby worries about what that innovation will mean for her and others who process the fruit.
-"If a machine can do in minutes what takes me hours, will there still be work for me?
-"But I also believe technology brings new opportunities. If this work changes, I hope I will find another job in a similar unit. I don't want progress to stop," she says.
-While the dried soapnut shell can be mixed with water for washing, a more concentrated product can be made by extracting the active ingredient saponin.
-Usually that's done using hot water or another solvent.
-But Nanda and his staff at Harvest Wild have been working on a innovative way to extract saponin using a blend of enzymes (proteins which speed up chemical reactions).
-"These enzymes act on the cell walls of the soapnut fruit and release the active saponins without relying on conventional heat-based extraction," Nanda says.
-The process leaves a saponin-rich extracts which is made into laundry detergent, dishwashing liquid and other cleaning products.
-They are also working on pesticide derived from soapnut extracts and a product to boost the germination rate of seeds.
-Smitha Kamath, the founder of Praanpoorna has also developed an alternative way to procehss soapnuts.
-"We don't boil the sopanut, but we ferment it like wine," says Kamath, who's business is based in Bengaluru.
-Citrus peel is fermented with unrefined sugar and the resulting culture is used to process the soapnuts.
-The extracts are then used in laundry detergents, dishwashing liquid and personal care products like shampoo.
-While innovation is underway in the Indian soapnut industry, it might have to move more quickly.
-"China has understood the commercial potential of soapnut and has been working towards building an organised industry around it," says Kamath.
-"They are investing in cultivation, research, developing better varieties and creating linkages between raw-material producers and manufacturers," he says.
-She says the industry needs investment and better organisation.
-"If we want to compete with China and increase our exports, we have to move beyond simply collecting and selling soapnuts. We need to build an industry around it."
-Technology of Business
-- Published13 November
-- Published6 November
-- Published30 October`,
-    bodyJa: `A resurgence for the soap that grows on trees
-- Published
-For years Malini Seetharamaya did the washing using regular shop-bought cleaning products.
-"Slowly, I realised that my hands were reacting badly to them. They would burn like they were on fire after washing clothes or utensils, I would have to apply coconut oil to get some relief. I knew I had to find another way," says Malini, who is based in the southern Indian city of Bengaluru.
-For relief she turned to a product familiar to her mother and grandmother - soapnuts.
-Soapnuts are the fruit of the Sapindus species of trees and shrubs, which grow in parts of India and Nepal.
-The shell of the fruit contains saponins, which foam when mixed with water and have been used for hundreds of years for washing.
-Over the last few years it has changed the way Malini cleans.
-"Today, I use soapnut for almost everything. I wash my clothes with it, clean my utensils, scrub my bathroom tiles and clean my toilets. I even make my own shampoo using soapnut."
-While soapnuts might not be strong enough for the dirtiest jobs, they've become popular with people like Malini who react badly to regular cleaning products.
-And Indian entrepreneurs believe there's a bigger market out there.
-"We have seen increasing interest in natural cleaning products in Europe, partly influenced by changing regulations around detergent ingredients. In India too, awareness of household chemicals and alternative cleaning products has increased," says Manas Nanda, the founder of Harvest Wild. Based in Bengaluru, it makes cleaning products derived from soapnut extracts.
-Others have also noticed a rise in interest in the fruit.
-Balwinder Singh Saini, from Faridabad in the north of India, is the founder of Natural Herb, which exports soapnuts.
-"The international market is increasingly interested in soapnut as a plant-based source of saponins," he says.
-But expanding the production of soapnuts to meet that demand is not straightforward.
-"At present, much of India's soapnut supply comes from naturally growing trees in forest areas. There is very little organised commercial cultivation," says Rajesh Panduranga Gunaga, associate professor, at the College of Forestry, Navsari Agricultural University, in Gujarat.
-As a result, the industry depends on seasonal collection and a variable supply, he says.
-To raise productivity, Gunaga and his team are examining the genetic variation among soapnut trees.
-"The objective is to identify superior genetic material that can eventually support commercial production," he says.
-"A tree that produces a higher quantity of fruit with a higher concentration of saponin could have much greater commercial value."
-But his work will take time.
-"One of the challenges with tree crops is the time required before they start producing fruit. Trees raised from seeds take approximately eight to 10 years to reach the fruiting stage," says Gunaga.
-In the meantime, there are other routes to raising supply.
-Chandrashekhar Biradar is a scientist who has been studying food production and land use for 30 years.
-"Soapnut has enormous potential, but for years we have treated it largely as a forest product rather than an economic crop," says Biradar, who is based in Bengaluru.
-He is encouraging farmers to grows soapnut trees alongside coffee, black pepper and nutmeg, where it can provide shade and attract honeybees and other pollinators.
-"Farmers are already experimenting with plots ranging from five to 12 acres, integrating soapnut with other commercially valuable crops. The approach is designed to diversify farm income while improving the ecological value of agricultural land," says Biradar.
-Innovation is also needed in the way soapnuts are harvested and processed.
-"One of the biggest challenges with soapnut is preserving it after harvesting. The fruit is seasonal, and its shells absorb moisture very easily. If they are not dried properly and stored in controlled conditions, moisture can affect their quality and encourage deterioration," says Saina.
-For wholesalers like Saina, storage in remote and humid areas is a big problem.
-The next step in the soapnut journey is separating the valuable shell from the seed inside, is also challenging.
-It's a job mostly done by hand - slow and labour intensive work.
-"I sit for hours breaking soapnuts one by one with a wooden tool. Sometimes it takes me nearly an hour to break just half a kilo. My hands start hurting, my fingers ache, and by the end of the day I am exhausted," she Lalita Raby, who has been processing soapnuts in Delhi for three years.
-Indian engineers have been working on ways to automate that work.
-Researchers at Tamil Nadu Agricultural University (TNAU) developed a machine which they say can shell 60kg of soapnuts an hour, using a rotating metal drum.
-But such machines have not been widely adopted yet.
-Raby worries about what that innovation will mean for her and others who process the fruit.
-"If a machine can do in minutes what takes me hours, will there still be work for me?
-"But I also believe technology brings new opportunities. If this work changes, I hope I will find another job in a similar unit. I don't want progress to stop," she says.
-While the dried soapnut shell can be mixed with water for washing, a more concentrated product can be made by extracting the active ingredient saponin.
-Usually that's done using hot water or another solvent.
-But Nanda and his staff at Harvest Wild have been working on a innovative way to extract saponin using a blend of enzymes (proteins which speed up chemical reactions).
-"These enzymes act on the cell walls of the soapnut fruit and release the active saponins without relying on conventional heat-based extraction," Nanda says.
-The process leaves a saponin-rich extracts which is made into laundry detergent, dishwashing liquid and other cleaning products.
-They are also working on pesticide derived from soapnut extracts and a product to boost the germination rate of seeds.
-Smitha Kamath, the founder of Praanpoorna has also developed an alternative way to procehss soapnuts.
-"We don't boil the sopanut, but we ferment it like wine," says Kamath, who's business is based in Bengaluru.
-Citrus peel is fermented with unrefined sugar and the resulting culture is used to process the soapnuts.
-The extracts are then used in laundry detergents, dishwashing liquid and personal care products like shampoo.
-While innovation is underway in the Indian soapnut industry, it might have to move more quickly.
-"China has understood the commercial potential of soapnut and has been working towards building an organised industry around it," says Kamath.
-"They are investing in cultivation, research, developing better varieties and creating linkages between raw-material producers and manufacturers," he says.
-She says the industry needs investment and better organisation.
-"If we want to compete with China and increase our exports, we have to move beyond simply collecting and selling soapnuts. We need to build an industry around it."
-Technology of Business
-- Published13 November
-- Published6 November
-- Published30 October`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-09T00:00:08+00:00",
-    category: "エネルギー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc94/live/e2d6b600-e8db-11f1-a094-5fdc692f3e33.jpg",
-    readTime: 10,
   },
 ];
 
