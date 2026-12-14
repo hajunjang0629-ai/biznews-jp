@@ -15,6 +15,474 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: "aj-bell-latest-firm-hit-by-suspected-cyb-c5470cbe",
+    title: "AJ Bell latest firm hit by suspected cyber attack",
+    titleJa: "AJ Bell latest firm hit by suspected cyber attack",
+    summaryJa: "The investment firm says it has \"identified a security incident\" and is contacting affected customers.",
+    bodyOriginal: `AJ Bell latest firm hit by suspected cyber attack
+- Published
+Investment platform AJ Bell says it has been targeted in a suspected cyber attack, with the information of a "small number" of customers being compromised.
+The firm said on Monday it had "identified a security incident" and was contacting those affected to explain what happened. It added that customer assets and investments remained secure.
+The breach comes after an unauthorised third party obtained client data, including National Insurance numbers, in an attack at fellow investment platform Hargreaves Lansdown last week.
+It is unknown if the incidents are linked and AJ Bell has not said what customer information was accessed.
+"We have identified a security incident in which information relating to a small number of customers was accessible to an unauthorised third party," AJ Bell said in a statement.
+"We are in the process of contacting those customers to explain what happened and provide support."
+AJ Bell, one of the UK's largest investment platforms, is the latest in a string of companies to face cyber-security incidents in recent weeks.
+Hargreaves Lansdown said that customers' money and investments were "safe" after it was targeted, but added that the personal information of some clients, including names and dates of birth, had been accessed.
+A growing reliance on digital technology has provided more opportunities for hackers to exploit, while artificial intelligence is increasing the risks according to experts.
+'Unanswered questions'
+Holly Mackay, chief executive of consumer finance website Boring Money, said the suspected attack on AJ Bell was "more worrying news for consumers".
+"I think we now sadly expect large financial institutions to come under attack," she said, adding that there needed to be "better communications" when it happened.
+"People still have a lot of unanswered questions about how they can best protect themselves once a breach has occurred."
+Airlines Ryanair, Jet2 and Virgin Atlantic were impacted by a data breach at third-party payment service Apexx on Friday.
+Some 500,000 Ryanair passengers had personal data compromised, but the airline said no payment information was accessed. A further 75,000 Jet2 customers were affected, along with about 100 Virgin Atlantic passengers.
+An "ethical hacker" also made headlines last week by showing he had gained copies of the passports of members of the UK royal family and other high profile individuals.`,
+    bodyJa: `AJ Bell latest firm hit by suspected cyber attack
+- Published
+Investment platform AJ Bell says it has been targeted in a suspected cyber attack, with the information of a "small number" of customers being compromised.
+The firm said on Monday it had "identified a security incident" and was contacting those affected to explain what happened. It added that customer assets and investments remained secure.
+The breach comes after an unauthorised third party obtained client data, including National Insurance numbers, in an attack at fellow investment platform Hargreaves Lansdown last week.
+It is unknown if the incidents are linked and AJ Bell has not said what customer information was accessed.
+"We have identified a security incident in which information relating to a small number of customers was accessible to an unauthorised third party," AJ Bell said in a statement.
+"We are in the process of contacting those customers to explain what happened and provide support."
+AJ Bell, one of the UK's largest investment platforms, is the latest in a string of companies to face cyber-security incidents in recent weeks.
+Hargreaves Lansdown said that customers' money and investments were "safe" after it was targeted, but added that the personal information of some clients, including names and dates of birth, had been accessed.
+A growing reliance on digital technology has provided more opportunities for hackers to exploit, while artificial intelligence is increasing the risks according to experts.
+'Unanswered questions'
+Holly Mackay, chief executive of consumer finance website Boring Money, said the suspected attack on AJ Bell was "more worrying news for consumers".
+"I think we now sadly expect large financial institutions to come under attack," she said, adding that there needed to be "better communications" when it happened.
+"People still have a lot of unanswered questions about how they can best protect themselves once a breach has occurred."
+Airlines Ryanair, Jet2 and Virgin Atlantic were impacted by a data breach at third-party payment service Apexx on Friday.
+Some 500,000 Ryanair passengers had personal data compromised, but the airline said no payment information was accessed. A further 75,000 Jet2 customers were affected, along with about 100 Virgin Atlantic passengers.
+An "ethical hacker" also made headlines last week by showing he had gained copies of the passports of members of the UK royal family and other high profile individuals.`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-14T13:31:30+00:00",
+    category: "マクロ経済",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de3a/live/095beb40-f7bb-11f1-be2c-e9bf5c9acdce.jpg",
+    readTime: 6,
+  },
+  {
+    id: "last-minute-revelation-in-lisa-cook-hear-0418ed1a",
+    title: "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+    titleJa: "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+    summaryJa: "The Justice Department is slated to be at Lisa Cook’s hearing Monday. But it isn’t pursuing a case against her.",
+    bodyOriginal: `In a surprising revelation in President Donald Trump's effort to oust Federal Reserve Governor Lisa Cook from her job, a top economic advisor to the president has stated there is no criminal investigation by the Department of Justice into her alleged mortgage fraud.
+The disclosure came in a letter sent to Cook's attorneys by Kevin Hassett, one of three members of a panel created by the president to recommend whether Cook should be fired for cause over the mortgage allegations. Cook has denied wrongdoing in the case.
+Hassett wrote: "Contrary to your claims, DOJ personnel will not be at the hearing to 'lay the foundation for a criminal prosecution.' In fact, we are told that there is no active DOJ criminal investigation into you."
+The letter was written to Cook's attorney on Friday and obtained by CNBC on Sunday evening.
+In a response, Cook's attorney Abbe Lowell said, "If there is not even probable cause to charge Governor Cook, there certainly cannot be legal 'cause' to remove her."
+The Federal Reserve Act gives the president the authority to fire a governor "for cause" but does not explain what cause is. That has generally been taken to mean malfeasance, neglect of duty or abuse of office. There is no specific requirement that there be a criminal investigation, indictment or conviction for "cause" to be found.
+But the lack of any criminal proceeding would appear to raise questions about the veracity of the charges and whether there is sufficient evidence for a criminal case.
+Meanwhile, it seemed likely that Cook would not appear at the special White House hearing of the panel set to begin at 8 a.m. Monday. Cook's attorney had demanded that the White House live up to a promise to provide them with the evidence ahead of the hearing. That evidence was not provided, according to Lowell's letter. Hassett, who is the director of the president's National Economic Council, said the evidence would only be provided if Cook attended the hearing.
+Cook's attorneys also demanded that Hassett be removed from the panel because of prior statements that Cook's team said showed he had prejudged the case. Hassett rejected the demand in his letter.
+The Department of Justice is slated to make the presentation at Monday's hearing of the evidence against Cook. Cook's lawyers objected to that move, arguing that it was uncalled for to have the DOJ involved in a "personnel matter."
+The revelation that there is no DOJ investigation is surprising on several levels. Trump has maintained that the allegations of fraud by Cook were serious enough to warrant her firing. Cook has confirmed that she designated two homes on mortgage applications as her primary residence, but has insisted there was never any attempt to defraud lenders and received little monetary benefit from the designation.
+And several reports from the fall of 2025, when the allegations surfaced, indicated that the DOJ had begun examining the charges. Bill Pulte, then the Federal Housing Finance Agency director, had revealed the allegations in August 2025 and said in a social media post at the time, "We have sent a Criminal Referral to the Department of Justice."
+He added, "[T]he DOJ should go wherever the facts may lead them."
+The reason for the absence of a criminal investigation, assuming Hassett is correct, could not be determined. But several reports have found that the DOJ has only rarely brought stand-alone cases against borrowers in cases with facts similar to Cook's. The rarity of such charges fueled speculation that Trump was using the allegations as a pretext to oust Cook so he could gain a seat on the Federal Reserve Board.
+Trump first attempted to fire Cook last year, but Cook sued in federal district court to stay the firing. Last September, a district court blocked the firing, and the Supreme Court rejected the president's appeal of that decision in June. But the Supreme Court never ruled whether the alleged fraud, which took place before Cook became a governor, was sufficient cause for removal.
+It did say that the president had failed to give Cook proper notice and an ability to respond. The hearing scheduled for Monday appeared designed to meet the criteria set by the court.`,
+    bodyJa: `In a surprising revelation in President Donald Trump's effort to oust Federal Reserve Governor Lisa Cook from her job, a top economic advisor to the president has stated there is no criminal investigation by the Department of Justice into her alleged mortgage fraud.
+The disclosure came in a letter sent to Cook's attorneys by Kevin Hassett, one of three members of a panel created by the president to recommend whether Cook should be fired for cause over the mortgage allegations. Cook has denied wrongdoing in the case.
+Hassett wrote: "Contrary to your claims, DOJ personnel will not be at the hearing to 'lay the foundation for a criminal prosecution.' In fact, we are told that there is no active DOJ criminal investigation into you."
+The letter was written to Cook's attorney on Friday and obtained by CNBC on Sunday evening.
+In a response, Cook's attorney Abbe Lowell said, "If there is not even probable cause to charge Governor Cook, there certainly cannot be legal 'cause' to remove her."
+The Federal Reserve Act gives the president the authority to fire a governor "for cause" but does not explain what cause is. That has generally been taken to mean malfeasance, neglect of duty or abuse of office. There is no specific requirement that there be a criminal investigation, indictment or conviction for "cause" to be found.
+But the lack of any criminal proceeding would appear to raise questions about the veracity of the charges and whether there is sufficient evidence for a criminal case.
+Meanwhile, it seemed likely that Cook would not appear at the special White House hearing of the panel set to begin at 8 a.m. Monday. Cook's attorney had demanded that the White House live up to a promise to provide them with the evidence ahead of the hearing. That evidence was not provided, according to Lowell's letter. Hassett, who is the director of the president's National Economic Council, said the evidence would only be provided if Cook attended the hearing.
+Cook's attorneys also demanded that Hassett be removed from the panel because of prior statements that Cook's team said showed he had prejudged the case. Hassett rejected the demand in his letter.
+The Department of Justice is slated to make the presentation at Monday's hearing of the evidence against Cook. Cook's lawyers objected to that move, arguing that it was uncalled for to have the DOJ involved in a "personnel matter."
+The revelation that there is no DOJ investigation is surprising on several levels. Trump has maintained that the allegations of fraud by Cook were serious enough to warrant her firing. Cook has confirmed that she designated two homes on mortgage applications as her primary residence, but has insisted there was never any attempt to defraud lenders and received little monetary benefit from the designation.
+And several reports from the fall of 2025, when the allegations surfaced, indicated that the DOJ had begun examining the charges. Bill Pulte, then the Federal Housing Finance Agency director, had revealed the allegations in August 2025 and said in a social media post at the time, "We have sent a Criminal Referral to the Department of Justice."
+He added, "[T]he DOJ should go wherever the facts may lead them."
+The reason for the absence of a criminal investigation, assuming Hassett is correct, could not be determined. But several reports have found that the DOJ has only rarely brought stand-alone cases against borrowers in cases with facts similar to Cook's. The rarity of such charges fueled speculation that Trump was using the allegations as a pretext to oust Cook so he could gain a seat on the Federal Reserve Board.
+Trump first attempted to fire Cook last year, but Cook sued in federal district court to stay the firing. Last September, a district court blocked the firing, and the Supreme Court rejected the president's appeal of that decision in June. But the Supreme Court never ruled whether the alleged fraud, which took place before Cook became a governor, was sufficient cause for removal.
+It did say that the president had failed to give Cook proper notice and an ability to respond. The hearing scheduled for Monday appeared designed to meet the criteria set by the court.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+    publishedAt: "2026-12-14T13:10:49+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "meta-outage-disrupts-instagram-facebook-35cee02c",
+    title: "Meta outage disrupts Instagram, Facebook and WhatsApp",
+    titleJa: "Meta outage disrupts Instagram, Facebook and WhatsApp",
+    summaryJa: "Images were unable to be sent via WhatsApp, while Instagram profiles were refreshing into what a new user would see.",
+    bodyOriginal: `Meta's services suffered disruptions on Monday, with problems reported on its WhatsApp, Instagram and Facebook platforms.
+CNBC found that images failed to send on WhatsApp, some Facebook feeds wouldn't load and some Instagram profiles displayed the screen shown to new users.
+According to outage-tracking website Downdetector, more than 180,000 reports of problems with Instagram were seen from about 12 a.m. ET Monday, while there were about 40,000 problem reports for Facebook.
+The outage tracker also recorded reports of problems with WhatsApp and Meta's Muse AI agent.
+"We're aware that some people are having trouble accessing Meta platforms. We're working to get things back to normal as quickly as possible and we apologize for any inconvenience," Meta said in a reply to CNBC.
+By around 6:40 a.m. ET, there were fewer than 200 reports of outages for Instagram and around 100 for Facebook.
+Later on Monday, Meta spokesperson Andy Stone posted to X: "A technical issue in an internal system disrupted some of our services. This was not a cyber attack. We resolved the issue as quickly as possible, and we apologize for any inconvenience.."`,
+    bodyJa: `Meta's services suffered disruptions on Monday, with problems reported on its WhatsApp, Instagram and Facebook platforms.
+CNBC found that images failed to send on WhatsApp, some Facebook feeds wouldn't load and some Instagram profiles displayed the screen shown to new users.
+According to outage-tracking website Downdetector, more than 180,000 reports of problems with Instagram were seen from about 12 a.m. ET Monday, while there were about 40,000 problem reports for Facebook.
+The outage tracker also recorded reports of problems with WhatsApp and Meta's Muse AI agent.
+"We're aware that some people are having trouble accessing Meta platforms. We're working to get things back to normal as quickly as possible and we apologize for any inconvenience," Meta said in a reply to CNBC.
+By around 6:40 a.m. ET, there were fewer than 200 reports of outages for Instagram and around 100 for Facebook.
+Later on Monday, Meta spokesperson Andy Stone posted to X: "A technical issue in an internal system disrupted some of our services. This was not a cyber attack. We resolved the issue as quickly as possible, and we apologize for any inconvenience.."`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+    publishedAt: "2026-12-14T13:08:19+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 3,
+  },
+  {
+    id: "meta-resolves-outage-after-instagram-fac-3b8a3da1",
+    title: "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+    titleJa: "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+    summaryJa: "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+    bodyOriginal: `Meta resolves outage after Instagram, Facebook and WhatsApp go down
+- Published
+An outage affecting Meta platforms that saw Instagram, Facebook and WhatsApp go down in the early hours of Monday morning has been resolved.
+Platform monitor Downdetector received more than 30,000 reports of issues from users shortly after 05:00 GMT.
+Outages were reported in several countries including the US and India, two of Meta's biggest markets.
+A spokesperson for the firm said it resolved the issues "as quickly as possible" and apologised to users.
+"Earlier today, a technical issue disrupted some of our services," they told the BBC.
+"We resolved the issue as quickly as possible, and we apologise for any inconvenience."
+The company did not clarify what had caused the problem, which appears to have largely occurred between 04:00 and 08:00 GMT, but the BBC understands it was related to a technical issue within an internal system.
+Instagram stopped loading entirely for some users, while others reported difficulty sending or receiving messages on WhatsApp.
+Some users also said they had trouble accessing other Meta services, such as its Meta AI chatbot and AI agent, Muse.
+The problems, which lasted for several hours, follow a series of recent high-profile and widespread outages affecting popular services - highlighting our increasing dependence on a small pool of platforms.
+In mid-November, issues affecting Microsoft services such as Outlook and Teams caused disruption for millions of users for more than 24 hours.
+Many people affected by the Meta outage on Monday took to X to report problems accessing WhatsApp and Instagram.
+"When one company runs this much of our online lives, an outage like this is more than just a tech glitch - it's a reminder of how much we rely on them to stay connected," one user based in India wrote.
+Prof Mark Graham of the Oxford Internet Institute echoed this - noting such outages can be a minor inconvenience to many, but devastating for some.
+"The main concern here is that a huge amount of today's economic and social activity is transacted over infrastructure that we have no collective control over," he said.
+"These outages should prompt us to think about how wise it is to concentrate so much of our digital lives in the hands of so few companies."
+Business disruption
+According to Metastatus.com, the company's page for users of its business products, issues affecting its advertising, marketing and business tools began at around 03:50 GMT on Monday.
+In updates, it said these meant "some advertisers may be having trouble creating or editing their ads".
+By 05:00 GMT, Meta's service page was reporting "high disruptions" to several functions of WhatsApp's business platform.
+In an initial statement, a Meta spokesperson told the BBC it was "aware that some people are having trouble accessing Meta platforms".
+Ensuing problems were reported by many users in India - Meta's single largest market by user base with hundreds of millions using WhatsApp, Instagram, and Facebook.
+Some users said the disruption was affecting their businesses.
+"Our sales are down by 54% compared to yesterday as I tweet this," one user wrote on X.
+"Today's outages show how dependent businesses have become on technology platforms. Imagine the overall economic impact of this across the country."
+India is also a major growth engine for Meta's advertising, business messaging, and AI ambitions.
+"Imagine being a digital marketer today, watching WhatsApp, Instagram, Facebook and Ads manager go down," another user wrote.
+"No communication. No campaigns. No leads. Just sitting there questioning your career choices."
+Tech industry analyst Paolo Pescatore told the BBC that Monday's outage showed "no technology company is immune to outages, irrespective of the billions being invested in infrastructure".
+"As we become increasingly dependent on digital services and AI, we cannot afford to put all our eggs in one basket," he said.
+"Having alternative ways to communicate and conduct business is becoming ever more important."
+Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.
+Related topics
+- Published17 October 2024
+- Published18 November
+- Published4 days ago`,
+    bodyJa: `Meta resolves outage after Instagram, Facebook and WhatsApp go down
+- Published
+An outage affecting Meta platforms that saw Instagram, Facebook and WhatsApp go down in the early hours of Monday morning has been resolved.
+Platform monitor Downdetector received more than 30,000 reports of issues from users shortly after 05:00 GMT.
+Outages were reported in several countries including the US and India, two of Meta's biggest markets.
+A spokesperson for the firm said it resolved the issues "as quickly as possible" and apologised to users.
+"Earlier today, a technical issue disrupted some of our services," they told the BBC.
+"We resolved the issue as quickly as possible, and we apologise for any inconvenience."
+The company did not clarify what had caused the problem, which appears to have largely occurred between 04:00 and 08:00 GMT, but the BBC understands it was related to a technical issue within an internal system.
+Instagram stopped loading entirely for some users, while others reported difficulty sending or receiving messages on WhatsApp.
+Some users also said they had trouble accessing other Meta services, such as its Meta AI chatbot and AI agent, Muse.
+The problems, which lasted for several hours, follow a series of recent high-profile and widespread outages affecting popular services - highlighting our increasing dependence on a small pool of platforms.
+In mid-November, issues affecting Microsoft services such as Outlook and Teams caused disruption for millions of users for more than 24 hours.
+Many people affected by the Meta outage on Monday took to X to report problems accessing WhatsApp and Instagram.
+"When one company runs this much of our online lives, an outage like this is more than just a tech glitch - it's a reminder of how much we rely on them to stay connected," one user based in India wrote.
+Prof Mark Graham of the Oxford Internet Institute echoed this - noting such outages can be a minor inconvenience to many, but devastating for some.
+"The main concern here is that a huge amount of today's economic and social activity is transacted over infrastructure that we have no collective control over," he said.
+"These outages should prompt us to think about how wise it is to concentrate so much of our digital lives in the hands of so few companies."
+Business disruption
+According to Metastatus.com, the company's page for users of its business products, issues affecting its advertising, marketing and business tools began at around 03:50 GMT on Monday.
+In updates, it said these meant "some advertisers may be having trouble creating or editing their ads".
+By 05:00 GMT, Meta's service page was reporting "high disruptions" to several functions of WhatsApp's business platform.
+In an initial statement, a Meta spokesperson told the BBC it was "aware that some people are having trouble accessing Meta platforms".
+Ensuing problems were reported by many users in India - Meta's single largest market by user base with hundreds of millions using WhatsApp, Instagram, and Facebook.
+Some users said the disruption was affecting their businesses.
+"Our sales are down by 54% compared to yesterday as I tweet this," one user wrote on X.
+"Today's outages show how dependent businesses have become on technology platforms. Imagine the overall economic impact of this across the country."
+India is also a major growth engine for Meta's advertising, business messaging, and AI ambitions.
+"Imagine being a digital marketer today, watching WhatsApp, Instagram, Facebook and Ads manager go down," another user wrote.
+"No communication. No campaigns. No leads. Just sitting there questioning your career choices."
+Tech industry analyst Paolo Pescatore told the BBC that Monday's outage showed "no technology company is immune to outages, irrespective of the billions being invested in infrastructure".
+"As we become increasingly dependent on digital services and AI, we cannot afford to put all our eggs in one basket," he said.
+"Having alternative ways to communicate and conduct business is becoming ever more important."
+Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.
+Related topics
+- Published17 October 2024
+- Published18 November
+- Published4 days ago`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-14T12:53:07+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f97a/live/4956e470-f7a2-11f1-b770-bfef53247cca.jpg",
+    readTime: 10,
+  },
+  {
+    id: "bp-agrees-3-6bn-deal-to-exit-north-sea-a-f67669cc",
+    title: "BP agrees $3.6bn deal to exit North Sea after 60 years",
+    titleJa: "BP agrees $3.6bn deal to exit North Sea after 60 years",
+    summaryJa: "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+    bodyOriginal: `BP agrees $3.6bn deal to exit North Sea after 60 years
+- Published
+British oil giant BP has announced it will sell its remaining assets in the North Sea for $3.6bn (£2.8bn), ending more than 60 years of operations in UK waters.
+The company said it expected to complete the deal with UK-based Serica Energy by the end of next year.
+The historic decision to exit the North Sea is likely to trigger fresh debate about the UK's energy strategy and the future of its oil and gas industry. Last month, oil and gas firm EnQuest pulled out of the region.
+BP pioneered North Sea oil development in the 1960s but has long since shifted its focus to other parts of the world.
+BP's plan to sell the operation - which employs 1,100 people - was announced in July following a review by the then new chief executive, Meg O'Neill.
+On Sunday, she said the deal was "an important step" in "simplifying BP".
+"The North Sea... plays an important role in the UK's energy system," O'Neill said. "But when we look at this business within BP's global portfolio today, it doesn't compete for capital."
+BP is selling four assets including its so-called Eastern Trough Area Project in the central North Sea and three fields west of Shetland area.
+Separately, BP's Andrew oil field will cease production in 2027. By the time the deal with Serica is completed, BP will no longer be producing oil in the North Sea.
+Chris Cox, Serica's chief executive said: "This is a truly transformational deal for Serica."
+The North Sea has increasingly become a topic for political debate in the UK, while US President Donald Trump has also been a vocal supporter of continued oil and gas extraction in British waters.
+'Hostile environment'
+Nick Butler, former group vice president for strategy and policy development at BP, said the North Sea is "a hostile environment" for oil and gas businesses because of high taxes.
+The Conservative government implemented a windfall tax on North Sea operations in 2022 after oil prices soared following Russia's full-scale invasion of Ukraine.
+Subsequently, the Iran war has pushed up global energy prices and the UK government has come under increased pressure over energy security and household bills.
+Butler, now a visiting professor at King's College London, told BBC's Today programme: "Very heavy taxation is being applied even though the North Sea is a late life province and the amount of oil and gas in each pool is much smaller than they used to be."
+In its 2024 general election manifesto, Labour said it would not issue new licences for drilling, but would honour existing ones.
+Butler said: "There's now a complete ban on new exploration which is one of BP's core business strengths. So, they are looking elsewhere [and] it is hard to blame them but I think this is a disappointing day for the UK."
+A spokesperson for the Department for Energy Security & Net Zero, said BP's decision to sell was "a commercial matter for the company".
+They added: "Serica's investment plans demonstrate the continued value investors see in the North Sea, which remains a national asset."
+In October, President Trump praised Andy Burnham for a decision to approve continued production from the North Sea's Jackdaw gas field.
+He said he had spoken to the prime minister, saying the decision would "make the UK a very rich country".
+But environmental campaigners said it would hamper efforts to tackle climate change and make "no meaningful difference" to UK energy security.
+Based on official forecasts for the amount of gas the UK will need over the next decade, that suggests Jackdaw has the potential to meet around 1.6% of total projected national gas demand between 2026 and 2036.
+Meanwhile, a decision on whether to give the go-ahead to the Rosebank oil field could now be delayed until next year.
+Rosebank, which is about 80 miles (128km) north-west of Shetland, is Britain's largest untapped oil field and would also produce some gas.
+Serica Energy said it provided about 10% of the UK's gas production. It buys mature oil and gas assets mainly in the North Sea, including in 2018 when it took over three of BP's fields in the region called Bruce, Keith and Rhum.
+BP boss O'Neill said Serica had "a proven track record of investing in assets to extend their productive lives".
+But Butler said Serica was likely to "cut costs and manage it in a different way. They're a very small business compared to BP".
+"I don't think they will be pushing forward," he added. "This is a bad day for those employed, particularly in Aberdeen and in the supply chain. That's the way that these deals work."
+BP was granted its first North Sea licence in 1964 and the Sea Gem was its first offshore drilling rig in the region.
+The following year, as BP attempted to move the rig to a new site, the Sea Gem collapsed. Of the 34 men onboard, 14 workers died.
+In the 1970s, BP made its biggest-ever discovery in the North Sea with the Forties oil field which produced 500,000 barrels of crude per day at its peak, according to the Institution of Civil Engineers.
+By the time BP sold the majority of the operation to US firm Apache Corporation in 2003, Forties was producing around 40,000 barrels per day.
+Get in touch
+Do you have questions or comments? Get in touch.
+- Published18 November`,
+    bodyJa: `BP agrees $3.6bn deal to exit North Sea after 60 years
+- Published
+British oil giant BP has announced it will sell its remaining assets in the North Sea for $3.6bn (£2.8bn), ending more than 60 years of operations in UK waters.
+The company said it expected to complete the deal with UK-based Serica Energy by the end of next year.
+The historic decision to exit the North Sea is likely to trigger fresh debate about the UK's energy strategy and the future of its oil and gas industry. Last month, oil and gas firm EnQuest pulled out of the region.
+BP pioneered North Sea oil development in the 1960s but has long since shifted its focus to other parts of the world.
+BP's plan to sell the operation - which employs 1,100 people - was announced in July following a review by the then new chief executive, Meg O'Neill.
+On Sunday, she said the deal was "an important step" in "simplifying BP".
+"The North Sea... plays an important role in the UK's energy system," O'Neill said. "But when we look at this business within BP's global portfolio today, it doesn't compete for capital."
+BP is selling four assets including its so-called Eastern Trough Area Project in the central North Sea and three fields west of Shetland area.
+Separately, BP's Andrew oil field will cease production in 2027. By the time the deal with Serica is completed, BP will no longer be producing oil in the North Sea.
+Chris Cox, Serica's chief executive said: "This is a truly transformational deal for Serica."
+The North Sea has increasingly become a topic for political debate in the UK, while US President Donald Trump has also been a vocal supporter of continued oil and gas extraction in British waters.
+'Hostile environment'
+Nick Butler, former group vice president for strategy and policy development at BP, said the North Sea is "a hostile environment" for oil and gas businesses because of high taxes.
+The Conservative government implemented a windfall tax on North Sea operations in 2022 after oil prices soared following Russia's full-scale invasion of Ukraine.
+Subsequently, the Iran war has pushed up global energy prices and the UK government has come under increased pressure over energy security and household bills.
+Butler, now a visiting professor at King's College London, told BBC's Today programme: "Very heavy taxation is being applied even though the North Sea is a late life province and the amount of oil and gas in each pool is much smaller than they used to be."
+In its 2024 general election manifesto, Labour said it would not issue new licences for drilling, but would honour existing ones.
+Butler said: "There's now a complete ban on new exploration which is one of BP's core business strengths. So, they are looking elsewhere [and] it is hard to blame them but I think this is a disappointing day for the UK."
+A spokesperson for the Department for Energy Security & Net Zero, said BP's decision to sell was "a commercial matter for the company".
+They added: "Serica's investment plans demonstrate the continued value investors see in the North Sea, which remains a national asset."
+In October, President Trump praised Andy Burnham for a decision to approve continued production from the North Sea's Jackdaw gas field.
+He said he had spoken to the prime minister, saying the decision would "make the UK a very rich country".
+But environmental campaigners said it would hamper efforts to tackle climate change and make "no meaningful difference" to UK energy security.
+Based on official forecasts for the amount of gas the UK will need over the next decade, that suggests Jackdaw has the potential to meet around 1.6% of total projected national gas demand between 2026 and 2036.
+Meanwhile, a decision on whether to give the go-ahead to the Rosebank oil field could now be delayed until next year.
+Rosebank, which is about 80 miles (128km) north-west of Shetland, is Britain's largest untapped oil field and would also produce some gas.
+Serica Energy said it provided about 10% of the UK's gas production. It buys mature oil and gas assets mainly in the North Sea, including in 2018 when it took over three of BP's fields in the region called Bruce, Keith and Rhum.
+BP boss O'Neill said Serica had "a proven track record of investing in assets to extend their productive lives".
+But Butler said Serica was likely to "cut costs and manage it in a different way. They're a very small business compared to BP".
+"I don't think they will be pushing forward," he added. "This is a bad day for those employed, particularly in Aberdeen and in the supply chain. That's the way that these deals work."
+BP was granted its first North Sea licence in 1964 and the Sea Gem was its first offshore drilling rig in the region.
+The following year, as BP attempted to move the rig to a new site, the Sea Gem collapsed. Of the 34 men onboard, 14 workers died.
+In the 1970s, BP made its biggest-ever discovery in the North Sea with the Forties oil field which produced 500,000 barrels of crude per day at its peak, according to the Institution of Civil Engineers.
+By the time BP sold the majority of the operation to US firm Apache Corporation in 2003, Forties was producing around 40,000 barrels per day.
+Get in touch
+Do you have questions or comments? Get in touch.
+- Published18 November`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-14T12:31:22+00:00",
+    category: "エネルギー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40d6/live/30546d40-f75b-11f1-b627-5d0a472f14c5.jpg",
+    readTime: 10,
+  },
+  {
+    id: "anthropic-boss-says-we-don-t-know-how-ai-b3e89556",
+    title: "Anthropic boss says 'we don't know how' AI models work",
+    titleJa: "Anthropic boss says 'we don't know how' AI models work",
+    summaryJa: "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+    bodyOriginal: `Anthropic boss says 'we don't know how' AI models work
+- Published
+Anthropic boss Dario Amodei has said the artificial intelligence giant and other technology firms do not know what happens inside AI models.
+"A lot of data is thrown into these AI models, and they sort of learn in this self-organising way, we don't know how they work, right?" he told the BBC's US news partner CBS.
+"It's a little bit more like growing a plant than it is like designing a bridge," Amodei said in an interview broadcast on the 60 Minutes programme on Sunday.
+His comments come as concerns about the development of AI escalate, with fears that it could break the encryption that protects data online, fuel a new wave of damaging cyber-attacks or even end humanity itself.
+Amodei, who often speaks out about the potential dangers of AI, also said he felt the risk of AI wiping out humanity is "much lower" than 10%, in reference to a figure cited by an Anthropic researcher earlier this year.
+"My view is the chance is much lower than that. And, two, I don't think probabilities are the right way to think about this," Amodei said.
+Evan Hubinger, who is a top researcher at Anthropic, warned in September that AI was advancing so quickly he believed there was a greater than 10% chance it could "kill all humans" within the next decade.
+When asked if the company considers any of its AI models to be too dangerous or unpredictable to release, Amodei said "no".
+Amodei was one of the leading tech executives, alongside OpenAI's Sam Altman and Alphabet's Sundar Pichai, who met Australian Prime Minister Anthony Albanese on the sidelines of the G20 summit in Florida on Sunday.
+It came after a wave of cyber-attacks targeted major Australian companies.
+"Humans must remain in control of this new technology. The world faces great uncertainty and challenges right now. This is one of them," Albanese told reporters.
+Amodei was last week named Time magazine's 2026 Person Of the Year.
+"More than anyone else, Amodei is the author of this dizzying moment", in the rapidly expanding capabilities of AI, the publication said.
+Also last week, Anthropic raised its assessment of catastrophic risks from automated AI research from "low" to "uncertain".
+The firm added that the risk of catastrophic harm from AI systems acting against human intentions has increased since a previous assessment in August, although it still classifies that risk as "low."
+In November, Anthropic became one of the most valuable public companies in the world after its shares began trading on the stock market.
+Despite swinging sharply since then, the company's share price is currently more than 40% higher than at their initial public offering (IPO), giving the firm a stock market value of almost $1.6tn (£1.24tn).
+Get our flagship newsletter with all the headlines you need to start the day. Sign up here.
+Related topics
+- Published9 September
+- Published10 September`,
+    bodyJa: `Anthropic boss says 'we don't know how' AI models work
+- Published
+Anthropic boss Dario Amodei has said the artificial intelligence giant and other technology firms do not know what happens inside AI models.
+"A lot of data is thrown into these AI models, and they sort of learn in this self-organising way, we don't know how they work, right?" he told the BBC's US news partner CBS.
+"It's a little bit more like growing a plant than it is like designing a bridge," Amodei said in an interview broadcast on the 60 Minutes programme on Sunday.
+His comments come as concerns about the development of AI escalate, with fears that it could break the encryption that protects data online, fuel a new wave of damaging cyber-attacks or even end humanity itself.
+Amodei, who often speaks out about the potential dangers of AI, also said he felt the risk of AI wiping out humanity is "much lower" than 10%, in reference to a figure cited by an Anthropic researcher earlier this year.
+"My view is the chance is much lower than that. And, two, I don't think probabilities are the right way to think about this," Amodei said.
+Evan Hubinger, who is a top researcher at Anthropic, warned in September that AI was advancing so quickly he believed there was a greater than 10% chance it could "kill all humans" within the next decade.
+When asked if the company considers any of its AI models to be too dangerous or unpredictable to release, Amodei said "no".
+Amodei was one of the leading tech executives, alongside OpenAI's Sam Altman and Alphabet's Sundar Pichai, who met Australian Prime Minister Anthony Albanese on the sidelines of the G20 summit in Florida on Sunday.
+It came after a wave of cyber-attacks targeted major Australian companies.
+"Humans must remain in control of this new technology. The world faces great uncertainty and challenges right now. This is one of them," Albanese told reporters.
+Amodei was last week named Time magazine's 2026 Person Of the Year.
+"More than anyone else, Amodei is the author of this dizzying moment", in the rapidly expanding capabilities of AI, the publication said.
+Also last week, Anthropic raised its assessment of catastrophic risks from automated AI research from "low" to "uncertain".
+The firm added that the risk of catastrophic harm from AI systems acting against human intentions has increased since a previous assessment in August, although it still classifies that risk as "low."
+In November, Anthropic became one of the most valuable public companies in the world after its shares began trading on the stock market.
+Despite swinging sharply since then, the company's share price is currently more than 40% higher than at their initial public offering (IPO), giving the firm a stock market value of almost $1.6tn (£1.24tn).
+Get our flagship newsletter with all the headlines you need to start the day. Sign up here.
+Related topics
+- Published9 September
+- Published10 September`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-14T04:45:19+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e107/live/14a09ba0-f76a-11f1-8ba1-7542c16ae33b.jpg",
+    readTime: 7,
+  },
+  {
+    id: "finish-it-all-up-trump-says-u-s-could-g-c0aa19e5",
+    title: "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+    titleJa: "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+    summaryJa: "Trump's remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill.",
+    bodyOriginal: `President Donald Trump said Sunday that the U.S. might go on the "offensive" against Iran while signaling he would veto a defense bill that comes with restrictions on U.S. military operations against Tehran.
+Speaking alongside Saudi Defense Minister Prince Khalid bin Salman in Doral, Florida, ahead of the Group of 20 summit, Trump said he would "have to" veto a defense bill that contains restrictions on military operations. "Because we may go offensive and just finish it all up," he said.
+The president did not announce a decision to resume strikes but called any effort to curtail military capabilities in the prolonged conflict "unpatriotic."
+"Why would the Democrats want us to lose a war that it's like impossible to lose?" he said.
+The remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill. Sen. Tammy Duckworth, D-Ill., told CBS' Face the Nation earlier Sunday that she wanted limits on offensive operations included in the defense bill and would vote against it without them.
+Trump signed a stopgap bill on Saturday that averted a government shutdown, which left out the amendments advocated by Democrats to end funding for offensive military actions against Iran.
+The House of Representatives had voted 213–208 on Thursday for a war-powers resolution directing Trump to withdraw U.S. forces involved in hostilities against Iran, unless authorized by Congress. Four Republicans joined in support of the resolution. The Trump administration has pushed back against the resolution, saying it would create "immediate, material risks to U.S. forces and missions, as well as those of our allies and partners."
+Trump's meeting with the Saudi defense minister came as Riyadh seeks to avert further escalation, according to a senior Saudi official cited by Axios, as the Iran-affiliated Houthi group targets energy and civil infrastructure in the Gulf country.
+Trump is also set to host Israel's new Prime Minister Gadi Eisenkot at his Mar-a-Lago resort this week, for talks expected to cover the ongoing war in the Middle East.
+Crossfire
+Iran's Islamic Revolutionary Guard Corps said Monday that they launched missiles and drones at a U.S. communications center at Kuwait's Ali Al Salem Air Base. In a statement carried by Iran's state news agency IRNA, the IRGC claimed that the attack destroyed the facility, which it said was used to control U.S. drones.
+Separately, the Kuwaiti Army said that its air defenses were responding to hostile drones, without identifying where the drones came from or whether the American base was hit. CNBC has reached out to the U.S. Central Command for comment.
+American forces continue to enforce a naval blockade of Iranian ports, as U.S. lawmakers seek to limit further offensive action without congressional approval.
+Diplomatic negotiations on a peace deal appear to have stalled as shipping traffic through the Strait of Hormuz, a critical route for world energy flows, has been substantially squeezed, keeping energy prices elevated.
+The U.K. Maritime Trade Operations, or UKMTO, reported Monday that a tanker was struck off the coast of Oman while navigating through the strait and caught fire onboard. That added to at least 10 known attacks on vessels in the Strait of Hormuz and the Gulf of Oman this month, according to posts by the agency.
+Iran's Revolutionary Guard Navy claimed Sunday that five tankers had struck mines and caught fire, raising its earlier tally of three. U.S. Central Command later disputed the claim, saying no vessels had struck mines in internationally recognized shipping lanes. "All primary transit routes through the strait were cleared of sea mines by U.S. forces earlier this year and remain clear today."
+Separately, the Joint Maritime Information Center said the reported mine strikes had not been confirmed, and it identified the Captain Leon as the tanker struck by an unidentified projectile near Oman on Friday and said its crew was safe.`,
+    bodyJa: `President Donald Trump said Sunday that the U.S. might go on the "offensive" against Iran while signaling he would veto a defense bill that comes with restrictions on U.S. military operations against Tehran.
+Speaking alongside Saudi Defense Minister Prince Khalid bin Salman in Doral, Florida, ahead of the Group of 20 summit, Trump said he would "have to" veto a defense bill that contains restrictions on military operations. "Because we may go offensive and just finish it all up," he said.
+The president did not announce a decision to resume strikes but called any effort to curtail military capabilities in the prolonged conflict "unpatriotic."
+"Why would the Democrats want us to lose a war that it's like impossible to lose?" he said.
+The remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill. Sen. Tammy Duckworth, D-Ill., told CBS' Face the Nation earlier Sunday that she wanted limits on offensive operations included in the defense bill and would vote against it without them.
+Trump signed a stopgap bill on Saturday that averted a government shutdown, which left out the amendments advocated by Democrats to end funding for offensive military actions against Iran.
+The House of Representatives had voted 213–208 on Thursday for a war-powers resolution directing Trump to withdraw U.S. forces involved in hostilities against Iran, unless authorized by Congress. Four Republicans joined in support of the resolution. The Trump administration has pushed back against the resolution, saying it would create "immediate, material risks to U.S. forces and missions, as well as those of our allies and partners."
+Trump's meeting with the Saudi defense minister came as Riyadh seeks to avert further escalation, according to a senior Saudi official cited by Axios, as the Iran-affiliated Houthi group targets energy and civil infrastructure in the Gulf country.
+Trump is also set to host Israel's new Prime Minister Gadi Eisenkot at his Mar-a-Lago resort this week, for talks expected to cover the ongoing war in the Middle East.
+Crossfire
+Iran's Islamic Revolutionary Guard Corps said Monday that they launched missiles and drones at a U.S. communications center at Kuwait's Ali Al Salem Air Base. In a statement carried by Iran's state news agency IRNA, the IRGC claimed that the attack destroyed the facility, which it said was used to control U.S. drones.
+Separately, the Kuwaiti Army said that its air defenses were responding to hostile drones, without identifying where the drones came from or whether the American base was hit. CNBC has reached out to the U.S. Central Command for comment.
+American forces continue to enforce a naval blockade of Iranian ports, as U.S. lawmakers seek to limit further offensive action without congressional approval.
+Diplomatic negotiations on a peace deal appear to have stalled as shipping traffic through the Strait of Hormuz, a critical route for world energy flows, has been substantially squeezed, keeping energy prices elevated.
+The U.K. Maritime Trade Operations, or UKMTO, reported Monday that a tanker was struck off the coast of Oman while navigating through the strait and caught fire onboard. That added to at least 10 known attacks on vessels in the Strait of Hormuz and the Gulf of Oman this month, according to posts by the agency.
+Iran's Revolutionary Guard Navy claimed Sunday that five tankers had struck mines and caught fire, raising its earlier tally of three. U.S. Central Command later disputed the claim, saying no vessels had struck mines in internationally recognized shipping lanes. "All primary transit routes through the strait were cleared of sea mines by U.S. forces earlier this year and remain clear today."
+Separately, the Joint Maritime Information Center said the reported mine strikes had not been confirmed, and it identified the Captain Leon as the tanker struck by an unidentified projectile near Oman on Friday and said its crew was safe.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+    publishedAt: "2026-12-14T04:25:20+00:00",
+    category: "エネルギー",
+    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "should-i-ask-my-family-to-pay-towards-ch-e6b0c82c",
+    title: "Should I ask my family to pay towards Christmas dinner?",
+    titleJa: "Should I ask my family to pay towards Christmas dinner?",
+    summaryJa: "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
+    bodyOriginal: `Should I ask my family to pay towards Christmas dinner?
+- Published
+Hosting friends and family at Christmas can be expensive, from stocking up on festive nibbles and drinks to preparing the big Yuletide meal.
+Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.
+Here, experts share their tips on how to broach the subject so you don't end up footing the whole bill and feeling resentful.
+1. Have the money conversation before anyone starts shopping
+There should be no stigma attached to asking people to share the cost of Christmas, given how many are struggling with the cost of living, says Jasmine Birtles, founder of MoneyMagpie, a personal finance website.
+However, she advises having the conversation long before anyone starts shopping.
+Agree a shared budget for Christmas dinner, or decide who will pay for what in terms of food and drink. But remember - asking everyone to contribute the same amount won't always be fair.
+"Keep contributions to what the poorest members of the party can manage," says Birtles, adding that if someone is struggling, consider letting it go. "Relationships are more important than money in the long run."
+Whitney Ainscough, a content creator from Liverpool, sparked debate recently after posting that she had charged her family for Christmas dinner for the past three years at £25 per adult and £15 per child.
+The 33-year-old says the contribution doesn't just cover the food, but also the electricity used to prepare the meal.
+"Nobody complains," she tells the BBC. "I love to host. They've got an invitation. If they're willing to pay, then why not?"
+2. Ask guests to bring a dish
+Some people find the idea of asking loved ones for cash a step too far, however.
+"It's not a restaurant," says Ashleigh Cox, 35, from Kent. "You're supposed to be hosting, it's Christmas."
+She does think it's important to contribute, however, and usually brings dessert when her parents host on Christmas Day.
+Many families spread costs this way, says money expert Martyn James. He thinks it works well because it makes people feel more "involved" in the big day.
+But he says it's important you all agree what you are bringing in advance, as "no-one wants a war over who made the best trifle or yule log".
+Are you already spending too much? Here's how to stop
+- Published7 days ago
+3. Use 'bill-splitting' apps
+If you are going to ask for cash contributions, it's worth asking guests to pay an agreed amount into your account before Christmas arrives. That way, you avoid having to pay the bill upfront and then wait months to be reimbursed.
+"One person can manage the shopping, but keep receipts and make the spending transparent," says Birtles.
+Alternatively, bill-splitting apps such as Splitwise or HyperJar can help groups work out who owes what "without awkward demands for cash", says James.
+"These can be set anonymously, so you aren't shaming any late payers. They are also great for Christmas drinks and events where certain friends or colleagues are adverse to getting a round in."
+Get in touch
+Will you be sharing the cost of Christmas dinner? What tips do you have for an affordable Christmas meal?`,
+    bodyJa: `Should I ask my family to pay towards Christmas dinner?
+- Published
+Hosting friends and family at Christmas can be expensive, from stocking up on festive nibbles and drinks to preparing the big Yuletide meal.
+Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.
+Here, experts share their tips on how to broach the subject so you don't end up footing the whole bill and feeling resentful.
+1. Have the money conversation before anyone starts shopping
+There should be no stigma attached to asking people to share the cost of Christmas, given how many are struggling with the cost of living, says Jasmine Birtles, founder of MoneyMagpie, a personal finance website.
+However, she advises having the conversation long before anyone starts shopping.
+Agree a shared budget for Christmas dinner, or decide who will pay for what in terms of food and drink. But remember - asking everyone to contribute the same amount won't always be fair.
+"Keep contributions to what the poorest members of the party can manage," says Birtles, adding that if someone is struggling, consider letting it go. "Relationships are more important than money in the long run."
+Whitney Ainscough, a content creator from Liverpool, sparked debate recently after posting that she had charged her family for Christmas dinner for the past three years at £25 per adult and £15 per child.
+The 33-year-old says the contribution doesn't just cover the food, but also the electricity used to prepare the meal.
+"Nobody complains," she tells the BBC. "I love to host. They've got an invitation. If they're willing to pay, then why not?"
+2. Ask guests to bring a dish
+Some people find the idea of asking loved ones for cash a step too far, however.
+"It's not a restaurant," says Ashleigh Cox, 35, from Kent. "You're supposed to be hosting, it's Christmas."
+She does think it's important to contribute, however, and usually brings dessert when her parents host on Christmas Day.
+Many families spread costs this way, says money expert Martyn James. He thinks it works well because it makes people feel more "involved" in the big day.
+But he says it's important you all agree what you are bringing in advance, as "no-one wants a war over who made the best trifle or yule log".
+Are you already spending too much? Here's how to stop
+- Published7 days ago
+3. Use 'bill-splitting' apps
+If you are going to ask for cash contributions, it's worth asking guests to pay an agreed amount into your account before Christmas arrives. That way, you avoid having to pay the bill upfront and then wait months to be reimbursed.
+"One person can manage the shopping, but keep receipts and make the spending transparent," says Birtles.
+Alternatively, bill-splitting apps such as Splitwise or HyperJar can help groups work out who owes what "without awkward demands for cash", says James.
+"These can be set anonymously, so you aren't shaming any late payers. They are also great for Christmas drinks and events where certain friends or colleagues are adverse to getting a round in."
+Get in touch
+Will you be sharing the cost of Christmas dinner? What tips do you have for an affordable Christmas meal?`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-14T00:01:45+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7a6/live/cfb1a900-f30c-11f1-88b9-059a8c8889e3.jpg",
+    readTime: 8,
+  },
+  {
     id: "u-s-disputes-iran-s-claim-that-five-oil-a8ed571e",
     title: "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
     titleJa: "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
@@ -2109,606 +2577,6 @@ Do you enjoy work socials, or avoid them?`,
     category: "マクロ経済",
     imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c4e3/live/16008720-f4b4-11f1-adce-d13ac0b54061.jpg",
     readTime: 10,
-  },
-  {
-    id: "lawmakers-slam-nvidia-ceo-jensen-huang-a-b06202cd",
-    title: "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
-    titleJa: "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
-    summaryJa: "Lawmakers on the House Intelligence Committee said they didn't like what they hard from Nvidia's Jensen Huang in his closed-door testimony.",
-    bodyOriginal: `Republican House lawmakers on Thursday slammed Nvidia CEO Jensen Huang after a closed-door, classified hearing on Capitol Hill.
-"I'm saddened by his answers," Rep. Pat Fallon, R-Texas, a member of the House Permanent Select Committee on Intelligence, which held the hearing, told reporters as it wrapped up. "I don't think he should be CEO."
-"I was hoping to come out of this and be less concerned, and I'm not less concerned," Rep. Dan Crenshaw, R-Texas, told reporters.
-Huang appeared before the committee as lawmakers hoped to get more answers in a classified setting about his relationship with suspected Chinese spy Alice Huang and the alleged diversion of his company's advanced artificial intelligence chips to China.
-But many said they left the hearing unsatisfied.
-"We still don't know precisely who Alice Huang is. She's called a spy. She had contact apparently with the MSS. The answer to that question is unknown," Rep. Jim Himes, D-Conn., the top Democrat on the House intelligence committee, told reporters, referring to China's spy agency, the Ministry of State Security.
-Thursday was Huang's third appearance before a congressional committee in 10 days, as lawmakers probe his affair with Alice Huang and the alleged diversion of advanced Nvidia chips to China via Megaspeed, the Singapore-based company that formerly employed. Alice Huang.
-"The previous hearings and what we just learned today show us two really important things. Number one, our ability to protect our supply chains, especially in this critical area of chips, is about as leaky as it can get," Himes said.
-Huang apologizes for affair
-In written testimony for the hearing, Huang acknowledged his affair with a suspected Chinese spy was "a serious personal mistake" that "reflected poor judgement about security."
-"So did my handling of my devices. I did not protect them the way the leader of a company like NVIDIA must. I have seen no evidence that they were compromised, but that is not the standard. The standard is that it should never have been a question. I should have been more careful," Huang wrote, according to a copy of the testimony obtained by CNBC.
-In his testimony, Huang also acknowledged he held security clearances in the past — a key point for lawmakers trying to determine what kind of national security secrets Huang might have had access to. In closed door and public testimony, Huang has been vague about whether he currently holds a security clearance and when he last held one.
-"I am working with my team to understand the processes by which they were obtained and maintained. We need to strengthen these processes, and we are committed to getting this right," Huang said.
-House Foreign Affairs Committee ranking member Gregory Meeks, D-N.Y., told MS NOW on Dec. 4 that Huang held a top-secret security clearance until November.
-Huang's written testimony also introduced a new program in which Nvidia would retain the ownership of AI systems used by smaller cloud providers that may have been allowing Chinese companies to rent access in violation of U.S. export controls.
-He said Nvidia planned to adopt an "end-to-end compliance business model" for smaller cloud providers that includes software chip tracking that the company calls Fleet Intelligence.
-"Under this model, NVIDIA will supply complete, integrated computer systems and retain ownership of them for their entire useful life, giving us visibility into where every system is and who is using it," Huang said. These providers would be required to disclose their end customers to Nvidia.
-It's a shift from his previous statements and Nvidia's traditional business model, in which it sells chips to computer makers that build servers to sell outright to the cloud providers, although Nvidia has experimented with alternative business models with chip financing. In July, Chief Financial Officer Colette Kress announced a program in which Nvidia would help finance smaller cloud providers to purchase Nvidia systems in exchange for revenue sharing.
-Huang said in testimony last week, when he appeared before lawmakers twice, that it is difficult to impose chip tracking on end users, but that Nvidia is trying. Nvidia's ownership of the chips could allow it to require the software it needs to track where its GPUs are.
-Lawmakers want answers on national security
-Huang, who in testimony before House committees last week said "I do not recall" nearly 140 times, and "I don't know" more than 120 times, faced new questions following the release of contradictory testimony from Nvidia general counsel Tim Teter, new federal criminal charges related to chip smuggling, and the company's disclosure of multiple government investigations.
-Rep. Raja Krishnamoorthi, a member of the House intelligence panel, said on CNBC's "Squawk Box" Thursday that he hoped for answers on what was said between Huang and Alice Huang, a former Megaspeed executive, about trade and national security secrets. Megaspeed is the Singapore-based company at the heart of the Huang scandal.
-He said he also wants to know whether Alice Huang might have sought to influence President Donald Trump's export control policy through the Nvidia CEO.
-"He was a close advisor to the president as well. That is an area of inquiry that I don't think has yielded a lot of answers at this point, and I think that we have to delve much more deeply into that and figure out what's the damage done from this whole affair to our national security," Krishnamoorthi said.
-— Seema Mody, Karen James Sloan and Irit Skulnik contributed to this report.`,
-    bodyJa: `Republican House lawmakers on Thursday slammed Nvidia CEO Jensen Huang after a closed-door, classified hearing on Capitol Hill.
-"I'm saddened by his answers," Rep. Pat Fallon, R-Texas, a member of the House Permanent Select Committee on Intelligence, which held the hearing, told reporters as it wrapped up. "I don't think he should be CEO."
-"I was hoping to come out of this and be less concerned, and I'm not less concerned," Rep. Dan Crenshaw, R-Texas, told reporters.
-Huang appeared before the committee as lawmakers hoped to get more answers in a classified setting about his relationship with suspected Chinese spy Alice Huang and the alleged diversion of his company's advanced artificial intelligence chips to China.
-But many said they left the hearing unsatisfied.
-"We still don't know precisely who Alice Huang is. She's called a spy. She had contact apparently with the MSS. The answer to that question is unknown," Rep. Jim Himes, D-Conn., the top Democrat on the House intelligence committee, told reporters, referring to China's spy agency, the Ministry of State Security.
-Thursday was Huang's third appearance before a congressional committee in 10 days, as lawmakers probe his affair with Alice Huang and the alleged diversion of advanced Nvidia chips to China via Megaspeed, the Singapore-based company that formerly employed. Alice Huang.
-"The previous hearings and what we just learned today show us two really important things. Number one, our ability to protect our supply chains, especially in this critical area of chips, is about as leaky as it can get," Himes said.
-Huang apologizes for affair
-In written testimony for the hearing, Huang acknowledged his affair with a suspected Chinese spy was "a serious personal mistake" that "reflected poor judgement about security."
-"So did my handling of my devices. I did not protect them the way the leader of a company like NVIDIA must. I have seen no evidence that they were compromised, but that is not the standard. The standard is that it should never have been a question. I should have been more careful," Huang wrote, according to a copy of the testimony obtained by CNBC.
-In his testimony, Huang also acknowledged he held security clearances in the past — a key point for lawmakers trying to determine what kind of national security secrets Huang might have had access to. In closed door and public testimony, Huang has been vague about whether he currently holds a security clearance and when he last held one.
-"I am working with my team to understand the processes by which they were obtained and maintained. We need to strengthen these processes, and we are committed to getting this right," Huang said.
-House Foreign Affairs Committee ranking member Gregory Meeks, D-N.Y., told MS NOW on Dec. 4 that Huang held a top-secret security clearance until November.
-Huang's written testimony also introduced a new program in which Nvidia would retain the ownership of AI systems used by smaller cloud providers that may have been allowing Chinese companies to rent access in violation of U.S. export controls.
-He said Nvidia planned to adopt an "end-to-end compliance business model" for smaller cloud providers that includes software chip tracking that the company calls Fleet Intelligence.
-"Under this model, NVIDIA will supply complete, integrated computer systems and retain ownership of them for their entire useful life, giving us visibility into where every system is and who is using it," Huang said. These providers would be required to disclose their end customers to Nvidia.
-It's a shift from his previous statements and Nvidia's traditional business model, in which it sells chips to computer makers that build servers to sell outright to the cloud providers, although Nvidia has experimented with alternative business models with chip financing. In July, Chief Financial Officer Colette Kress announced a program in which Nvidia would help finance smaller cloud providers to purchase Nvidia systems in exchange for revenue sharing.
-Huang said in testimony last week, when he appeared before lawmakers twice, that it is difficult to impose chip tracking on end users, but that Nvidia is trying. Nvidia's ownership of the chips could allow it to require the software it needs to track where its GPUs are.
-Lawmakers want answers on national security
-Huang, who in testimony before House committees last week said "I do not recall" nearly 140 times, and "I don't know" more than 120 times, faced new questions following the release of contradictory testimony from Nvidia general counsel Tim Teter, new federal criminal charges related to chip smuggling, and the company's disclosure of multiple government investigations.
-Rep. Raja Krishnamoorthi, a member of the House intelligence panel, said on CNBC's "Squawk Box" Thursday that he hoped for answers on what was said between Huang and Alice Huang, a former Megaspeed executive, about trade and national security secrets. Megaspeed is the Singapore-based company at the heart of the Huang scandal.
-He said he also wants to know whether Alice Huang might have sought to influence President Donald Trump's export control policy through the Nvidia CEO.
-"He was a close advisor to the president as well. That is an area of inquiry that I don't think has yielded a lot of answers at this point, and I think that we have to delve much more deeply into that and figure out what's the damage done from this whole affair to our national security," Krishnamoorthi said.
-— Seema Mody, Karen James Sloan and Irit Skulnik contributed to this report.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-    publishedAt: "2026-12-10T22:21:10+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "huang-says-nvidia-will-overhaul-chip-sal-1f654c30",
-    title: "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-    titleJa: "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-    summaryJa: "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-    bodyOriginal: `Huang says Nvidia will overhaul chip sales model amid smuggling concerns
-- Published
-Nvidia plans to overhaul how it supplies AI systems to overseas markets, retaining ownership and monitoring where its chips are used, chief executive Jensen Huang has told US lawmakers.
-"We are making a significant change in how we do business, to stop diversion and better protect our national security," Huang told the House Intelligence Committee on Thursday.
-The statement comes just days after he admitted in a public hearing that the firm's AI chips were smuggled into China, fuelling concerns over national security.
-In his prepared remarks, Huang also apologised for his affair with a woman suspected of being a Chinese spy, and for leaving his devices unmonitored with her in China.
-The biggest revelations of Jensen Huang's week in Washington
-- Published5 days ago
-China has denied allegations that the woman was a spy.
-Huang had stepped down from his job as CEO when his affairs came to light, but was reinstated to the top job just 11 days after leaving.
-Appearing for his third congressional grilling in little more than a week, Huang pledged to ensure Nvidia "does not do business with bad actors" and shared his plans to reduce Beijing's access to his company's chips.
-"Under this model, Nvidia will supply complete, integrated computer systems and retain ownership of them for their entire useful life, giving us visibility into where every system is and who is using it," Huang told members of the House Select Committee on Intelligence in a closed-door, classified briefing.
-Nvidia is at the centre of the AI revolution, with its microchips used to power the technology. The US government has barred the sale of the firm's most advanced chips to entities in China, but Nvidia does sell its chips to legitimate customers, who in some cases appear to have sold them on.
-The overhaul plans shared by Huang are designed to address concerns that Nvidia chips have been redirected to China through intermediary companies.
-"Recent reporting appears to confirm that, regrettably, Nvidia chips have been diverted to China," Huang said in the statement. "The supply chain for chips and computers is vast and complex. That complexity explains how diversion happens. It does not excuse it."
-Nvidia will also in future share intelligence with the US government "to detect unauthorised end use", he told lawmakers.
-US authorities have been investigating Megaspeed, the biggest buyer of Nvidia chips in South East Asia, since 2024 over suspicions it had helped to ship Nvidia's advanced chips to China.
-He previously said Nvidia employees had carried out site visits in Malaysia, where Megaspeed had data centre operations, and had found no evidence of chips being rerouted.
-Nevertheless reports have suggested, and Huang has conceded, that Nvidia chips have made their way to China.
-In addition to his comments about chips, Huang also apologised for what he described as his "poor judgement" in taking electronic devices to China in a potential security breach.
-"I did not protect them the way the leader of a company like NVIDIA must," the tech billionaire said of his electronic devices. "I have seen no evidence that they were compromised, but that is not the standard."
-"The standard is that it should never have been a question. I should have been more careful," he went on to say.
-It is the first time Huang has apologised for the potential security breach that came to light last week when he was on Capitol Hill publicly testifying about chip smuggling and his extramarital affairs.
-Congressional scrutiny of the Nvidia scandal is set to intesify in the coming weeks.
-Next week, Commerce Secretary Howard Lutnick, whose handling of Nvidia export licences has drawn scrutiny, is scheduled to testify before the Senate Banking Committee.
-Lawmakers are also considering issuing subpoenas to the company's board next year.
-Related topics
-- Published1 December
-- Published7 days ago`,
-    bodyJa: `Huang says Nvidia will overhaul chip sales model amid smuggling concerns
-- Published
-Nvidia plans to overhaul how it supplies AI systems to overseas markets, retaining ownership and monitoring where its chips are used, chief executive Jensen Huang has told US lawmakers.
-"We are making a significant change in how we do business, to stop diversion and better protect our national security," Huang told the House Intelligence Committee on Thursday.
-The statement comes just days after he admitted in a public hearing that the firm's AI chips were smuggled into China, fuelling concerns over national security.
-In his prepared remarks, Huang also apologised for his affair with a woman suspected of being a Chinese spy, and for leaving his devices unmonitored with her in China.
-The biggest revelations of Jensen Huang's week in Washington
-- Published5 days ago
-China has denied allegations that the woman was a spy.
-Huang had stepped down from his job as CEO when his affairs came to light, but was reinstated to the top job just 11 days after leaving.
-Appearing for his third congressional grilling in little more than a week, Huang pledged to ensure Nvidia "does not do business with bad actors" and shared his plans to reduce Beijing's access to his company's chips.
-"Under this model, Nvidia will supply complete, integrated computer systems and retain ownership of them for their entire useful life, giving us visibility into where every system is and who is using it," Huang told members of the House Select Committee on Intelligence in a closed-door, classified briefing.
-Nvidia is at the centre of the AI revolution, with its microchips used to power the technology. The US government has barred the sale of the firm's most advanced chips to entities in China, but Nvidia does sell its chips to legitimate customers, who in some cases appear to have sold them on.
-The overhaul plans shared by Huang are designed to address concerns that Nvidia chips have been redirected to China through intermediary companies.
-"Recent reporting appears to confirm that, regrettably, Nvidia chips have been diverted to China," Huang said in the statement. "The supply chain for chips and computers is vast and complex. That complexity explains how diversion happens. It does not excuse it."
-Nvidia will also in future share intelligence with the US government "to detect unauthorised end use", he told lawmakers.
-US authorities have been investigating Megaspeed, the biggest buyer of Nvidia chips in South East Asia, since 2024 over suspicions it had helped to ship Nvidia's advanced chips to China.
-He previously said Nvidia employees had carried out site visits in Malaysia, where Megaspeed had data centre operations, and had found no evidence of chips being rerouted.
-Nevertheless reports have suggested, and Huang has conceded, that Nvidia chips have made their way to China.
-In addition to his comments about chips, Huang also apologised for what he described as his "poor judgement" in taking electronic devices to China in a potential security breach.
-"I did not protect them the way the leader of a company like NVIDIA must," the tech billionaire said of his electronic devices. "I have seen no evidence that they were compromised, but that is not the standard."
-"The standard is that it should never have been a question. I should have been more careful," he went on to say.
-It is the first time Huang has apologised for the potential security breach that came to light last week when he was on Capitol Hill publicly testifying about chip smuggling and his extramarital affairs.
-Congressional scrutiny of the Nvidia scandal is set to intesify in the coming weeks.
-Next week, Commerce Secretary Howard Lutnick, whose handling of Nvidia export licences has drawn scrutiny, is scheduled to testify before the Senate Banking Committee.
-Lawmakers are also considering issuing subpoenas to the company's board next year.
-Related topics
-- Published1 December
-- Published7 days ago`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-10T21:17:19+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg",
-    readTime: 10,
-  },
-  {
-    id: "trump-cyber-director-nominee-kirsten-dav-779dff2a",
-    title: "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
-    titleJa: "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
-    summaryJa: "Kirsten Davies, the nominee to be the top U.S. cybersecurity official, sounded the alarm at her confirmation hearing on threats.",
-    bodyOriginal: `President Donald Trump's nominee for cyber director, Kirsten Davies, on Thursday told senators at her confirmation hearing that the country has "not seen" the level of threats it now faces "ever in history."
-The warning from Davies, the Department of Defense chief information officer, comes as the U.S. faces a massive influx of artificial intelligence-driven cyberattacks that threaten everything from national security to the financial system.
-"I've been doing this for the last 20 years. I think that we have not seen the level of threats that we are seeing right now ever in history," Davies said while under questioning from Sen. Andy Kim, D-N.J. "We have never seen this before."
-Davies would replace Sean Cairncross if she is confirmed in the role. Cairncross, who was reportedly fired after a series of tech outages disrupted banks, flights and communications systems, was a lawyer and political operative before being confirmed as cyber director in 2025.
-Davies would bring a breadth of experience to the role if confirmed, previously serving as the chief information security officer at Unilever, Estée Lauder and Barclays prior to her service in the Pentagon. She was also the founder and CEO of the Institute for Cyber.
-Other members of the panel were similarly concerned about the state of the cybersecurity crisis. Sen. Elissa Slotkin, D-Mich., pressed Davies about the possibility of a "major 9/11-style cyberattack."
-Davies said she is "not sure about a 9/11-style attack," but thinks the "likelihood is higher because we've seen the data showing we have increased attacks and increased capabilities."
-Pressed by Slotkin about the need for increased funding for cybersecurity, Davies vowed to work "directly across interagency and with [the Office of Management and Budget] to assess the level of resourcing, budgeting and all of this."`,
-    bodyJa: `President Donald Trump's nominee for cyber director, Kirsten Davies, on Thursday told senators at her confirmation hearing that the country has "not seen" the level of threats it now faces "ever in history."
-The warning from Davies, the Department of Defense chief information officer, comes as the U.S. faces a massive influx of artificial intelligence-driven cyberattacks that threaten everything from national security to the financial system.
-"I've been doing this for the last 20 years. I think that we have not seen the level of threats that we are seeing right now ever in history," Davies said while under questioning from Sen. Andy Kim, D-N.J. "We have never seen this before."
-Davies would replace Sean Cairncross if she is confirmed in the role. Cairncross, who was reportedly fired after a series of tech outages disrupted banks, flights and communications systems, was a lawyer and political operative before being confirmed as cyber director in 2025.
-Davies would bring a breadth of experience to the role if confirmed, previously serving as the chief information security officer at Unilever, Estée Lauder and Barclays prior to her service in the Pentagon. She was also the founder and CEO of the Institute for Cyber.
-Other members of the panel were similarly concerned about the state of the cybersecurity crisis. Sen. Elissa Slotkin, D-Mich., pressed Davies about the possibility of a "major 9/11-style cyberattack."
-Davies said she is "not sure about a 9/11-style attack," but thinks the "likelihood is higher because we've seen the data showing we have increased attacks and increased capabilities."
-Pressed by Slotkin about the need for increased funding for cybersecurity, Davies vowed to work "directly across interagency and with [the Office of Management and Budget] to assess the level of resourcing, budgeting and all of this."`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
-    publishedAt: "2026-12-10T21:14:53+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 5,
-  },
-  {
-    id: "skydance-strikes-exclusive-partnership-w-00b4fe52",
-    title: "Skydance strikes exclusive partnership with James Cameron’s Lightstorm",
-    titleJa: "Skydance strikes exclusive partnership with James Cameron’s Lightstorm",
-    summaryJa: "Under the agreement, Cameron will write and produce film and television and will direct what Skydance called two \"event-scale theatrical tentpoles.\"",
-    bodyOriginal: `Skydance said Thursday it has inked an exclusive partnership with James Cameron and his production business Lightstorm.
-Under the agreement, Cameron will write and produce film and television and will direct what Skydance called two "event-scale theatrical tentpoles." The deal will bring one of Hollywood's most innovative and commercially successful filmmakers into the Skydance fold as co-CEO and Chairman David Ellison sets out an ambitious film and TV strategy.
-The agreement also gives the director behind films such as "Titanic," "The Terminator" and "Avatar" access to Skydance's film and TV distribution network, both in theaters and on streamers HBO Max and Paramount+. Skydance is the company that resulted from Paramount Skydance's acquisition of Warner Bros. Discovery, which was finalized in October.
-Cameron said that he has a "great working relationship and longstanding friendship" with Ellison, and that the two have been talking about a partnership for a long time.
-"What he plans to do is unlike anything in my lifetime, and I want to be a part of it. I believe it will be a creative and technical environment in which my storytelling will thrive," Cameron said in a statement.
-Notably, Cameron publicly supported Skydance's bid for Warner Bros. Discovery as many in Hollywood said it could harm creatives in the film and TV business.
-Skydance's announcement noted Cameron's commitment to using innovative tools in his films, such as advances in stereoscopic 3D technology used in "Avatar." It also pointed to Lightstorm's current work to develop artificial intelligence tools for production and visual effects.
-"[Ellison] and I share a vision of using technology to serve actors and artists, and preserve their centrality in the filmmaking process, while resourcing rising film-makers to expand the scope of their vision. I've never feared change, but always embraced it, and believe the future is full of promise if you take it head on," Cameron said.
-Under Ellison and co-CEO Ynon Kreiz, Skydance has committed to releasing at least 30 films into theaters annually in 2027 and 2028 and at least 32 films annually in 2029, 2030 and 2031.
-Shares of Skydance were up about 8% Thursday, having gained prior to the Cameron announcement.`,
-    bodyJa: `Skydance said Thursday it has inked an exclusive partnership with James Cameron and his production business Lightstorm.
-Under the agreement, Cameron will write and produce film and television and will direct what Skydance called two "event-scale theatrical tentpoles." The deal will bring one of Hollywood's most innovative and commercially successful filmmakers into the Skydance fold as co-CEO and Chairman David Ellison sets out an ambitious film and TV strategy.
-The agreement also gives the director behind films such as "Titanic," "The Terminator" and "Avatar" access to Skydance's film and TV distribution network, both in theaters and on streamers HBO Max and Paramount+. Skydance is the company that resulted from Paramount Skydance's acquisition of Warner Bros. Discovery, which was finalized in October.
-Cameron said that he has a "great working relationship and longstanding friendship" with Ellison, and that the two have been talking about a partnership for a long time.
-"What he plans to do is unlike anything in my lifetime, and I want to be a part of it. I believe it will be a creative and technical environment in which my storytelling will thrive," Cameron said in a statement.
-Notably, Cameron publicly supported Skydance's bid for Warner Bros. Discovery as many in Hollywood said it could harm creatives in the film and TV business.
-Skydance's announcement noted Cameron's commitment to using innovative tools in his films, such as advances in stereoscopic 3D technology used in "Avatar." It also pointed to Lightstorm's current work to develop artificial intelligence tools for production and visual effects.
-"[Ellison] and I share a vision of using technology to serve actors and artists, and preserve their centrality in the filmmaking process, while resourcing rising film-makers to expand the scope of their vision. I've never feared change, but always embraced it, and believe the future is full of promise if you take it head on," Cameron said.
-Under Ellison and co-CEO Ynon Kreiz, Skydance has committed to releasing at least 30 films into theaters annually in 2027 and 2028 and at least 32 films annually in 2029, 2030 and 2031.
-Shares of Skydance were up about 8% Thursday, having gained prior to the Cameron announcement.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html",
-    publishedAt: "2026-12-10T20:48:22+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 6,
-  },
-  {
-    id: "nvidia-s-china-problem-a-map-through-the-b00d47d9",
-    title: "Nvidia’s China problem: A map through the indictments",
-    titleJa: "Nvidia’s China problem: A map through the indictments",
-    summaryJa: "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijing that sent shockwaves across markets and the tech industry.",
-    bodyOriginal: `Skip Navigation
-Markets
-Pre-Markets
-U.S. Markets
-Currencies
-Prediction Markets
-Cryptocurrency
-Futures & Commodities
-Bonds
-Funds & ETFs
-Business
-Economy
-Finance
-Health & Science
-Media
-Real Estate
-Energy
-Climate
-Transportation
-Investigations
-Industrials
-Retail
-Wealth
-Sports
-Life
-Small Business
-Investing
-Personal Finance
-Fintech
-Financial Advisors
-Options Action
-ETF Street
-Buffett Archive
-Earnings
-Trader Talk
-Tech
-Cybersecurity
-AI
-Enterprise
-Internet
-Media
-Mobile
-Social Media
-CNBC Disruptor 50
-Tech Guide
-Politics & Policy
-White House
-Policy
-Defense
-Congress
-Expanding Opportunity
-Video
-Latest Video
-Full Episodes
-Livestream
-Live Audio
-Live TV Schedule
-CNBC Podcasts
-CEO Interviews
-CNBC Documentaries
-Digital Originals
-Watchlist
-Investing Club
-Trust Portfolio
-Analysis
-Trade Alerts
-Meeting Videos
-Homestretch
-Jim's Columns
-Education
-Subscribe
-PRO
-Pro News
-Josh Brown
-Mike Santoli
-Calls of the Day
-My Portfolio
-Livestream
-Full Episodes
-Stock Screener
-Market Forecast
-Options Investing
-Chart Investing
-Subscribe
-Livestream
-Menu
-Make It
-select
-USA
-INTL
-Livestream
-Search quotes, news & videos
-Livestream
-Watchlist
-SIGN IN
-Create free account
-Markets
-Business
-Investing
-Tech
-Politics & Policy
-Video
-Watchlist
-Investing Club
-PRO
-Livestream
-Menu`,
-    bodyJa: `Skip Navigation
-Markets
-Pre-Markets
-U.S. Markets
-Currencies
-Prediction Markets
-Cryptocurrency
-Futures & Commodities
-Bonds
-Funds & ETFs
-Business
-Economy
-Finance
-Health & Science
-Media
-Real Estate
-Energy
-Climate
-Transportation
-Investigations
-Industrials
-Retail
-Wealth
-Sports
-Life
-Small Business
-Investing
-Personal Finance
-Fintech
-Financial Advisors
-Options Action
-ETF Street
-Buffett Archive
-Earnings
-Trader Talk
-Tech
-Cybersecurity
-AI
-Enterprise
-Internet
-Media
-Mobile
-Social Media
-CNBC Disruptor 50
-Tech Guide
-Politics & Policy
-White House
-Policy
-Defense
-Congress
-Expanding Opportunity
-Video
-Latest Video
-Full Episodes
-Livestream
-Live Audio
-Live TV Schedule
-CNBC Podcasts
-CEO Interviews
-CNBC Documentaries
-Digital Originals
-Watchlist
-Investing Club
-Trust Portfolio
-Analysis
-Trade Alerts
-Meeting Videos
-Homestretch
-Jim's Columns
-Education
-Subscribe
-PRO
-Pro News
-Josh Brown
-Mike Santoli
-Calls of the Day
-My Portfolio
-Livestream
-Full Episodes
-Stock Screener
-Market Forecast
-Options Investing
-Chart Investing
-Subscribe
-Livestream
-Menu
-Make It
-select
-USA
-INTL
-Livestream
-Search quotes, news & videos
-Livestream
-Watchlist
-SIGN IN
-Create free account
-Markets
-Business
-Investing
-Tech
-Politics & Policy
-Video
-Watchlist
-Investing Club
-PRO
-Livestream
-Menu`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
-    publishedAt: "2026-12-10T17:31:32+00:00",
-    category: "エネルギー",
-    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
-    readTime: 3,
-  },
-  {
-    id: "iceland-supermarket-bought-jet-before-bo-bd3fe42b",
-    title: "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
-    titleJa: "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
-    summaryJa: "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar.",
-    bodyOriginal: `Iceland supermarket bought jet before boss was made UK cost-of-living champion
-- Published
-Supermarket chain Iceland splashed out on a private jet shortly before its boss was made the UK government's cost-of-living champion.
-The aircraft, which had a list price of $46m (£35m) in the second quarter of 2025, was bought in December last year, and is due to be delivered by August next year, according to a Companies House filing, external.
-The purchase was made before Iceland boss Lord Richard Walker was appointed Sir Keir Starmer's cost-of-living tsar, external in February.
-Iceland said the jet was "simply a replacement", adding that it had been using executive jets for 40 years.
-The Companies House filing, as first reported by the Financial Times, external, revealed that the jet was a Bombardier Global 5500 aircraft.
-Iceland declined to say how much it paid for the jet, or its running costs.
-However, companies normally negotiate a discount on the list price, and annual operating costs are usually about $5m, or an hourly cost of $12,000, according to Global Air, external.
-Iceland said it had more than 1,000 UK stores, and products supplied to 70 locations worldwide.
-"As our international business grows, we keep the most cost-effective and practical travel options for our senior team under review," the spokesperson said.
-Environmental campaign groups including Oxfam, external and Greenpeace, external have criticised the use of private jets, arguing they create disproportionate greenhouse gas emissions, and that the people most affected by climate change are the ones least likely to be using their own jets, or fly at all.
-However, bosses such as Fraser's Group's Mike Ashley have defended flying to work by helicopter and private plane, with Ashley arguing in a 2016 BBC interview that "it's a reality".
-"When people say 'Oh, be real' - that's how I travel," he said. "I do like to go by private plane because it saves a lot of time, and it's very efficient."
-When Lord Walker was appointed cost-of-living champion, the UK government said he had been a "social advocate" in creating the Iceland Food Club, which provides interest free credit for Iceland purchases.
-He is also chair of Iceland Foods Charitable Foundation, which has raised more than £39m in donations for the causes it supports.
-Lord Walker quit the cost-of-living role in July 2026 after Sir Keir stepped down as prime minister.`,
-    bodyJa: `Iceland supermarket bought jet before boss was made UK cost-of-living champion
-- Published
-Supermarket chain Iceland splashed out on a private jet shortly before its boss was made the UK government's cost-of-living champion.
-The aircraft, which had a list price of $46m (£35m) in the second quarter of 2025, was bought in December last year, and is due to be delivered by August next year, according to a Companies House filing, external.
-The purchase was made before Iceland boss Lord Richard Walker was appointed Sir Keir Starmer's cost-of-living tsar, external in February.
-Iceland said the jet was "simply a replacement", adding that it had been using executive jets for 40 years.
-The Companies House filing, as first reported by the Financial Times, external, revealed that the jet was a Bombardier Global 5500 aircraft.
-Iceland declined to say how much it paid for the jet, or its running costs.
-However, companies normally negotiate a discount on the list price, and annual operating costs are usually about $5m, or an hourly cost of $12,000, according to Global Air, external.
-Iceland said it had more than 1,000 UK stores, and products supplied to 70 locations worldwide.
-"As our international business grows, we keep the most cost-effective and practical travel options for our senior team under review," the spokesperson said.
-Environmental campaign groups including Oxfam, external and Greenpeace, external have criticised the use of private jets, arguing they create disproportionate greenhouse gas emissions, and that the people most affected by climate change are the ones least likely to be using their own jets, or fly at all.
-However, bosses such as Fraser's Group's Mike Ashley have defended flying to work by helicopter and private plane, with Ashley arguing in a 2016 BBC interview that "it's a reality".
-"When people say 'Oh, be real' - that's how I travel," he said. "I do like to go by private plane because it saves a lot of time, and it's very efficient."
-When Lord Walker was appointed cost-of-living champion, the UK government said he had been a "social advocate" in creating the Iceland Food Club, which provides interest free credit for Iceland purchases.
-He is also chair of Iceland Foods Charitable Foundation, which has raised more than £39m in donations for the causes it supports.
-Lord Walker quit the cost-of-living role in July 2026 after Sir Keir stepped down as prime minister.`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-10T14:17:21+00:00",
-    category: "エネルギー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d31e/live/e363a8a0-f4a0-11f1-8195-9b194497d3ab.jpg",
-    readTime: 6,
-  },
-  {
-    id: "hargreaves-lansdown-customers-struggle-t-a3d602e4",
-    title: "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
-    titleJa: "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
-    summaryJa: "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.",
-    bodyOriginal: `Hargreaves Lansdown customers struggle to access checking service after cyber-attack
-- Published
-Hargreaves Lansdown customers affected by a cyber-attack on the investment platform say they are "extremely worried" and struggling to access extra protections offered by the firm.
-Speaking to the BBC's Your Voice, Tracey Norton, in Lincoln, said she felt "very exposed" after she was told hackers could have details like her date of birth and national insurance number.
-Others said the link to a credit and identity monitoring service provided in an email for affected clients did not work, with many who tried it several times locked out and told to retry in seven days.
-The firm said the incident, disclosed on Wednesday, had been "contained and resolved" with "no ongoing unauthorised access".
-They added that money and investments were "safe" and the investment firm had found "no evidence" that "bank account details, copies of identity documents or client passwords" had been stolen.
-However, personal details such as names and contact information as well as account information including balances of holdings have been obtained.
-Hargreaves Lansdown, based in Bristol, is the UK's largest direct-to-consumer investment platform, used by people to buy and sell investments such as shares. According to its website, it is used by more than two million customers.
-It is not yet known how hackers were able to access the details, though reports that it was through an AI chatbot for Hargreaves Lansdown were incorrect, the company said.
-'Brushed off' with a link
-Affected customers were sent an email from the company outlining details of the cyber-attack, and also provided with a link for "free access" to TrueIdentity, an "online credit and identity monitoring service provided by TransUnion", a consumer credit reference agency.
-It said the service would provide "monitoring alerts" and "email notifications of any changes to your credit file".
-Tony from Winchester told the BBC he received the email but found the system would not let him apply for a TrueIdentity account on either Wednesday or early on Thursday, and "only got a chatbot" when he tried to contact Hargreaves Lansdown over the phone.
-"I am very worried, and I feel Hargreaves Lansdown has brushed me off with a link and a sorry at the end of their email," he said.
-George Henderson in Norwich similarly said he had trouble accessing the link for further protections, only getting "so far before it would crash".
-"Now it's locked me out for too many failed attempts, and I must wait for 7 days to try again.
-"This isn't good enough."
-A TransUnion spokesperson said: "We are currently experiencing an increased demand for some of our TrueIdentity services, which has impacted the availability of our website and online registration of this service for some consumers."
-"Our teams are working to restore normal service as quickly and safely as possible, and we are doing everything we can to minimise disruption."
-Hargreaves Lansdown said there had been some issues with the volume of enquiries but suggested these should be easing and suggested customers contact the firm at uktrueidentity@transunion.com.
-Dr. Luís Costa, research lead at global cybersecurity company Surfshark said - as with many cyber-attacks - the main risk for affected customers was "not necessarily" the breach itself, but "the scams that may follow".
-Customers should be particularly cautious of anyone claiming to be from Hargreaves Lansdown asking them to "verify account details, reset passwords or move money" he said.
-"Anyone affected should enable two-factor authentication, change any reused passwords and keep an eye out for unexpected account activity.
-"If you're contacted unexpectedly, don't click links or use phone numbers provided in the message. Go directly to the official website or app instead," he said.
-Alex Greenland, chief executive and co-founder of Epi Security said it was therefore "not ideal" that Hagreaves Lansdown had provided its free identity protection link in an email, rather than on its main website.
-He suggested using a "good link checker" no matter "how convincing and official the email sounds or the apparent sender".
-Tracey Norton told the BBC despite the email she felt "at risk" and did not feel that Hargreaves Lansdown had done enough to make affected clients feel at ease.
-"They are providing little detail or reassurance about what could happen next," she said.
-Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.`,
-    bodyJa: `Hargreaves Lansdown customers struggle to access checking service after cyber-attack
-- Published
-Hargreaves Lansdown customers affected by a cyber-attack on the investment platform say they are "extremely worried" and struggling to access extra protections offered by the firm.
-Speaking to the BBC's Your Voice, Tracey Norton, in Lincoln, said she felt "very exposed" after she was told hackers could have details like her date of birth and national insurance number.
-Others said the link to a credit and identity monitoring service provided in an email for affected clients did not work, with many who tried it several times locked out and told to retry in seven days.
-The firm said the incident, disclosed on Wednesday, had been "contained and resolved" with "no ongoing unauthorised access".
-They added that money and investments were "safe" and the investment firm had found "no evidence" that "bank account details, copies of identity documents or client passwords" had been stolen.
-However, personal details such as names and contact information as well as account information including balances of holdings have been obtained.
-Hargreaves Lansdown, based in Bristol, is the UK's largest direct-to-consumer investment platform, used by people to buy and sell investments such as shares. According to its website, it is used by more than two million customers.
-It is not yet known how hackers were able to access the details, though reports that it was through an AI chatbot for Hargreaves Lansdown were incorrect, the company said.
-'Brushed off' with a link
-Affected customers were sent an email from the company outlining details of the cyber-attack, and also provided with a link for "free access" to TrueIdentity, an "online credit and identity monitoring service provided by TransUnion", a consumer credit reference agency.
-It said the service would provide "monitoring alerts" and "email notifications of any changes to your credit file".
-Tony from Winchester told the BBC he received the email but found the system would not let him apply for a TrueIdentity account on either Wednesday or early on Thursday, and "only got a chatbot" when he tried to contact Hargreaves Lansdown over the phone.
-"I am very worried, and I feel Hargreaves Lansdown has brushed me off with a link and a sorry at the end of their email," he said.
-George Henderson in Norwich similarly said he had trouble accessing the link for further protections, only getting "so far before it would crash".
-"Now it's locked me out for too many failed attempts, and I must wait for 7 days to try again.
-"This isn't good enough."
-A TransUnion spokesperson said: "We are currently experiencing an increased demand for some of our TrueIdentity services, which has impacted the availability of our website and online registration of this service for some consumers."
-"Our teams are working to restore normal service as quickly and safely as possible, and we are doing everything we can to minimise disruption."
-Hargreaves Lansdown said there had been some issues with the volume of enquiries but suggested these should be easing and suggested customers contact the firm at uktrueidentity@transunion.com.
-Dr. Luís Costa, research lead at global cybersecurity company Surfshark said - as with many cyber-attacks - the main risk for affected customers was "not necessarily" the breach itself, but "the scams that may follow".
-Customers should be particularly cautious of anyone claiming to be from Hargreaves Lansdown asking them to "verify account details, reset passwords or move money" he said.
-"Anyone affected should enable two-factor authentication, change any reused passwords and keep an eye out for unexpected account activity.
-"If you're contacted unexpectedly, don't click links or use phone numbers provided in the message. Go directly to the official website or app instead," he said.
-Alex Greenland, chief executive and co-founder of Epi Security said it was therefore "not ideal" that Hagreaves Lansdown had provided its free identity protection link in an email, rather than on its main website.
-He suggested using a "good link checker" no matter "how convincing and official the email sounds or the apparent sender".
-Tracey Norton told the BBC despite the email she felt "at risk" and did not feel that Hargreaves Lansdown had done enough to make affected clients feel at ease.
-"They are providing little detail or reassurance about what could happen next," she said.
-Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-10T13:26:22+00:00",
-    category: "金融政策",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f3a9/live/b75a9070-f49b-11f1-9cf6-916ee17e48f6.jpg",
-    readTime: 10,
-  },
-  {
-    id: "royal-mail-six-day-delivery-duty-may-nee-21bf81f2",
-    title: "Royal Mail six-day delivery duty may need to change, regulator says",
-    titleJa: "Royal Mail six-day delivery duty may need to change, regulator says",
-    summaryJa: "Royal Mail must currently deliver letters to UK addresses six days a week under its  Universal Service Obligation.",
-    bodyOriginal: `Royal Mail six-day delivery duty may need to change, regulator says
-- Published
-The chairman of postal regulator Ofcom has suggested changes could be needed to the rules governing Royal Mail, which could mean altering its obligation to deliver letters six days a week.
-In a letter to MPs on the Business Committee, Sir Ian Cheshire said "it may become necessary to consider further substantial changes to the nature of the universal service".
-Royal Mail is currently obliged to deliver letters to UK addresses six days a week under the Universal Service Obligation (USO), which is a set of laws governing the firm.
-Sir Ian said the changes reflected a declining letter market as consumers and businesses switch to digital alternatives.
-Any changes to the USO would have to be decided by the government and Parliament, Ofcom said.
-International Distribution Services (IDS) - Royal Mail's parent company - was bought last year by Czech billionaire Daniel Kretinsky.
-Since then the postal service has sought to restructure aspects of the USO.
-In July last year, the regulator allowed a change to the USO permitting Royal Mail to deliver second-class mail on alternate weekdays.
-In Royal Mail's latest quality-of-service report, external, it said 87.2% of second class letters were delivered within three working days in the three months to the end of September, which is less than its ultimate target of 95%.
-For first class post, 82.5% was delivered within the next working day, below its target of 90%.
-"Discussions about service quality must be considered within the broader context of the sustainability of the universal service," said Cheshire.
-"Consumers need both a reliable service today and a sustainable universal service for the future," he added.
-Only three-quarters of first class mail delivered on time
-- Published29 May
-Royal Mail plans to cut 2,500 jobs
-- Published7 October
-His views were addressed in a letter to Liam Byrne, the chair of the Business Committee, which has previously been critical of the postal firm's delivery record.
-"Royal Mail must now demonstrate that it can translate the reformed regulatory requirements that Ofcom has put in place," Cheshire wrote.
-But he acknowledged that lower letter volumes and the growing number of postal addresses has "fundamentally altered the economics of delivering a nationwide postal service".
-Byrne said while he understood the operating environment had changed, "it is not an excuse for failing to innovate and compete and improve".
-An Ofcom spokesperson said: "Progress is now being made, but the real issue at hand is how long it's taking Royal Mail to deliver its improvement plan and implement the universal service reforms we enabled over a year ago.
-"We're clear that any further changes to Royal Mail's obligations – or to our powers – would be a matter for government and Parliament."
-Related topics
-- Published1 September 2025`,
-    bodyJa: `Royal Mail six-day delivery duty may need to change, regulator says
-- Published
-The chairman of postal regulator Ofcom has suggested changes could be needed to the rules governing Royal Mail, which could mean altering its obligation to deliver letters six days a week.
-In a letter to MPs on the Business Committee, Sir Ian Cheshire said "it may become necessary to consider further substantial changes to the nature of the universal service".
-Royal Mail is currently obliged to deliver letters to UK addresses six days a week under the Universal Service Obligation (USO), which is a set of laws governing the firm.
-Sir Ian said the changes reflected a declining letter market as consumers and businesses switch to digital alternatives.
-Any changes to the USO would have to be decided by the government and Parliament, Ofcom said.
-International Distribution Services (IDS) - Royal Mail's parent company - was bought last year by Czech billionaire Daniel Kretinsky.
-Since then the postal service has sought to restructure aspects of the USO.
-In July last year, the regulator allowed a change to the USO permitting Royal Mail to deliver second-class mail on alternate weekdays.
-In Royal Mail's latest quality-of-service report, external, it said 87.2% of second class letters were delivered within three working days in the three months to the end of September, which is less than its ultimate target of 95%.
-For first class post, 82.5% was delivered within the next working day, below its target of 90%.
-"Discussions about service quality must be considered within the broader context of the sustainability of the universal service," said Cheshire.
-"Consumers need both a reliable service today and a sustainable universal service for the future," he added.
-Only three-quarters of first class mail delivered on time
-- Published29 May
-Royal Mail plans to cut 2,500 jobs
-- Published7 October
-His views were addressed in a letter to Liam Byrne, the chair of the Business Committee, which has previously been critical of the postal firm's delivery record.
-"Royal Mail must now demonstrate that it can translate the reformed regulatory requirements that Ofcom has put in place," Cheshire wrote.
-But he acknowledged that lower letter volumes and the growing number of postal addresses has "fundamentally altered the economics of delivering a nationwide postal service".
-Byrne said while he understood the operating environment had changed, "it is not an excuse for failing to innovate and compete and improve".
-An Ofcom spokesperson said: "Progress is now being made, but the real issue at hand is how long it's taking Royal Mail to deliver its improvement plan and implement the universal service reforms we enabled over a year ago.
-"We're clear that any further changes to Royal Mail's obligations – or to our powers – would be a matter for government and Parliament."
-Related topics
-- Published1 September 2025`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-10T12:48:14+00:00",
-    category: "マクロ経済",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d20/live/762d4380-f48d-11f1-95e4-7551c3b45a6e.jpg",
-    readTime: 7,
   },
 ];
 
