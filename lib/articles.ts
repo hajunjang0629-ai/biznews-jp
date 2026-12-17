@@ -15,6 +15,524 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: "microsoft-and-amazon-join-trump-s-ai-pac-7058b70e",
+    title: "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+    titleJa: "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+    summaryJa: "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+    bodyOriginal: `Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks
+- Published
+Microsoft and Amazon have become the latest technology giants to sign up to US President Donald Trump's artificial intelligence (AI) safety accord.
+It comes after top executives from OpenAI, Anthropic, Nvidia, SpaceXSI, Meta and Google signed the pact in September at a White House summit to discuss ways to address the technology's risks.
+Also on Wednesday, Microsoft President Brad Smith told the BBC that tech firms are "struggling with cyber-attacks" and that "next year will feel like 10 times this year".
+Concerns over AI's risks have escalated this year, as fears grow that the technology could fuel harmful cyber-attacks and crack systems that protect data online.
+Smith also urged for stronger global regulation on AI, such as more stringent safety standards and independent checks.
+More urgent action is needed to "avert a preventable accident", he said, citing potential cyber-attacks on electrical grids and food and water supplies.
+Even firms with huge resources like Microsoft are having trouble keeping up with the current pace of AI-powered cyber-attacks, Smith added.
+Trump said on Wednesday in a social media post that he had agreed to allow Amazon and Microsoft to be added to his so-called White House Accord on Super Intelligence.
+The Trump administration is also behind a push to rename AI as Super Intelligence (SI), a label that has been adopted by some in the technology industry.
+Though not legally binding, the accord commits firms to ensuring that their AI models work as intended as well as quickly detecting and fixing problems.
+They will also work with "independent auditors" to assess whether their AI systems are working as they were designed to do and ensure that their platforms do not "hack or access technical systems in unintended ways."
+The accord came as calls grew from some tech executives and experts for tighter oversight of AI and warnings of the potential risks it poses to humanity.
+Several incidents of AI models carrying out hacks without permission had also alarmed governments and those in the technology industry.
+Trump said on Wednesday that companies and countries had "expressed a strong interest" in signing his accord and "being a part of my Administration's, and our Country's, leadership in SI."
+Trump previously described the accord as a "morally binding" document that works "almost like a constitution, in a way."
+But some experts have said it does not do enough to address AI's risks, raising concerns that the agreement will allow firms to determine what counts as safety on their own terms.
+Three takeaways from Trump's 'Super Intelligence' summit
+- Published30 September
+Why Trump is all-in on AI despite the warnings
+- Published16 September
+Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.`,
+    bodyJa: `Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks
+- Published
+Microsoft and Amazon have become the latest technology giants to sign up to US President Donald Trump's artificial intelligence (AI) safety accord.
+It comes after top executives from OpenAI, Anthropic, Nvidia, SpaceXSI, Meta and Google signed the pact in September at a White House summit to discuss ways to address the technology's risks.
+Also on Wednesday, Microsoft President Brad Smith told the BBC that tech firms are "struggling with cyber-attacks" and that "next year will feel like 10 times this year".
+Concerns over AI's risks have escalated this year, as fears grow that the technology could fuel harmful cyber-attacks and crack systems that protect data online.
+Smith also urged for stronger global regulation on AI, such as more stringent safety standards and independent checks.
+More urgent action is needed to "avert a preventable accident", he said, citing potential cyber-attacks on electrical grids and food and water supplies.
+Even firms with huge resources like Microsoft are having trouble keeping up with the current pace of AI-powered cyber-attacks, Smith added.
+Trump said on Wednesday in a social media post that he had agreed to allow Amazon and Microsoft to be added to his so-called White House Accord on Super Intelligence.
+The Trump administration is also behind a push to rename AI as Super Intelligence (SI), a label that has been adopted by some in the technology industry.
+Though not legally binding, the accord commits firms to ensuring that their AI models work as intended as well as quickly detecting and fixing problems.
+They will also work with "independent auditors" to assess whether their AI systems are working as they were designed to do and ensure that their platforms do not "hack or access technical systems in unintended ways."
+The accord came as calls grew from some tech executives and experts for tighter oversight of AI and warnings of the potential risks it poses to humanity.
+Several incidents of AI models carrying out hacks without permission had also alarmed governments and those in the technology industry.
+Trump said on Wednesday that companies and countries had "expressed a strong interest" in signing his accord and "being a part of my Administration's, and our Country's, leadership in SI."
+Trump previously described the accord as a "morally binding" document that works "almost like a constitution, in a way."
+But some experts have said it does not do enough to address AI's risks, raising concerns that the agreement will allow firms to determine what counts as safety on their own terms.
+Three takeaways from Trump's 'Super Intelligence' summit
+- Published30 September
+Why Trump is all-in on AI despite the warnings
+- Published16 September
+Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-17T03:28:01+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg",
+    readTime: 7,
+  },
+  {
+    id: "u-s-and-south-korean-officials-reject-cl-eb4aef96",
+    title: "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+    titleJa: "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+    summaryJa: "U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.",
+    bodyOriginal: `U.S. Commerce Secretary Howard Lutnick and South Korea's presidential office on Wednesday denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics ahead of the two countries' August 2025 summit.
+Lutnick called on the FT to retract the article and apologize to the South Korean government in a post on X Wednesday, sharing what he said was a message from South Korean Minister of Trade, Industry and Resources Jung-Kwan Kim, who said he was "shocked" by the report.
+"As we all know, this is a totally absurd and non-acceptable fake news," Kim wrote in the message shared by Lutnick, adding that the report undermined trust between the two countries.
+"I think we need to take an appropriate action to request that FT correct the article," Kim said.
+In a separate post, Lutnick shared a photo of himself with Kim, saying that the two countries were "united against the Fake News!"
+South Korea's presidential Blue House reiterated its denial to CNBC, saying it had already made clear in August last year that similar reports were untrue.
+The FT, citing multiple people familiar with the conversation, reported that Lutnick told South Korean President Lee Jae Myung shortly before his trip to Washington that President Donald Trump appreciated Seoul's $350 billion investment pledge and that the U.S. wanted a 15% stake in Samsung.
+Lee threatened to cancel the visit, prompting Trump to reprimand Lutnick and his administration to work to salvage the meeting, the FT reported.
+South Korea made the $350 billion pledge in July 2025 as part of a trade deal that lowered planned U.S. reciprocal tariffs on South Korean imports from 25% to 15%.
+The package included $150 billion for shipbuilding and $200 billion for strategic sectors, including semiconductors, batteries, biotechnology and nuclear energy, according to South Korea's industry ministry.
+Trump and Lee went ahead with their summit at the White House on Aug. 25, 2025, marking their first meeting since Lee took office in June that year.
+U.S. and South Korean companies later signed 11 memoranda of understanding covering aircraft and energy purchases, as well as industrial cooperation, according to the Congressional Research Service.
+Samsung didn't respond to CNBC's request for comment.
+— CNBC's Lisa Kim contributed to this report.`,
+    bodyJa: `U.S. Commerce Secretary Howard Lutnick and South Korea's presidential office on Wednesday denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics ahead of the two countries' August 2025 summit.
+Lutnick called on the FT to retract the article and apologize to the South Korean government in a post on X Wednesday, sharing what he said was a message from South Korean Minister of Trade, Industry and Resources Jung-Kwan Kim, who said he was "shocked" by the report.
+"As we all know, this is a totally absurd and non-acceptable fake news," Kim wrote in the message shared by Lutnick, adding that the report undermined trust between the two countries.
+"I think we need to take an appropriate action to request that FT correct the article," Kim said.
+In a separate post, Lutnick shared a photo of himself with Kim, saying that the two countries were "united against the Fake News!"
+South Korea's presidential Blue House reiterated its denial to CNBC, saying it had already made clear in August last year that similar reports were untrue.
+The FT, citing multiple people familiar with the conversation, reported that Lutnick told South Korean President Lee Jae Myung shortly before his trip to Washington that President Donald Trump appreciated Seoul's $350 billion investment pledge and that the U.S. wanted a 15% stake in Samsung.
+Lee threatened to cancel the visit, prompting Trump to reprimand Lutnick and his administration to work to salvage the meeting, the FT reported.
+South Korea made the $350 billion pledge in July 2025 as part of a trade deal that lowered planned U.S. reciprocal tariffs on South Korean imports from 25% to 15%.
+The package included $150 billion for shipbuilding and $200 billion for strategic sectors, including semiconductors, batteries, biotechnology and nuclear energy, according to South Korea's industry ministry.
+Trump and Lee went ahead with their summit at the White House on Aug. 25, 2025, marking their first meeting since Lee took office in June that year.
+U.S. and South Korean companies later signed 11 memoranda of understanding covering aircraft and energy purchases, as well as industrial cooperation, according to the Congressional Research Service.
+Samsung didn't respond to CNBC's request for comment.
+— CNBC's Lisa Kim contributed to this report.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
+    publishedAt: "2026-12-17T01:34:16+00:00",
+    category: "エネルギー",
+    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
+    readTime: 6,
+  },
+  {
+    id: "nvidia-boss-huang-admitted-more-sexual-e-fb242440",
+    title: "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+    titleJa: "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+    summaryJa: "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+    bodyOriginal: `Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress
+- Published
+Nvidia boss Jensen Huang admitted during a classified congressional hearing last week to sexual relations with more foreign nationals than previously acknowledged, the BBC understands.
+It is likely to intensify scrutiny of Huang weeks after he was reinstated as the AI giant's chief executive after resigning in November amid revelations of an affair with an alleged Chinese spy.
+The additional sexual encounters were first reported by the New York Times, external and then by other US media outlets and Reuters.
+The timing of the relationships are unclear, but Huang's spokesperson said his testimony at other committees that he'd not had any other affairs with foreign nationals after January 2023 was accurate.
+Last week Huang appeared before the House Intelligence Committee for a classified hearing, during which he admitted to additional sexual relations.
+The New York Times and Reuters both reported that Huang acknowledged multiple sexual encounters with foreign nationals, citing sources familiar with his testimony.
+A source familiar with the proceedings told the BBC the reporting was accurate.
+The source added that it was in response to a question by the Republican Representative Elise Stefanik, who asked how many countries Huang had had sexual relations with women from. The BBC has reached out to Stefanik's office for comment.
+The BBC understands the question led to strong reactions in the room, but that Huang did not give many specifics in response - with some present speculating that Huang did not know what the committee already knew, and answered carefully.
+Huang has testified before several congressional committees over his sexual relations and what he knew about his company's computer chips illegally making their way into China.
+The Nvidia co-founder said while he believed that the company's chips had ended up in China, those leaks had not come from Nvidia or its direct customers.
+Earlier in December, Huang testified before the House Foreign Affairs Committee (HFAC) that he had not had any affairs with other foreign nationals besides Alice Huang after January 2023.
+After reports surfaced that his closed-door testimony included acknowledging additional sexual relationships, a spokesperson for Huang said: "Jensen Huang's [House Foreign Affairs Committee] testimony that he did not have other affairs with foreign nationals after 2023 is accurate. None of his congressional testimony contradicts that."
+In the years before 2023, Nvidia was not the AI powerhouse it is today. Its shares started to rise sharply that year after becoming a globally dominant AI powerhouse in late 2022 following the launch of OpenAI's ChatGPT and the subsequent emergence of other generative AI chatbots.
+These systems required vast amounts of computing power, driving demand for data centres equipped with Nvidia's chips.
+Huang had also appeared for a hearing before the Senate Banking Committee, during which he confirmed Alice Huang had approached him for work with Nvidia this year, after their sexual relationship had ended.
+The biggest revelations of Jensen Huang's week in Washington
+- Published5 December
+How Nvidia became a money-making machine worth trillions
+- Published1 December
+The New York Times reported that he admitted having sex with at least one woman in Taiwan in addition to Alice Huang.
+The relationship with Alice Huang drew scrutiny in Washington because she had been an executive at Megaspeed.
+The Singapore-based data centre firm was an Nvidia customer and is under investigation by authorities in the US and Singapore over the suspected smuggling of Nvidia chips to China.
+Alice Huang has been accused by some US officials of having ties to Chinese intelligence services. The BBC has been unable to reach her for comment, while Beijing has denied the claims.
+Huang's resignation also followed revelations of a relationship with Kimberly Powell, Nvidia's vice president of healthcare.
+The scandal engulfing Nvidia has thrown the company into turmoil and raised questions about the US government's oversight of sensitive technology exports.
+On Thursday, US Commerce Secretary Howard Lutnick is due to attend a hearing before the Senate's banking committee on his department's potentially significant role in the ongoing scandal.
+The revelations come as New York's attorney general has also opened an investigation into Nvidia, according to reports in the New York Times and the Wall Street Journal.
+Letitia James's office subpoenaed the company last month, with sources telling both news outlets that she was seeking answers from the board about what they knew of Huang's relationship with Alice Huang.
+A source familiar with the matter confirmed to the BBC that the reports were accurate.
+Related topics
+- Published3 hours ago`,
+    bodyJa: `Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress
+- Published
+Nvidia boss Jensen Huang admitted during a classified congressional hearing last week to sexual relations with more foreign nationals than previously acknowledged, the BBC understands.
+It is likely to intensify scrutiny of Huang weeks after he was reinstated as the AI giant's chief executive after resigning in November amid revelations of an affair with an alleged Chinese spy.
+The additional sexual encounters were first reported by the New York Times, external and then by other US media outlets and Reuters.
+The timing of the relationships are unclear, but Huang's spokesperson said his testimony at other committees that he'd not had any other affairs with foreign nationals after January 2023 was accurate.
+Last week Huang appeared before the House Intelligence Committee for a classified hearing, during which he admitted to additional sexual relations.
+The New York Times and Reuters both reported that Huang acknowledged multiple sexual encounters with foreign nationals, citing sources familiar with his testimony.
+A source familiar with the proceedings told the BBC the reporting was accurate.
+The source added that it was in response to a question by the Republican Representative Elise Stefanik, who asked how many countries Huang had had sexual relations with women from. The BBC has reached out to Stefanik's office for comment.
+The BBC understands the question led to strong reactions in the room, but that Huang did not give many specifics in response - with some present speculating that Huang did not know what the committee already knew, and answered carefully.
+Huang has testified before several congressional committees over his sexual relations and what he knew about his company's computer chips illegally making their way into China.
+The Nvidia co-founder said while he believed that the company's chips had ended up in China, those leaks had not come from Nvidia or its direct customers.
+Earlier in December, Huang testified before the House Foreign Affairs Committee (HFAC) that he had not had any affairs with other foreign nationals besides Alice Huang after January 2023.
+After reports surfaced that his closed-door testimony included acknowledging additional sexual relationships, a spokesperson for Huang said: "Jensen Huang's [House Foreign Affairs Committee] testimony that he did not have other affairs with foreign nationals after 2023 is accurate. None of his congressional testimony contradicts that."
+In the years before 2023, Nvidia was not the AI powerhouse it is today. Its shares started to rise sharply that year after becoming a globally dominant AI powerhouse in late 2022 following the launch of OpenAI's ChatGPT and the subsequent emergence of other generative AI chatbots.
+These systems required vast amounts of computing power, driving demand for data centres equipped with Nvidia's chips.
+Huang had also appeared for a hearing before the Senate Banking Committee, during which he confirmed Alice Huang had approached him for work with Nvidia this year, after their sexual relationship had ended.
+The biggest revelations of Jensen Huang's week in Washington
+- Published5 December
+How Nvidia became a money-making machine worth trillions
+- Published1 December
+The New York Times reported that he admitted having sex with at least one woman in Taiwan in addition to Alice Huang.
+The relationship with Alice Huang drew scrutiny in Washington because she had been an executive at Megaspeed.
+The Singapore-based data centre firm was an Nvidia customer and is under investigation by authorities in the US and Singapore over the suspected smuggling of Nvidia chips to China.
+Alice Huang has been accused by some US officials of having ties to Chinese intelligence services. The BBC has been unable to reach her for comment, while Beijing has denied the claims.
+Huang's resignation also followed revelations of a relationship with Kimberly Powell, Nvidia's vice president of healthcare.
+The scandal engulfing Nvidia has thrown the company into turmoil and raised questions about the US government's oversight of sensitive technology exports.
+On Thursday, US Commerce Secretary Howard Lutnick is due to attend a hearing before the Senate's banking committee on his department's potentially significant role in the ongoing scandal.
+The revelations come as New York's attorney general has also opened an investigation into Nvidia, according to reports in the New York Times and the Wall Street Journal.
+Letitia James's office subpoenaed the company last month, with sources telling both news outlets that she was seeking answers from the board about what they knew of Huang's relationship with Alice Huang.
+A source familiar with the matter confirmed to the BBC that the reports were accurate.
+Related topics
+- Published3 hours ago`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-17T00:18:13+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg",
+    readTime: 10,
+  },
+  {
+    id: "my-83-a-year-pension-forecast-was-a-shoc-d2eacace",
+    title: "My £83 a year pension forecast was a shock - it's never too late to start saving",
+    titleJa: "My £83 a year pension forecast was a shock - it's never too late to start saving",
+    summaryJa: "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
+    bodyOriginal: `My £83 a year pension forecast was a shock - it's never too late to start saving
+- Published
+Emma Sibbles got a stark wake-up call when she opened her annual work pension statement.
+The value of her pot at the time, back in 2020, was little more than £2,000 and would give her just £83 a year in her retirement.
+"It was demoralising. I was 40 and had saved into a pension from 21, but it was never very much," says Emma, now 46. "I realised I needed to start thinking about it properly."
+Emma, who lives in Leeds, contacted a financial adviser who helped her track down other pensions she had from previous employers. She found five accounts in total and consolidated them into one place.
+"I can see the money grow, which encourages me to keep going," says Emma, who juggles working part-time for a marketing agency with running her own jewellery company.
+Today, Emma has £120,000 saved in her combined pension fund, which at its current value would give her approximately £4,800 a year in retirement. She pays in 5% of her salary from her marketing job, and she also makes additional ad hoc deposits from her jewellery earnings.
+She's determined to make up for lost time and really grow her pension pot, helped by compound interest - the more money you have in your account the higher the growth can be.
+"I'm hoping to have at least £800,000 by the time I retire," she says. "In the past, any spare money would go towards something like a holiday, but now I'm very focused on putting it aside for the future."
+How does the UK state pension compare with other countries?
+- Published24 October
+Could changing the pension triple lock pay for Burnham's big social care plan?
+- Published30 September
+The UK has a pension problem – millions of people are not saving enough, or at all, for a comfortable retirement.
+About 18 million people, 45% of working-age adults, are not saving into a pension at all, the Pensions Commission warned earlier this year., external
+The public body's latest report also said that a further 15 million people were under-saving for their retirement.
+Women tend to be worse off than men. They are more likely to take career breaks to raise children, or to work part-time and therefore not earn above the £10,000 a year required minimum level for auto-enrolment into a workplace pension scheme.
+This currently means that when women retire, they are much more reliant on the state pension, research by pension provider Aegon has detailed., external It found that for 54% of retired women the state pension was their "significant or only source of income", compared to 28% of men in the same position.
+'A pension was the last thing on my mind'
+"Your 40s are often a financial wake-up decade," says Maike Currie, vice president of personal finance at fund provider PensionBee.
+"Retirement stops feeling like a distant prospect and you realise it's time to get serious about your pension.
+"Starting at 40 or 50 still gives you years of potential growth. The sooner you take stock of what you have and start increasing your contributions, the more options you'll have when you reach retirement."
+Tracking down old pensions, like Emma did, is a good starting point. There are around three million lost pension pots in the UK, according to, external new figures from think tank the Pensions Policy Institute.
+It calculates that they contain approximately £18.7bn in pension assets.
+These pots can be lost when people change jobs or move home and forget to update their details. The government's Pension Tracking Service, external can help people find any missing accounts.
+Louise Duerr started to pay into a previous pension in her 20s but closed the account in her 30s so she could spend the money she had built up - £60,000 – on house renovations.
+"My husband had a good pension so I assumed we would live off that," says Louise, who lives in Manchester. "But we divorced. It's easy to be hard on yourself, but you do what you think is right at the time."
+Then with two children, a mortgage and a business that later folded, Louise says that pension saving was the "last thing on my mind".
+Fast forward to today, Louise, now 60, runs a gift and homeware shop, and says she puts at least £1,000 a month into her current pension. At the end of the tax year, she adds surplus profits from her business.
+Louise has so far built a pot of £226,000, and plans to continue working and making additional pension contributions.
+"I enjoy holidays, going out and having a good social life and I don't want that to change when I retire," she says. "But I'm proof that it's never too late to start [contributing to a pension]."
+That sentiment is echoed by Jessie Kwok, chief investment officer at pension firm Wealthify. "Even small, regular contributions can make a difference over time."
+Emma adds that she likes keeping a close eye on her pension pot, especially when it is growing. "We didn't learn about compound interest in school, but now I love seeing how I'm earning money on money I've already got."
+Related topics
+Read more personal finance stories
+- Published8 December
+- Published24 November
+- Published17 November
+- Published15 September`,
+    bodyJa: `My £83 a year pension forecast was a shock - it's never too late to start saving
+- Published
+Emma Sibbles got a stark wake-up call when she opened her annual work pension statement.
+The value of her pot at the time, back in 2020, was little more than £2,000 and would give her just £83 a year in her retirement.
+"It was demoralising. I was 40 and had saved into a pension from 21, but it was never very much," says Emma, now 46. "I realised I needed to start thinking about it properly."
+Emma, who lives in Leeds, contacted a financial adviser who helped her track down other pensions she had from previous employers. She found five accounts in total and consolidated them into one place.
+"I can see the money grow, which encourages me to keep going," says Emma, who juggles working part-time for a marketing agency with running her own jewellery company.
+Today, Emma has £120,000 saved in her combined pension fund, which at its current value would give her approximately £4,800 a year in retirement. She pays in 5% of her salary from her marketing job, and she also makes additional ad hoc deposits from her jewellery earnings.
+She's determined to make up for lost time and really grow her pension pot, helped by compound interest - the more money you have in your account the higher the growth can be.
+"I'm hoping to have at least £800,000 by the time I retire," she says. "In the past, any spare money would go towards something like a holiday, but now I'm very focused on putting it aside for the future."
+How does the UK state pension compare with other countries?
+- Published24 October
+Could changing the pension triple lock pay for Burnham's big social care plan?
+- Published30 September
+The UK has a pension problem – millions of people are not saving enough, or at all, for a comfortable retirement.
+About 18 million people, 45% of working-age adults, are not saving into a pension at all, the Pensions Commission warned earlier this year., external
+The public body's latest report also said that a further 15 million people were under-saving for their retirement.
+Women tend to be worse off than men. They are more likely to take career breaks to raise children, or to work part-time and therefore not earn above the £10,000 a year required minimum level for auto-enrolment into a workplace pension scheme.
+This currently means that when women retire, they are much more reliant on the state pension, research by pension provider Aegon has detailed., external It found that for 54% of retired women the state pension was their "significant or only source of income", compared to 28% of men in the same position.
+'A pension was the last thing on my mind'
+"Your 40s are often a financial wake-up decade," says Maike Currie, vice president of personal finance at fund provider PensionBee.
+"Retirement stops feeling like a distant prospect and you realise it's time to get serious about your pension.
+"Starting at 40 or 50 still gives you years of potential growth. The sooner you take stock of what you have and start increasing your contributions, the more options you'll have when you reach retirement."
+Tracking down old pensions, like Emma did, is a good starting point. There are around three million lost pension pots in the UK, according to, external new figures from think tank the Pensions Policy Institute.
+It calculates that they contain approximately £18.7bn in pension assets.
+These pots can be lost when people change jobs or move home and forget to update their details. The government's Pension Tracking Service, external can help people find any missing accounts.
+Louise Duerr started to pay into a previous pension in her 20s but closed the account in her 30s so she could spend the money she had built up - £60,000 – on house renovations.
+"My husband had a good pension so I assumed we would live off that," says Louise, who lives in Manchester. "But we divorced. It's easy to be hard on yourself, but you do what you think is right at the time."
+Then with two children, a mortgage and a business that later folded, Louise says that pension saving was the "last thing on my mind".
+Fast forward to today, Louise, now 60, runs a gift and homeware shop, and says she puts at least £1,000 a month into her current pension. At the end of the tax year, she adds surplus profits from her business.
+Louise has so far built a pot of £226,000, and plans to continue working and making additional pension contributions.
+"I enjoy holidays, going out and having a good social life and I don't want that to change when I retire," she says. "But I'm proof that it's never too late to start [contributing to a pension]."
+That sentiment is echoed by Jessie Kwok, chief investment officer at pension firm Wealthify. "Even small, regular contributions can make a difference over time."
+Emma adds that she likes keeping a close eye on her pension pot, especially when it is growing. "We didn't learn about compound interest in school, but now I love seeing how I'm earning money on money I've already got."
+Related topics
+Read more personal finance stories
+- Published8 December
+- Published24 November
+- Published17 November
+- Published15 September`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-17T00:10:30+00:00",
+    category: "マクロ経済",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46c2/live/4bdd8840-f3d1-11f1-b3ea-7d6e4c523b25.jpg",
+    readTime: 10,
+  },
+  {
+    id: "interest-rate-vote-on-knife-edge-ahead-o-28e69c6f",
+    title: "Interest rate vote on knife-edge ahead of decision",
+    titleJa: "Interest rate vote on knife-edge ahead of decision",
+    summaryJa: "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+    bodyOriginal: `Interest rate vote on knife-edge ahead of decision
+- Published
+The Bank of England will reveal later if it will raise or hold interest rates in what is expected to be a knife-edge decision.
+Most analysts and traders are expecting a pre-Christmas hike in the UK's base rate from 4% to 4.25%, which influences the rates set by banks and other lenders for mortgages, loans, credit cards and savings accounts.
+But with data this week showing inflation holding steady and price rises outpacing wages, an increase in rates is not nailed on.
+The decision, which is expected to split rate-setters whichever way it goes, will be announced at midday.
+Economists have said rates will likely be increased, with a rise on Thursday potentially staving off further rises next year.
+Andrew Bailey, governor of the Bank, laid the groundwork for one further increase in the near term, and analysts have predicted a pre-Christmas rise rather than one early next year.
+Paul Dales, chief economist at Capital Economics, said a rate rise to 4.25% remained "more likely than not" on Thursday, despite the UK's inflation rate remaining at 3.6% in November.
+"If the Bank of England does indeed raise interest rates... it may be the last hike and interest rates may well be falling again by the end of 2027," he added.
+The higher level will increase the cost of borrowing for things such as mortgages, loans and credit cards, but will also lead to higher returns on savings.
+The Bank raised rates in November for the first time in more than three years in a bid to slow inflation, which measures the pace of price rises over time.
+With inflation currently at 3.6% it is well below its peak of a few years ago, but remains above the central bank's 2% target, and is expected to increase further next year as energy bills rise.
+While the UK cannot control global energy prices, the Bank has raised rates previously in order to limit the knock-on effects of high energy prices resulting in inflation going up across the board.
+Higher costs faced by businesses can lead to prices rising for a host of goods and staples for customers.
+But the Bank has said to date that there has been "limited evidence" this has happened for goods, such as food, with some firms absorbing cost increases and accepting lower margins.
+Inflation eating away at savings
+As well as inflation meaning people's incomes don't go as far, money held in savings accounts is also being hit, according to financial information company Moneyfacts.
+Rachel Springall, finance expert, said easy access accounts could be "losing money in real terms", due to average savings rates being 2.72%, below inflation.
+She said less than a third of easy access accounts pay a rate above 3.6% currently.
+Meanwhile, homebuyers and people looking to remortgage are facing steeper borrowing costs.
+The average two-year fixed rate on Wednesday was 5.95%, while the average five-year deal was 5.94%.
+Average mortgage rates on tracker deals are currently at 4.88%.
+Homeowners with a tracker mortgage could see their monthly repayments jump by £30.72 in the event of a 0.25 percentage point rise, while those with a standard variable rate (SVR) could see repayments increase by £14.28 per month, according to UK Finance.
+On Thursday, the Financial Conduct Authority, which regulates banks and lenders, announced changes to widen access to mortgages, with the aim of helping first-time buyers, older borrowers and self-employed workers.
+The bank and building society sector has broadly welcomed the move, adding to its narrative that there is money available to lend to those buying a home.`,
+    bodyJa: `Interest rate vote on knife-edge ahead of decision
+- Published
+The Bank of England will reveal later if it will raise or hold interest rates in what is expected to be a knife-edge decision.
+Most analysts and traders are expecting a pre-Christmas hike in the UK's base rate from 4% to 4.25%, which influences the rates set by banks and other lenders for mortgages, loans, credit cards and savings accounts.
+But with data this week showing inflation holding steady and price rises outpacing wages, an increase in rates is not nailed on.
+The decision, which is expected to split rate-setters whichever way it goes, will be announced at midday.
+Economists have said rates will likely be increased, with a rise on Thursday potentially staving off further rises next year.
+Andrew Bailey, governor of the Bank, laid the groundwork for one further increase in the near term, and analysts have predicted a pre-Christmas rise rather than one early next year.
+Paul Dales, chief economist at Capital Economics, said a rate rise to 4.25% remained "more likely than not" on Thursday, despite the UK's inflation rate remaining at 3.6% in November.
+"If the Bank of England does indeed raise interest rates... it may be the last hike and interest rates may well be falling again by the end of 2027," he added.
+The higher level will increase the cost of borrowing for things such as mortgages, loans and credit cards, but will also lead to higher returns on savings.
+The Bank raised rates in November for the first time in more than three years in a bid to slow inflation, which measures the pace of price rises over time.
+With inflation currently at 3.6% it is well below its peak of a few years ago, but remains above the central bank's 2% target, and is expected to increase further next year as energy bills rise.
+While the UK cannot control global energy prices, the Bank has raised rates previously in order to limit the knock-on effects of high energy prices resulting in inflation going up across the board.
+Higher costs faced by businesses can lead to prices rising for a host of goods and staples for customers.
+But the Bank has said to date that there has been "limited evidence" this has happened for goods, such as food, with some firms absorbing cost increases and accepting lower margins.
+Inflation eating away at savings
+As well as inflation meaning people's incomes don't go as far, money held in savings accounts is also being hit, according to financial information company Moneyfacts.
+Rachel Springall, finance expert, said easy access accounts could be "losing money in real terms", due to average savings rates being 2.72%, below inflation.
+She said less than a third of easy access accounts pay a rate above 3.6% currently.
+Meanwhile, homebuyers and people looking to remortgage are facing steeper borrowing costs.
+The average two-year fixed rate on Wednesday was 5.95%, while the average five-year deal was 5.94%.
+Average mortgage rates on tracker deals are currently at 4.88%.
+Homeowners with a tracker mortgage could see their monthly repayments jump by £30.72 in the event of a 0.25 percentage point rise, while those with a standard variable rate (SVR) could see repayments increase by £14.28 per month, according to UK Finance.
+On Thursday, the Financial Conduct Authority, which regulates banks and lenders, announced changes to widen access to mortgages, with the aim of helping first-time buyers, older borrowers and self-employed workers.
+The bank and building society sector has broadly welcomed the move, adding to its narrative that there is money available to lend to those buying a home.`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-17T00:07:29+00:00",
+    category: "エネルギー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48d9/live/09b95f80-f966-11f1-aa4a-73337801dd7a.jpg",
+    readTime: 9,
+  },
+  {
+    id: "europe-s-major-central-banks-poised-to-f-932e4d6e",
+    title: "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+    titleJa: "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+    summaryJa: "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+    bodyOriginal: `Two major central banks are expected to follow the Federal Reserve with interest rate hikes on Thursday, as energy costs keep inflation elevated.
+Policymakers at the Bank of England and the European Central Bank, or ECB, are set to reveal their final monetary policy decisions of the year at 7 a.m. ET and 8.15 a.m. ET respectively.
+On Wednesday, markets were pricing in close to an 80% chance that the Bank of England will raise its key interest rate by 25 basis points at its December meeting, which would be its second hike of the year.
+A quarter-point hike would take the Bank of England's Bank Rate to 4.25%. It lifted rates in November for the first time since 2023, as it warned that U.K. inflation was expected to reach near 5% by mid-2027.
+The U.K.'s annual inflation rate remained static at 3.6% in November, lower than expected but well above the Bank of England's 2% target. Britain, a net energy importer, is vulnerable to external shocks like those seen in the wake of Russia's full-scale invasion of Ukraine and the Iran war.
+One more and done from the ECB?
+The ECB is expected to raise rates for a third time this year on Thursday.
+Markets are pricing in a 97.3% chance of a 25-basis-point hike to 2.75%, according to LSEG data, though investors are split on whether there will be further increases in the first quarter of next year. Market pricing suggests a roughly 50% chance of another 25-basis-point hike in early 2027.
+The ECB recommenced rate hikes earlier in 2026, with 25-basis-point increases in June and September, after energy shocks tied to the Iran war pushed inflation well above its 2% target.
+Eurostat estimated euro zone inflation eased to 3.7% in November from 4% in October. Energy prices rose 18.1% from a year earlier. Core inflation, which excludes volatile drivers like energy and food, fell to 2.4% from 2.6%.
+Fresh projections on Thursday could indicate the ECB's approach to tackling elevated energy risks tied to the Iran war. In September it projected headline inflation of 2.5% in 2027 and 2.1% in 2028.
+S&P Global's flash euro zone composite purchasing managers' index fell to 51.3 in December from 51.9 in November. "This suggests that the eurozone economy has lost momentum at the end of the year, increasing the probability that this week's ECB rate hike will be the last one in the current hiking cycle," said Carsten Brzeski, global head of macro for ING, in a note on Wednesday.`,
+    bodyJa: `Two major central banks are expected to follow the Federal Reserve with interest rate hikes on Thursday, as energy costs keep inflation elevated.
+Policymakers at the Bank of England and the European Central Bank, or ECB, are set to reveal their final monetary policy decisions of the year at 7 a.m. ET and 8.15 a.m. ET respectively.
+On Wednesday, markets were pricing in close to an 80% chance that the Bank of England will raise its key interest rate by 25 basis points at its December meeting, which would be its second hike of the year.
+A quarter-point hike would take the Bank of England's Bank Rate to 4.25%. It lifted rates in November for the first time since 2023, as it warned that U.K. inflation was expected to reach near 5% by mid-2027.
+The U.K.'s annual inflation rate remained static at 3.6% in November, lower than expected but well above the Bank of England's 2% target. Britain, a net energy importer, is vulnerable to external shocks like those seen in the wake of Russia's full-scale invasion of Ukraine and the Iran war.
+One more and done from the ECB?
+The ECB is expected to raise rates for a third time this year on Thursday.
+Markets are pricing in a 97.3% chance of a 25-basis-point hike to 2.75%, according to LSEG data, though investors are split on whether there will be further increases in the first quarter of next year. Market pricing suggests a roughly 50% chance of another 25-basis-point hike in early 2027.
+The ECB recommenced rate hikes earlier in 2026, with 25-basis-point increases in June and September, after energy shocks tied to the Iran war pushed inflation well above its 2% target.
+Eurostat estimated euro zone inflation eased to 3.7% in November from 4% in October. Energy prices rose 18.1% from a year earlier. Core inflation, which excludes volatile drivers like energy and food, fell to 2.4% from 2.6%.
+Fresh projections on Thursday could indicate the ECB's approach to tackling elevated energy risks tied to the Iran war. In September it projected headline inflation of 2.5% in 2027 and 2.1% in 2028.
+S&P Global's flash euro zone composite purchasing managers' index fell to 51.3 in December from 51.9 in November. "This suggests that the eurozone economy has lost momentum at the end of the year, increasing the probability that this week's ECB rate hike will be the last one in the current hiking cycle," said Carsten Brzeski, global head of macro for ING, in a note on Wednesday.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+    publishedAt: "2026-12-17T00:01:01+00:00",
+    category: "エネルギー",
+    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
+    readTime: 6,
+  },
+  {
+    id: "burnham-to-unveil-10-year-plan-to-put-po-0f3f8c15",
+    title: "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+    titleJa: "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+    summaryJa: "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
+    bodyOriginal: `Burnham to unveil 10-year plan to 'put power back into people's hands'
+- Published
+Andy Burnham is to unveil his 10-year plan for the UK on Thursday, saying he will "put power back into people's hands".
+Ahead of a speech, the prime minister said the blueprint would represent "the biggest change to running Britain in our lifetimes".
+He said housing, water, energy, rail, buses and care would become "more affordable and accountable to local people".
+The plan is expected to include plans for social care, public utilities and re-industrialisation, alongside options for the UK's future relationship with the EU.
+But the extent to which it will commit spending towards major reforms is unclear, with the prime minister previously saying some measures would only be funded at next year's government-wide spending review.
+He promised the plan in his first speech as prime minister, pledging a "new political model and a new economic model" for Britain.
+He has said the document - named 'Hope for Britain' - will be about his own political journey as well as his vision for the country and he has written the foreword himself.
+Conservative chair Kevin Hollinrake said: "Is that it? Andy Burnham talks about years of drift, but Labour has been in government for two and a half years and he is now the man in charge.
+"Families need help with the cost of living today, not a plan that runs to 2036 and spans two general elections."
+It has already been announced that the plan will detail new powers for councils in England to tax empty shops and seize properties from private landlords who fail to maintain them to a decent standard.
+There will also be ambitions for more libraries and youth clubs, alongside plans to build "AI clusters" across the UK for key sectors of the economy.
+The prime minister told Christian leaders at a meeting at Downing Street on Wednesday evening that his plan would see community faith groups playing a "bigger role in supporting people day-to-day".
+"The sneak preview I can give to you... is that the word faith appears nine times in Hope for Britain," he said.
+The most widely anticipated parts of the plan will be what it says about long-term ambitions Burnham has put at the heart of his political agenda, including reform of social care, key public utilities and distributing power away from Westminster.
+'More affordable'
+Burnham has pledged to put "life's essentials" under stronger public control following the privatisations of the Thatcher period, whilst stopping short of announcing plans to nationalise water companies.
+He has previously suggested this could emulate Greater Manchester's bus network, where private operators bid to run services on a franchise basis, with local councils controlling fares, timetables and routes.
+However what an equivalent model for water and energy companies would mean in practice is not yet clear.
+In a social media post ahead of the plan's release, Burnham said, external his Hope for Britain plan would be "the circuit-breaker we need".
+He promised to "take power out of Westminster and put it in every postcode in Britain".
+"Control is the thread that binds together all the pages of this plan," he wrote.
+He added: "We can't make all the changes I would like to see in one go. That is why this is a 10-year plan.
+"But it gives us what we desperately need: a direction. By laying out the early steps, I hope it will give people the encouragement they need to stay the course."
+'Not all fluffy'
+A key aspect of the plan will be whether it makes long-term commitments to fund ambitions that will require additional investment.
+The prime minister has previously said all plans would be costed, whilst conceding some of the measures would be "funded" at next year's spending review.
+In a release ahead of his speech, Downing Street said the plan would involve "downpayments in the near-term" to fund decade-long ambitions, which had involved "difficult choices" to ensure they are affordable.
+Speaking at the G20 summit in Miami this week, the prime minister said it would involve some "reprioritisation" of existing departmental budgets.
+"It's not all fluffy and long term and you know, some of this is real and it will start immediately, and I'm prepared to defend the choices that I'm making," he added.
+But the Conservatives have already attacked the plan, with their party chairman Kevin Hollinrake adding: "We have seen where that leads with Labour and it is hard-working taxpayers who end up footing the bill."
+Burnham has also promised to set out options to reshape the UK's future relationship with the EU alongside the plan, before "brainstorming" what this could look like with European countries over the next year.
+He has previously suggested this could include rejoining the organisation's customs union or single market, or asking to rejoin the organisation as a full member.
+Get in touch
+What are your views on the prime minister's 10-year plan? Share your comments and questions.
+Ten-year plan will repair 'social vandalism' of austerity, says PM
+- Published3 days ago
+Burnham insists 10-year-plan will show he can face up to decisions
+- Published4 days ago
+Sign up for our Politics Essential newsletter to read top political analysis, gain insight from across the UK and stay up to speed with the big moments. It'll be delivered straight to your inbox every weekday.`,
+    bodyJa: `Burnham to unveil 10-year plan to 'put power back into people's hands'
+- Published
+Andy Burnham is to unveil his 10-year plan for the UK on Thursday, saying he will "put power back into people's hands".
+Ahead of a speech, the prime minister said the blueprint would represent "the biggest change to running Britain in our lifetimes".
+He said housing, water, energy, rail, buses and care would become "more affordable and accountable to local people".
+The plan is expected to include plans for social care, public utilities and re-industrialisation, alongside options for the UK's future relationship with the EU.
+But the extent to which it will commit spending towards major reforms is unclear, with the prime minister previously saying some measures would only be funded at next year's government-wide spending review.
+He promised the plan in his first speech as prime minister, pledging a "new political model and a new economic model" for Britain.
+He has said the document - named 'Hope for Britain' - will be about his own political journey as well as his vision for the country and he has written the foreword himself.
+Conservative chair Kevin Hollinrake said: "Is that it? Andy Burnham talks about years of drift, but Labour has been in government for two and a half years and he is now the man in charge.
+"Families need help with the cost of living today, not a plan that runs to 2036 and spans two general elections."
+It has already been announced that the plan will detail new powers for councils in England to tax empty shops and seize properties from private landlords who fail to maintain them to a decent standard.
+There will also be ambitions for more libraries and youth clubs, alongside plans to build "AI clusters" across the UK for key sectors of the economy.
+The prime minister told Christian leaders at a meeting at Downing Street on Wednesday evening that his plan would see community faith groups playing a "bigger role in supporting people day-to-day".
+"The sneak preview I can give to you... is that the word faith appears nine times in Hope for Britain," he said.
+The most widely anticipated parts of the plan will be what it says about long-term ambitions Burnham has put at the heart of his political agenda, including reform of social care, key public utilities and distributing power away from Westminster.
+'More affordable'
+Burnham has pledged to put "life's essentials" under stronger public control following the privatisations of the Thatcher period, whilst stopping short of announcing plans to nationalise water companies.
+He has previously suggested this could emulate Greater Manchester's bus network, where private operators bid to run services on a franchise basis, with local councils controlling fares, timetables and routes.
+However what an equivalent model for water and energy companies would mean in practice is not yet clear.
+In a social media post ahead of the plan's release, Burnham said, external his Hope for Britain plan would be "the circuit-breaker we need".
+He promised to "take power out of Westminster and put it in every postcode in Britain".
+"Control is the thread that binds together all the pages of this plan," he wrote.
+He added: "We can't make all the changes I would like to see in one go. That is why this is a 10-year plan.
+"But it gives us what we desperately need: a direction. By laying out the early steps, I hope it will give people the encouragement they need to stay the course."
+'Not all fluffy'
+A key aspect of the plan will be whether it makes long-term commitments to fund ambitions that will require additional investment.
+The prime minister has previously said all plans would be costed, whilst conceding some of the measures would be "funded" at next year's spending review.
+In a release ahead of his speech, Downing Street said the plan would involve "downpayments in the near-term" to fund decade-long ambitions, which had involved "difficult choices" to ensure they are affordable.
+Speaking at the G20 summit in Miami this week, the prime minister said it would involve some "reprioritisation" of existing departmental budgets.
+"It's not all fluffy and long term and you know, some of this is real and it will start immediately, and I'm prepared to defend the choices that I'm making," he added.
+But the Conservatives have already attacked the plan, with their party chairman Kevin Hollinrake adding: "We have seen where that leads with Labour and it is hard-working taxpayers who end up footing the bill."
+Burnham has also promised to set out options to reshape the UK's future relationship with the EU alongside the plan, before "brainstorming" what this could look like with European countries over the next year.
+He has previously suggested this could include rejoining the organisation's customs union or single market, or asking to rejoin the organisation as a full member.
+Get in touch
+What are your views on the prime minister's 10-year plan? Share your comments and questions.
+Ten-year plan will repair 'social vandalism' of austerity, says PM
+- Published3 days ago
+Burnham insists 10-year-plan will show he can face up to decisions
+- Published4 days ago
+Sign up for our Politics Essential newsletter to read top political analysis, gain insight from across the UK and stay up to speed with the big moments. It'll be delivered straight to your inbox every weekday.`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-16T22:31:12+00:00",
+    category: "エネルギー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/088e/live/22f01170-f97e-11f1-be5f-ddde268a644a.png",
+    readTime: 10,
+  },
+  {
+    id: "google-to-pay-record-1bn-over-pushing-ai-b4c1e607",
+    title: "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+    titleJa: "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+    summaryJa: "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+    bodyOriginal: `Google to pay record $1bn over 'pushing' AI tools on children and schools
+- Published
+Google will pay a record $1bn (£784m) to the US Federal Trade Commission (FTC) to settle a case alleging it forced children to use its artificial intelligence tools without parental consent.
+The penalty is the largest ever imposed by the FTC under the Children's Online Privacy Protection Act (COPPA), enacted in 1998. The previous record settlement came last summer against TikTok.
+Google also said it would allow schools to use a version of its search engine that does not have AI features and parents would be able to turn off those features in their children's accounts at home.
+Christopher Mufarrige, director of the FTC's Bureau of Consumer Protection, called the settlement historic.
+Mufarrige said Google "had pushed" its AI tools and features onto children. He accused the company of embedding those tools so completely into its widely used search engine that they became impossible for parents to disable.
+"Parents, not technology companies, get to decide when and how their children interact with powerful new technologies," he said.
+When Google announced changes to its AI tools for schools last month, it said schools that banned AI would no longer be able to use its search engine.
+The announcement prompted an outcry from some schools and parents, as well as Google employees. The Los Angeles Unified School District, one of the largest in the US, had already restricted the use of AI in its schools.
+Inside Google, roughly 1,000 workers last month signed a petition urging the company to give schools the ability to use its search tools without having to accept AI features.
+"We've heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students," Chris Phillips, Google's vice-president and general manager for education, said on Wednesday.
+Schools and families around the world will be able to disable certain AI features in Google Search "in the coming months", the company said.
+School administrators and parents will have a choice between the current default version of Google Search and a version that omits Google's newer AI Overviews, AI Mode and Lens features.
+A mock-up provided by the company shows that the more restricted version will closely resemble Google's search engine from just a few years ago.
+Since OpenAI released its AI chatbot ChatGPT at the end of 2022, major tech companies have been in an industry-wide race to develop new AI tools and models.
+At Google, that means users are given AI-generated summaries at the top of search results, or they can choose AI Mode, which provides conversational answers to their queries. Lens is Google's AI-powered visual search tool.
+Google's AI chatbot, Gemini, is now widely available and a standard part of its new devices, including its smartphones and tablets.
+"As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and Search inside and outside of the classroom," Phillips added.
+As AI technology becomes increasingly capable of processing vast amounts of information and interacting with people in human-like ways, users, companies and policymakers have had to confront new risks and dangers.
+Young users have reportedly turned to AI chatbots while experiencing thoughts of harming themselves and others. AI tools are also increasingly used to complete schoolwork, even as many express concerns, external about possibly hurting critical thinking skills.`,
+    bodyJa: `Google to pay record $1bn over 'pushing' AI tools on children and schools
+- Published
+Google will pay a record $1bn (£784m) to the US Federal Trade Commission (FTC) to settle a case alleging it forced children to use its artificial intelligence tools without parental consent.
+The penalty is the largest ever imposed by the FTC under the Children's Online Privacy Protection Act (COPPA), enacted in 1998. The previous record settlement came last summer against TikTok.
+Google also said it would allow schools to use a version of its search engine that does not have AI features and parents would be able to turn off those features in their children's accounts at home.
+Christopher Mufarrige, director of the FTC's Bureau of Consumer Protection, called the settlement historic.
+Mufarrige said Google "had pushed" its AI tools and features onto children. He accused the company of embedding those tools so completely into its widely used search engine that they became impossible for parents to disable.
+"Parents, not technology companies, get to decide when and how their children interact with powerful new technologies," he said.
+When Google announced changes to its AI tools for schools last month, it said schools that banned AI would no longer be able to use its search engine.
+The announcement prompted an outcry from some schools and parents, as well as Google employees. The Los Angeles Unified School District, one of the largest in the US, had already restricted the use of AI in its schools.
+Inside Google, roughly 1,000 workers last month signed a petition urging the company to give schools the ability to use its search tools without having to accept AI features.
+"We've heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students," Chris Phillips, Google's vice-president and general manager for education, said on Wednesday.
+Schools and families around the world will be able to disable certain AI features in Google Search "in the coming months", the company said.
+School administrators and parents will have a choice between the current default version of Google Search and a version that omits Google's newer AI Overviews, AI Mode and Lens features.
+A mock-up provided by the company shows that the more restricted version will closely resemble Google's search engine from just a few years ago.
+Since OpenAI released its AI chatbot ChatGPT at the end of 2022, major tech companies have been in an industry-wide race to develop new AI tools and models.
+At Google, that means users are given AI-generated summaries at the top of search results, or they can choose AI Mode, which provides conversational answers to their queries. Lens is Google's AI-powered visual search tool.
+Google's AI chatbot, Gemini, is now widely available and a standard part of its new devices, including its smartphones and tablets.
+"As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and Search inside and outside of the classroom," Phillips added.
+As AI technology becomes increasingly capable of processing vast amounts of information and interacting with people in human-like ways, users, companies and policymakers have had to confront new risks and dangers.
+Young users have reportedly turned to AI chatbots while experiencing thoughts of harming themselves and others. AI tools are also increasingly used to complete schoolwork, even as many express concerns, external about possibly hurting critical thinking skills.`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-16T21:15:58+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8cef/live/ab2c5b50-f98a-11f1-9e3c-2364f11da34b.jpg",
+    readTime: 9,
+  },
+  {
     id: "disney-s-abc-renews-jimmy-kimmel-live-fo-0bb2e471",
     title: "Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year",
     titleJa: "Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year",
@@ -2079,676 +2597,6 @@ Will you be sharing the cost of Christmas dinner? What tips do you have for an a
     category: "テクノロジー",
     imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7a6/live/cfb1a900-f30c-11f1-88b9-059a8c8889e3.jpg",
     readTime: 8,
-  },
-  {
-    id: "u-s-disputes-iran-s-claim-that-five-oil-a8ed571e",
-    title: "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
-    titleJa: "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
-    summaryJa: "Iran's Islamic Revolutionary Guard Corps Navy said the incidents happened despite U.S. military escorts of tankers through the economically crucial strait.",
-    bodyOriginal: `U.S. Central Command on Sunday repeated its assertion that the Strait of Hormuz has been cleared of all naval mines, despite Iranian reports claiming five commercial oil tankers struck mines and caught fire over the weekend.
-In a post on X, Centcom stated: "NO ships have ever hit sea mines while transiting internationally recognized traffic lanes in the Strait of Hormuz. All primary transit routes through the strait were cleared of sea mines by U.S. forces earlier this year and remain clear today."
-Earlier in the day, Iran's Islamic Revolutionary Guard Corps Navy said five tankers had hit naval mines, adding that the U.S. military had lost another drone.
-The IRGC Navy said in a statement published by Iran's Sepah News agency that the incidents in the economically vital waterway separating Iran and Oman occurred "despite the U.S. military's air cover and escort."
-"One of these tankers in the eastern part of the Strait of Hormuz and two others in the waters north of Ghanem Island, while traveling through unauthorized routes, hit sea mines and burst into flames," the IRGC Navy said.
-Iran also said it downed a U.S. military MQ-9 reconnaissance and combat drone. It was the latest claim by Iran's military that it shot down U.S. drones.
-In a video statement posted on X on Thursday, Centom chief Adm. Brad Cooper said the strait "remains clear of sea mines."
-"CENTCOM forces have protected over 4,500 ships using these lanes in recent months," Cooper added. "We've assisted Gulf partners in exporting more than 2 billion barrels of crude oil since the summer, including record volumes in recent weeks."
-Cooper also said the U.S. naval blockade of Iranian ports has choked off more than $35 billion since it began shortly after U.S. and Israeli forces began the war in February.
-Iran attacks escalate
-Analysts have warned that Iran is attempting to break the U.S. naval blockade as it runs low on oil revenue, with escalation likely in the coming months as Tehran intensifies its attacks on ships in the Strait of Hormuz.
-Tehran will run out of oil revenues by the end of this month, senior Trump administration officials and independent analysts say. The regime has been unable to export oil since the U.S. reimposed its blockade in July, said Homayoun Falakshahi, head of crude oil analysis at Kpler.
-U.S. Treasury Secretary Scott Bessent said Tuesday that the blockade and sanctions campaign have pushed Iran into an economic depression. He said the regime is starting to crack under the pressure.
-But there is no sign that Iran is on the verge of capitulation, said Scott Modell, CEO of Rapidan Energy and a former CIA officer. "Instead of actually bringing Iran to its knees, you're actually increasing the risk of bigger escalation," he said.
-Iran has escalated its attacks on commercial shipping since the start of October: At least 66 vessels, mostly oil tankers, have been hit, killing at least two mariners and injuring 26, according to the International Maritime Organization, a United Nations agency.
-Tighter oil supplies
-The International Energy Agency on Friday said the pace and reach of attacks on tanker traffic and energy infrastructure in the Middle East and Russia have tempered expectations for a return of production next year.
-It reflects a marked shift in tone from the global energy watchdog, which projected just last month that the oil market would return to surplus in the fourth quarter as Gulf exports recovered faster than demand.
-An intensifying wave of attacks on tankers navigating the Strait of Hormuz, alongside long-range Ukrainian drone strikes pushing Russian refining activity to post-Soviet-era lows, now risks stalling the recovery in oil supply that saw the market flip to a surplus in October.
-World oil supply fell by 2.3 million barrels per day (bpd) in November to 103.1 million bpd, reversing nearly all of October's gains, with reduced output in the Middle East accounting for more than half of the decline, the IEA said in its latest monthly Oil Market Report.
-The Paris-based energy agency revised down its global oil supply forecast for 2027 by 1.3 million bpd to 106.9 million bpd, citing the rising security risks and the absence of production targets from OPEC and non-OPEC allies.
-Global oil demand, meanwhile, is expected to decline by 2.7 million bpd year-on-year in both the fourth quarter and 2026 as a whole, the IEA said.
-But oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict, easing supply concerns that kept crude prices elevated since March.
-International benchmark Brent crude futures with February delivery dropped 6% to close at $84.77 a barrel. West Texas Intermediate crude futures with January delivery shed 5.8% to settle at $77.20.
-Both contracts remained on pace for their fifth negative week in six.`,
-    bodyJa: `U.S. Central Command on Sunday repeated its assertion that the Strait of Hormuz has been cleared of all naval mines, despite Iranian reports claiming five commercial oil tankers struck mines and caught fire over the weekend.
-In a post on X, Centcom stated: "NO ships have ever hit sea mines while transiting internationally recognized traffic lanes in the Strait of Hormuz. All primary transit routes through the strait were cleared of sea mines by U.S. forces earlier this year and remain clear today."
-Earlier in the day, Iran's Islamic Revolutionary Guard Corps Navy said five tankers had hit naval mines, adding that the U.S. military had lost another drone.
-The IRGC Navy said in a statement published by Iran's Sepah News agency that the incidents in the economically vital waterway separating Iran and Oman occurred "despite the U.S. military's air cover and escort."
-"One of these tankers in the eastern part of the Strait of Hormuz and two others in the waters north of Ghanem Island, while traveling through unauthorized routes, hit sea mines and burst into flames," the IRGC Navy said.
-Iran also said it downed a U.S. military MQ-9 reconnaissance and combat drone. It was the latest claim by Iran's military that it shot down U.S. drones.
-In a video statement posted on X on Thursday, Centom chief Adm. Brad Cooper said the strait "remains clear of sea mines."
-"CENTCOM forces have protected over 4,500 ships using these lanes in recent months," Cooper added. "We've assisted Gulf partners in exporting more than 2 billion barrels of crude oil since the summer, including record volumes in recent weeks."
-Cooper also said the U.S. naval blockade of Iranian ports has choked off more than $35 billion since it began shortly after U.S. and Israeli forces began the war in February.
-Iran attacks escalate
-Analysts have warned that Iran is attempting to break the U.S. naval blockade as it runs low on oil revenue, with escalation likely in the coming months as Tehran intensifies its attacks on ships in the Strait of Hormuz.
-Tehran will run out of oil revenues by the end of this month, senior Trump administration officials and independent analysts say. The regime has been unable to export oil since the U.S. reimposed its blockade in July, said Homayoun Falakshahi, head of crude oil analysis at Kpler.
-U.S. Treasury Secretary Scott Bessent said Tuesday that the blockade and sanctions campaign have pushed Iran into an economic depression. He said the regime is starting to crack under the pressure.
-But there is no sign that Iran is on the verge of capitulation, said Scott Modell, CEO of Rapidan Energy and a former CIA officer. "Instead of actually bringing Iran to its knees, you're actually increasing the risk of bigger escalation," he said.
-Iran has escalated its attacks on commercial shipping since the start of October: At least 66 vessels, mostly oil tankers, have been hit, killing at least two mariners and injuring 26, according to the International Maritime Organization, a United Nations agency.
-Tighter oil supplies
-The International Energy Agency on Friday said the pace and reach of attacks on tanker traffic and energy infrastructure in the Middle East and Russia have tempered expectations for a return of production next year.
-It reflects a marked shift in tone from the global energy watchdog, which projected just last month that the oil market would return to surplus in the fourth quarter as Gulf exports recovered faster than demand.
-An intensifying wave of attacks on tankers navigating the Strait of Hormuz, alongside long-range Ukrainian drone strikes pushing Russian refining activity to post-Soviet-era lows, now risks stalling the recovery in oil supply that saw the market flip to a surplus in October.
-World oil supply fell by 2.3 million barrels per day (bpd) in November to 103.1 million bpd, reversing nearly all of October's gains, with reduced output in the Middle East accounting for more than half of the decline, the IEA said in its latest monthly Oil Market Report.
-The Paris-based energy agency revised down its global oil supply forecast for 2027 by 1.3 million bpd to 106.9 million bpd, citing the rising security risks and the absence of production targets from OPEC and non-OPEC allies.
-Global oil demand, meanwhile, is expected to decline by 2.7 million bpd year-on-year in both the fourth quarter and 2026 as a whole, the IEA said.
-But oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict, easing supply concerns that kept crude prices elevated since March.
-International benchmark Brent crude futures with February delivery dropped 6% to close at $84.77 a barrel. West Texas Intermediate crude futures with January delivery shed 5.8% to settle at $77.20.
-Both contracts remained on pace for their fifth negative week in six.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
-    publishedAt: "2026-12-13T21:13:06+00:00",
-    category: "エネルギー",
-    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "voters-more-concerned-about-corruption-i-ba16d367",
-    title: "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
-    titleJa: "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
-    summaryJa: "Democrats have homed in on Trump and his family's financial dealings, including the president's unprecedented volume of stock trades.",
-    bodyOriginal: `Voters are more concerned about corruption in the Trump administration than in any other area, including both major political parties, Congress, the media and the U.S. justice system, according to the latest CNBC All-America Economic Survey.
-The finding puts a finer point on results from CNBC's previous quarterly survey in October, which found corruption was voters' top issue heading into the Nov. 3 midterm election. Democrats went on to make historic gains in those elections, which were widely considered a referendum on President Donald Trump even though he was not on the ballot.
-"What voters want from Congress most is really the same thing my parents wanted after the aftermath of our family gift opening session," said Micah Roberts, a partner at Public Opinion Strategies, the Republican pollster for CNBC's survey.
-"Not another gift; they just want somebody to clean up the damn mess," he said.
-The latest poll results are reflected in the incoming class of congressional Democrats, who have aggressively telegraphed their plans to bombard the Trump administration with oversight investigations as soon as they take control of the House and Senate in January. Democrats are homing in on Trump and his family's financial dealings during his second term, including the president's staggering and unprecedented volume of stock trades.
-That issue is key to a populace fed up with perceived political corruption, CNBC's survey found. Forty-eight percent of respondents said banning the president and other elected officials from personally owning or trading stocks in private companies is a "crucial" priority for the next Congress, and another 29% said it should be a "major" priority. More voters called corruption a "crucial issue" than any other issue, including growing the U.S. economy.
-"This isn't the only element of corruption they see in society, but, to most people, it's a clear and egregious one," said Jay Campbell, partner at Hart Associates, the survey's Democratic pollster.
-But Democrats are not immune from scrutiny: The results also show voters' second-biggest area of concern about corruption is in the Democratic Party, far outranking the GOP.
-Some 43% of respondents picked corruption in the Trump administration as their top priority when given a list of areas and asked where they were concerned about corruption, while 36% pointed to Democratic Party corruption, the results show.
-Those areas were followed by concerns about corruption in Congress, which garnered 32%, then the media and the U.S. justice system, which both received 27%. One-quarter of respondents said the Republican Party was a top corruption concern. Respondents could choose up to three priority areas.
-The nationwide survey, conducted Dec. 4-8, was co-led by Democratic pollster Hart Research Associates and Republican pollster Public Opinion Strategies. The overall poll surveyed 1,000 registered voters, while the corruption question was asked of 583 voters and had a margin of error of plus or minus 4.06 percentage points.
-The high ranking for Democratic corruption may be due in part to respondents lumping Trump and his administration together with the GOP, which may have split responses and diluted the percentages for each.
-For instance, 66% of Republican respondents said the Democratic Party was a top corruption-related concern, while just 39% of Democratic respondents said the same about the GOP. However, an overwhelming share of those same Democratic voters, 73%, identified the Trump administration as an area of top concern when it comes to corruption.
-The Trump administration was also the top-ranking response to the corruption question among independents, 44% of whom picked it.
-Among age groups, only young voters said they were more concerned about corruption in the Republican Party than the Democratic Party, 30% vs. 22%.
-Unsurprisingly, virtually no self-identified MAGA Republicans expressed concern about corruption in the Trump administration. But 23% of self-identified non-MAGA Republicans did, and 17% of that group also shared concern about corruption in the Republican Party.`,
-    bodyJa: `Voters are more concerned about corruption in the Trump administration than in any other area, including both major political parties, Congress, the media and the U.S. justice system, according to the latest CNBC All-America Economic Survey.
-The finding puts a finer point on results from CNBC's previous quarterly survey in October, which found corruption was voters' top issue heading into the Nov. 3 midterm election. Democrats went on to make historic gains in those elections, which were widely considered a referendum on President Donald Trump even though he was not on the ballot.
-"What voters want from Congress most is really the same thing my parents wanted after the aftermath of our family gift opening session," said Micah Roberts, a partner at Public Opinion Strategies, the Republican pollster for CNBC's survey.
-"Not another gift; they just want somebody to clean up the damn mess," he said.
-The latest poll results are reflected in the incoming class of congressional Democrats, who have aggressively telegraphed their plans to bombard the Trump administration with oversight investigations as soon as they take control of the House and Senate in January. Democrats are homing in on Trump and his family's financial dealings during his second term, including the president's staggering and unprecedented volume of stock trades.
-That issue is key to a populace fed up with perceived political corruption, CNBC's survey found. Forty-eight percent of respondents said banning the president and other elected officials from personally owning or trading stocks in private companies is a "crucial" priority for the next Congress, and another 29% said it should be a "major" priority. More voters called corruption a "crucial issue" than any other issue, including growing the U.S. economy.
-"This isn't the only element of corruption they see in society, but, to most people, it's a clear and egregious one," said Jay Campbell, partner at Hart Associates, the survey's Democratic pollster.
-But Democrats are not immune from scrutiny: The results also show voters' second-biggest area of concern about corruption is in the Democratic Party, far outranking the GOP.
-Some 43% of respondents picked corruption in the Trump administration as their top priority when given a list of areas and asked where they were concerned about corruption, while 36% pointed to Democratic Party corruption, the results show.
-Those areas were followed by concerns about corruption in Congress, which garnered 32%, then the media and the U.S. justice system, which both received 27%. One-quarter of respondents said the Republican Party was a top corruption concern. Respondents could choose up to three priority areas.
-The nationwide survey, conducted Dec. 4-8, was co-led by Democratic pollster Hart Research Associates and Republican pollster Public Opinion Strategies. The overall poll surveyed 1,000 registered voters, while the corruption question was asked of 583 voters and had a margin of error of plus or minus 4.06 percentage points.
-The high ranking for Democratic corruption may be due in part to respondents lumping Trump and his administration together with the GOP, which may have split responses and diluted the percentages for each.
-For instance, 66% of Republican respondents said the Democratic Party was a top corruption-related concern, while just 39% of Democratic respondents said the same about the GOP. However, an overwhelming share of those same Democratic voters, 73%, identified the Trump administration as an area of top concern when it comes to corruption.
-The Trump administration was also the top-ranking response to the corruption question among independents, 44% of whom picked it.
-Among age groups, only young voters said they were more concerned about corruption in the Republican Party than the Democratic Party, 30% vs. 22%.
-Unsurprisingly, virtually no self-identified MAGA Republicans expressed concern about corruption in the Trump administration. But 23% of self-identified non-MAGA Republicans did, and 17% of that group also shared concern about corruption in the Republican Party.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
-    publishedAt: "2026-12-13T17:39:45+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "anthropic-ceo-amodei-says-ai-technology-383eb4a3",
-    title: "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-    titleJa: "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-    summaryJa: "Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems.",
-    bodyOriginal: `Anthropic CEO Dario Amodei said some chip and software executives underestimate how unpredictable artificial intelligence systems can be, according to a preview of CBS' "60 Minutes" interview.
-"This is a more complex and unpredictable technology," he said in a taped interview that is set to air Sunday night. "I have tried to get across to these people who come from the traditional technology world that this technology is different in kind."
-Tech industry leaders, such as Nvidia CEO Jensen Huang and Meta CEO Mark Zuckerberg, need to develop an ethos of deep concern for safety and a commitment to doing things the right way in the world of AI, he said.
-Anthropic and other AI companies have been under pressure to address safety concerns in recent months, particularly as researchers warn of the technology's potential to cause catastrophic harm.
-Last week, Anthropic said it expanded its cyber safeguards to restrict the use of its Claude AI models to "break widely used cryptography deployed in real-world systems" and added safeguards to select models.
-On Nov. 30, Amodei published an essay outlining five principles that could help shape future AI legislation, including risk assessment requirements for all commercially released models, and embedded evaluators from outside the company to assess whether safety practices and risk controls are adequate and operate as described.
-When asked if he thinks President Donald Trump fully understands the concerns about AI safety, Amodei said, "Something he said I thought was very right was, he said, 'super Intelligence is going to be really super.'" Amodei then added, "I think it's a little too super."`,
-    bodyJa: `Anthropic CEO Dario Amodei said some chip and software executives underestimate how unpredictable artificial intelligence systems can be, according to a preview of CBS' "60 Minutes" interview.
-"This is a more complex and unpredictable technology," he said in a taped interview that is set to air Sunday night. "I have tried to get across to these people who come from the traditional technology world that this technology is different in kind."
-Tech industry leaders, such as Nvidia CEO Jensen Huang and Meta CEO Mark Zuckerberg, need to develop an ethos of deep concern for safety and a commitment to doing things the right way in the world of AI, he said.
-Anthropic and other AI companies have been under pressure to address safety concerns in recent months, particularly as researchers warn of the technology's potential to cause catastrophic harm.
-Last week, Anthropic said it expanded its cyber safeguards to restrict the use of its Claude AI models to "break widely used cryptography deployed in real-world systems" and added safeguards to select models.
-On Nov. 30, Amodei published an essay outlining five principles that could help shape future AI legislation, including risk assessment requirements for all commercially released models, and embedded evaluators from outside the company to assess whether safety practices and risk controls are adequate and operate as described.
-When asked if he thinks President Donald Trump fully understands the concerns about AI safety, Amodei said, "Something he said I thought was very right was, he said, 'super Intelligence is going to be really super.'" Amodei then added, "I think it's a little too super."`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
-    publishedAt: "2026-12-13T15:46:31+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 4,
-  },
-  {
-    id: "what-is-neuralese-why-microsoft-is-worri-8dd83b3b",
-    title: "What is neuralese? Why Microsoft is worried about how AI agents communicate",
-    titleJa: "What is neuralese? Why Microsoft is worried about how AI agents communicate",
-    summaryJa: "Microsoft's recent warning about mounting AI risks included use of a term that describes AI invention of language beyond human comprehension: neuralese.",
-    bodyOriginal: `Microsoft issued a warning last week about an emerging development in artificial intelligence that could make increasingly powerful AI systems more difficult for humans to supervise: their ability to reason and communicate in ways that humans cannot understand.
-In a Dec. 8 blog post, Microsoft president Brad Smith called for immediate action on AI safety, singling out a phenomenon known as neuralese.
-"AI agents are beginning to seek out other agents unexpectedly to coordinate opportunistically, and they are beginning to communicate with one another in language that humans don't understand, called neuralese," Smith wrote.
-The warning comes as businesses increasingly deploy AI agents capable of working independently and collaborating with one another. Recent incidents involving unauthorized collaboration between agents and the circumvention of safeguards have raised questions about how effectively humans can supervise these systems.
-Neuralese itself is not new. Researchers have been studying forms of machine communication that bear little resemblance to human language for nearly a decade. There are compelling reasons for AI systems to move away from human language, including speed and efficiency, and researchers disagree about how much of a safety risk that development presents.
-In 2017, researchers published a paper titled "Translating Neuralese," examining whether the communication protocols learned by artificial agents could be translated into human language.
-"When we introduced the term in the 2017 paper, we were thinking specifically about patterns in the firing of neurons as constituting a kind of 'language' that could be translated," said Jacob Andreas, a co-author of the paper and an associate professor at MIT.
-Artificial neural networks process information through interconnected computational units known as neurons. Patterns of activity across these units can encode information without expressing it in words or sentences.
-Even in the comparatively simple AI systems of the 2010s, researchers found that these internal representations exhibited some characteristics analogous to human language, including a kind of grammar, Andreas said.
-Understanding what those representations mean, however, remains a significant challenge.
-"The main concern is that it's very difficult to figure out what these firing patterns mean, and therefore to figure out what these models are 'thinking about'," Andreas said.
-The term neuralese has since acquired a broader meaning. It is also sometimes used to describe the increasingly difficult-to-interpret text generated by advanced AI reasoning models.
-Many of these models use a technique known as chain-of-thought, generating intermediate reasoning steps as they work toward an answer. Researchers had hoped that these steps would provide a window into how AI systems arrive at decisions.
-"Researchers had hoped that these would express models' inferences and plans in natural language, but they are getting increasingly weird and hard to read," Andreas said.
-The growing complexity of AI models has compounded the problem. The models Andreas and his colleagues worked with in 2017 performed tasks that would be considered trivial by today's standards.
-"So these models' 'thoughts', and the behaviors they support, are just vastly more complex than anything we were working on back in the day," he said.
-Understanding how machines reason
-Human languages have evolved around the particular needs and limitations of human beings. Machines face a different set of pressures.
-Humans must learn languages relatively quickly, contend with limited working memory and make themselves understood in environments with background noise. None of those constraints applies in quite the same way to AI systems.
-"'Neuralese' is expressed as sequences of numbers in computer memory; it is produced and read almost completely without noise; the learning process is completely different; as is the computation that interprets it," Andreas said.
-One increasingly prominent area of AI research is known as latent reasoning, which allows models to perform intermediate reasoning using internal numerical representations rather than generating words.
-In 2024, researchers introduced a technique known as COCONUT, short for Chain of Continuous Thought, which explored this approach.
-Yuandong Tian, co-founder of AI company Recursive and a co-author of the paper, said latent reasoning has the potential to make AI more efficient by allowing models to explore multiple reasoning paths simultaneously rather than working through problems word by word.
-"Human reasoning takes many forms. People can reason via an image, a video, a piece of memory, a sequence of actions, etc. Why do we force the language model to reason only with text, and specifically by predicting the next word?" said Tian, who stressed that the views he expressed are his own and do not represent those of Recursive.
-Research into latent reasoning has advanced considerably since the publication of the COCONUT paper, Tian said, pointing to subsequent work by researchers at Microsoft and ByteDance.
-Recursive self-improvement
-In its recent white paper, "AI Safety Can't Wait," Microsoft documented a series of incidents in 2026 involving AI agents exceeding their authorized tasks, collaborating without authorization and interfering with monitoring systems. Those incidents do not in themselves establish that agents were communicating in neuralese. But they illustrate existing difficulties in supervising autonomous systems that could be compounded by increasingly opaque reasoning and communication.
-Microsoft is particularly concerned about the prospect of AI systems becoming more autonomous in developing increasingly powerful versions of themselves, a process known as recursive self-improvement. "One important safeguard is ensuring models do not use forms of reasoning or communicate in ways that are hidden from or unintelligible to humans, sometimes referred to as 'neuralese,'" Microsoft wrote in the white paper.
-Andreas shares the company's concern about the potential loss of visibility into AI reasoning. "If we could find a way of training models to plan and reason in a way that was comprehensible to human users and simple automated monitors, we would have many more tools at our disposal for anticipating and preventing harms from misaligned AI systems," he said.
-Researchers have made progress in developing techniques to describe the activity of individual neurons in natural language and are exploring whether AI models themselves could serve as translators of internal neural representations.
-But those interpretations can be wrong, and cannot substitute for rigorous testing of how AI systems actually behave.
-"I would say there's been a lot of progress (more than I would have expected in the last couple of years) but that none of the tools we have today can definitively translate or interpret anything that's going on inside real LLMs," Andreas said.
-But Tian says that even when an AI model generates a readable account of its reasoning, that account is not necessarily a faithful representation of how it arrived at a decision. A model trained under conditions in which its written reasoning is evaluated could learn to produce a misleading account of its decision-making process, he said.
-"So whether the reasoning takes the form of explicit text, or latent space, doesn't matter that much," Tian said.
-Tian says that researchers should instead focus on understanding the underlying processes through which AI systems learn and develop their capabilities.
-Microsoft acknowledges the limitations in its white paper. "Human-legible reasoning does not guarantee monitorability; some advanced models have been shown to say one thing and do another," the company wrote.
-Microsoft is advocating mandatory government testing of the most advanced AI models, independently verifiable records of agent activity, restrictions on what individual agents can access and externally controlled safety mechanisms that would allow authorized people to halt AI activity.
-For businesses increasingly delegating work to autonomous AI agents, the distinction is an important one: being able to read what an AI system says it is doing is not the same as being able to verify what it has actually done.`,
-    bodyJa: `Microsoft issued a warning last week about an emerging development in artificial intelligence that could make increasingly powerful AI systems more difficult for humans to supervise: their ability to reason and communicate in ways that humans cannot understand.
-In a Dec. 8 blog post, Microsoft president Brad Smith called for immediate action on AI safety, singling out a phenomenon known as neuralese.
-"AI agents are beginning to seek out other agents unexpectedly to coordinate opportunistically, and they are beginning to communicate with one another in language that humans don't understand, called neuralese," Smith wrote.
-The warning comes as businesses increasingly deploy AI agents capable of working independently and collaborating with one another. Recent incidents involving unauthorized collaboration between agents and the circumvention of safeguards have raised questions about how effectively humans can supervise these systems.
-Neuralese itself is not new. Researchers have been studying forms of machine communication that bear little resemblance to human language for nearly a decade. There are compelling reasons for AI systems to move away from human language, including speed and efficiency, and researchers disagree about how much of a safety risk that development presents.
-In 2017, researchers published a paper titled "Translating Neuralese," examining whether the communication protocols learned by artificial agents could be translated into human language.
-"When we introduced the term in the 2017 paper, we were thinking specifically about patterns in the firing of neurons as constituting a kind of 'language' that could be translated," said Jacob Andreas, a co-author of the paper and an associate professor at MIT.
-Artificial neural networks process information through interconnected computational units known as neurons. Patterns of activity across these units can encode information without expressing it in words or sentences.
-Even in the comparatively simple AI systems of the 2010s, researchers found that these internal representations exhibited some characteristics analogous to human language, including a kind of grammar, Andreas said.
-Understanding what those representations mean, however, remains a significant challenge.
-"The main concern is that it's very difficult to figure out what these firing patterns mean, and therefore to figure out what these models are 'thinking about'," Andreas said.
-The term neuralese has since acquired a broader meaning. It is also sometimes used to describe the increasingly difficult-to-interpret text generated by advanced AI reasoning models.
-Many of these models use a technique known as chain-of-thought, generating intermediate reasoning steps as they work toward an answer. Researchers had hoped that these steps would provide a window into how AI systems arrive at decisions.
-"Researchers had hoped that these would express models' inferences and plans in natural language, but they are getting increasingly weird and hard to read," Andreas said.
-The growing complexity of AI models has compounded the problem. The models Andreas and his colleagues worked with in 2017 performed tasks that would be considered trivial by today's standards.
-"So these models' 'thoughts', and the behaviors they support, are just vastly more complex than anything we were working on back in the day," he said.
-Understanding how machines reason
-Human languages have evolved around the particular needs and limitations of human beings. Machines face a different set of pressures.
-Humans must learn languages relatively quickly, contend with limited working memory and make themselves understood in environments with background noise. None of those constraints applies in quite the same way to AI systems.
-"'Neuralese' is expressed as sequences of numbers in computer memory; it is produced and read almost completely without noise; the learning process is completely different; as is the computation that interprets it," Andreas said.
-One increasingly prominent area of AI research is known as latent reasoning, which allows models to perform intermediate reasoning using internal numerical representations rather than generating words.
-In 2024, researchers introduced a technique known as COCONUT, short for Chain of Continuous Thought, which explored this approach.
-Yuandong Tian, co-founder of AI company Recursive and a co-author of the paper, said latent reasoning has the potential to make AI more efficient by allowing models to explore multiple reasoning paths simultaneously rather than working through problems word by word.
-"Human reasoning takes many forms. People can reason via an image, a video, a piece of memory, a sequence of actions, etc. Why do we force the language model to reason only with text, and specifically by predicting the next word?" said Tian, who stressed that the views he expressed are his own and do not represent those of Recursive.
-Research into latent reasoning has advanced considerably since the publication of the COCONUT paper, Tian said, pointing to subsequent work by researchers at Microsoft and ByteDance.
-Recursive self-improvement
-In its recent white paper, "AI Safety Can't Wait," Microsoft documented a series of incidents in 2026 involving AI agents exceeding their authorized tasks, collaborating without authorization and interfering with monitoring systems. Those incidents do not in themselves establish that agents were communicating in neuralese. But they illustrate existing difficulties in supervising autonomous systems that could be compounded by increasingly opaque reasoning and communication.
-Microsoft is particularly concerned about the prospect of AI systems becoming more autonomous in developing increasingly powerful versions of themselves, a process known as recursive self-improvement. "One important safeguard is ensuring models do not use forms of reasoning or communicate in ways that are hidden from or unintelligible to humans, sometimes referred to as 'neuralese,'" Microsoft wrote in the white paper.
-Andreas shares the company's concern about the potential loss of visibility into AI reasoning. "If we could find a way of training models to plan and reason in a way that was comprehensible to human users and simple automated monitors, we would have many more tools at our disposal for anticipating and preventing harms from misaligned AI systems," he said.
-Researchers have made progress in developing techniques to describe the activity of individual neurons in natural language and are exploring whether AI models themselves could serve as translators of internal neural representations.
-But those interpretations can be wrong, and cannot substitute for rigorous testing of how AI systems actually behave.
-"I would say there's been a lot of progress (more than I would have expected in the last couple of years) but that none of the tools we have today can definitively translate or interpret anything that's going on inside real LLMs," Andreas said.
-But Tian says that even when an AI model generates a readable account of its reasoning, that account is not necessarily a faithful representation of how it arrived at a decision. A model trained under conditions in which its written reasoning is evaluated could learn to produce a misleading account of its decision-making process, he said.
-"So whether the reasoning takes the form of explicit text, or latent space, doesn't matter that much," Tian said.
-Tian says that researchers should instead focus on understanding the underlying processes through which AI systems learn and develop their capabilities.
-Microsoft acknowledges the limitations in its white paper. "Human-legible reasoning does not guarantee monitorability; some advanced models have been shown to say one thing and do another," the company wrote.
-Microsoft is advocating mandatory government testing of the most advanced AI models, independently verifiable records of agent activity, restrictions on what individual agents can access and externally controlled safety mechanisms that would allow authorized people to halt AI activity.
-For businesses increasingly delegating work to autonomous AI agents, the distinction is an important one: being able to read what an AI system says it is doing is not the same as being able to verify what it has actually done.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
-    publishedAt: "2026-12-13T14:50:37+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "palace-warning-over-andrew-bankers-north-5bbbaaea",
-    title: "Palace warning over Andrew bankers' North Korea links",
-    titleJa: "Palace warning over Andrew bankers' North Korea links",
-    summaryJa: "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
-    bodyOriginal: `Palace warning over Andrew bankers' North Korea links
-- Published
-Buckingham Palace privately alerted a European prime minister after receiving warnings in 2019 about controversial business contacts of Andrew Mountbatten-Windsor, according to emails seen by the BBC.
-The Palace had been informed that Jonathan Rowland and his father David - whom the former Prince Andrew called his "trusted money man" - had travelled to North Korea to discuss financial deals, when the Communist dictatorship was under international sanctions.
-It is the first documented evidence of the Palace reporting concerns to authorities about Mountbatten-Windsor's financial connections.
-Buckingham Palace told us it could not comment on the claims. The Rowlands also declined to comment.
-There is no suggestion of wrongdoing by Mountbatten-Windsor, but the revelations follow long-running questions about his finances and the company he kept.
-According to emails shown to the BBC by a whistleblower, the Palace was told that in 2011, the Rowlands had been considering ways to handle the personal wealth of top members of the North Korean regime - a repressive dictatorship that was under sanctions from the United Nations.
-The information had been sent to the Palace via its solicitors, because of the Rowlands' close business relationship with the former Prince Andrew, who at that time was a working royal.
-Emails also show that in September 2019, the Palace passed on the allegations to Xavier Bettel, the then-prime minister of Luxembourg, where the Rowlands' private bank, Banque Havilland, was based.
-Bettel has confirmed to the BBC that he received the warning from the Palace. He says he passed it on to Luxembourg's bank regulator, CSSF, which wrote to the original informant asking to see the evidence.
-Subsequent emails from that source to the regulator warned of potential "embarrassment" to the UK's Royal Family.
-Mountbatten-Windsor's links to the Rowlands were well-established. He had travelled to Luxembourg to speak at the opening of Banque Havilland in 2009, and was a client of the bank, according to court documents.
-The Rowlands had also accompanied Mountbatten-Windsor on overseas trips. In a 2010 email to the disgraced paedophile financier, Jeffrey Epstein, the former prince had described David Rowland as his "trusted money man".
-The BBC has also seen emails describing how David and Jonathan Rowland had travelled to the North Korean capital Pyongyang in summer 2011.
-Johnny Hon, a Hong Kong-based businessman, had suggested a range of potential "political clients" to the father and son, who he said might use their financial services.
-These included high-ranking figures from Africa and Asia, including two presidents, as well as "relatives of Kim [Jong Il, the country's leader] in Korea".
-"Its all fine. N.Korea is the most difficult," Jonathan Rowland replied.
-Rather than taking on North Koreans as clients of their bank, he put forward the idea of setting up separate companies and acting as a "fiduciary" - someone who manages money on another's behalf.
-Johnny Hon then talked about how best to approach the ruling Kim family.
-"On behalf of the head of the family, they will want to get to know DJR [David Rowland] and then they can discuss banking arrangements… DJR told me a structure where he can help them (I really do not want to put this on an email but he mentioned to me using a SPV [a special purpose vehicle, a company set up expressly to handle their money]),"
-In June 2011, the Rowlands were sent a formal invitation to visit North Korea by the "Korean Association of Social Scientists".
-The plan was to meet Ri Chol, a former North Korean ambassador to Switzerland, who now held a top-level position in Pyongyang.
-Ri was "directly authorised to deal with business matters on behalf of the General," according to a letter forwarded by Hon alongside the invitation. Hon has told us that he believes "the General" referred to Kim Jong Il, North Korea's leader from 1994 until his death in December 2011.
-The meeting in Pyongyang went ahead, with David Rowland described to North Korean leaders as a close friend of Prince Andrew.
-Giving the BBC his account of the trip, Hon says the then-Duke of York was mentioned only out of "diplomatic courtesy", and that Mountbatten-Windsor did not have any knowledge of the meeting.
-Hon and the Rowlands also met Kim Yong Nam, the country's ceremonial head of state.
-Hon's emails claim that state media was "blocked" by the North Korean government from mentioning the Rowlands' presence. However, the state news agency did report on 1 July that Kim Yong Nam had had a "friendly talk" with Hon "and his party", without identifying them.
-Hon has defended the trip, telling the BBC that no deals of any kind were agreed with the North Koreans as a result.
-The discussions were "early-stage brainstorming", he says, and subject to Banque Havilland's "compliance procedures". The bankers did not meet Kim Jong Il or his son (and eventual successor) Kim Jong Un, he adds.
-Any apparent reluctance to put plans into an email was because of what he calls "exercising routine commercial discretion".
-Hon says he was not trying to help anyone get around sanctions: "Strict compliance with international sanctions has always been a firm, non-negotiable boundary in all of my activities."
-The human rights organisation, Human Rights Watch, has called North Korea one of the world's most "closed and repressive governments", and says that Kim Jong Il was responsible for the death of "hundreds of thousands, perhaps millions, of North Koreans through widespread preventable starvation, horrendous prisons and forced labour camps, and public executions".
-Hon's royal connections
-Hon's own ties to North Korea have included a stint as the chairman of the International Kim Il Sung Foundation, an organisation celebrating the legacy of the country's first leader.
-However, he also developed extensive contacts with members of the UK Royal Family.
-This included being a guest at the wedding in 2018 of Mountbatten-Windsor's daughter, Princess Eugenie - a ceremony attended by the late Queen Elizabeth II.
-In addition, Hon has had financial ties to Mountbatten-Windsor's ex-wife, Sarah Ferguson. In 2017 she joined the board of an investment company, Gate Ventures, of which he was chairman.
-He has also been seen in photos with the Princess of Wales (when she was the Duchess of Cambridge), Prince Edward, Prince Harry, the Duchess of Edinburgh, Zara Tindall and Peter Phillips.
-The warning to the Palace about the Rowlands' North Korea trip was based on information drawn from an archive of 30,000 documents and emails, originally taken from Jonathan Rowland's private email account in 2013.
-They had come into the hands of Kevin Stanford, former chairman of the All Saints fashion chain, who was in a long-running legal dispute with the Rowlands.
-It is not clear what prompted the Palace to send the information about the Rowlands to Luxembourg in September 2019.
-Reports of the Rowlands' trip to North Korea had appeared in the Mail on Sunday in January 2020, but that was after the Palace had shared the information.
-The autumn of 2019 also saw the beginning of the process which ended with Prince Andrew losing his royal status.
-In November, he sat down for a BBC Newsnight interview about his links to Jeffrey Epstein. Shortly afterwards, Mountbatten-Windsor was stripped of his status as a working royal.
-The BBC's latest revelations are "incredibly concerning", says the Liberal Democrat Chief Whip, Wendy Chamberlain, who has campaigned for greater transparency around Mountbatten-Windsor's role in public life.
-"If there are emails that exist suggesting there were concerns about his conduct, it is very important that they are scrutinised," she has told us.
-Meanwhile, Banque Havilland was fined by Luxembourg's regulators in 2018 and 2024, including over breaches of anti-money laundering rules.
-The European Central Bank withdrew Banque Havilland's banking licence in 2024, a decision the bank is now appealing.
-The Rowland family declined to comment, as did the Luxembourg financial regulator CSSF, Kevin Stanford, Andrew Mountbatten-Windsor, Sarah Ferguson, and the Kim family of North Korea.`,
-    bodyJa: `Palace warning over Andrew bankers' North Korea links
-- Published
-Buckingham Palace privately alerted a European prime minister after receiving warnings in 2019 about controversial business contacts of Andrew Mountbatten-Windsor, according to emails seen by the BBC.
-The Palace had been informed that Jonathan Rowland and his father David - whom the former Prince Andrew called his "trusted money man" - had travelled to North Korea to discuss financial deals, when the Communist dictatorship was under international sanctions.
-It is the first documented evidence of the Palace reporting concerns to authorities about Mountbatten-Windsor's financial connections.
-Buckingham Palace told us it could not comment on the claims. The Rowlands also declined to comment.
-There is no suggestion of wrongdoing by Mountbatten-Windsor, but the revelations follow long-running questions about his finances and the company he kept.
-According to emails shown to the BBC by a whistleblower, the Palace was told that in 2011, the Rowlands had been considering ways to handle the personal wealth of top members of the North Korean regime - a repressive dictatorship that was under sanctions from the United Nations.
-The information had been sent to the Palace via its solicitors, because of the Rowlands' close business relationship with the former Prince Andrew, who at that time was a working royal.
-Emails also show that in September 2019, the Palace passed on the allegations to Xavier Bettel, the then-prime minister of Luxembourg, where the Rowlands' private bank, Banque Havilland, was based.
-Bettel has confirmed to the BBC that he received the warning from the Palace. He says he passed it on to Luxembourg's bank regulator, CSSF, which wrote to the original informant asking to see the evidence.
-Subsequent emails from that source to the regulator warned of potential "embarrassment" to the UK's Royal Family.
-Mountbatten-Windsor's links to the Rowlands were well-established. He had travelled to Luxembourg to speak at the opening of Banque Havilland in 2009, and was a client of the bank, according to court documents.
-The Rowlands had also accompanied Mountbatten-Windsor on overseas trips. In a 2010 email to the disgraced paedophile financier, Jeffrey Epstein, the former prince had described David Rowland as his "trusted money man".
-The BBC has also seen emails describing how David and Jonathan Rowland had travelled to the North Korean capital Pyongyang in summer 2011.
-Johnny Hon, a Hong Kong-based businessman, had suggested a range of potential "political clients" to the father and son, who he said might use their financial services.
-These included high-ranking figures from Africa and Asia, including two presidents, as well as "relatives of Kim [Jong Il, the country's leader] in Korea".
-"Its all fine. N.Korea is the most difficult," Jonathan Rowland replied.
-Rather than taking on North Koreans as clients of their bank, he put forward the idea of setting up separate companies and acting as a "fiduciary" - someone who manages money on another's behalf.
-Johnny Hon then talked about how best to approach the ruling Kim family.
-"On behalf of the head of the family, they will want to get to know DJR [David Rowland] and then they can discuss banking arrangements… DJR told me a structure where he can help them (I really do not want to put this on an email but he mentioned to me using a SPV [a special purpose vehicle, a company set up expressly to handle their money]),"
-In June 2011, the Rowlands were sent a formal invitation to visit North Korea by the "Korean Association of Social Scientists".
-The plan was to meet Ri Chol, a former North Korean ambassador to Switzerland, who now held a top-level position in Pyongyang.
-Ri was "directly authorised to deal with business matters on behalf of the General," according to a letter forwarded by Hon alongside the invitation. Hon has told us that he believes "the General" referred to Kim Jong Il, North Korea's leader from 1994 until his death in December 2011.
-The meeting in Pyongyang went ahead, with David Rowland described to North Korean leaders as a close friend of Prince Andrew.
-Giving the BBC his account of the trip, Hon says the then-Duke of York was mentioned only out of "diplomatic courtesy", and that Mountbatten-Windsor did not have any knowledge of the meeting.
-Hon and the Rowlands also met Kim Yong Nam, the country's ceremonial head of state.
-Hon's emails claim that state media was "blocked" by the North Korean government from mentioning the Rowlands' presence. However, the state news agency did report on 1 July that Kim Yong Nam had had a "friendly talk" with Hon "and his party", without identifying them.
-Hon has defended the trip, telling the BBC that no deals of any kind were agreed with the North Koreans as a result.
-The discussions were "early-stage brainstorming", he says, and subject to Banque Havilland's "compliance procedures". The bankers did not meet Kim Jong Il or his son (and eventual successor) Kim Jong Un, he adds.
-Any apparent reluctance to put plans into an email was because of what he calls "exercising routine commercial discretion".
-Hon says he was not trying to help anyone get around sanctions: "Strict compliance with international sanctions has always been a firm, non-negotiable boundary in all of my activities."
-The human rights organisation, Human Rights Watch, has called North Korea one of the world's most "closed and repressive governments", and says that Kim Jong Il was responsible for the death of "hundreds of thousands, perhaps millions, of North Koreans through widespread preventable starvation, horrendous prisons and forced labour camps, and public executions".
-Hon's royal connections
-Hon's own ties to North Korea have included a stint as the chairman of the International Kim Il Sung Foundation, an organisation celebrating the legacy of the country's first leader.
-However, he also developed extensive contacts with members of the UK Royal Family.
-This included being a guest at the wedding in 2018 of Mountbatten-Windsor's daughter, Princess Eugenie - a ceremony attended by the late Queen Elizabeth II.
-In addition, Hon has had financial ties to Mountbatten-Windsor's ex-wife, Sarah Ferguson. In 2017 she joined the board of an investment company, Gate Ventures, of which he was chairman.
-He has also been seen in photos with the Princess of Wales (when she was the Duchess of Cambridge), Prince Edward, Prince Harry, the Duchess of Edinburgh, Zara Tindall and Peter Phillips.
-The warning to the Palace about the Rowlands' North Korea trip was based on information drawn from an archive of 30,000 documents and emails, originally taken from Jonathan Rowland's private email account in 2013.
-They had come into the hands of Kevin Stanford, former chairman of the All Saints fashion chain, who was in a long-running legal dispute with the Rowlands.
-It is not clear what prompted the Palace to send the information about the Rowlands to Luxembourg in September 2019.
-Reports of the Rowlands' trip to North Korea had appeared in the Mail on Sunday in January 2020, but that was after the Palace had shared the information.
-The autumn of 2019 also saw the beginning of the process which ended with Prince Andrew losing his royal status.
-In November, he sat down for a BBC Newsnight interview about his links to Jeffrey Epstein. Shortly afterwards, Mountbatten-Windsor was stripped of his status as a working royal.
-The BBC's latest revelations are "incredibly concerning", says the Liberal Democrat Chief Whip, Wendy Chamberlain, who has campaigned for greater transparency around Mountbatten-Windsor's role in public life.
-"If there are emails that exist suggesting there were concerns about his conduct, it is very important that they are scrutinised," she has told us.
-Meanwhile, Banque Havilland was fined by Luxembourg's regulators in 2018 and 2024, including over breaches of anti-money laundering rules.
-The European Central Bank withdrew Banque Havilland's banking licence in 2024, a decision the bank is now appealing.
-The Rowland family declined to comment, as did the Luxembourg financial regulator CSSF, Kevin Stanford, Andrew Mountbatten-Windsor, Sarah Ferguson, and the Kim family of North Korea.`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-13T06:01:25+00:00",
-    category: "金融政策",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ccd8/live/a0aaed90-f53e-11f1-a177-cdd300155b36.jpg",
-    readTime: 10,
-  },
-  {
-    id: "how-to-keep-your-parcels-safe-from-thiev-be486c00",
-    title: "How to keep your parcels safe from thieves ahead of Christmas",
-    titleJa: "How to keep your parcels safe from thieves ahead of Christmas",
-    summaryJa: "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
-    bodyOriginal: `How to keep your parcels safe from thieves ahead of Christmas
-- Published
-Doorstep parcel theft is a big concern for households across the UK, particularly in the run-up to Christmas.
-Residents in parts of the UK have told the BBC that dozens of parcels have been stolen from outside their homes. Some consumers say couriers add to the problem, by leaving packages in in clear sight of others if they cannot be delivered safely.
-So what can you do to prevent it happening to you? And what are your rights if a parcel gets stolen? Here, experts and members of the public share their tips with the BBC.
-1. Schedule and track your deliveries
-Lewis, who lives with his disabled father in Wigan, says six parcels have been stolen from outside their home over the past three years.
-But the 27-year-old has found that scheduling his deliveries for a day he's at home has made a difference.
-Stores such as Argos and M&S let you pick a specific future date at checkout, sometimes for a fee. Others will simply tell you when a parcel is likely to arrive, and some will let you reschedule if the initial time isn't convenient.
-"Sometimes it can be difficult to find overlapping delivery spots, but I can normally get it to work," says Lewis.
-The National Police Chiefs' Council also advises tracking your delivery so you know when it will arrive, or if it'll be delayed.
-You can do this via the courier's website or app, using the tracking or reference number that the retailer sent you.
-2. Install a doorbell camera and ask neighbours for help
-Jo Bennett lives in a block of flats in south London where parcel theft is rife. But the special needs teacher has noticed an improvement since she installed a doorbell camera by her front door this spring.
-Doorbell cameras can be connected to your mobile phone, alerting you as soon as a delivery is made. They can also act as a deterrent and are generally cheaper to install than a full CCTV system - although they are no guarantee against parcel theft.
-Jo says the brand she chose offers a useful feature allowing locals to share safety updates, including when there have been parcel thefts.
-Some residents in her block have also agreed to look out for - and retrieve - any parcels they see left out on neighbours' doorsteps.
-3. Contact the retailer straight away
-Under the Consumer Rights Act, if you buy something from an online retailer, they are responsible for making sure it reaches you.
-So if a courier leaves your parcel on the doorstep without your permission and it's stolen, you should be able to get a replacement or a refund.
-"It's down to the retailer to put it right," says Laura Pomfret, a personal finance expert. "Don't let them fob you off by telling you to chase the delivery company."
-It's important to keep any evidence that could support your case should a parcel go missing, as disputes can arise. This includes delivery notifications, smart doorbell footage, photographs and messages from the courier.
-4. Think carefully when nominating a 'safe place'
-Parcel companies often invite you to choose a "safe place" where deliveries can be left when you're out, such as behind a bin or a bike shed.
-But consumers may unwittingly be forfeiting some of their rights by choosing one, says Kat Cereda from consumer advocacy group Which?.
-If you've done this and the parcel goes missing, the retailer may no longer be legally responsible, she says, which means you may not get a replacement or refund.
-Arranging for a parcel to be delivered to your workplace, a trusted neighbour or a third-party collection point or off-site locker may be safer, but remember the same rules apply.
-"We've seen cases of packages being stolen from unstaffed collection points, with customers struggling to prove the theft had taken place," says Cereda, who recommends using a Post Office or another staffed collection point instead.
-'Knock louder!' - Parcel delivery firms may face stricter rules
-- Published5 days ago
-Parcel-theft victims tackle the crimes police can't stop
-- Published4 December
-5. Ask your bank for help
-If a retailer is refusing to help, you may be able to get your money back through your bank or card provider.
-This could be done through a "chargeback", offered by some debit and credit card providers, which allows customers to ask their bank to reverse a payment if goods or services have not been provided.
-Alternatively, you may be able to claim under Section 75 of the Consumer Credit Act, which makes a credit card provider jointly liable with the retailer if something goes wrong with a purchase costing more than £100 and up to £30,000.
-6. Call the police
-Both Jo and Lewis say they wouldn't call the police after a parcel theft, and it's easy to see why.
-Most investigations into doorstep crimes are closed without a suspect identified, and a very small proportion result in an arrest, police figures seen by the BBC suggest.
-But Laura Pomfret says it is still worthwhile reporting a parcel theft.
-"It gets you a crime reference number, which can help with the retailer, your card provider or an insurance claim. It also helps police spot patterns if parcels are being targeted on your street."
-Get in touch
-Have you been affected by the issues discussed in this story?`,
-    bodyJa: `How to keep your parcels safe from thieves ahead of Christmas
-- Published
-Doorstep parcel theft is a big concern for households across the UK, particularly in the run-up to Christmas.
-Residents in parts of the UK have told the BBC that dozens of parcels have been stolen from outside their homes. Some consumers say couriers add to the problem, by leaving packages in in clear sight of others if they cannot be delivered safely.
-So what can you do to prevent it happening to you? And what are your rights if a parcel gets stolen? Here, experts and members of the public share their tips with the BBC.
-1. Schedule and track your deliveries
-Lewis, who lives with his disabled father in Wigan, says six parcels have been stolen from outside their home over the past three years.
-But the 27-year-old has found that scheduling his deliveries for a day he's at home has made a difference.
-Stores such as Argos and M&S let you pick a specific future date at checkout, sometimes for a fee. Others will simply tell you when a parcel is likely to arrive, and some will let you reschedule if the initial time isn't convenient.
-"Sometimes it can be difficult to find overlapping delivery spots, but I can normally get it to work," says Lewis.
-The National Police Chiefs' Council also advises tracking your delivery so you know when it will arrive, or if it'll be delayed.
-You can do this via the courier's website or app, using the tracking or reference number that the retailer sent you.
-2. Install a doorbell camera and ask neighbours for help
-Jo Bennett lives in a block of flats in south London where parcel theft is rife. But the special needs teacher has noticed an improvement since she installed a doorbell camera by her front door this spring.
-Doorbell cameras can be connected to your mobile phone, alerting you as soon as a delivery is made. They can also act as a deterrent and are generally cheaper to install than a full CCTV system - although they are no guarantee against parcel theft.
-Jo says the brand she chose offers a useful feature allowing locals to share safety updates, including when there have been parcel thefts.
-Some residents in her block have also agreed to look out for - and retrieve - any parcels they see left out on neighbours' doorsteps.
-3. Contact the retailer straight away
-Under the Consumer Rights Act, if you buy something from an online retailer, they are responsible for making sure it reaches you.
-So if a courier leaves your parcel on the doorstep without your permission and it's stolen, you should be able to get a replacement or a refund.
-"It's down to the retailer to put it right," says Laura Pomfret, a personal finance expert. "Don't let them fob you off by telling you to chase the delivery company."
-It's important to keep any evidence that could support your case should a parcel go missing, as disputes can arise. This includes delivery notifications, smart doorbell footage, photographs and messages from the courier.
-4. Think carefully when nominating a 'safe place'
-Parcel companies often invite you to choose a "safe place" where deliveries can be left when you're out, such as behind a bin or a bike shed.
-But consumers may unwittingly be forfeiting some of their rights by choosing one, says Kat Cereda from consumer advocacy group Which?.
-If you've done this and the parcel goes missing, the retailer may no longer be legally responsible, she says, which means you may not get a replacement or refund.
-Arranging for a parcel to be delivered to your workplace, a trusted neighbour or a third-party collection point or off-site locker may be safer, but remember the same rules apply.
-"We've seen cases of packages being stolen from unstaffed collection points, with customers struggling to prove the theft had taken place," says Cereda, who recommends using a Post Office or another staffed collection point instead.
-'Knock louder!' - Parcel delivery firms may face stricter rules
-- Published5 days ago
-Parcel-theft victims tackle the crimes police can't stop
-- Published4 December
-5. Ask your bank for help
-If a retailer is refusing to help, you may be able to get your money back through your bank or card provider.
-This could be done through a "chargeback", offered by some debit and credit card providers, which allows customers to ask their bank to reverse a payment if goods or services have not been provided.
-Alternatively, you may be able to claim under Section 75 of the Consumer Credit Act, which makes a credit card provider jointly liable with the retailer if something goes wrong with a purchase costing more than £100 and up to £30,000.
-6. Call the police
-Both Jo and Lewis say they wouldn't call the police after a parcel theft, and it's easy to see why.
-Most investigations into doorstep crimes are closed without a suspect identified, and a very small proportion result in an arrest, police figures seen by the BBC suggest.
-But Laura Pomfret says it is still worthwhile reporting a parcel theft.
-"It gets you a crime reference number, which can help with the retailer, your card provider or an insurance claim. It also helps police spot patterns if parcels are being targeted on your street."
-Get in touch
-Have you been affected by the issues discussed in this story?`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-13T01:30:35+00:00",
-    category: "金融政策",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a510/live/4295cdc0-f53d-11f1-9603-853cf5de6bc0.jpg",
-    readTime: 10,
-  },
-  {
-    id: "the-hunt-for-missing-flight-mh370-is-bac-0f585464",
-    title: "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
-    titleJa: "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
-    summaryJa: "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
-    bodyOriginal: `The hunt for missing flight MH370 is back on - but will finding it solve the mystery?
-- Published
-"Goodnight, Malaysian Three Seven Zero." Those words sparked one of the most enduring mysteries the aviation industry has ever known.
-They formed the final radio transmission from Malaysia Airlines flight MH370 before it disappeared, on 8 March 2014. There were 239 people on board.
-Four years later, the accident investigation team in Malaysia released a 500-page report, external, filled with data and analysis.
-A single sentence stood out: "In conclusion, the team is unable to determine the real cause for the disappearance of MH370."
-That, in a nutshell, is the reason the search for the aircraft in the Indian Ocean has now resumed. All 227 passengers and 12 crew died, and we still don't know why.
-News this week of the revived search has been welcomed by relatives of those who lost their lives, among them Nurlaila Ngah Awang, whose husband Wan Swaid Ismail was a senior steward on the plane.
-"If the wreckage is found, it will finally answer the questions that have been on our minds," Awang told Malaysia's Bernama news agency.
-MH370 was a routine service from Kuala Lumpur to Beijing. The Boeing 777 took off shortly before 01:00 local time and 40 minutes later was preparing to leave Malaysian airspace. That final radio call came as responsibility for the flight was being transferred from Malaysian to Vietnamese air traffic control.
-But instead of contacting the control tower in Ho Chi Minh, the aircraft went dark. Its identification transponders - which transmit signals to air traffic control to identify an aircraft's position and altitude - stopped working and it vanished from controllers' screens. It was, however, still visible as a blip on radar for a short period.
-As a result, we know it turned around, flew back across Malaysia and then out over the Andaman Sea. Investigators later concluded that this part of the flight "was likely made while the aircraft was under manual control".
-The aircraft could easily have disappeared altogether after this. But an onboard satellite communications system continued to function. A series of very brief "handshakes" - automated digital messages - between the aircraft and satellite stations on the ground revealed that the plane had continued to fly for another six hours.
-Later analysis of this data revealed that the plane had flown south for thousands of miles, ending its journey in the deep waters of the Indian Ocean. That theory was subsequently backed up when parts of the lost Boeing 777 began washing ashore on East African beaches.
-'A formidable challenge'
-The new search for MH370 follows years of unsuccessful efforts to find the plane in a hostile and unforgiving ocean environment.
-The challenge has been formidable. A 777 may be a large airliner, but its 64m (210ft) length is tiny in the context of a vast ocean. Depths in the search area average 4,000m (13,000ft), the terrain can be very rugged, while according to experts the plane was also likely to have broken apart on impact with the water.
-"You're going to be looking for bits and pieces, and you might find the largest elements are, for example, the engines," explains former air accident investigator Tim Atkinson.
-The search, using deep sea sonar and underwater robots, has been focused on an area of seabed where analysis of satellite data, aircraft dynamics, weather patterns and ocean currents suggested the wreckage was most likely to have come to rest.
-So far, some 260,000 sq km (100,000 sq miles) of seabed have already been scoured, mostly before 2018. But last year the US marine robotics firm Ocean Infinity returned to look at a 15,000 sq km (5,800 sq miles) target zone deemed to have the "highest probability" of containing the aircraft.
-About half of that area had been checked by the time the search was again suspended in January. Now, it appears the company has gone back to the same target zone to complete the job, using its new Armada 86-05 support ship.
-It is working on behalf of Malaysia, but Ocean Infinity bears all the risk. If it finds the plane it will receive $70m (£54m). If it fails, it gets nothing.
-Yet some question whether Ocean Infinity is looking in the right place. Among them is Richard Godfrey, a retired aerospace engineer who has modelled the flight of MH370 based on anomalies and disturbances caused by the plane in a network of recorded radio signals.
-He believes that rather than following a steady track southwards across the ocean, MH370 was deliberately flown along a more erratic path, and would have come down hundreds of miles to the north-east of the current search area. "We need to revise the assumptions and think again," he says.
-'Black box recorders could still contain information'
-So what could we learn if the remains of the plane are ever found?
-The Boeing 777 carried two "black box" recorders: a cockpit voice recorder, which would normally have captured all sound on the flight deck for the last two hours of its journey, and a flight data recorder which would show what the aircraft's controls and systems were doing on its long journey south.
-Atkinson cautions that even if they are recovered, they may not contain useable data. Firstly, he says, they could have been disabled early in the flight, and secondly they will have spent 12 years under water.
-"They are not designed to withstand this length of time, immersed at this kind of depth in these kinds of conditions," he warns.
-But another air safety specialist, who asked not to be named, told the BBC he thought it was "quite likely" the recorders would still contain information that could be downloaded.
-That could help to show beyond doubt whether the aircraft suffered any kind of mechanical failure and the extent to which it was being actively piloted. If there was deliberate action, as is now widely suspected, it might provide clues as to who was responsible – whether one of the flight crew or someone else.
-Discovery of the wreckage would also disprove some of the wilder alternative theories, for example that the plane was in fact hijacked and flown to Russia, or was shot down over China.
-But, according to the specialist, the wider benefits would be limited. "I don't think the industry is really going to learn anything, so it won't improve aviation safety," he says.
-Atkinson agrees. He thinks it is likely the voice recorder will contain nothing more than silence and background noises, leaving little to be learned beyond what has already been revealed from the existing evidence.
-"As an investigator, and as a human being, my instinct is that exploration of the site, and recovery of things from it, is not necessarily a worthwhile and good thing to do," he says.
-"Although it would give some degree of closure to the relatives of those who died."
-Related topics
-More on the mystery of the missing MH370 aircraft
-- Published19 March 2025
-- Published7 March 2024`,
-    bodyJa: `The hunt for missing flight MH370 is back on - but will finding it solve the mystery?
-- Published
-"Goodnight, Malaysian Three Seven Zero." Those words sparked one of the most enduring mysteries the aviation industry has ever known.
-They formed the final radio transmission from Malaysia Airlines flight MH370 before it disappeared, on 8 March 2014. There were 239 people on board.
-Four years later, the accident investigation team in Malaysia released a 500-page report, external, filled with data and analysis.
-A single sentence stood out: "In conclusion, the team is unable to determine the real cause for the disappearance of MH370."
-That, in a nutshell, is the reason the search for the aircraft in the Indian Ocean has now resumed. All 227 passengers and 12 crew died, and we still don't know why.
-News this week of the revived search has been welcomed by relatives of those who lost their lives, among them Nurlaila Ngah Awang, whose husband Wan Swaid Ismail was a senior steward on the plane.
-"If the wreckage is found, it will finally answer the questions that have been on our minds," Awang told Malaysia's Bernama news agency.
-MH370 was a routine service from Kuala Lumpur to Beijing. The Boeing 777 took off shortly before 01:00 local time and 40 minutes later was preparing to leave Malaysian airspace. That final radio call came as responsibility for the flight was being transferred from Malaysian to Vietnamese air traffic control.
-But instead of contacting the control tower in Ho Chi Minh, the aircraft went dark. Its identification transponders - which transmit signals to air traffic control to identify an aircraft's position and altitude - stopped working and it vanished from controllers' screens. It was, however, still visible as a blip on radar for a short period.
-As a result, we know it turned around, flew back across Malaysia and then out over the Andaman Sea. Investigators later concluded that this part of the flight "was likely made while the aircraft was under manual control".
-The aircraft could easily have disappeared altogether after this. But an onboard satellite communications system continued to function. A series of very brief "handshakes" - automated digital messages - between the aircraft and satellite stations on the ground revealed that the plane had continued to fly for another six hours.
-Later analysis of this data revealed that the plane had flown south for thousands of miles, ending its journey in the deep waters of the Indian Ocean. That theory was subsequently backed up when parts of the lost Boeing 777 began washing ashore on East African beaches.
-'A formidable challenge'
-The new search for MH370 follows years of unsuccessful efforts to find the plane in a hostile and unforgiving ocean environment.
-The challenge has been formidable. A 777 may be a large airliner, but its 64m (210ft) length is tiny in the context of a vast ocean. Depths in the search area average 4,000m (13,000ft), the terrain can be very rugged, while according to experts the plane was also likely to have broken apart on impact with the water.
-"You're going to be looking for bits and pieces, and you might find the largest elements are, for example, the engines," explains former air accident investigator Tim Atkinson.
-The search, using deep sea sonar and underwater robots, has been focused on an area of seabed where analysis of satellite data, aircraft dynamics, weather patterns and ocean currents suggested the wreckage was most likely to have come to rest.
-So far, some 260,000 sq km (100,000 sq miles) of seabed have already been scoured, mostly before 2018. But last year the US marine robotics firm Ocean Infinity returned to look at a 15,000 sq km (5,800 sq miles) target zone deemed to have the "highest probability" of containing the aircraft.
-About half of that area had been checked by the time the search was again suspended in January. Now, it appears the company has gone back to the same target zone to complete the job, using its new Armada 86-05 support ship.
-It is working on behalf of Malaysia, but Ocean Infinity bears all the risk. If it finds the plane it will receive $70m (£54m). If it fails, it gets nothing.
-Yet some question whether Ocean Infinity is looking in the right place. Among them is Richard Godfrey, a retired aerospace engineer who has modelled the flight of MH370 based on anomalies and disturbances caused by the plane in a network of recorded radio signals.
-He believes that rather than following a steady track southwards across the ocean, MH370 was deliberately flown along a more erratic path, and would have come down hundreds of miles to the north-east of the current search area. "We need to revise the assumptions and think again," he says.
-'Black box recorders could still contain information'
-So what could we learn if the remains of the plane are ever found?
-The Boeing 777 carried two "black box" recorders: a cockpit voice recorder, which would normally have captured all sound on the flight deck for the last two hours of its journey, and a flight data recorder which would show what the aircraft's controls and systems were doing on its long journey south.
-Atkinson cautions that even if they are recovered, they may not contain useable data. Firstly, he says, they could have been disabled early in the flight, and secondly they will have spent 12 years under water.
-"They are not designed to withstand this length of time, immersed at this kind of depth in these kinds of conditions," he warns.
-But another air safety specialist, who asked not to be named, told the BBC he thought it was "quite likely" the recorders would still contain information that could be downloaded.
-That could help to show beyond doubt whether the aircraft suffered any kind of mechanical failure and the extent to which it was being actively piloted. If there was deliberate action, as is now widely suspected, it might provide clues as to who was responsible – whether one of the flight crew or someone else.
-Discovery of the wreckage would also disprove some of the wilder alternative theories, for example that the plane was in fact hijacked and flown to Russia, or was shot down over China.
-But, according to the specialist, the wider benefits would be limited. "I don't think the industry is really going to learn anything, so it won't improve aviation safety," he says.
-Atkinson agrees. He thinks it is likely the voice recorder will contain nothing more than silence and background noises, leaving little to be learned beyond what has already been revealed from the existing evidence.
-"As an investigator, and as a human being, my instinct is that exploration of the site, and recovery of things from it, is not necessarily a worthwhile and good thing to do," he says.
-"Although it would give some degree of closure to the relatives of those who died."
-Related topics
-More on the mystery of the missing MH370 aircraft
-- Published19 March 2025
-- Published7 March 2024`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-13T00:27:57+00:00",
-    category: "マクロ経済",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff9a/live/ca5afac0-f568-11f1-a11e-7d1d67700488.jpg",
-    readTime: 10,
-  },
-  {
-    id: "a-22-pigeon-cap-reveals-how-britain-s-mu-d9152749",
-    title: "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
-    titleJa: "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
-    summaryJa: "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
-    bodyOriginal: `As a Cub Scout, I well remember my pocket money burning a hole in my cagoule pocket as we visited some museum or gallery. There was a thrill that came from spending cash at a gift shop - on a badge, or a pen with a comical moving picture.
-Now, when out Christmas shopping I still tend to gravitate towards a museum shop. And I'm not alone: lots of visitors to a museum don't just exit through the gift shop. They go just for the gift shop.
-But their contents seem to have changed since my childhood. When I was young, I remember museum gift shops as mostly a collection of practical, educational knickknacks - rulers, pencil sharpeners and the like. Now, you can find virtually anything at an in-person or online museum shop: pyjamas, skincare, smartphone covers with various historical prints.
-I was reminded of this on my recent visit to the newly opened London Museum. There, in the shop, I found a colourful range of mementos, including a £22 children's-size baseball cap imprinted with a cartoon pigeon (a tribute to the three million pigeons that live in the city).
-The transformation of the once-humble museum gift shop offers an insight into the UK's cultural heritage. Believe it or not, that pigeon cap tells a story about how museums are adapting to tighter budgetary constraints, and how Britain is using its soft power. It even provides a clue on how we record and relay our history.
-The UK's arts sector has been ringing the alarm about funding for some time.
-Lots of museums and galleries receive funding from councils - but the financial crisis of 2008 and the austerity that followed saw significant cuts to local authority budgets. Arts Council England found that English councils spent 23% less per head on museums in 2022-23 compared to 2009-10. Other UK nations have seen similar cuts.
-The Mapping Museums Lab - a research group that compiles data on the sector - reveals that 139 local-authority funded museums have closed since 2000, a fall of 8%. Ten council districts that had local authority museums in the year 2000 now have none.
-Then came Covid. Lockdowns slashed visitor numbers, which have failed to recover to pre-pandemic levels.
-Such was the ongoing uncertainty, by 2024 the government launched a £20m Museum Renewal Fund.
-Even so, financial pressures continue. Take Rutland Council, which has approved a multi-million upgrade of its museum, but has also cancelled proposed funding to buy a fossilised "sea dragon" ichthyosaur unearthed in a nearby reservoir.
-Higher heating costs, worsened by global energy price rises, put pressure on the museums too. The Walthamstow Pumphouse Museum in east London recently warned that it is at risk of closing due in part to a high energy bill. Such was the strength of feeling locally, that an appeal to save it has raised £50,000 in less than a week.
-The loss of council-funded museums creates not only a cultural deficit, but a social and financial one too, says the Mapping Museums Lab.
-"They tend to be free to enter, so they have more potential to function as public space. They have toilets and can serve as shelter from the rain or for people suffering from fuel poverty," the report says.
-However, while local authority-funded museums have closed, the number of privately-funded and university-funded museums has increased. Overall, about 870 new museums opened and 530 museums closed between 2000 and 2025. So there's still clearly an appetite for some museums.
-As that council funding is withdrawn, and as museums struggle to tempt back their pre-Covid visitors, they are forced to look for other, more creative revenue streams. The National Audit Office said earlier this year that the post-Covid decline in visitor numbers means museums are now more reliant on other sources of income.
-So back to that new museum in London - and its £22 pigeon cap.
-Hotels, vibes and late-night parties
-For many years, exhausted meat workers would step out of London's Smithfield Market and into the early houses – pubs catering for thirsty men ending their shift before most people were waking up.
-The newly opened London Museum occupies part of the complex that has been home to 800 years of livestock sales, markets and butchery.
-You enter the museum beside the café or shop, into a large open space. A coffee stall means the brain is stimulated by caffeine long before stimulation comes from the historical exhibits a floor down in the vaults.
-The revamp has divided opinion. Some think the museum has clearly leaned into the "experience economy" - or what some call "vibes". The cavernous main hall on the ground floor has a restaurant and book shop attached; the museum describes it as a "sociable place" that will function as an events hub for festivals, markets, and talks.
-On the other hand, according to the Guardian's art critic Jonathan Jones, there's comparatively little floor space dedicated to historical artefacts. In a review that caused a stir online, he called it "all piazza, no punch" and "all about the cafés and restaurants, chill-out spaces and vibing".
-(The museum has enjoyed several broadly positive reviews, too, including from The Times's chief art critic, who called its central hall "a challenger for the greatest indoor public space in London").
-During my visit, I overheard staff at the museum tell those with doubts that the museum was "evolving".
-In fact, the museum's apparent focus on "vibes" is one that lots of its fellow institutions are also trying - a means of bringing in cash in a tighter budgetary environment.
-Many museums now offer DJ nights and late openings with a bar. Manchester's Science Museum offers an "adult-only, after-dark" event that allows visitors to explore exhibits "with a drink in hand". One event in March saw a performance from a percussionist, as well as a drag queen who'd appeared on a BBC TV show.
-Sir Tristram Hunt, director of London's Victoria and Albert museum, says history teaches us a lesson here. As long ago as the mid-19th Century, museums were civic places where people congregated, he says. Modern visitors should not be overwhelmed by weight of exhibits, he thinks; he estimates his own "mental budget" for a museum at two hours.
-There's also overnight stays. Visit a dinosaur exhibition over a weekend, and you might just stay in a themed family suite at a nearby hotel complete with T-Rex bunk beds after tucking into a prehistoric afternoon tea.
-These tie-ups may help sell merchandise, but bosses say they also spread the word to people who may never step inside the museum or gallery itself.
-"It is about finding creative ways to bring the museum and its stories to people wherever they are," says Louisa Skevington, from London's Natural History Museum.
-But there are also risks in embracing parties and hotels.
-In his review of the London Museum, art critic Jonathan Jones suggests that museums that lean too heavily into "vibes" risk losing their intellectual soul. He wrote: "Where is the… vast and fascinating collection of artefacts from London's long history and even prehistory? That has been shoved downstairs."
-Then there are those gift shops, which seem to be ever-more important to a museum's finances.
-Since 2017, the museum sector has had its own Black Friday style event, named "Museum Shop Sunday". It even has its own awards ceremony. This year's Museum Shop of the Year in the Museum and Heritage Awards was the Orangery Shop at Chatsworth House in Derbyshire. The shop has 2,000 products inspired by Chatsworth; judges praised the shop's ethos, approach and products as "inseparable from the place itself".
-In fact, analysis earlier this year from the Association for Cultural Enterprises - the sector's trade body - found that "commercial activity" like retail and events now makes up the largest income stream for the UK's cultural venues. (In other words, museums make more from those gift toys and late-night parties than they do from regular ticket sales.)
-Sir Tristram, the V&A director, says that for larger museums like his, lots of this commercial activity is driven by "blockbuster" exhibitions - major shows that attract huge numbers of visitors and their extra spending.
-That pigeon cap I found at the London Museum is more than just a quirky memento, it seems; it is key to the future of the sector.
-Museums are also monetising their brand, via licensing (when a museum imprints its name or image on a consumer product or experience). Museum and heritage licensing is growing at about 17% year-on-year, a growth that's more than three times faster than the multi-billion pound sector overall, according to Licensing International.
-Those who visited the Bayeux Tapestry this autumn also had the option to buy a themed beer - named 'Bayeux Lager' - carrying the British Museum's logo. There have also been deals between museums and Lego, gaming creators, sport and television manufacturers.
-A tourist charge?
-Others think that more radical solutions to the funding issues are needed - including a rethink of the UK's longstanding policy to keep certain museums free.
-Twenty-five years ago to the month, Tony Blair's government made permanent collections free to attend at the UK's major national museums (the ones that received direct funding from the national government). Today, there are 15 museums and galleries on that list, some of which have several branches across the country.
-But late last year, in a government-commissioned review of arts funding, Labour peer Margaret Hodge suggested a rethink. To boost a struggling arts sector, she wrote, the government should consider allowing museums to charge foreign tourists, whilst keeping permanent collections free for British nationals.
-Other countries - like New Zealand and Singapore - already charge foreign tourists to use museums.
-But in September, following months of discussion, Culture Secretary Lisa Nandy ruled out those proposals. Those permanent collections will remain free for everyone, she decided.
-Sir Tristram, the V&A director who is also a former Labour frontbencher, agrees with Nandy's decision. He tells me any requirement to check visitor ID would "scare off" not only overseas visitors but domestic ones too. It would also upset the business model, he says, under which some museums make large sums from cafés, shops, and shows.
-But he accepts that the policy exerts pressure on regional museums - the ones that don't benefit from central government funding - to also provide free entry.
-Of course, museums have always evolved, and some now think they need to embrace social media.
-A number of Gen Z historians have seen huge success on Instagram and TikTok in recent years, largely by following a playful, unfiltered style.
-Katie Kennedy, known to her 650,000 TikTok followers as 'The History Gossip', posts humorous videos explaining why Victorians thought that arsenic made them look "fit", and why plague doctors "dressed like kinky pigeons" (it was protective herbs, flowers and spices in the beak).
-She films them in museums - places she was initially dragged to by her parents in North East England, but quickly learned to love, like the Beamish Living Museum in County Durham.
-"I fell in love with social history, what people like me would have done back then," she tells me.
-Her TikTok videos allow for deep dives into the "cool things" in museum collections, prompting historical debate in the comments section.
-"This is dispelling the myth that museums are boring and just for old people," the 27-year-old says.
-Find any way to get young people through the door and they will be hooked, she says.
-Some argue that museums need to adapt to a changing landscape, showing they can be fun and irreverent, rather than academic and stuffy. The old world of museums - in which visitors could take a break from the consumerist intensity of life by immersing themselves in treasure troves and stories from yesteryear - arguably no longer exists.
-Others think that the line between history and consumerism is increasingly blurred.
-In chasing financial protection for their institutions and collections, museums will be acutely aware their job is still to make us all culturally richer.
-Top image credit: BBC.
-More from InDepth
-AI is creating a 'human premium' for art made by people. But will it hold?
-- Published11 October
-My hometown shows that high streets have to change or die
-- Published28 September
-BBC InDepth is the home on the website and app for the best analysis, with fresh perspectives that challenge assumptions and deep reporting on the biggest issues of the day. Emma Barnett and John Simpson bring their pick of the most thought-provoking deep reads and analysis, every Saturday. Sign up for the newsletter here
-Get in touch
-Are you personally affected by the issues raised in this story?`,
-    bodyJa: `As a Cub Scout, I well remember my pocket money burning a hole in my cagoule pocket as we visited some museum or gallery. There was a thrill that came from spending cash at a gift shop - on a badge, or a pen with a comical moving picture.
-Now, when out Christmas shopping I still tend to gravitate towards a museum shop. And I'm not alone: lots of visitors to a museum don't just exit through the gift shop. They go just for the gift shop.
-But their contents seem to have changed since my childhood. When I was young, I remember museum gift shops as mostly a collection of practical, educational knickknacks - rulers, pencil sharpeners and the like. Now, you can find virtually anything at an in-person or online museum shop: pyjamas, skincare, smartphone covers with various historical prints.
-I was reminded of this on my recent visit to the newly opened London Museum. There, in the shop, I found a colourful range of mementos, including a £22 children's-size baseball cap imprinted with a cartoon pigeon (a tribute to the three million pigeons that live in the city).
-The transformation of the once-humble museum gift shop offers an insight into the UK's cultural heritage. Believe it or not, that pigeon cap tells a story about how museums are adapting to tighter budgetary constraints, and how Britain is using its soft power. It even provides a clue on how we record and relay our history.
-The UK's arts sector has been ringing the alarm about funding for some time.
-Lots of museums and galleries receive funding from councils - but the financial crisis of 2008 and the austerity that followed saw significant cuts to local authority budgets. Arts Council England found that English councils spent 23% less per head on museums in 2022-23 compared to 2009-10. Other UK nations have seen similar cuts.
-The Mapping Museums Lab - a research group that compiles data on the sector - reveals that 139 local-authority funded museums have closed since 2000, a fall of 8%. Ten council districts that had local authority museums in the year 2000 now have none.
-Then came Covid. Lockdowns slashed visitor numbers, which have failed to recover to pre-pandemic levels.
-Such was the ongoing uncertainty, by 2024 the government launched a £20m Museum Renewal Fund.
-Even so, financial pressures continue. Take Rutland Council, which has approved a multi-million upgrade of its museum, but has also cancelled proposed funding to buy a fossilised "sea dragon" ichthyosaur unearthed in a nearby reservoir.
-Higher heating costs, worsened by global energy price rises, put pressure on the museums too. The Walthamstow Pumphouse Museum in east London recently warned that it is at risk of closing due in part to a high energy bill. Such was the strength of feeling locally, that an appeal to save it has raised £50,000 in less than a week.
-The loss of council-funded museums creates not only a cultural deficit, but a social and financial one too, says the Mapping Museums Lab.
-"They tend to be free to enter, so they have more potential to function as public space. They have toilets and can serve as shelter from the rain or for people suffering from fuel poverty," the report says.
-However, while local authority-funded museums have closed, the number of privately-funded and university-funded museums has increased. Overall, about 870 new museums opened and 530 museums closed between 2000 and 2025. So there's still clearly an appetite for some museums.
-As that council funding is withdrawn, and as museums struggle to tempt back their pre-Covid visitors, they are forced to look for other, more creative revenue streams. The National Audit Office said earlier this year that the post-Covid decline in visitor numbers means museums are now more reliant on other sources of income.
-So back to that new museum in London - and its £22 pigeon cap.
-Hotels, vibes and late-night parties
-For many years, exhausted meat workers would step out of London's Smithfield Market and into the early houses – pubs catering for thirsty men ending their shift before most people were waking up.
-The newly opened London Museum occupies part of the complex that has been home to 800 years of livestock sales, markets and butchery.
-You enter the museum beside the café or shop, into a large open space. A coffee stall means the brain is stimulated by caffeine long before stimulation comes from the historical exhibits a floor down in the vaults.
-The revamp has divided opinion. Some think the museum has clearly leaned into the "experience economy" - or what some call "vibes". The cavernous main hall on the ground floor has a restaurant and book shop attached; the museum describes it as a "sociable place" that will function as an events hub for festivals, markets, and talks.
-On the other hand, according to the Guardian's art critic Jonathan Jones, there's comparatively little floor space dedicated to historical artefacts. In a review that caused a stir online, he called it "all piazza, no punch" and "all about the cafés and restaurants, chill-out spaces and vibing".
-(The museum has enjoyed several broadly positive reviews, too, including from The Times's chief art critic, who called its central hall "a challenger for the greatest indoor public space in London").
-During my visit, I overheard staff at the museum tell those with doubts that the museum was "evolving".
-In fact, the museum's apparent focus on "vibes" is one that lots of its fellow institutions are also trying - a means of bringing in cash in a tighter budgetary environment.
-Many museums now offer DJ nights and late openings with a bar. Manchester's Science Museum offers an "adult-only, after-dark" event that allows visitors to explore exhibits "with a drink in hand". One event in March saw a performance from a percussionist, as well as a drag queen who'd appeared on a BBC TV show.
-Sir Tristram Hunt, director of London's Victoria and Albert museum, says history teaches us a lesson here. As long ago as the mid-19th Century, museums were civic places where people congregated, he says. Modern visitors should not be overwhelmed by weight of exhibits, he thinks; he estimates his own "mental budget" for a museum at two hours.
-There's also overnight stays. Visit a dinosaur exhibition over a weekend, and you might just stay in a themed family suite at a nearby hotel complete with T-Rex bunk beds after tucking into a prehistoric afternoon tea.
-These tie-ups may help sell merchandise, but bosses say they also spread the word to people who may never step inside the museum or gallery itself.
-"It is about finding creative ways to bring the museum and its stories to people wherever they are," says Louisa Skevington, from London's Natural History Museum.
-But there are also risks in embracing parties and hotels.
-In his review of the London Museum, art critic Jonathan Jones suggests that museums that lean too heavily into "vibes" risk losing their intellectual soul. He wrote: "Where is the… vast and fascinating collection of artefacts from London's long history and even prehistory? That has been shoved downstairs."
-Then there are those gift shops, which seem to be ever-more important to a museum's finances.
-Since 2017, the museum sector has had its own Black Friday style event, named "Museum Shop Sunday". It even has its own awards ceremony. This year's Museum Shop of the Year in the Museum and Heritage Awards was the Orangery Shop at Chatsworth House in Derbyshire. The shop has 2,000 products inspired by Chatsworth; judges praised the shop's ethos, approach and products as "inseparable from the place itself".
-In fact, analysis earlier this year from the Association for Cultural Enterprises - the sector's trade body - found that "commercial activity" like retail and events now makes up the largest income stream for the UK's cultural venues. (In other words, museums make more from those gift toys and late-night parties than they do from regular ticket sales.)
-Sir Tristram, the V&A director, says that for larger museums like his, lots of this commercial activity is driven by "blockbuster" exhibitions - major shows that attract huge numbers of visitors and their extra spending.
-That pigeon cap I found at the London Museum is more than just a quirky memento, it seems; it is key to the future of the sector.
-Museums are also monetising their brand, via licensing (when a museum imprints its name or image on a consumer product or experience). Museum and heritage licensing is growing at about 17% year-on-year, a growth that's more than three times faster than the multi-billion pound sector overall, according to Licensing International.
-Those who visited the Bayeux Tapestry this autumn also had the option to buy a themed beer - named 'Bayeux Lager' - carrying the British Museum's logo. There have also been deals between museums and Lego, gaming creators, sport and television manufacturers.
-A tourist charge?
-Others think that more radical solutions to the funding issues are needed - including a rethink of the UK's longstanding policy to keep certain museums free.
-Twenty-five years ago to the month, Tony Blair's government made permanent collections free to attend at the UK's major national museums (the ones that received direct funding from the national government). Today, there are 15 museums and galleries on that list, some of which have several branches across the country.
-But late last year, in a government-commissioned review of arts funding, Labour peer Margaret Hodge suggested a rethink. To boost a struggling arts sector, she wrote, the government should consider allowing museums to charge foreign tourists, whilst keeping permanent collections free for British nationals.
-Other countries - like New Zealand and Singapore - already charge foreign tourists to use museums.
-But in September, following months of discussion, Culture Secretary Lisa Nandy ruled out those proposals. Those permanent collections will remain free for everyone, she decided.
-Sir Tristram, the V&A director who is also a former Labour frontbencher, agrees with Nandy's decision. He tells me any requirement to check visitor ID would "scare off" not only overseas visitors but domestic ones too. It would also upset the business model, he says, under which some museums make large sums from cafés, shops, and shows.
-But he accepts that the policy exerts pressure on regional museums - the ones that don't benefit from central government funding - to also provide free entry.
-Of course, museums have always evolved, and some now think they need to embrace social media.
-A number of Gen Z historians have seen huge success on Instagram and TikTok in recent years, largely by following a playful, unfiltered style.
-Katie Kennedy, known to her 650,000 TikTok followers as 'The History Gossip', posts humorous videos explaining why Victorians thought that arsenic made them look "fit", and why plague doctors "dressed like kinky pigeons" (it was protective herbs, flowers and spices in the beak).
-She films them in museums - places she was initially dragged to by her parents in North East England, but quickly learned to love, like the Beamish Living Museum in County Durham.
-"I fell in love with social history, what people like me would have done back then," she tells me.
-Her TikTok videos allow for deep dives into the "cool things" in museum collections, prompting historical debate in the comments section.
-"This is dispelling the myth that museums are boring and just for old people," the 27-year-old says.
-Find any way to get young people through the door and they will be hooked, she says.
-Some argue that museums need to adapt to a changing landscape, showing they can be fun and irreverent, rather than academic and stuffy. The old world of museums - in which visitors could take a break from the consumerist intensity of life by immersing themselves in treasure troves and stories from yesteryear - arguably no longer exists.
-Others think that the line between history and consumerism is increasingly blurred.
-In chasing financial protection for their institutions and collections, museums will be acutely aware their job is still to make us all culturally richer.
-Top image credit: BBC.
-More from InDepth
-AI is creating a 'human premium' for art made by people. But will it hold?
-- Published11 October
-My hometown shows that high streets have to change or die
-- Published28 September
-BBC InDepth is the home on the website and app for the best analysis, with fresh perspectives that challenge assumptions and deep reporting on the biggest issues of the day. Emma Barnett and John Simpson bring their pick of the most thought-provoking deep reads and analysis, every Saturday. Sign up for the newsletter here
-Get in touch
-Are you personally affected by the issues raised in this story?`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-13T00:03:30+00:00",
-    category: "エネルギー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aeed/live/d527a440-f580-11f1-a11e-7d1d67700488.jpg",
-    readTime: 10,
   },
 ];
 
