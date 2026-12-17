@@ -15,6 +15,660 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: "moderna-merck-say-individualized-cancer-fd6c35f6",
+    title: "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
+    titleJa: "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
+    summaryJa: "The trial on the Merck and Moderna vaccine will continue as planned until more data mature for a final readout of the treatment regimen's efficacy.",
+    bodyOriginal: `Merck and Moderna on Thursday said their experimental personalized cancer vaccine in combination with the immunotherapy Keytruda showed encouraging early signs in a mid-stage trial on patients with an aggressive form of bladder cancer.
+Researchers took a planned, early look at the ongoing study and found that the combo showed signs of delaying cancer recurrence – the study's main goal – which gave the companies enough confidence to expand their development program. The safety data of the treatment regimen were consistent with those observed in previous studies.
+However, because researchers didn't run a formal statistical test yet, the trial will continue as planned until the companies have enough data for a final readout of the treatment regimen's efficacy. The full data will determine how successful the combo is in the trial on patients with muscle-invasive bladder cancer, which is when the cancer has grown into or through the muscle layer of the bladder wall.
+Still, the announcement signals that the mRNA-based vaccine can live up to the companies' hopes of working beyond melanoma. Merck and Moderna plan to submit the combo treatment for regulatory approval in certain melanoma patients after releasing positive late-stage results earlier this year.
+Moderna shares jumped roughly 25% in premarket trading, while Merck's stock rose about 4%. Those moves reflect the companies' market caps, as well as the small number of products Moderna currently has on the market.
+The approach centers on a bold idea: instead of a one-size-fits-all drug, scientists sequence a patient's tumor to create a custom mRNA shot that teaches their immune system to recognize and destroy specific cancer cells. That promise — backed by recent trial data —has turned the experimental therapy into one of the most hyped prospects in the medical community and on Wall Street, with the potential to transform cancer care and catapult Moderna into a major oncology player.
+"We're not telling specific results because it's not public; this is the interim, but it's definitely done what it needs to do at this first analysis," Marjorie Green, Merck's head of oncology clinical development, said in an interview. "And it's amazing because this is the first tumor other than melanoma where we have randomized data, so that's what's so exciting about it."
+"We ask everyone to stay tuned … This was the first look, and so we need to continue to look and sort of follow this over time to see what's going on," Green later added.
+The study specifically followed patients who had major surgery to remove a deep, aggressive bladder tumor and whose lab results showed a high chance of cancer returning.
+Merck and Moderna said there is a clear unmet need for patients with muscle-invasive bladder cancer.
+The standard treatment for the cancer is surgery to remove the bladder along with chemotherapy, but half of patients who undergo that procedure will see their disease come back within five years, according to a Merck release.
+Newer treatment regimens, particularly Keytruda combined with a targeted cancer drug, Padcev, have recently improved bladder cancer treatment. But the disease remains highly aggressive, leaving a large group of patients who still face a high risk of their cancer coming back, Green said.
+More than 635,000 patients each year globally get bladder cancer diagnoses, and some clinical practice guidelines estimate that about a quarter of newly diagnosed cases are muscle-invasive.
+In a joint release, Moderna CEO Stéphane Bancel said the results "strengthen our belief in the potential of an individualized mRNA-based therapy to enable a different approach to cancer treatment, designed around the unique biology of each patient's tumor."
+Every tumor has a unique set of mutations, even among patients with the same type of cancer. Merck and Moderna's vaccine is designed to target the specific mutations in each patient's tumor rather than using a one-size-fits-all approach. The idea is to train the immune system to recognize and kill those unique cancer markers and then pair that response with Keytruda, which helps the body attack the cancer more effectively.
+Merck and Moderna are studying the vaccine in several trials across other tumors, such as non-small cell lung cancer and renal cell carcinoma.
+Investors have treated Moderna's stock as a direct bet on its cancer vaccine in 2026. Shares more than doubled in August after the initial late-stage melanoma data on the vaccine with Keytruda — only to tumble about 18% in October when the full results leaked, cooling some of the hype.
+Third-quarter earnings in November highlighted the tension behind those swings: Wall Street is pricing Moderna for its cancer pipeline, while seasonal respiratory shots still carry its day-to-day business.`,
+    bodyJa: `Merck and Moderna on Thursday said their experimental personalized cancer vaccine in combination with the immunotherapy Keytruda showed encouraging early signs in a mid-stage trial on patients with an aggressive form of bladder cancer.
+Researchers took a planned, early look at the ongoing study and found that the combo showed signs of delaying cancer recurrence – the study's main goal – which gave the companies enough confidence to expand their development program. The safety data of the treatment regimen were consistent with those observed in previous studies.
+However, because researchers didn't run a formal statistical test yet, the trial will continue as planned until the companies have enough data for a final readout of the treatment regimen's efficacy. The full data will determine how successful the combo is in the trial on patients with muscle-invasive bladder cancer, which is when the cancer has grown into or through the muscle layer of the bladder wall.
+Still, the announcement signals that the mRNA-based vaccine can live up to the companies' hopes of working beyond melanoma. Merck and Moderna plan to submit the combo treatment for regulatory approval in certain melanoma patients after releasing positive late-stage results earlier this year.
+Moderna shares jumped roughly 25% in premarket trading, while Merck's stock rose about 4%. Those moves reflect the companies' market caps, as well as the small number of products Moderna currently has on the market.
+The approach centers on a bold idea: instead of a one-size-fits-all drug, scientists sequence a patient's tumor to create a custom mRNA shot that teaches their immune system to recognize and destroy specific cancer cells. That promise — backed by recent trial data —has turned the experimental therapy into one of the most hyped prospects in the medical community and on Wall Street, with the potential to transform cancer care and catapult Moderna into a major oncology player.
+"We're not telling specific results because it's not public; this is the interim, but it's definitely done what it needs to do at this first analysis," Marjorie Green, Merck's head of oncology clinical development, said in an interview. "And it's amazing because this is the first tumor other than melanoma where we have randomized data, so that's what's so exciting about it."
+"We ask everyone to stay tuned … This was the first look, and so we need to continue to look and sort of follow this over time to see what's going on," Green later added.
+The study specifically followed patients who had major surgery to remove a deep, aggressive bladder tumor and whose lab results showed a high chance of cancer returning.
+Merck and Moderna said there is a clear unmet need for patients with muscle-invasive bladder cancer.
+The standard treatment for the cancer is surgery to remove the bladder along with chemotherapy, but half of patients who undergo that procedure will see their disease come back within five years, according to a Merck release.
+Newer treatment regimens, particularly Keytruda combined with a targeted cancer drug, Padcev, have recently improved bladder cancer treatment. But the disease remains highly aggressive, leaving a large group of patients who still face a high risk of their cancer coming back, Green said.
+More than 635,000 patients each year globally get bladder cancer diagnoses, and some clinical practice guidelines estimate that about a quarter of newly diagnosed cases are muscle-invasive.
+In a joint release, Moderna CEO Stéphane Bancel said the results "strengthen our belief in the potential of an individualized mRNA-based therapy to enable a different approach to cancer treatment, designed around the unique biology of each patient's tumor."
+Every tumor has a unique set of mutations, even among patients with the same type of cancer. Merck and Moderna's vaccine is designed to target the specific mutations in each patient's tumor rather than using a one-size-fits-all approach. The idea is to train the immune system to recognize and kill those unique cancer markers and then pair that response with Keytruda, which helps the body attack the cancer more effectively.
+Merck and Moderna are studying the vaccine in several trials across other tumors, such as non-small cell lung cancer and renal cell carcinoma.
+Investors have treated Moderna's stock as a direct bet on its cancer vaccine in 2026. Shares more than doubled in August after the initial late-stage melanoma data on the vaccine with Keytruda — only to tumble about 18% in October when the full results leaked, cooling some of the hype.
+Third-quarter earnings in November highlighted the tension behind those swings: Wall Street is pricing Moderna for its cancer pipeline, while seasonal respiratory shots still carry its day-to-day business.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
+    publishedAt: "2026-12-17T12:49:14+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "tiktok-fined-1-9bn-and-told-to-stop-addi-be523422",
+    title: "TikTok fined €1.9bn and told to stop 'addictive features'",
+    titleJa: "TikTok fined €1.9bn and told to stop 'addictive features'",
+    summaryJa: "The social media platform said it strongly disagreed with the decision and would be appealing.",
+    bodyOriginal: `TikTok fined €1.9bn and told to stop 'addictive features'
+- Published
+TikTok has been fined €1.91bn (£1.6bn) and told to remove "addictive features" such as infinite scroll on its platform in the European Union (EU).
+In handing down its biggest fine to date under its laws regulating tech companies, European Commission said the Chinese-owned company had failed to address risks relating to the harm of users.
+Henna Virkkunen, the one of the commissioners responsible for technology, said TikTok "functions like a slot machine, that even minors can access 24/7".
+The social media platform said it strongly disagreed with the decision and would be appealing.
+A TikTok spokesperson told the BBC that the Commission "chose to disregard" proposals it had put forward, adding the decision was not based on "objective evidence".
+In a post on its website, external, it called it "a political decision to walk away without meaningful engagement on our proposals, despite publicly stating they would carefully review them only last week".
+The platform, which has 189 million users in the EU, said the fine should not have been imposed.
+But the Commission said TikTok failed to put in measures mitigating risks related to addictive design.
+It said features such as autoplay and highly personalised feeds "reinforce the excessive and compulsive use of its service, making it extremely difficult for many users to disengage".
+Virkkunen said the platform "must now adapt its design and set effective usage boundaries and safeguards".
+"TikTok's tools to curb excessive use, such as its screen-time limits, do not effectively help users manage their time on the platform," the Commission said.
+Under the Digital Services Act, large online platforms have to submit risk assessments of features which could affect physical or mental wellbeing.
+They also have to put measures in place to deal with such risks - which could include changing the design and features of the service.
+The company has until May 2027 to submit an action plan - with the EU saying it must change its design to disable key features such as infinite scroll.
+It also said TikTok should impose night-time curfews for young people, and implement screen-time breaks.
+Child online safety charity 5Rights Foundation said this was an "important step towards holding platforms accountable for the harm caused by their design choices".
+"We need to get to a place where platforms like TikTok are made to demonstrate their products are safe before they are granted access to EU markets," said its head of EU affairs Manon Letouche.
+Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.`,
+    bodyJa: `TikTok fined €1.9bn and told to stop 'addictive features'
+- Published
+TikTok has been fined €1.91bn (£1.6bn) and told to remove "addictive features" such as infinite scroll on its platform in the European Union (EU).
+In handing down its biggest fine to date under its laws regulating tech companies, European Commission said the Chinese-owned company had failed to address risks relating to the harm of users.
+Henna Virkkunen, the one of the commissioners responsible for technology, said TikTok "functions like a slot machine, that even minors can access 24/7".
+The social media platform said it strongly disagreed with the decision and would be appealing.
+A TikTok spokesperson told the BBC that the Commission "chose to disregard" proposals it had put forward, adding the decision was not based on "objective evidence".
+In a post on its website, external, it called it "a political decision to walk away without meaningful engagement on our proposals, despite publicly stating they would carefully review them only last week".
+The platform, which has 189 million users in the EU, said the fine should not have been imposed.
+But the Commission said TikTok failed to put in measures mitigating risks related to addictive design.
+It said features such as autoplay and highly personalised feeds "reinforce the excessive and compulsive use of its service, making it extremely difficult for many users to disengage".
+Virkkunen said the platform "must now adapt its design and set effective usage boundaries and safeguards".
+"TikTok's tools to curb excessive use, such as its screen-time limits, do not effectively help users manage their time on the platform," the Commission said.
+Under the Digital Services Act, large online platforms have to submit risk assessments of features which could affect physical or mental wellbeing.
+They also have to put measures in place to deal with such risks - which could include changing the design and features of the service.
+The company has until May 2027 to submit an action plan - with the EU saying it must change its design to disable key features such as infinite scroll.
+It also said TikTok should impose night-time curfews for young people, and implement screen-time breaks.
+Child online safety charity 5Rights Foundation said this was an "important step towards holding platforms accountable for the harm caused by their design choices".
+"We need to get to a place where platforms like TikTok are made to demonstrate their products are safe before they are granted access to EU markets," said its head of EU affairs Manon Letouche.
+Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-17T12:29:05+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4397/live/27b8f070-fa08-11f1-9bd3-41cc38a77406.jpg",
+    readTime: 7,
+  },
+  {
+    id: "poundland-rescued-in-last-minute-deal-th-96d6fb03",
+    title: "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+    titleJa: "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+    summaryJa: "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+    bodyOriginal: `Poundland rescued in last-minute deal that will save more than 10,000 jobs
+- Published
+Poundland has been bought in a last-minute deal that will save 10,500 jobs.
+The discount retailer collapsed into administration at the end of last month, putting thousands of staff at risk.
+It has now been bought by Salim Patel, a little-known Blackburn-based property investor, who lodged a bid with administrators in the last few days.
+The deal comes after weeks of uncertainty for Poundland, which has about 600 stores in the UK and Ireland.
+Patel runs Adhan Group, alongside his brother, Mushtaq Khanjr. They own a portfolio of shopping centres and other commercial properties in the north-west of England. The group is a landlord to some Poundland stores.
+Patel has set up a new investment vehicle, separate from Adhan Group, to buy Poundland out of administration.
+The deal covers Poundland's business and assets in the UK, as well as the Dealz stores in Ireland. The BBC understands that the UK sale is complete and the Republic of Ireland sale is expected to go through in about six weeks.
+A spokesperson for Poundland told the BBC: "We will be working hard over the coming weeks with our new owners to get stores back on track.
+"While the situation has been difficult, our stores have remained open throughout and trading with significant stock available."
+In November, the firm was suffering with low stock levels in some stores as it faced closure.
+Poundland managing director Barry Williams said the agreement rescued the company "from certain break-up" and would come as a relief to thousands of staff.
+"They, and I, are grateful for the commitment and engagement of Salim Patel in recent weeks that has now led to this rescue deal." Williams said he is "enthusiastic about working alongside" Patel to build a long-term future for Poundland.
+Shoppers and staff 'relieved'
+"We are really happy that Poundland has been saved. It's a big relief for us... I am very happy and hopeful to see the bright future of Poundland," Prency, who works at a Poundland store in Ealing, said.
+She said she could not explain the sense of happiness she felt when she heard the news.
+"Finally we are saved, no tensions anymore," she said, adding that customers had been congratulating her and her team since the morning.
+Poundland's Barking store – which used to be a Wilko before that chain went into administration – had a few customers milling around on Thursday morning.
+One shopper, who did not want to be named, told the BBC she was "relieved" the company had been rescued.
+"People in this area have little or no money. Poundland is for everyone, if you are rich or poor," she said. "Poundland is cheaper than other shops around here."
+Rodger Clarke, a store manager in the Preston branch of Poundland, said he also felt "relieved" about the deal.
+The 43-year-old said he was excited to return to "business as usual", adding that he finally felt Poundland staff were being recognised for their worth.
+"They've come in at the 11th hour and just saved our bacon."
+He has had staff calling him since early this morning: "There was one that was even crying down the phone because she was so happy. She's got a job for the future.
+But the difficulties of the past few weeks have left some people wary.
+Jonas Clement, chief executive of Florelle, which supplies artificial flowers and trees to Poundland, said he was "pleased" for the staff, but a suitable credit line would have to be agreed before he continued business with the chain.
+According to Jonas, Florelle lost £90,000 under the previous owners: "It makes it a little bit harder to just open your arms and say, 'welcome back'".
+"We would obviously not be interested in losing that sort of money again on any customer," he said.
+But he is confident that after a near-decade partnership with the retailer, an agreement can be made.
+"We've worked very closely with some very nice people in Poundland's buying team and we've had nothing but a good relationship over many years," he said.
+'Christmas present' for staff
+Business Secretary Jonathan Reynolds said there would still be "important decisions about the future of the business", adding that the government would "continue to monitor the process closely".
+Bally Auluk, national officer for the Usdaw union, said he was delighted about the deal and that the union welcomed "the new owner's early commitments to save jobs and keep stores open".
+"It is the best Christmas present our members in Poundland could have hoped for," he added.
+AlixPartners had been in talks with a number of potential buyers as well as rival retailers interested in taking on parcels of stores.
+Poundland co-founder Steven Smith told the BBC the deal was "great news" and that Adhan Group were "serious players" in the market.
+"The new buyers started in the West Midlands buying property... they have almost a £1bn property portfolio, and own 14 shopping centres".
+Poundland's US-based former owners, Gordon Brothers, have been accused of forcing the chain into administration after rejecting a solvent offer for the business, which they strongly deny.
+Gordon Brothers faced fierce criticism from MPs about its stewardship of the group. Its executives have been summoned to answer questions in front of the Business Committee on 20 January.
+A spokesperson for Gordon Brothers said they were pleased that "the continuation of the sale process achieved an acceptable offer for the whole Poundland business".
+"Throughout the process, our focus has been on securing a solution that preserves value, protects as many jobs as possible and provides the funds required to acquire the business and see it through to sustainable cash generation," they added.
+Get in touch
+Are you a Poundland employee? Share your experiences.`,
+    bodyJa: `Poundland rescued in last-minute deal that will save more than 10,000 jobs
+- Published
+Poundland has been bought in a last-minute deal that will save 10,500 jobs.
+The discount retailer collapsed into administration at the end of last month, putting thousands of staff at risk.
+It has now been bought by Salim Patel, a little-known Blackburn-based property investor, who lodged a bid with administrators in the last few days.
+The deal comes after weeks of uncertainty for Poundland, which has about 600 stores in the UK and Ireland.
+Patel runs Adhan Group, alongside his brother, Mushtaq Khanjr. They own a portfolio of shopping centres and other commercial properties in the north-west of England. The group is a landlord to some Poundland stores.
+Patel has set up a new investment vehicle, separate from Adhan Group, to buy Poundland out of administration.
+The deal covers Poundland's business and assets in the UK, as well as the Dealz stores in Ireland. The BBC understands that the UK sale is complete and the Republic of Ireland sale is expected to go through in about six weeks.
+A spokesperson for Poundland told the BBC: "We will be working hard over the coming weeks with our new owners to get stores back on track.
+"While the situation has been difficult, our stores have remained open throughout and trading with significant stock available."
+In November, the firm was suffering with low stock levels in some stores as it faced closure.
+Poundland managing director Barry Williams said the agreement rescued the company "from certain break-up" and would come as a relief to thousands of staff.
+"They, and I, are grateful for the commitment and engagement of Salim Patel in recent weeks that has now led to this rescue deal." Williams said he is "enthusiastic about working alongside" Patel to build a long-term future for Poundland.
+Shoppers and staff 'relieved'
+"We are really happy that Poundland has been saved. It's a big relief for us... I am very happy and hopeful to see the bright future of Poundland," Prency, who works at a Poundland store in Ealing, said.
+She said she could not explain the sense of happiness she felt when she heard the news.
+"Finally we are saved, no tensions anymore," she said, adding that customers had been congratulating her and her team since the morning.
+Poundland's Barking store – which used to be a Wilko before that chain went into administration – had a few customers milling around on Thursday morning.
+One shopper, who did not want to be named, told the BBC she was "relieved" the company had been rescued.
+"People in this area have little or no money. Poundland is for everyone, if you are rich or poor," she said. "Poundland is cheaper than other shops around here."
+Rodger Clarke, a store manager in the Preston branch of Poundland, said he also felt "relieved" about the deal.
+The 43-year-old said he was excited to return to "business as usual", adding that he finally felt Poundland staff were being recognised for their worth.
+"They've come in at the 11th hour and just saved our bacon."
+He has had staff calling him since early this morning: "There was one that was even crying down the phone because she was so happy. She's got a job for the future.
+But the difficulties of the past few weeks have left some people wary.
+Jonas Clement, chief executive of Florelle, which supplies artificial flowers and trees to Poundland, said he was "pleased" for the staff, but a suitable credit line would have to be agreed before he continued business with the chain.
+According to Jonas, Florelle lost £90,000 under the previous owners: "It makes it a little bit harder to just open your arms and say, 'welcome back'".
+"We would obviously not be interested in losing that sort of money again on any customer," he said.
+But he is confident that after a near-decade partnership with the retailer, an agreement can be made.
+"We've worked very closely with some very nice people in Poundland's buying team and we've had nothing but a good relationship over many years," he said.
+'Christmas present' for staff
+Business Secretary Jonathan Reynolds said there would still be "important decisions about the future of the business", adding that the government would "continue to monitor the process closely".
+Bally Auluk, national officer for the Usdaw union, said he was delighted about the deal and that the union welcomed "the new owner's early commitments to save jobs and keep stores open".
+"It is the best Christmas present our members in Poundland could have hoped for," he added.
+AlixPartners had been in talks with a number of potential buyers as well as rival retailers interested in taking on parcels of stores.
+Poundland co-founder Steven Smith told the BBC the deal was "great news" and that Adhan Group were "serious players" in the market.
+"The new buyers started in the West Midlands buying property... they have almost a £1bn property portfolio, and own 14 shopping centres".
+Poundland's US-based former owners, Gordon Brothers, have been accused of forcing the chain into administration after rejecting a solvent offer for the business, which they strongly deny.
+Gordon Brothers faced fierce criticism from MPs about its stewardship of the group. Its executives have been summoned to answer questions in front of the Business Committee on 20 January.
+A spokesperson for Gordon Brothers said they were pleased that "the continuation of the sale process achieved an acceptable offer for the whole Poundland business".
+"Throughout the process, our focus has been on securing a solution that preserves value, protects as many jobs as possible and provides the funds required to acquire the business and see it through to sustainable cash generation," they added.
+Get in touch
+Are you a Poundland employee? Share your experiences.`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-17T12:08:21+00:00",
+    category: "自動車",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f98/live/4e341790-f7a4-11f1-8195-9b194497d3ab.jpg",
+    readTime: 10,
+  },
+  {
+    id: "peterson-the-fed-s-5-trillion-a-day-paym-6f485281",
+    title: "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
+    titleJa: "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
+    summaryJa: "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?",
+    bodyOriginal: `Banks, insurers and credit card companies have been jolted by a surge in AI-driven cyberattacks in recent months. The attacks are troubling in their own right, but they also raise questions about the most important financial institution of all. Are the payment systems at the Federal Reserve safe?
+Like a lot of questions about financial plumbing, this one may seem arcane. But the stakes are immense. Federal Reserve Governor Christopher Waller laid them out bluntly at an event in Miami on Friday.
+"If Fedwire goes down, the banking system doesn't work," Waller said.
+Fedwire is like Venmo for banks. It is the computerized system banks use to transfer money from their accounts with the Fed to other banks' Fed accounts. Banks use it when they need to know for a dead certainty that the money will be there on time. That could mean transferring funds to another bank to fund a customer's mortgage, or to settle a corporate acquisition.
+Fedwire handled an average of 919,000 payments worth $5.15 trillion every day last month.
+An outage would quickly compound, much like the nationwide ground stop the Federal Aviation Administration last month imposed to deal with the faulty installation of a router. When a plane can't take off, the passengers on that flight are affected, but so are the passengers on the next flight when their incoming plane isn't where it needs to be. In a Fedwire outage, incoming cash that banks rely on to make their own payments wouldn't arrive on time.
+There has never been an outage for longer than a few hours, and the system has never been hacked, at least as far as the public is aware.
+I have been trying to find specifics on how ready the financial system is for an attack on the Fed. Details are frustratingly hard to pin down. Behind closed doors, people at the top of the financial system are focused on the issue. But few are willing to talk publicly about cyber risks to the Fed, even as worries about banks have become a kitchen-table issue across the U.S.
+Researchers have worried for years that advances in AI could pose risks to Fed payments systems. A 2023 analysis by researchers at the Hudson Institute looked at some of the worst-case scenarios. It found that an encryption-breaking hack that affected one of the largest banks for a day could impose indirect costs on the economy of $2 trillion to $3 trillion. At the extreme, a hack that compromised a top-five bank's access to Fedwire "would plunge the U.S. economy into a minimum of a six-month recession" and could cost the U.S. economy at least 10% of GDP, the authors wrote.
+The National Security Agency warned earlier this month that AI labs' advances in quantum computing could pose a risk to widely used encryption methods. Such warnings make the scenario the Hudson Institute researchers hypothesized about sound slightly less hypothetical.
+To be clear, there is no sign that Fedwire specifically or the Fed generally is at risk, other than that right now everything seems to be at risk. The Fed doesn't publish regular statistics on cybersecurity incidents, but the head of the Bundesbank, Germany's central bank, said earlier this year that it sees more than 5,000 attacks every minute.
+In the U.S., banks have prepared elaborate contingency plans for cyber incidents, including a Fed payment outage.
+The Clearing House runs a private payment system that competes with the Fed's payment rails. The Clearing House Interbank Payments System, or CHIPS, has handled a daily average of 668,000 payments worth $2.3 trillion this year, its data show.
+Last year, it started running an annual simulation called Flip to CHIPS that looked at what would happen if Fedwire went down for a day, according to a disclosure published in October.
+The planning is encouraging, but I couldn't find out what the results of the simulation were. A spokesman for the Clearing House declined to talk about it, and referred questions to the Analysis and Resilience Center for Systemic Risk, a nonprofit founded by banks. The ARC designed the simulation, and has briefed the New York Federal Reserve's Payment Risk Committee.
+The ARC doesn't publish contact information on its website. A person who answered a phone number listed on its tax forms said the organization doesn't talk to the press.
+One of the few people willing to talk on the record about these risks is Stacey Schreft, a senior research scholar at the Center for Financial Policy at the University of Maryland's Robert H. Smith School of Business. She worked at the U.S. Treasury on financial stability issues from 2015 to 2025 and was detailed to the Fed to work on cyber risks.
+Schreft said she was confident that the Fed is "at the outer edge" of security practices, meaning it is constantly working to ensure it is ready for problems.
+Fedwire is designed to stay operational under any conditions. The data centers that power it are geographically dispersed and designed to be redundant. The Fed payment system is held to a global gold standard of resilience that calls for it to be able to recover from even a severe cyberattack within two hours.
+But cyberattacks pose an especially difficult problem for the financial system, compared to more familiar disasters.
+A cyberattack isn't like a hurricane, Schreft said, in that "not only can it be more far-reaching, ignoring geographic boundaries, but that you don't necessarily know it's going on or when it started. And when you do find it, you don't know exactly what it is," Schreft said.
+A major cyberattack on the Fed payment system could produce a loss of confidence in the banking system, similar to the panic that set in during the 2007-2008 financial crisis.
+That is what makes this scenario so alarming — and is also why industry and the Fed prepare obsessively for it, even if they don't want to talk about it.
+"The Federal Reserve has a longstanding practice of working with partners across industry and government to help ensure the continued resilience of the payment system," a Fed spokesperson said in response to questions from CNBC.
+The Fed consults regularly with the private sector through the New York Fed's Payment Risk Committee. It has published guidance on how banks should deal with a "major intraday outage" of Fedwire.
+And the Fed has other, smaller payment mechanisms that may stay up if Fedwire is down. But it isn't clear that the financial system is ready for an outage lasting longer than a day, Schreft said.
+Fed Chairman Kevin Warsh appeared to refer to the issue in a press conference on Dec. 9. "We are being vigilant, working with our counterparts across the government to address vulnerabilities, and defending infrastructure and critical systems," Warsh said.
+The Fed's attitude appears to be that as long as the system keeps working, it doesn't need to talk about it. Maybe that's right. North Korean hackers are surely listening.
+But with everyone and their grandmother worried about the safety of the banking system, it might be wiser to be transparent about how the Fed is thinking about the risk of AI attacks. That would help us all sleep a little better at night.`,
+    bodyJa: `Banks, insurers and credit card companies have been jolted by a surge in AI-driven cyberattacks in recent months. The attacks are troubling in their own right, but they also raise questions about the most important financial institution of all. Are the payment systems at the Federal Reserve safe?
+Like a lot of questions about financial plumbing, this one may seem arcane. But the stakes are immense. Federal Reserve Governor Christopher Waller laid them out bluntly at an event in Miami on Friday.
+"If Fedwire goes down, the banking system doesn't work," Waller said.
+Fedwire is like Venmo for banks. It is the computerized system banks use to transfer money from their accounts with the Fed to other banks' Fed accounts. Banks use it when they need to know for a dead certainty that the money will be there on time. That could mean transferring funds to another bank to fund a customer's mortgage, or to settle a corporate acquisition.
+Fedwire handled an average of 919,000 payments worth $5.15 trillion every day last month.
+An outage would quickly compound, much like the nationwide ground stop the Federal Aviation Administration last month imposed to deal with the faulty installation of a router. When a plane can't take off, the passengers on that flight are affected, but so are the passengers on the next flight when their incoming plane isn't where it needs to be. In a Fedwire outage, incoming cash that banks rely on to make their own payments wouldn't arrive on time.
+There has never been an outage for longer than a few hours, and the system has never been hacked, at least as far as the public is aware.
+I have been trying to find specifics on how ready the financial system is for an attack on the Fed. Details are frustratingly hard to pin down. Behind closed doors, people at the top of the financial system are focused on the issue. But few are willing to talk publicly about cyber risks to the Fed, even as worries about banks have become a kitchen-table issue across the U.S.
+Researchers have worried for years that advances in AI could pose risks to Fed payments systems. A 2023 analysis by researchers at the Hudson Institute looked at some of the worst-case scenarios. It found that an encryption-breaking hack that affected one of the largest banks for a day could impose indirect costs on the economy of $2 trillion to $3 trillion. At the extreme, a hack that compromised a top-five bank's access to Fedwire "would plunge the U.S. economy into a minimum of a six-month recession" and could cost the U.S. economy at least 10% of GDP, the authors wrote.
+The National Security Agency warned earlier this month that AI labs' advances in quantum computing could pose a risk to widely used encryption methods. Such warnings make the scenario the Hudson Institute researchers hypothesized about sound slightly less hypothetical.
+To be clear, there is no sign that Fedwire specifically or the Fed generally is at risk, other than that right now everything seems to be at risk. The Fed doesn't publish regular statistics on cybersecurity incidents, but the head of the Bundesbank, Germany's central bank, said earlier this year that it sees more than 5,000 attacks every minute.
+In the U.S., banks have prepared elaborate contingency plans for cyber incidents, including a Fed payment outage.
+The Clearing House runs a private payment system that competes with the Fed's payment rails. The Clearing House Interbank Payments System, or CHIPS, has handled a daily average of 668,000 payments worth $2.3 trillion this year, its data show.
+Last year, it started running an annual simulation called Flip to CHIPS that looked at what would happen if Fedwire went down for a day, according to a disclosure published in October.
+The planning is encouraging, but I couldn't find out what the results of the simulation were. A spokesman for the Clearing House declined to talk about it, and referred questions to the Analysis and Resilience Center for Systemic Risk, a nonprofit founded by banks. The ARC designed the simulation, and has briefed the New York Federal Reserve's Payment Risk Committee.
+The ARC doesn't publish contact information on its website. A person who answered a phone number listed on its tax forms said the organization doesn't talk to the press.
+One of the few people willing to talk on the record about these risks is Stacey Schreft, a senior research scholar at the Center for Financial Policy at the University of Maryland's Robert H. Smith School of Business. She worked at the U.S. Treasury on financial stability issues from 2015 to 2025 and was detailed to the Fed to work on cyber risks.
+Schreft said she was confident that the Fed is "at the outer edge" of security practices, meaning it is constantly working to ensure it is ready for problems.
+Fedwire is designed to stay operational under any conditions. The data centers that power it are geographically dispersed and designed to be redundant. The Fed payment system is held to a global gold standard of resilience that calls for it to be able to recover from even a severe cyberattack within two hours.
+But cyberattacks pose an especially difficult problem for the financial system, compared to more familiar disasters.
+A cyberattack isn't like a hurricane, Schreft said, in that "not only can it be more far-reaching, ignoring geographic boundaries, but that you don't necessarily know it's going on or when it started. And when you do find it, you don't know exactly what it is," Schreft said.
+A major cyberattack on the Fed payment system could produce a loss of confidence in the banking system, similar to the panic that set in during the 2007-2008 financial crisis.
+That is what makes this scenario so alarming — and is also why industry and the Fed prepare obsessively for it, even if they don't want to talk about it.
+"The Federal Reserve has a longstanding practice of working with partners across industry and government to help ensure the continued resilience of the payment system," a Fed spokesperson said in response to questions from CNBC.
+The Fed consults regularly with the private sector through the New York Fed's Payment Risk Committee. It has published guidance on how banks should deal with a "major intraday outage" of Fedwire.
+And the Fed has other, smaller payment mechanisms that may stay up if Fedwire is down. But it isn't clear that the financial system is ready for an outage lasting longer than a day, Schreft said.
+Fed Chairman Kevin Warsh appeared to refer to the issue in a press conference on Dec. 9. "We are being vigilant, working with our counterparts across the government to address vulnerabilities, and defending infrastructure and critical systems," Warsh said.
+The Fed's attitude appears to be that as long as the system keeps working, it doesn't need to talk about it. Maybe that's right. North Korean hackers are surely listening.
+But with everyone and their grandmother worried about the safety of the banking system, it might be wiser to be transparent about how the Fed is thinking about the risk of AI attacks. That would help us all sleep a little better at night.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+    publishedAt: "2026-12-17T12:00:01+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "airport-terminals-are-more-beautiful-tha-1f435a5b",
+    title: "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+    titleJa: "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+    summaryJa: "Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.",
+    bodyOriginal: `Floor-to-ceiling windows, open spaces flooded with natural light, outdoor areas, ample seating, local art. And a water feature.
+Airport terminals being built these days sound more like luxury apartments than the crowded hubs that then-presidential hopeful Donald Trump and then-Vice President Joe Biden each described as "third world" more than a decade ago.
+But these gleaming new terminals — which some airlines are paying for, at least partially — won't solve the costly delays that continue to frustrate passengers and carriers across the country. Delays have become longer and haven't improved from 20 years ago, according to federal data, even as airlines pad their schedules in anticipation of long taxi times or other holdups.
+This year through September, 23.4% of flights departed late, the biggest percentage since at least 1995, according to the Transportation Department's Bureau of Transportation Statistics. The on-time arrival rate of 74.7% for that period is the lowest since 2007.
+"It's a nicer place to wait," Robert Mann, president of aviation consulting firm R.W. Mann & Co., said of some of the new airports.
+Limits to changes
+U.S. airport terminals had been long due for upgrades, and they're a big improvement for travelers who were stressed by older, crowded, dated and unpleasant airports.
+In 2019, New York's LaGuardia Airport ranked dead last of 27 "large" North American airports in JD Power's annual customer satisfaction study. In September 2026, after a roughly $8 billion overhaul, the airport ranked fourth among "mega" airports after it moved to a category of larger facilities.
+But fixing flight delays is far more complicated than building nicer terminals, requiring more infrastructure such as runways and more efficient taxiways, and, of course, billions of dollars in investment to modernize aging air traffic control systems and resolve the yearslong shortage of controllers.
+A spokesperson for the Port Authority of New York and New Jersey, which oversees the New York City area's airports, said the latest LaGuardia Airport overhaul increased taxiway space by 40 acres and that the "biggest obstacles to improving flight operations at our airports are controller shortages and antiquated federal air traffic control technology."
+Major runway additions aren't as common as rebuilt and improved terminals in the United States, though there are exceptions, such as at Charlotte Douglas International Airport, which is getting a fourth runway.
+For the most part, it's expensive to add new ones and it takes years of environmental study. Nearby residents are also likely to complain about noise and other factors that come with potentially added traffic.
+Congested airspace, taxiways and high-demand gate space also limit airlines. One solution to the crowding has been to fly bigger planes that seat more passengers, which new gates can accommodate.
+Today's domestic flights seat almost 129 people on average, according to aviation-data firm Cirium, up from an average of 115.5 passengers in 2019. At the same time, there are 265,000 fewer domestic flights scheduled this year compared with seven years ago, Cirium data shows.
+"So you're getting good at increasing those volumes without needing to add that runway," said Jeffrey Lack, senior director at Fitch Ratings, where he focuses on transportation infrastructure and public finance.
+"Charlotte is a really good example of an airport and just total infrastructure that was busting at the seams," Lack said.
+Adding to airline costs
+The average age of the 30 busiest airports in the U.S. is 85 years old, according to the Federal Aviation Administration. The last all-new airport, Denver International, opened in 1995.
+Many airports, including in New York, Pittsburgh and Kansas City, have rebuilt or renovated terminals over the years. Still, the average terminal among the country's busiest airports is 40 years old, according to industry figures from the trade group Airports Council International – North America.
+The dropped ceilings and too-narrow corridors are gone or on their way out. Natural light is in, as are wide terminals with bright, new signage, more seats, outlets that work and better lighting.
+Meanwhile, airport lounges have become monstrous in order to accommodate the masses with premium credit cards and expensive tickets.
+The new and improved airports have also added to airline costs. Airlines pay airports takeoff and landing fees, as well as rent.
+In the first nine months of the year, JetBlue Airways' landing fees and rent were up more than 8% from the same period of 2025 to more than $550 million, while capacity expanded about 1%, according to its last quarterly filing.
+"Part of how you make fares affordable is to drive a level of fiscal responsibility in our airports," JetBlue CEO Joanna Geraghty said in an interview in October. "I think many of the airport authorities could spend some time trying to drive more efficiency there."
+The costs, she said, are "so meaningful that we canceled LaGuardia-Boston service because the cost of paying the Port Authority made those flights incredibly unprofitable."
+The FAA limits flights in congested areas such as New York.
+The Port Authority spokesperson said those limitations "have left our airports handling fewer flights than they did just a few years ago, spreading the largely fixed costs of operating and maintaining our airports across fewer flights."
+"Safely restoring historical flight volumes and ending repeated waivers that allow airlines to hold onto unused slots rather than making them available to other carriers would allow for greater competition and lower costs for both airlines and travelers," it said.
+Funding improvements
+According to Airports Council International, U.S. airports will need more than $70 billion to upgrade gates and concourses.
+Historically, the money for those kinds of improvements has come from government grants and bonds. Now, some airports and the U.S. Department of Transportation are exploring the idea of private capital firms raising the money in exchange for a cut of the profits from the new terminals.
+"If you look at airports, a lot of them can look to private capital," Secretary of Transportation Sean Duffy told CNBC in November. "I think it's going to be a partnership of tax money but also looking at the private sector to help fund these massive builds."
+United Airlines, along with nearly every U.S. carrier, is spending billions of its own money to upgrade terminals so travelers have more space, improved concessions and, hopefully, a better experience.
+United CEO Scott Kirby said he doesn't like the idea of private capital funding airport terminals.
+"When that has happened in other places around the world, it just leads to massively escalating costs," he said.
+Whatever the funding source, Geraghty said in November that she believes a new or renovated terminal has to be affordable for airlines and travelers.
+"How do we make sure there's a place for smaller carriers, a place for carriers that are more price sensitive, that have customers that are more price sensitive," she said.
+Airlines have hiked fares more than 20% this year, pointing to the surge in fuel since the Iran war began in February. But airline executives have said they've been hit with higher costs overall, such as airport fees, as well as increases in other expenses such as labor and maintenance. That could keep fares elevated even if the price of oil comes down next year, especially if airlines remain conservative on growth plans.
+Brett Snyder, who writes the Cranky Flier airline industry blog, said short-haul flights could be at risk of cuts unless airlines can funnel enough passengers through a hub onto another region such as Europe, which would be a much higher fare than the shorter leg.
+Secondary airports look attractive
+The congestion and high costs at large airports — which handle 70% of the U.S. commercial air traffic — have some airlines and travelers looking elsewhere.
+Breeze Airways, founded by JetBlue's founder David Neeleman, started flying in May 2021 and focuses on leisure travelers in secondary airports, such as Islip, New York, on Long Island; Akron, Ohio; and Hartford, Connecticut.
+"Our busiest route is ... flying Orange County in southern California to Provo, Utah. You just have this huge traffic down to resorts and theme parks," said Lukas Johnson, Breeze's chief commercial officer. "Provo is an example of a secondary airport."
+The crowds and long lines at major airports have also led to a rise in companies such as JSX. The public charter carrier serves 29 cities with a fleet of smaller planes that often fly in and out of smaller airports such as Burbank and Santa Monica, in California.
+"The list of markets we want to fly is much bigger than the list of markets we do fly today," JSX CEO Alex Wilcox told CNBC on the tarmac of Santa Monica Airport. "The list of markets we want to fly is in the hundreds."
+A ticket on JSX typically costs more than the coach fares offered by legacy carriers on comparable routes, though they often cost less than a business-class seat on that same route.
+A couple dozen passengers waited recently at Burbank Airport to go through security and board a flight to Oakland, California.
+One passenger, Emma Ismagilova, said she saved well over an hour flying out of Burbank instead of Los Angeles International Airport.
+"I don't have to deal with parking," she said. "I don't have to deal with long security lines. It's just very convenient."
+Wilcox said he believes JSX will continue expanding around the country, in part because the carrier offers a quicker experience from the airport curb to the airplane seat.
+"When you look at the total trip costs, both in terms of dollars and time, JSX is going to beat you," said Wilcox.
+Marc Ricks, CEO of AvPorts, which runs airports around the country, said smaller airports have room to attract many more travelers and be more cost-effective for airlines, which are dealing with higher expenses after the U.S. built what he called "modern palaces" at major hubs.
+"The country clearly underinvested in its airport terminals for many decades, and the result was these, in many cases, really run-down facilities that provided for a subpar passenger experience," he said. "We didn't merely upgrade those terminals. We invested in them to such an extent that we led to wildly inflating cost per enplanement at many U.S. airports."`,
+    bodyJa: `Floor-to-ceiling windows, open spaces flooded with natural light, outdoor areas, ample seating, local art. And a water feature.
+Airport terminals being built these days sound more like luxury apartments than the crowded hubs that then-presidential hopeful Donald Trump and then-Vice President Joe Biden each described as "third world" more than a decade ago.
+But these gleaming new terminals — which some airlines are paying for, at least partially — won't solve the costly delays that continue to frustrate passengers and carriers across the country. Delays have become longer and haven't improved from 20 years ago, according to federal data, even as airlines pad their schedules in anticipation of long taxi times or other holdups.
+This year through September, 23.4% of flights departed late, the biggest percentage since at least 1995, according to the Transportation Department's Bureau of Transportation Statistics. The on-time arrival rate of 74.7% for that period is the lowest since 2007.
+"It's a nicer place to wait," Robert Mann, president of aviation consulting firm R.W. Mann & Co., said of some of the new airports.
+Limits to changes
+U.S. airport terminals had been long due for upgrades, and they're a big improvement for travelers who were stressed by older, crowded, dated and unpleasant airports.
+In 2019, New York's LaGuardia Airport ranked dead last of 27 "large" North American airports in JD Power's annual customer satisfaction study. In September 2026, after a roughly $8 billion overhaul, the airport ranked fourth among "mega" airports after it moved to a category of larger facilities.
+But fixing flight delays is far more complicated than building nicer terminals, requiring more infrastructure such as runways and more efficient taxiways, and, of course, billions of dollars in investment to modernize aging air traffic control systems and resolve the yearslong shortage of controllers.
+A spokesperson for the Port Authority of New York and New Jersey, which oversees the New York City area's airports, said the latest LaGuardia Airport overhaul increased taxiway space by 40 acres and that the "biggest obstacles to improving flight operations at our airports are controller shortages and antiquated federal air traffic control technology."
+Major runway additions aren't as common as rebuilt and improved terminals in the United States, though there are exceptions, such as at Charlotte Douglas International Airport, which is getting a fourth runway.
+For the most part, it's expensive to add new ones and it takes years of environmental study. Nearby residents are also likely to complain about noise and other factors that come with potentially added traffic.
+Congested airspace, taxiways and high-demand gate space also limit airlines. One solution to the crowding has been to fly bigger planes that seat more passengers, which new gates can accommodate.
+Today's domestic flights seat almost 129 people on average, according to aviation-data firm Cirium, up from an average of 115.5 passengers in 2019. At the same time, there are 265,000 fewer domestic flights scheduled this year compared with seven years ago, Cirium data shows.
+"So you're getting good at increasing those volumes without needing to add that runway," said Jeffrey Lack, senior director at Fitch Ratings, where he focuses on transportation infrastructure and public finance.
+"Charlotte is a really good example of an airport and just total infrastructure that was busting at the seams," Lack said.
+Adding to airline costs
+The average age of the 30 busiest airports in the U.S. is 85 years old, according to the Federal Aviation Administration. The last all-new airport, Denver International, opened in 1995.
+Many airports, including in New York, Pittsburgh and Kansas City, have rebuilt or renovated terminals over the years. Still, the average terminal among the country's busiest airports is 40 years old, according to industry figures from the trade group Airports Council International – North America.
+The dropped ceilings and too-narrow corridors are gone or on their way out. Natural light is in, as are wide terminals with bright, new signage, more seats, outlets that work and better lighting.
+Meanwhile, airport lounges have become monstrous in order to accommodate the masses with premium credit cards and expensive tickets.
+The new and improved airports have also added to airline costs. Airlines pay airports takeoff and landing fees, as well as rent.
+In the first nine months of the year, JetBlue Airways' landing fees and rent were up more than 8% from the same period of 2025 to more than $550 million, while capacity expanded about 1%, according to its last quarterly filing.
+"Part of how you make fares affordable is to drive a level of fiscal responsibility in our airports," JetBlue CEO Joanna Geraghty said in an interview in October. "I think many of the airport authorities could spend some time trying to drive more efficiency there."
+The costs, she said, are "so meaningful that we canceled LaGuardia-Boston service because the cost of paying the Port Authority made those flights incredibly unprofitable."
+The FAA limits flights in congested areas such as New York.
+The Port Authority spokesperson said those limitations "have left our airports handling fewer flights than they did just a few years ago, spreading the largely fixed costs of operating and maintaining our airports across fewer flights."
+"Safely restoring historical flight volumes and ending repeated waivers that allow airlines to hold onto unused slots rather than making them available to other carriers would allow for greater competition and lower costs for both airlines and travelers," it said.
+Funding improvements
+According to Airports Council International, U.S. airports will need more than $70 billion to upgrade gates and concourses.
+Historically, the money for those kinds of improvements has come from government grants and bonds. Now, some airports and the U.S. Department of Transportation are exploring the idea of private capital firms raising the money in exchange for a cut of the profits from the new terminals.
+"If you look at airports, a lot of them can look to private capital," Secretary of Transportation Sean Duffy told CNBC in November. "I think it's going to be a partnership of tax money but also looking at the private sector to help fund these massive builds."
+United Airlines, along with nearly every U.S. carrier, is spending billions of its own money to upgrade terminals so travelers have more space, improved concessions and, hopefully, a better experience.
+United CEO Scott Kirby said he doesn't like the idea of private capital funding airport terminals.
+"When that has happened in other places around the world, it just leads to massively escalating costs," he said.
+Whatever the funding source, Geraghty said in November that she believes a new or renovated terminal has to be affordable for airlines and travelers.
+"How do we make sure there's a place for smaller carriers, a place for carriers that are more price sensitive, that have customers that are more price sensitive," she said.
+Airlines have hiked fares more than 20% this year, pointing to the surge in fuel since the Iran war began in February. But airline executives have said they've been hit with higher costs overall, such as airport fees, as well as increases in other expenses such as labor and maintenance. That could keep fares elevated even if the price of oil comes down next year, especially if airlines remain conservative on growth plans.
+Brett Snyder, who writes the Cranky Flier airline industry blog, said short-haul flights could be at risk of cuts unless airlines can funnel enough passengers through a hub onto another region such as Europe, which would be a much higher fare than the shorter leg.
+Secondary airports look attractive
+The congestion and high costs at large airports — which handle 70% of the U.S. commercial air traffic — have some airlines and travelers looking elsewhere.
+Breeze Airways, founded by JetBlue's founder David Neeleman, started flying in May 2021 and focuses on leisure travelers in secondary airports, such as Islip, New York, on Long Island; Akron, Ohio; and Hartford, Connecticut.
+"Our busiest route is ... flying Orange County in southern California to Provo, Utah. You just have this huge traffic down to resorts and theme parks," said Lukas Johnson, Breeze's chief commercial officer. "Provo is an example of a secondary airport."
+The crowds and long lines at major airports have also led to a rise in companies such as JSX. The public charter carrier serves 29 cities with a fleet of smaller planes that often fly in and out of smaller airports such as Burbank and Santa Monica, in California.
+"The list of markets we want to fly is much bigger than the list of markets we do fly today," JSX CEO Alex Wilcox told CNBC on the tarmac of Santa Monica Airport. "The list of markets we want to fly is in the hundreds."
+A ticket on JSX typically costs more than the coach fares offered by legacy carriers on comparable routes, though they often cost less than a business-class seat on that same route.
+A couple dozen passengers waited recently at Burbank Airport to go through security and board a flight to Oakland, California.
+One passenger, Emma Ismagilova, said she saved well over an hour flying out of Burbank instead of Los Angeles International Airport.
+"I don't have to deal with parking," she said. "I don't have to deal with long security lines. It's just very convenient."
+Wilcox said he believes JSX will continue expanding around the country, in part because the carrier offers a quicker experience from the airport curb to the airplane seat.
+"When you look at the total trip costs, both in terms of dollars and time, JSX is going to beat you," said Wilcox.
+Marc Ricks, CEO of AvPorts, which runs airports around the country, said smaller airports have room to attract many more travelers and be more cost-effective for airlines, which are dealing with higher expenses after the U.S. built what he called "modern palaces" at major hubs.
+"The country clearly underinvested in its airport terminals for many decades, and the result was these, in many cases, really run-down facilities that provided for a subpar passenger experience," he said. "We didn't merely upgrade those terminals. We invested in them to such an extent that we led to wildly inflating cost per enplanement at many U.S. airports."`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
+    publishedAt: "2026-12-17T12:00:01+00:00",
+    category: "エネルギー",
+    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "new-york-city-council-votes-on-delivery-0af09a7a",
+    title: "New York City Council votes on delivery bill Amazon has fought for months",
+    titleJa: "New York City Council votes on delivery bill Amazon has fought for months",
+    summaryJa: "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
+    bodyOriginal: `On a rainy Tuesday in Brooklyn's Red Hook neighborhood, a small group of Amazon drivers joined a union-led picket line outside of one of the company's urban delivery facilities to voice their support for a hotly debated bill endorsed by New York City Mayor Zohran Mamdani.
+As they marched alongside a massive, inflatable pig holding bags of money, Amazon blasted out push notifications to New York City residents' phones urging them to "act now" to "protect low prices."
+Both sides were making their final case for why the New York City Council should pass or reject legislation that threatens to upend Amazon's delivery machine. The bill, called the Delivery Protection Act, will be put up for a vote as soon as Thursday morning.
+The measure is expected to pass with the backing of a majority of council members. Mamdani would then have 30 days to sign or veto it.
+The first-of-its-kind legislation proposes sweeping changes to the way Amazon and other warehouse operators work with companies that deliver packages to customers' doorsteps.
+Amazon created its Delivery Service Partner program, known as DSP, in 2018 as it sought more control over its logistics operations and speed up deliveries. The program is made up of thousands of contracted companies that employ more than 200,000 drivers in the U.S.
+In recent years, legislators and federal agencies have zeroed in on the DSP program, arguing Amazon should be considered a direct employer of its DSP drivers, as the subcontracted firms often only deliver for Amazon and the company sets the terms of their work, down to the package routes and the uniforms they wear on the job.
+Some Amazon drivers have said managers routinely ask them to bypass daily inspections and ignore problems with their vans, like jammed doors and tires with little tread or broken mirrors, CNBC previously reported.
+Amazon gets "all the upside of the lightning fast delivery, the reputation that follows from it, but none of the downside when accidents happen, when drivers are sent to deliver packages with a broken mirror or a broken rearview camera," Alvaro Bedoya, a senior adviser at the Economic Liberties Project and former commissioner with the Federal Trade Commission, said in an interview.
+"[Amazon's] delivery service partners are very clearly its employees, but right now it's heads I win, tails you lose," he said.
+Amazon has argued that the DSP program allows it to "provide deliveries seven days a week" and get packages to customers faster. The company said DSPs hire, pay and manage their own drivers, as well as set their schedules and can choose to work with other companies beyond Amazon.
+All vehicles, including rentals, must be inspected by DSPs before dispatch and upon return, according to Amazon. Vehicles that don't pass inspection are required to be taken out of service until repairs are made, the company said.
+The company told CNBC that any allegations of unsafe working conditions are taken seriously and investigated.
+What's at stake
+The bill originally required Amazon to hire thousands of contracted drivers, but Mamdani and NYC Council Speaker Julie Menin last week agreed on an amended version that offers the company more flexibility.
+It gives Amazon a menu of four options to choose from. It could opt to "directly employ" its delivery workers, use established carriers, or use gig workers who deliver through its separate Flex program.
+The company could also continue to rely on DSPs, but only if it allows them to "operate with genuine independence." If it chooses this option, the bill sets guardrails around the amount of control Amazon has over DSPs.
+It prohibits Amazon from "issuing directives, prescribing delivery routes, or determining which workers are hired, fired, or disciplined."
+Amazon has fiercely opposed the bill since it was introduced last year by Tiffany Cabán, a councilwoman from Queens.
+In addition to the push notifications, the company leveraged its website and app to warn local customers that the bill could "add up to $5 per order" if it passes. It also slapped stickers on some packages urging shoppers to voice their opposition.
+The Five Borough Jobs Campaign, a group primarily funded by Amazon, has spent more than $10.4 million year to date lobbying against the bill, according to a city database. The group and one of its affiliates, New York Delivers, have also sent mailers and run social media and television ads warning the bill could lead to higher costs for consumers, while harming small businesses like the more than 40 Amazon DSPs in the city.
+Menin pushed back on Amazon's marketing campaign during a press conference last month.
+"Let me be abundantly clear," Menin said. "Amazon's campaign is nothing short of a cynical ploy to trick New Yorkers. It is a last-ditch effort to try to escape their responsibility to the very workers and customers that have made the firm successful."
+On Tuesday, Amazon reiterated its warnings of price hikes if the bill passes. The company said it could be forced to pull its operations out of New York City, which would cause 5,000 employees to "lose their jobs if the bill passes."
+Amazon also took a swipe at the International Brotherhood of Teamsters, one of the nation's largest unions, which backed the bill. The Teamsters have said the legislation could make it easier for drivers to unionize.
+"It's not a good result for anyone except the special interest groups like the Teamsters," the company wrote in a blog post. "And it's why many DSP owners have spoken out against this bill, and why more than 250,000 New Yorkers have urged the City Council to reconsider. We hope they listen."
+Amazon has played hard ball with New York City before. In 2019, the company abandoned plans to build a new headquarters in Long Island City, Queens, after it faced widespread local opposition.
+Kris Basmagy, owner of DashWave Delivery, is among the DSPs who are skeptical of the bill. DashWave employs about 180 people who primarily serve Manhattan's Upper East Side neighborhood, he said.
+Basmagy said he doesn't object to the bill in its entirety, but he's concerned it could lead to his company taking on additional costs that could put it out of business.
+"We've built an entire business on the assumption of not having to bear the full burden of those fleet costs," Basmagy said in an interview. "I'm telling you right now, not everybody is in a position to be able to do that."
+Amazon maintains about 25 facilities across New York City's five boroughs that handle different aspects of its e-commerce logistics, according to MWPVL International. The facilities range from massive warehouses to grocery fulfillment to last-mile delivery.
+Mitch Korbey, chair of law firm Herrick Feinstein's land use and zoning group, told CNBC in an interview that pulling out of New York City could prove to be logistically challenging for Amazon.
+"Most of the zoning near Queens, it doesn't accommodate a large facility," Korbey said. "If they were to move to Yonkers or just north of the Bronx, you're talking about longer trip times. You're talking about vehicles that are spending much more time on local roads and on major arteries than they do today."
+It's also unclear if that would solve Amazon's problems. The bill regulates deliveries regardless of where they originate, like warehouses outside the city limits.
+Business groups have threatened to sue if the bill passes, and Amazon didn't deny that it could take the matter to court.
+"We're evaluating all options to try and limit the impact of this legislation," Amazon spokesperson Steve Kelly said.
+The bill could be a blueprint for similar legislation beyond New York City. Chicago is considering a similar law, and the Teamsters told CNBC they hope to support similar bills in other areas.
+Luc-Albert René, who has worked as a driver at Amazon's DBK4 facility in Brooklyn for more than four years, said he hopes the New York City bill and others like it push the company to take accountability for its delivery workforce.
+"We're working and delivering packages wearing an Amazon uniform, driving an Amazon van, but we're not Amazon employees," he said. "That's gotta change."`,
+    bodyJa: `On a rainy Tuesday in Brooklyn's Red Hook neighborhood, a small group of Amazon drivers joined a union-led picket line outside of one of the company's urban delivery facilities to voice their support for a hotly debated bill endorsed by New York City Mayor Zohran Mamdani.
+As they marched alongside a massive, inflatable pig holding bags of money, Amazon blasted out push notifications to New York City residents' phones urging them to "act now" to "protect low prices."
+Both sides were making their final case for why the New York City Council should pass or reject legislation that threatens to upend Amazon's delivery machine. The bill, called the Delivery Protection Act, will be put up for a vote as soon as Thursday morning.
+The measure is expected to pass with the backing of a majority of council members. Mamdani would then have 30 days to sign or veto it.
+The first-of-its-kind legislation proposes sweeping changes to the way Amazon and other warehouse operators work with companies that deliver packages to customers' doorsteps.
+Amazon created its Delivery Service Partner program, known as DSP, in 2018 as it sought more control over its logistics operations and speed up deliveries. The program is made up of thousands of contracted companies that employ more than 200,000 drivers in the U.S.
+In recent years, legislators and federal agencies have zeroed in on the DSP program, arguing Amazon should be considered a direct employer of its DSP drivers, as the subcontracted firms often only deliver for Amazon and the company sets the terms of their work, down to the package routes and the uniforms they wear on the job.
+Some Amazon drivers have said managers routinely ask them to bypass daily inspections and ignore problems with their vans, like jammed doors and tires with little tread or broken mirrors, CNBC previously reported.
+Amazon gets "all the upside of the lightning fast delivery, the reputation that follows from it, but none of the downside when accidents happen, when drivers are sent to deliver packages with a broken mirror or a broken rearview camera," Alvaro Bedoya, a senior adviser at the Economic Liberties Project and former commissioner with the Federal Trade Commission, said in an interview.
+"[Amazon's] delivery service partners are very clearly its employees, but right now it's heads I win, tails you lose," he said.
+Amazon has argued that the DSP program allows it to "provide deliveries seven days a week" and get packages to customers faster. The company said DSPs hire, pay and manage their own drivers, as well as set their schedules and can choose to work with other companies beyond Amazon.
+All vehicles, including rentals, must be inspected by DSPs before dispatch and upon return, according to Amazon. Vehicles that don't pass inspection are required to be taken out of service until repairs are made, the company said.
+The company told CNBC that any allegations of unsafe working conditions are taken seriously and investigated.
+What's at stake
+The bill originally required Amazon to hire thousands of contracted drivers, but Mamdani and NYC Council Speaker Julie Menin last week agreed on an amended version that offers the company more flexibility.
+It gives Amazon a menu of four options to choose from. It could opt to "directly employ" its delivery workers, use established carriers, or use gig workers who deliver through its separate Flex program.
+The company could also continue to rely on DSPs, but only if it allows them to "operate with genuine independence." If it chooses this option, the bill sets guardrails around the amount of control Amazon has over DSPs.
+It prohibits Amazon from "issuing directives, prescribing delivery routes, or determining which workers are hired, fired, or disciplined."
+Amazon has fiercely opposed the bill since it was introduced last year by Tiffany Cabán, a councilwoman from Queens.
+In addition to the push notifications, the company leveraged its website and app to warn local customers that the bill could "add up to $5 per order" if it passes. It also slapped stickers on some packages urging shoppers to voice their opposition.
+The Five Borough Jobs Campaign, a group primarily funded by Amazon, has spent more than $10.4 million year to date lobbying against the bill, according to a city database. The group and one of its affiliates, New York Delivers, have also sent mailers and run social media and television ads warning the bill could lead to higher costs for consumers, while harming small businesses like the more than 40 Amazon DSPs in the city.
+Menin pushed back on Amazon's marketing campaign during a press conference last month.
+"Let me be abundantly clear," Menin said. "Amazon's campaign is nothing short of a cynical ploy to trick New Yorkers. It is a last-ditch effort to try to escape their responsibility to the very workers and customers that have made the firm successful."
+On Tuesday, Amazon reiterated its warnings of price hikes if the bill passes. The company said it could be forced to pull its operations out of New York City, which would cause 5,000 employees to "lose their jobs if the bill passes."
+Amazon also took a swipe at the International Brotherhood of Teamsters, one of the nation's largest unions, which backed the bill. The Teamsters have said the legislation could make it easier for drivers to unionize.
+"It's not a good result for anyone except the special interest groups like the Teamsters," the company wrote in a blog post. "And it's why many DSP owners have spoken out against this bill, and why more than 250,000 New Yorkers have urged the City Council to reconsider. We hope they listen."
+Amazon has played hard ball with New York City before. In 2019, the company abandoned plans to build a new headquarters in Long Island City, Queens, after it faced widespread local opposition.
+Kris Basmagy, owner of DashWave Delivery, is among the DSPs who are skeptical of the bill. DashWave employs about 180 people who primarily serve Manhattan's Upper East Side neighborhood, he said.
+Basmagy said he doesn't object to the bill in its entirety, but he's concerned it could lead to his company taking on additional costs that could put it out of business.
+"We've built an entire business on the assumption of not having to bear the full burden of those fleet costs," Basmagy said in an interview. "I'm telling you right now, not everybody is in a position to be able to do that."
+Amazon maintains about 25 facilities across New York City's five boroughs that handle different aspects of its e-commerce logistics, according to MWPVL International. The facilities range from massive warehouses to grocery fulfillment to last-mile delivery.
+Mitch Korbey, chair of law firm Herrick Feinstein's land use and zoning group, told CNBC in an interview that pulling out of New York City could prove to be logistically challenging for Amazon.
+"Most of the zoning near Queens, it doesn't accommodate a large facility," Korbey said. "If they were to move to Yonkers or just north of the Bronx, you're talking about longer trip times. You're talking about vehicles that are spending much more time on local roads and on major arteries than they do today."
+It's also unclear if that would solve Amazon's problems. The bill regulates deliveries regardless of where they originate, like warehouses outside the city limits.
+Business groups have threatened to sue if the bill passes, and Amazon didn't deny that it could take the matter to court.
+"We're evaluating all options to try and limit the impact of this legislation," Amazon spokesperson Steve Kelly said.
+The bill could be a blueprint for similar legislation beyond New York City. Chicago is considering a similar law, and the Teamsters told CNBC they hope to support similar bills in other areas.
+Luc-Albert René, who has worked as a driver at Amazon's DBK4 facility in Brooklyn for more than four years, said he hopes the New York City bill and others like it push the company to take accountability for its delivery workforce.
+"We're working and delivering packages wearing an Amazon uniform, driving an Amazon van, but we're not Amazon employees," he said. "That's gotta change."`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+    publishedAt: "2026-12-17T11:00:01+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "a-company-has-been-hacked-and-my-data-ha-65c4bb46",
+    title: "A company has been hacked and my data has been stolen - what should I do?",
+    titleJa: "A company has been hacked and my data has been stolen - what should I do?",
+    summaryJa: "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
+    bodyOriginal: `A company has been hacked and my data has been stolen - what should I do?
+- Published
+In the past week, a string of cyber security incidents has seen household names such as The Range, Sainsbury's and Ryanair warn customers their personal information has been compromised.
+That's not to mention financial firms such as AJ Bell and Hargreaves Lansdown as well as the Department of Work and Pensions (DWP).
+Prime Minister Andy Burnham told MPs there had been "more AI-assisted cyber attacks reported to the National Cyber Security Centre in November alone than in the previous six months combined".
+But while organisations are being told how to protect themselves, what about the people whose data has been stolen?
+Here's what the experts say you can do.
+What is the threat to online security and how worried should we be?
+- Published3 December
+Anthropic tries to block Claude AI from being used to crack security systems
+- Published9 December
+How do I know if my personal details have been stolen?
+The first time many people will discover their personal information has been stolen is when the organisation affected by a data breach informs them, says Marijus Briedis, Chief Technology Officer at NordVPN.
+Otherwise, there is rarely an obvious warning - but he says unexpected login alerts, password changes or transactions should be treated as "reasons to investigate".
+If a company reports a breach, customers should check its official website or app "to find out what information was exposed" and whether they are affected.
+Which? technology editor Lisa Barber said one thing people could do is use websites which check your email address against known data breaches, such as Have I Been Pwned, external.
+What should I do if my details have been exposed in a data breach?
+If you know your details have been compromised, Andrew Northage, cyber specialist at law firm Walker Morris, advises you take several steps.
+He says you should "remain vigilant" and:
+Look out for unusual emails, text messages or requests for personal information
+Consider changing your passwords for any compromised accounts or use passkeys
+Enable multi-factor authentication for account log-ins where it's available
+Be particularly suspicious of anyone asking for passwords or security codes, as legitimate financial providers won't ask for these
+Consider using an identity protection service, which can alert you to potentially suspicious credit applications made in your name
+"Some organisations affected by data breaches will offer customers access to these identity protection services free of charge," he says.
+In the recent Hargreaves Lansdown cyber attack, for example, affected users were provided with a link for "free access" to TrueIdentity, an online credit and identity monitoring service provided by consumer credit reference agency TransUnion.
+It said the service would provide "monitoring alerts" and "email notifications of any changes to your credit file".
+However, many customers told the BBC they struggled to access the service and were even locked out of applying again for seven days after too many tries, with TransUnion saying it was experiencing an "increased demand".
+What can criminals actually do with my stolen information?
+The biggest cyber security threat to individuals remains phishing and social engineering, says Alex Greenland, chief executive and co-founder of cyber firm Epi Security.
+Social engineering is a type of psychological manipulation that influences a person to take action that may not be in their best interest - for example, getting someone's money or personal information.
+Phishing specifically uses fake messages like emails, calls or websites to trick the person into giving away information.
+If criminals have your personal information, they can try to "phish you with targeted emails, calls and texts", says Greenland.
+But he says while bad actors may try to create accounts with your details, most banks have identity verification processes to stop this from happening.
+Identity fraud is still "one of the biggest risks" following a data breach, says Northage.
+"If criminals obtain enough personal information, such as your name, date of birth, address and National Insurance number, they may be able to impersonate you and apply for credit cards or loans in your name," he says.
+How do I protect myself and my information in the first place?
+There are plenty of things that everyone can do even before a data breach occurs, says Briedis.
+These include:
+Using passkeys where available - a form of authentication like Face ID that does not require users to remember a code or combination of letters, number and symbols
+For accounts that still use passwords, turn on two-step verification
+Giving every account a strong, unique password
+Using a reputable password manager to generate and store your passwords
+Reusing a password on different accounts lets one breach put "several accounts at risk", says Briedis.
+What should I do if I've clicked on a scam link or given criminals my details?
+Accidentally clicking a dodgy link in a phishing email is "understandably worrying", says Lisa Barber, tech editor at Which?, though it "doesn't automatically mean your device is compromised".
+She advises people to close their browser and switch off their device, in case malware - malicious software - had been downloaded.
+"Next, restart it and disconnect from the internet. You should then run an antivirus scan to check for any potential viruses or threats," she says.
+And if you have given personal information to a scammer, for example your bank or card details, tell your bank immediately, says Barber.
+Users could also apply to services which can flag to bankers and lenders that you may be at increased risk of fraud.
+"This means that if they receive an account application in your name, they'll take extra steps to verify it's really you," she says.
+Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.
+Related topics
+- Published1 day ago
+- Published9 December`,
+    bodyJa: `A company has been hacked and my data has been stolen - what should I do?
+- Published
+In the past week, a string of cyber security incidents has seen household names such as The Range, Sainsbury's and Ryanair warn customers their personal information has been compromised.
+That's not to mention financial firms such as AJ Bell and Hargreaves Lansdown as well as the Department of Work and Pensions (DWP).
+Prime Minister Andy Burnham told MPs there had been "more AI-assisted cyber attacks reported to the National Cyber Security Centre in November alone than in the previous six months combined".
+But while organisations are being told how to protect themselves, what about the people whose data has been stolen?
+Here's what the experts say you can do.
+What is the threat to online security and how worried should we be?
+- Published3 December
+Anthropic tries to block Claude AI from being used to crack security systems
+- Published9 December
+How do I know if my personal details have been stolen?
+The first time many people will discover their personal information has been stolen is when the organisation affected by a data breach informs them, says Marijus Briedis, Chief Technology Officer at NordVPN.
+Otherwise, there is rarely an obvious warning - but he says unexpected login alerts, password changes or transactions should be treated as "reasons to investigate".
+If a company reports a breach, customers should check its official website or app "to find out what information was exposed" and whether they are affected.
+Which? technology editor Lisa Barber said one thing people could do is use websites which check your email address against known data breaches, such as Have I Been Pwned, external.
+What should I do if my details have been exposed in a data breach?
+If you know your details have been compromised, Andrew Northage, cyber specialist at law firm Walker Morris, advises you take several steps.
+He says you should "remain vigilant" and:
+Look out for unusual emails, text messages or requests for personal information
+Consider changing your passwords for any compromised accounts or use passkeys
+Enable multi-factor authentication for account log-ins where it's available
+Be particularly suspicious of anyone asking for passwords or security codes, as legitimate financial providers won't ask for these
+Consider using an identity protection service, which can alert you to potentially suspicious credit applications made in your name
+"Some organisations affected by data breaches will offer customers access to these identity protection services free of charge," he says.
+In the recent Hargreaves Lansdown cyber attack, for example, affected users were provided with a link for "free access" to TrueIdentity, an online credit and identity monitoring service provided by consumer credit reference agency TransUnion.
+It said the service would provide "monitoring alerts" and "email notifications of any changes to your credit file".
+However, many customers told the BBC they struggled to access the service and were even locked out of applying again for seven days after too many tries, with TransUnion saying it was experiencing an "increased demand".
+What can criminals actually do with my stolen information?
+The biggest cyber security threat to individuals remains phishing and social engineering, says Alex Greenland, chief executive and co-founder of cyber firm Epi Security.
+Social engineering is a type of psychological manipulation that influences a person to take action that may not be in their best interest - for example, getting someone's money or personal information.
+Phishing specifically uses fake messages like emails, calls or websites to trick the person into giving away information.
+If criminals have your personal information, they can try to "phish you with targeted emails, calls and texts", says Greenland.
+But he says while bad actors may try to create accounts with your details, most banks have identity verification processes to stop this from happening.
+Identity fraud is still "one of the biggest risks" following a data breach, says Northage.
+"If criminals obtain enough personal information, such as your name, date of birth, address and National Insurance number, they may be able to impersonate you and apply for credit cards or loans in your name," he says.
+How do I protect myself and my information in the first place?
+There are plenty of things that everyone can do even before a data breach occurs, says Briedis.
+These include:
+Using passkeys where available - a form of authentication like Face ID that does not require users to remember a code or combination of letters, number and symbols
+For accounts that still use passwords, turn on two-step verification
+Giving every account a strong, unique password
+Using a reputable password manager to generate and store your passwords
+Reusing a password on different accounts lets one breach put "several accounts at risk", says Briedis.
+What should I do if I've clicked on a scam link or given criminals my details?
+Accidentally clicking a dodgy link in a phishing email is "understandably worrying", says Lisa Barber, tech editor at Which?, though it "doesn't automatically mean your device is compromised".
+She advises people to close their browser and switch off their device, in case malware - malicious software - had been downloaded.
+"Next, restart it and disconnect from the internet. You should then run an antivirus scan to check for any potential viruses or threats," she says.
+And if you have given personal information to a scammer, for example your bank or card details, tell your bank immediately, says Barber.
+Users could also apply to services which can flag to bankers and lenders that you may be at increased risk of fraud.
+"This means that if they receive an account application in your name, they'll take extra steps to verify it's really you," she says.
+Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.
+Related topics
+- Published1 day ago
+- Published9 December`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-17T10:07:16+00:00",
+    category: "金融政策",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e84/live/0088c6e0-f95b-11f1-b36e-f5b06db2f034.jpg",
+    readTime: 10,
+  },
+  {
+    id: "modi-s-mega-trade-deals-could-turn-india-b9cacfb2",
+    title: "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+    titleJa: "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+    summaryJa: "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
+    bodyOriginal: `Indian Prime Minister Narendra Modi has finalized trade deals with the U.S., the European Union and Canada over the past few days, creating an opportunity for New Delhi to catapult exports and strengthen its currency.
+Just days after concluding a deal with Canada and an interim trade pact with the U.S., Modi on Wednesday signed a free trade agreement, dubbed the 'mother of all deals,' with the EU.
+The landmark agreement with the EU "is a blueprint for our shared prosperity," Modi said in a post on X, adding that the deal will provide preferential market access to 99.5% of India's exports to the bloc.
+The world's fastest-growing major economy had finalized a deal with Canada eliminating or cutting tariff and non-tariff barriers on more than 95% of bilateral trade, and on Monday it concluded a long-pending interim trade agreement with Washington that offers Indian exports to the U.S. a preferential tariff edge.
+While the final U.S. tariffs will be locked in once the deal is legally ratified, global brokerage Nomura expects the lower levy of 17% on Indian goods compared with several Asian competitors would give New Delhi "longer-term advantages and higher exports visibility."
+Financial year 2028, which starts from March next year, could be the start of "tangible gains" for India's economy, with the "aha moment" likely arriving in 2030, Krishna Bhimavarapu, APAC economist at State Street Investment Management, told CNBC.
+Benefits from India's recent trade agreements would become "more visible in exports, investment and growth" by the end of this decade, Bhimavarapu added.
+Export focus
+New Delhi has been aggressively working to increase exports, building atop its domestic consumption-led economy, with an ambitious target of $2 trillion in exports by 2031, from less than $1 trillion in financial year ended March.
+Indian Commerce Minister Piyush Goyal on Tuesday said that the country has sealed 10 trade deals in under five years and is negotiating up to eight more, which would together open up access to 75% of global trade.
+These trade deals can "potentially pivot India to change from domestic consumption-focused to an export-led economy," Jayant Krishna, senior fellow and chair on India and emerging Asia Economics at the Center for Strategic and International Studies, told CNBC.
+Krishna said that within two years of the trade deals becoming operational, India's trade-to-GDP ratio is likely to "cross 50%" from 46.27 % in 2025.
+According to data shared by State Street, if India's goods and services exports accelerate to 15% annual growth through the financial year ending March 2028, they would contribute about 2 percentage points to annual nominal GDP growth.
+India's total exports for the financial year ending March 2026 rose 4.2% to $860 billion, while its imports increased 6.5%, government data showed. In the current financial year, India's total exports have grown by a massive 15.3% to $645 billion till November, and its imports have risen 19% to $774.6 billion.
+Stronger rupee
+The deals stand to boost stock markets, reshape trade flows, improve market access and enhance investment confidence, experts said.
+But they warned that while the trade deals will open markets for Indian exporters, growth in shipments would depend on the ability of local businesses to capitalize on these opportunities.
+Trade uncertainty with the U.S. — New Delhi's trade surplus is the highest with Washington — along with persistent outflows of foreign investors, had made the rupee Asia's worst-performing currency last year.
+The weakness in the currency had spilled into 2026, as elevated global energy prices and supply disruptions from the Iran war added to New Delhi's financial woes, with Modi appealing to citizens to avoid foreign travel and buying gold, to ease the pressure on the currency.
+Foreign investors made a record comeback to the Indian stock market in November, partially compensating for the historically high withdrawals, supporting the local currency. The trade deals are expected to boost capital flows further.
+"Better export prospects, recovering capital flows and improving investor confidence" could help anchor the rupee at around 90 per dollar, Bhimavarapu said, adding the deals could lead to "greater rupee stability in 2027."`,
+    bodyJa: `Indian Prime Minister Narendra Modi has finalized trade deals with the U.S., the European Union and Canada over the past few days, creating an opportunity for New Delhi to catapult exports and strengthen its currency.
+Just days after concluding a deal with Canada and an interim trade pact with the U.S., Modi on Wednesday signed a free trade agreement, dubbed the 'mother of all deals,' with the EU.
+The landmark agreement with the EU "is a blueprint for our shared prosperity," Modi said in a post on X, adding that the deal will provide preferential market access to 99.5% of India's exports to the bloc.
+The world's fastest-growing major economy had finalized a deal with Canada eliminating or cutting tariff and non-tariff barriers on more than 95% of bilateral trade, and on Monday it concluded a long-pending interim trade agreement with Washington that offers Indian exports to the U.S. a preferential tariff edge.
+While the final U.S. tariffs will be locked in once the deal is legally ratified, global brokerage Nomura expects the lower levy of 17% on Indian goods compared with several Asian competitors would give New Delhi "longer-term advantages and higher exports visibility."
+Financial year 2028, which starts from March next year, could be the start of "tangible gains" for India's economy, with the "aha moment" likely arriving in 2030, Krishna Bhimavarapu, APAC economist at State Street Investment Management, told CNBC.
+Benefits from India's recent trade agreements would become "more visible in exports, investment and growth" by the end of this decade, Bhimavarapu added.
+Export focus
+New Delhi has been aggressively working to increase exports, building atop its domestic consumption-led economy, with an ambitious target of $2 trillion in exports by 2031, from less than $1 trillion in financial year ended March.
+Indian Commerce Minister Piyush Goyal on Tuesday said that the country has sealed 10 trade deals in under five years and is negotiating up to eight more, which would together open up access to 75% of global trade.
+These trade deals can "potentially pivot India to change from domestic consumption-focused to an export-led economy," Jayant Krishna, senior fellow and chair on India and emerging Asia Economics at the Center for Strategic and International Studies, told CNBC.
+Krishna said that within two years of the trade deals becoming operational, India's trade-to-GDP ratio is likely to "cross 50%" from 46.27 % in 2025.
+According to data shared by State Street, if India's goods and services exports accelerate to 15% annual growth through the financial year ending March 2028, they would contribute about 2 percentage points to annual nominal GDP growth.
+India's total exports for the financial year ending March 2026 rose 4.2% to $860 billion, while its imports increased 6.5%, government data showed. In the current financial year, India's total exports have grown by a massive 15.3% to $645 billion till November, and its imports have risen 19% to $774.6 billion.
+Stronger rupee
+The deals stand to boost stock markets, reshape trade flows, improve market access and enhance investment confidence, experts said.
+But they warned that while the trade deals will open markets for Indian exporters, growth in shipments would depend on the ability of local businesses to capitalize on these opportunities.
+Trade uncertainty with the U.S. — New Delhi's trade surplus is the highest with Washington — along with persistent outflows of foreign investors, had made the rupee Asia's worst-performing currency last year.
+The weakness in the currency had spilled into 2026, as elevated global energy prices and supply disruptions from the Iran war added to New Delhi's financial woes, with Modi appealing to citizens to avoid foreign travel and buying gold, to ease the pressure on the currency.
+Foreign investors made a record comeback to the Indian stock market in November, partially compensating for the historically high withdrawals, supporting the local currency. The trade deals are expected to boost capital flows further.
+"Better export prospects, recovering capital flows and improving investor confidence" could help anchor the rupee at around 90 per dollar, Bhimavarapu said, adding the deals could lead to "greater rupee stability in 2027."`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
+    publishedAt: "2026-12-17T08:56:23+00:00",
+    category: "エネルギー",
+    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
+    readTime: 10,
+  },
+  {
     id: "microsoft-and-amazon-join-trump-s-ai-pac-7058b70e",
     title: "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
     titleJa: "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
@@ -2129,474 +2783,6 @@ Technology of Business
     category: "金融政策",
     imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/50c6/live/98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg",
     readTime: 10,
-  },
-  {
-    id: "aj-bell-latest-firm-hit-by-suspected-cyb-c5470cbe",
-    title: "AJ Bell latest firm hit by suspected cyber attack",
-    titleJa: "AJ Bell latest firm hit by suspected cyber attack",
-    summaryJa: "The investment firm says it has \"identified a security incident\" and is contacting affected customers.",
-    bodyOriginal: `AJ Bell latest firm hit by suspected cyber attack
-- Published
-Investment platform AJ Bell says it has been targeted in a suspected cyber attack, with the information of a "small number" of customers being compromised.
-The firm said on Monday it had "identified a security incident" and was contacting those affected to explain what happened. It added that customer assets and investments remained secure.
-The breach comes after an unauthorised third party obtained client data, including National Insurance numbers, in an attack at fellow investment platform Hargreaves Lansdown last week.
-It is unknown if the incidents are linked and AJ Bell has not said what customer information was accessed.
-"We have identified a security incident in which information relating to a small number of customers was accessible to an unauthorised third party," AJ Bell said in a statement.
-"We are in the process of contacting those customers to explain what happened and provide support."
-AJ Bell, one of the UK's largest investment platforms, is the latest in a string of companies to face cyber-security incidents in recent weeks.
-Hargreaves Lansdown said that customers' money and investments were "safe" after it was targeted, but added that the personal information of some clients, including names and dates of birth, had been accessed.
-A growing reliance on digital technology has provided more opportunities for hackers to exploit, while artificial intelligence is increasing the risks according to experts.
-'Unanswered questions'
-Holly Mackay, chief executive of consumer finance website Boring Money, said the suspected attack on AJ Bell was "more worrying news for consumers".
-"I think we now sadly expect large financial institutions to come under attack," she said, adding that there needed to be "better communications" when it happened.
-"People still have a lot of unanswered questions about how they can best protect themselves once a breach has occurred."
-Airlines Ryanair, Jet2 and Virgin Atlantic were impacted by a data breach at third-party payment service Apexx on Friday.
-Some 500,000 Ryanair passengers had personal data compromised, but the airline said no payment information was accessed. A further 75,000 Jet2 customers were affected, along with about 100 Virgin Atlantic passengers.
-An "ethical hacker" also made headlines last week by showing he had gained copies of the passports of members of the UK royal family and other high profile individuals.`,
-    bodyJa: `AJ Bell latest firm hit by suspected cyber attack
-- Published
-Investment platform AJ Bell says it has been targeted in a suspected cyber attack, with the information of a "small number" of customers being compromised.
-The firm said on Monday it had "identified a security incident" and was contacting those affected to explain what happened. It added that customer assets and investments remained secure.
-The breach comes after an unauthorised third party obtained client data, including National Insurance numbers, in an attack at fellow investment platform Hargreaves Lansdown last week.
-It is unknown if the incidents are linked and AJ Bell has not said what customer information was accessed.
-"We have identified a security incident in which information relating to a small number of customers was accessible to an unauthorised third party," AJ Bell said in a statement.
-"We are in the process of contacting those customers to explain what happened and provide support."
-AJ Bell, one of the UK's largest investment platforms, is the latest in a string of companies to face cyber-security incidents in recent weeks.
-Hargreaves Lansdown said that customers' money and investments were "safe" after it was targeted, but added that the personal information of some clients, including names and dates of birth, had been accessed.
-A growing reliance on digital technology has provided more opportunities for hackers to exploit, while artificial intelligence is increasing the risks according to experts.
-'Unanswered questions'
-Holly Mackay, chief executive of consumer finance website Boring Money, said the suspected attack on AJ Bell was "more worrying news for consumers".
-"I think we now sadly expect large financial institutions to come under attack," she said, adding that there needed to be "better communications" when it happened.
-"People still have a lot of unanswered questions about how they can best protect themselves once a breach has occurred."
-Airlines Ryanair, Jet2 and Virgin Atlantic were impacted by a data breach at third-party payment service Apexx on Friday.
-Some 500,000 Ryanair passengers had personal data compromised, but the airline said no payment information was accessed. A further 75,000 Jet2 customers were affected, along with about 100 Virgin Atlantic passengers.
-An "ethical hacker" also made headlines last week by showing he had gained copies of the passports of members of the UK royal family and other high profile individuals.`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-14T13:31:30+00:00",
-    category: "マクロ経済",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de3a/live/095beb40-f7bb-11f1-be2c-e9bf5c9acdce.jpg",
-    readTime: 6,
-  },
-  {
-    id: "last-minute-revelation-in-lisa-cook-hear-0418ed1a",
-    title: "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
-    titleJa: "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
-    summaryJa: "The Justice Department is slated to be at Lisa Cook’s hearing Monday. But it isn’t pursuing a case against her.",
-    bodyOriginal: `In a surprising revelation in President Donald Trump's effort to oust Federal Reserve Governor Lisa Cook from her job, a top economic advisor to the president has stated there is no criminal investigation by the Department of Justice into her alleged mortgage fraud.
-The disclosure came in a letter sent to Cook's attorneys by Kevin Hassett, one of three members of a panel created by the president to recommend whether Cook should be fired for cause over the mortgage allegations. Cook has denied wrongdoing in the case.
-Hassett wrote: "Contrary to your claims, DOJ personnel will not be at the hearing to 'lay the foundation for a criminal prosecution.' In fact, we are told that there is no active DOJ criminal investigation into you."
-The letter was written to Cook's attorney on Friday and obtained by CNBC on Sunday evening.
-In a response, Cook's attorney Abbe Lowell said, "If there is not even probable cause to charge Governor Cook, there certainly cannot be legal 'cause' to remove her."
-The Federal Reserve Act gives the president the authority to fire a governor "for cause" but does not explain what cause is. That has generally been taken to mean malfeasance, neglect of duty or abuse of office. There is no specific requirement that there be a criminal investigation, indictment or conviction for "cause" to be found.
-But the lack of any criminal proceeding would appear to raise questions about the veracity of the charges and whether there is sufficient evidence for a criminal case.
-Meanwhile, it seemed likely that Cook would not appear at the special White House hearing of the panel set to begin at 8 a.m. Monday. Cook's attorney had demanded that the White House live up to a promise to provide them with the evidence ahead of the hearing. That evidence was not provided, according to Lowell's letter. Hassett, who is the director of the president's National Economic Council, said the evidence would only be provided if Cook attended the hearing.
-Cook's attorneys also demanded that Hassett be removed from the panel because of prior statements that Cook's team said showed he had prejudged the case. Hassett rejected the demand in his letter.
-The Department of Justice is slated to make the presentation at Monday's hearing of the evidence against Cook. Cook's lawyers objected to that move, arguing that it was uncalled for to have the DOJ involved in a "personnel matter."
-The revelation that there is no DOJ investigation is surprising on several levels. Trump has maintained that the allegations of fraud by Cook were serious enough to warrant her firing. Cook has confirmed that she designated two homes on mortgage applications as her primary residence, but has insisted there was never any attempt to defraud lenders and received little monetary benefit from the designation.
-And several reports from the fall of 2025, when the allegations surfaced, indicated that the DOJ had begun examining the charges. Bill Pulte, then the Federal Housing Finance Agency director, had revealed the allegations in August 2025 and said in a social media post at the time, "We have sent a Criminal Referral to the Department of Justice."
-He added, "[T]he DOJ should go wherever the facts may lead them."
-The reason for the absence of a criminal investigation, assuming Hassett is correct, could not be determined. But several reports have found that the DOJ has only rarely brought stand-alone cases against borrowers in cases with facts similar to Cook's. The rarity of such charges fueled speculation that Trump was using the allegations as a pretext to oust Cook so he could gain a seat on the Federal Reserve Board.
-Trump first attempted to fire Cook last year, but Cook sued in federal district court to stay the firing. Last September, a district court blocked the firing, and the Supreme Court rejected the president's appeal of that decision in June. But the Supreme Court never ruled whether the alleged fraud, which took place before Cook became a governor, was sufficient cause for removal.
-It did say that the president had failed to give Cook proper notice and an ability to respond. The hearing scheduled for Monday appeared designed to meet the criteria set by the court.`,
-    bodyJa: `In a surprising revelation in President Donald Trump's effort to oust Federal Reserve Governor Lisa Cook from her job, a top economic advisor to the president has stated there is no criminal investigation by the Department of Justice into her alleged mortgage fraud.
-The disclosure came in a letter sent to Cook's attorneys by Kevin Hassett, one of three members of a panel created by the president to recommend whether Cook should be fired for cause over the mortgage allegations. Cook has denied wrongdoing in the case.
-Hassett wrote: "Contrary to your claims, DOJ personnel will not be at the hearing to 'lay the foundation for a criminal prosecution.' In fact, we are told that there is no active DOJ criminal investigation into you."
-The letter was written to Cook's attorney on Friday and obtained by CNBC on Sunday evening.
-In a response, Cook's attorney Abbe Lowell said, "If there is not even probable cause to charge Governor Cook, there certainly cannot be legal 'cause' to remove her."
-The Federal Reserve Act gives the president the authority to fire a governor "for cause" but does not explain what cause is. That has generally been taken to mean malfeasance, neglect of duty or abuse of office. There is no specific requirement that there be a criminal investigation, indictment or conviction for "cause" to be found.
-But the lack of any criminal proceeding would appear to raise questions about the veracity of the charges and whether there is sufficient evidence for a criminal case.
-Meanwhile, it seemed likely that Cook would not appear at the special White House hearing of the panel set to begin at 8 a.m. Monday. Cook's attorney had demanded that the White House live up to a promise to provide them with the evidence ahead of the hearing. That evidence was not provided, according to Lowell's letter. Hassett, who is the director of the president's National Economic Council, said the evidence would only be provided if Cook attended the hearing.
-Cook's attorneys also demanded that Hassett be removed from the panel because of prior statements that Cook's team said showed he had prejudged the case. Hassett rejected the demand in his letter.
-The Department of Justice is slated to make the presentation at Monday's hearing of the evidence against Cook. Cook's lawyers objected to that move, arguing that it was uncalled for to have the DOJ involved in a "personnel matter."
-The revelation that there is no DOJ investigation is surprising on several levels. Trump has maintained that the allegations of fraud by Cook were serious enough to warrant her firing. Cook has confirmed that she designated two homes on mortgage applications as her primary residence, but has insisted there was never any attempt to defraud lenders and received little monetary benefit from the designation.
-And several reports from the fall of 2025, when the allegations surfaced, indicated that the DOJ had begun examining the charges. Bill Pulte, then the Federal Housing Finance Agency director, had revealed the allegations in August 2025 and said in a social media post at the time, "We have sent a Criminal Referral to the Department of Justice."
-He added, "[T]he DOJ should go wherever the facts may lead them."
-The reason for the absence of a criminal investigation, assuming Hassett is correct, could not be determined. But several reports have found that the DOJ has only rarely brought stand-alone cases against borrowers in cases with facts similar to Cook's. The rarity of such charges fueled speculation that Trump was using the allegations as a pretext to oust Cook so he could gain a seat on the Federal Reserve Board.
-Trump first attempted to fire Cook last year, but Cook sued in federal district court to stay the firing. Last September, a district court blocked the firing, and the Supreme Court rejected the president's appeal of that decision in June. But the Supreme Court never ruled whether the alleged fraud, which took place before Cook became a governor, was sufficient cause for removal.
-It did say that the president had failed to give Cook proper notice and an ability to respond. The hearing scheduled for Monday appeared designed to meet the criteria set by the court.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
-    publishedAt: "2026-12-14T13:10:49+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "meta-outage-disrupts-instagram-facebook-35cee02c",
-    title: "Meta outage disrupts Instagram, Facebook and WhatsApp",
-    titleJa: "Meta outage disrupts Instagram, Facebook and WhatsApp",
-    summaryJa: "Images were unable to be sent via WhatsApp, while Instagram profiles were refreshing into what a new user would see.",
-    bodyOriginal: `Meta's services suffered disruptions on Monday, with problems reported on its WhatsApp, Instagram and Facebook platforms.
-CNBC found that images failed to send on WhatsApp, some Facebook feeds wouldn't load and some Instagram profiles displayed the screen shown to new users.
-According to outage-tracking website Downdetector, more than 180,000 reports of problems with Instagram were seen from about 12 a.m. ET Monday, while there were about 40,000 problem reports for Facebook.
-The outage tracker also recorded reports of problems with WhatsApp and Meta's Muse AI agent.
-"We're aware that some people are having trouble accessing Meta platforms. We're working to get things back to normal as quickly as possible and we apologize for any inconvenience," Meta said in a reply to CNBC.
-By around 6:40 a.m. ET, there were fewer than 200 reports of outages for Instagram and around 100 for Facebook.
-Later on Monday, Meta spokesperson Andy Stone posted to X: "A technical issue in an internal system disrupted some of our services. This was not a cyber attack. We resolved the issue as quickly as possible, and we apologize for any inconvenience.."`,
-    bodyJa: `Meta's services suffered disruptions on Monday, with problems reported on its WhatsApp, Instagram and Facebook platforms.
-CNBC found that images failed to send on WhatsApp, some Facebook feeds wouldn't load and some Instagram profiles displayed the screen shown to new users.
-According to outage-tracking website Downdetector, more than 180,000 reports of problems with Instagram were seen from about 12 a.m. ET Monday, while there were about 40,000 problem reports for Facebook.
-The outage tracker also recorded reports of problems with WhatsApp and Meta's Muse AI agent.
-"We're aware that some people are having trouble accessing Meta platforms. We're working to get things back to normal as quickly as possible and we apologize for any inconvenience," Meta said in a reply to CNBC.
-By around 6:40 a.m. ET, there were fewer than 200 reports of outages for Instagram and around 100 for Facebook.
-Later on Monday, Meta spokesperson Andy Stone posted to X: "A technical issue in an internal system disrupted some of our services. This was not a cyber attack. We resolved the issue as quickly as possible, and we apologize for any inconvenience.."`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
-    publishedAt: "2026-12-14T13:08:19+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 3,
-  },
-  {
-    id: "meta-resolves-outage-after-instagram-fac-3b8a3da1",
-    title: "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-    titleJa: "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-    summaryJa: "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
-    bodyOriginal: `Meta resolves outage after Instagram, Facebook and WhatsApp go down
-- Published
-An outage affecting Meta platforms that saw Instagram, Facebook and WhatsApp go down in the early hours of Monday morning has been resolved.
-Platform monitor Downdetector received more than 30,000 reports of issues from users shortly after 05:00 GMT.
-Outages were reported in several countries including the US and India, two of Meta's biggest markets.
-A spokesperson for the firm said it resolved the issues "as quickly as possible" and apologised to users.
-"Earlier today, a technical issue disrupted some of our services," they told the BBC.
-"We resolved the issue as quickly as possible, and we apologise for any inconvenience."
-The company did not clarify what had caused the problem, which appears to have largely occurred between 04:00 and 08:00 GMT, but the BBC understands it was related to a technical issue within an internal system.
-Instagram stopped loading entirely for some users, while others reported difficulty sending or receiving messages on WhatsApp.
-Some users also said they had trouble accessing other Meta services, such as its Meta AI chatbot and AI agent, Muse.
-The problems, which lasted for several hours, follow a series of recent high-profile and widespread outages affecting popular services - highlighting our increasing dependence on a small pool of platforms.
-In mid-November, issues affecting Microsoft services such as Outlook and Teams caused disruption for millions of users for more than 24 hours.
-Many people affected by the Meta outage on Monday took to X to report problems accessing WhatsApp and Instagram.
-"When one company runs this much of our online lives, an outage like this is more than just a tech glitch - it's a reminder of how much we rely on them to stay connected," one user based in India wrote.
-Prof Mark Graham of the Oxford Internet Institute echoed this - noting such outages can be a minor inconvenience to many, but devastating for some.
-"The main concern here is that a huge amount of today's economic and social activity is transacted over infrastructure that we have no collective control over," he said.
-"These outages should prompt us to think about how wise it is to concentrate so much of our digital lives in the hands of so few companies."
-Business disruption
-According to Metastatus.com, the company's page for users of its business products, issues affecting its advertising, marketing and business tools began at around 03:50 GMT on Monday.
-In updates, it said these meant "some advertisers may be having trouble creating or editing their ads".
-By 05:00 GMT, Meta's service page was reporting "high disruptions" to several functions of WhatsApp's business platform.
-In an initial statement, a Meta spokesperson told the BBC it was "aware that some people are having trouble accessing Meta platforms".
-Ensuing problems were reported by many users in India - Meta's single largest market by user base with hundreds of millions using WhatsApp, Instagram, and Facebook.
-Some users said the disruption was affecting their businesses.
-"Our sales are down by 54% compared to yesterday as I tweet this," one user wrote on X.
-"Today's outages show how dependent businesses have become on technology platforms. Imagine the overall economic impact of this across the country."
-India is also a major growth engine for Meta's advertising, business messaging, and AI ambitions.
-"Imagine being a digital marketer today, watching WhatsApp, Instagram, Facebook and Ads manager go down," another user wrote.
-"No communication. No campaigns. No leads. Just sitting there questioning your career choices."
-Tech industry analyst Paolo Pescatore told the BBC that Monday's outage showed "no technology company is immune to outages, irrespective of the billions being invested in infrastructure".
-"As we become increasingly dependent on digital services and AI, we cannot afford to put all our eggs in one basket," he said.
-"Having alternative ways to communicate and conduct business is becoming ever more important."
-Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.
-Related topics
-- Published17 October 2024
-- Published18 November
-- Published4 days ago`,
-    bodyJa: `Meta resolves outage after Instagram, Facebook and WhatsApp go down
-- Published
-An outage affecting Meta platforms that saw Instagram, Facebook and WhatsApp go down in the early hours of Monday morning has been resolved.
-Platform monitor Downdetector received more than 30,000 reports of issues from users shortly after 05:00 GMT.
-Outages were reported in several countries including the US and India, two of Meta's biggest markets.
-A spokesperson for the firm said it resolved the issues "as quickly as possible" and apologised to users.
-"Earlier today, a technical issue disrupted some of our services," they told the BBC.
-"We resolved the issue as quickly as possible, and we apologise for any inconvenience."
-The company did not clarify what had caused the problem, which appears to have largely occurred between 04:00 and 08:00 GMT, but the BBC understands it was related to a technical issue within an internal system.
-Instagram stopped loading entirely for some users, while others reported difficulty sending or receiving messages on WhatsApp.
-Some users also said they had trouble accessing other Meta services, such as its Meta AI chatbot and AI agent, Muse.
-The problems, which lasted for several hours, follow a series of recent high-profile and widespread outages affecting popular services - highlighting our increasing dependence on a small pool of platforms.
-In mid-November, issues affecting Microsoft services such as Outlook and Teams caused disruption for millions of users for more than 24 hours.
-Many people affected by the Meta outage on Monday took to X to report problems accessing WhatsApp and Instagram.
-"When one company runs this much of our online lives, an outage like this is more than just a tech glitch - it's a reminder of how much we rely on them to stay connected," one user based in India wrote.
-Prof Mark Graham of the Oxford Internet Institute echoed this - noting such outages can be a minor inconvenience to many, but devastating for some.
-"The main concern here is that a huge amount of today's economic and social activity is transacted over infrastructure that we have no collective control over," he said.
-"These outages should prompt us to think about how wise it is to concentrate so much of our digital lives in the hands of so few companies."
-Business disruption
-According to Metastatus.com, the company's page for users of its business products, issues affecting its advertising, marketing and business tools began at around 03:50 GMT on Monday.
-In updates, it said these meant "some advertisers may be having trouble creating or editing their ads".
-By 05:00 GMT, Meta's service page was reporting "high disruptions" to several functions of WhatsApp's business platform.
-In an initial statement, a Meta spokesperson told the BBC it was "aware that some people are having trouble accessing Meta platforms".
-Ensuing problems were reported by many users in India - Meta's single largest market by user base with hundreds of millions using WhatsApp, Instagram, and Facebook.
-Some users said the disruption was affecting their businesses.
-"Our sales are down by 54% compared to yesterday as I tweet this," one user wrote on X.
-"Today's outages show how dependent businesses have become on technology platforms. Imagine the overall economic impact of this across the country."
-India is also a major growth engine for Meta's advertising, business messaging, and AI ambitions.
-"Imagine being a digital marketer today, watching WhatsApp, Instagram, Facebook and Ads manager go down," another user wrote.
-"No communication. No campaigns. No leads. Just sitting there questioning your career choices."
-Tech industry analyst Paolo Pescatore told the BBC that Monday's outage showed "no technology company is immune to outages, irrespective of the billions being invested in infrastructure".
-"As we become increasingly dependent on digital services and AI, we cannot afford to put all our eggs in one basket," he said.
-"Having alternative ways to communicate and conduct business is becoming ever more important."
-Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.
-Related topics
-- Published17 October 2024
-- Published18 November
-- Published4 days ago`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-14T12:53:07+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f97a/live/4956e470-f7a2-11f1-b770-bfef53247cca.jpg",
-    readTime: 10,
-  },
-  {
-    id: "bp-agrees-3-6bn-deal-to-exit-north-sea-a-f67669cc",
-    title: "BP agrees $3.6bn deal to exit North Sea after 60 years",
-    titleJa: "BP agrees $3.6bn deal to exit North Sea after 60 years",
-    summaryJa: "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
-    bodyOriginal: `BP agrees $3.6bn deal to exit North Sea after 60 years
-- Published
-British oil giant BP has announced it will sell its remaining assets in the North Sea for $3.6bn (£2.8bn), ending more than 60 years of operations in UK waters.
-The company said it expected to complete the deal with UK-based Serica Energy by the end of next year.
-The historic decision to exit the North Sea is likely to trigger fresh debate about the UK's energy strategy and the future of its oil and gas industry. Last month, oil and gas firm EnQuest pulled out of the region.
-BP pioneered North Sea oil development in the 1960s but has long since shifted its focus to other parts of the world.
-BP's plan to sell the operation - which employs 1,100 people - was announced in July following a review by the then new chief executive, Meg O'Neill.
-On Sunday, she said the deal was "an important step" in "simplifying BP".
-"The North Sea... plays an important role in the UK's energy system," O'Neill said. "But when we look at this business within BP's global portfolio today, it doesn't compete for capital."
-BP is selling four assets including its so-called Eastern Trough Area Project in the central North Sea and three fields west of Shetland area.
-Separately, BP's Andrew oil field will cease production in 2027. By the time the deal with Serica is completed, BP will no longer be producing oil in the North Sea.
-Chris Cox, Serica's chief executive said: "This is a truly transformational deal for Serica."
-The North Sea has increasingly become a topic for political debate in the UK, while US President Donald Trump has also been a vocal supporter of continued oil and gas extraction in British waters.
-'Hostile environment'
-Nick Butler, former group vice president for strategy and policy development at BP, said the North Sea is "a hostile environment" for oil and gas businesses because of high taxes.
-The Conservative government implemented a windfall tax on North Sea operations in 2022 after oil prices soared following Russia's full-scale invasion of Ukraine.
-Subsequently, the Iran war has pushed up global energy prices and the UK government has come under increased pressure over energy security and household bills.
-Butler, now a visiting professor at King's College London, told BBC's Today programme: "Very heavy taxation is being applied even though the North Sea is a late life province and the amount of oil and gas in each pool is much smaller than they used to be."
-In its 2024 general election manifesto, Labour said it would not issue new licences for drilling, but would honour existing ones.
-Butler said: "There's now a complete ban on new exploration which is one of BP's core business strengths. So, they are looking elsewhere [and] it is hard to blame them but I think this is a disappointing day for the UK."
-A spokesperson for the Department for Energy Security & Net Zero, said BP's decision to sell was "a commercial matter for the company".
-They added: "Serica's investment plans demonstrate the continued value investors see in the North Sea, which remains a national asset."
-In October, President Trump praised Andy Burnham for a decision to approve continued production from the North Sea's Jackdaw gas field.
-He said he had spoken to the prime minister, saying the decision would "make the UK a very rich country".
-But environmental campaigners said it would hamper efforts to tackle climate change and make "no meaningful difference" to UK energy security.
-Based on official forecasts for the amount of gas the UK will need over the next decade, that suggests Jackdaw has the potential to meet around 1.6% of total projected national gas demand between 2026 and 2036.
-Meanwhile, a decision on whether to give the go-ahead to the Rosebank oil field could now be delayed until next year.
-Rosebank, which is about 80 miles (128km) north-west of Shetland, is Britain's largest untapped oil field and would also produce some gas.
-Serica Energy said it provided about 10% of the UK's gas production. It buys mature oil and gas assets mainly in the North Sea, including in 2018 when it took over three of BP's fields in the region called Bruce, Keith and Rhum.
-BP boss O'Neill said Serica had "a proven track record of investing in assets to extend their productive lives".
-But Butler said Serica was likely to "cut costs and manage it in a different way. They're a very small business compared to BP".
-"I don't think they will be pushing forward," he added. "This is a bad day for those employed, particularly in Aberdeen and in the supply chain. That's the way that these deals work."
-BP was granted its first North Sea licence in 1964 and the Sea Gem was its first offshore drilling rig in the region.
-The following year, as BP attempted to move the rig to a new site, the Sea Gem collapsed. Of the 34 men onboard, 14 workers died.
-In the 1970s, BP made its biggest-ever discovery in the North Sea with the Forties oil field which produced 500,000 barrels of crude per day at its peak, according to the Institution of Civil Engineers.
-By the time BP sold the majority of the operation to US firm Apache Corporation in 2003, Forties was producing around 40,000 barrels per day.
-Get in touch
-Do you have questions or comments? Get in touch.
-- Published18 November`,
-    bodyJa: `BP agrees $3.6bn deal to exit North Sea after 60 years
-- Published
-British oil giant BP has announced it will sell its remaining assets in the North Sea for $3.6bn (£2.8bn), ending more than 60 years of operations in UK waters.
-The company said it expected to complete the deal with UK-based Serica Energy by the end of next year.
-The historic decision to exit the North Sea is likely to trigger fresh debate about the UK's energy strategy and the future of its oil and gas industry. Last month, oil and gas firm EnQuest pulled out of the region.
-BP pioneered North Sea oil development in the 1960s but has long since shifted its focus to other parts of the world.
-BP's plan to sell the operation - which employs 1,100 people - was announced in July following a review by the then new chief executive, Meg O'Neill.
-On Sunday, she said the deal was "an important step" in "simplifying BP".
-"The North Sea... plays an important role in the UK's energy system," O'Neill said. "But when we look at this business within BP's global portfolio today, it doesn't compete for capital."
-BP is selling four assets including its so-called Eastern Trough Area Project in the central North Sea and three fields west of Shetland area.
-Separately, BP's Andrew oil field will cease production in 2027. By the time the deal with Serica is completed, BP will no longer be producing oil in the North Sea.
-Chris Cox, Serica's chief executive said: "This is a truly transformational deal for Serica."
-The North Sea has increasingly become a topic for political debate in the UK, while US President Donald Trump has also been a vocal supporter of continued oil and gas extraction in British waters.
-'Hostile environment'
-Nick Butler, former group vice president for strategy and policy development at BP, said the North Sea is "a hostile environment" for oil and gas businesses because of high taxes.
-The Conservative government implemented a windfall tax on North Sea operations in 2022 after oil prices soared following Russia's full-scale invasion of Ukraine.
-Subsequently, the Iran war has pushed up global energy prices and the UK government has come under increased pressure over energy security and household bills.
-Butler, now a visiting professor at King's College London, told BBC's Today programme: "Very heavy taxation is being applied even though the North Sea is a late life province and the amount of oil and gas in each pool is much smaller than they used to be."
-In its 2024 general election manifesto, Labour said it would not issue new licences for drilling, but would honour existing ones.
-Butler said: "There's now a complete ban on new exploration which is one of BP's core business strengths. So, they are looking elsewhere [and] it is hard to blame them but I think this is a disappointing day for the UK."
-A spokesperson for the Department for Energy Security & Net Zero, said BP's decision to sell was "a commercial matter for the company".
-They added: "Serica's investment plans demonstrate the continued value investors see in the North Sea, which remains a national asset."
-In October, President Trump praised Andy Burnham for a decision to approve continued production from the North Sea's Jackdaw gas field.
-He said he had spoken to the prime minister, saying the decision would "make the UK a very rich country".
-But environmental campaigners said it would hamper efforts to tackle climate change and make "no meaningful difference" to UK energy security.
-Based on official forecasts for the amount of gas the UK will need over the next decade, that suggests Jackdaw has the potential to meet around 1.6% of total projected national gas demand between 2026 and 2036.
-Meanwhile, a decision on whether to give the go-ahead to the Rosebank oil field could now be delayed until next year.
-Rosebank, which is about 80 miles (128km) north-west of Shetland, is Britain's largest untapped oil field and would also produce some gas.
-Serica Energy said it provided about 10% of the UK's gas production. It buys mature oil and gas assets mainly in the North Sea, including in 2018 when it took over three of BP's fields in the region called Bruce, Keith and Rhum.
-BP boss O'Neill said Serica had "a proven track record of investing in assets to extend their productive lives".
-But Butler said Serica was likely to "cut costs and manage it in a different way. They're a very small business compared to BP".
-"I don't think they will be pushing forward," he added. "This is a bad day for those employed, particularly in Aberdeen and in the supply chain. That's the way that these deals work."
-BP was granted its first North Sea licence in 1964 and the Sea Gem was its first offshore drilling rig in the region.
-The following year, as BP attempted to move the rig to a new site, the Sea Gem collapsed. Of the 34 men onboard, 14 workers died.
-In the 1970s, BP made its biggest-ever discovery in the North Sea with the Forties oil field which produced 500,000 barrels of crude per day at its peak, according to the Institution of Civil Engineers.
-By the time BP sold the majority of the operation to US firm Apache Corporation in 2003, Forties was producing around 40,000 barrels per day.
-Get in touch
-Do you have questions or comments? Get in touch.
-- Published18 November`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-14T12:31:22+00:00",
-    category: "エネルギー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40d6/live/30546d40-f75b-11f1-b627-5d0a472f14c5.jpg",
-    readTime: 10,
-  },
-  {
-    id: "anthropic-boss-says-we-don-t-know-how-ai-b3e89556",
-    title: "Anthropic boss says 'we don't know how' AI models work",
-    titleJa: "Anthropic boss says 'we don't know how' AI models work",
-    summaryJa: "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
-    bodyOriginal: `Anthropic boss says 'we don't know how' AI models work
-- Published
-Anthropic boss Dario Amodei has said the artificial intelligence giant and other technology firms do not know what happens inside AI models.
-"A lot of data is thrown into these AI models, and they sort of learn in this self-organising way, we don't know how they work, right?" he told the BBC's US news partner CBS.
-"It's a little bit more like growing a plant than it is like designing a bridge," Amodei said in an interview broadcast on the 60 Minutes programme on Sunday.
-His comments come as concerns about the development of AI escalate, with fears that it could break the encryption that protects data online, fuel a new wave of damaging cyber-attacks or even end humanity itself.
-Amodei, who often speaks out about the potential dangers of AI, also said he felt the risk of AI wiping out humanity is "much lower" than 10%, in reference to a figure cited by an Anthropic researcher earlier this year.
-"My view is the chance is much lower than that. And, two, I don't think probabilities are the right way to think about this," Amodei said.
-Evan Hubinger, who is a top researcher at Anthropic, warned in September that AI was advancing so quickly he believed there was a greater than 10% chance it could "kill all humans" within the next decade.
-When asked if the company considers any of its AI models to be too dangerous or unpredictable to release, Amodei said "no".
-Amodei was one of the leading tech executives, alongside OpenAI's Sam Altman and Alphabet's Sundar Pichai, who met Australian Prime Minister Anthony Albanese on the sidelines of the G20 summit in Florida on Sunday.
-It came after a wave of cyber-attacks targeted major Australian companies.
-"Humans must remain in control of this new technology. The world faces great uncertainty and challenges right now. This is one of them," Albanese told reporters.
-Amodei was last week named Time magazine's 2026 Person Of the Year.
-"More than anyone else, Amodei is the author of this dizzying moment", in the rapidly expanding capabilities of AI, the publication said.
-Also last week, Anthropic raised its assessment of catastrophic risks from automated AI research from "low" to "uncertain".
-The firm added that the risk of catastrophic harm from AI systems acting against human intentions has increased since a previous assessment in August, although it still classifies that risk as "low."
-In November, Anthropic became one of the most valuable public companies in the world after its shares began trading on the stock market.
-Despite swinging sharply since then, the company's share price is currently more than 40% higher than at their initial public offering (IPO), giving the firm a stock market value of almost $1.6tn (£1.24tn).
-Get our flagship newsletter with all the headlines you need to start the day. Sign up here.
-Related topics
-- Published9 September
-- Published10 September`,
-    bodyJa: `Anthropic boss says 'we don't know how' AI models work
-- Published
-Anthropic boss Dario Amodei has said the artificial intelligence giant and other technology firms do not know what happens inside AI models.
-"A lot of data is thrown into these AI models, and they sort of learn in this self-organising way, we don't know how they work, right?" he told the BBC's US news partner CBS.
-"It's a little bit more like growing a plant than it is like designing a bridge," Amodei said in an interview broadcast on the 60 Minutes programme on Sunday.
-His comments come as concerns about the development of AI escalate, with fears that it could break the encryption that protects data online, fuel a new wave of damaging cyber-attacks or even end humanity itself.
-Amodei, who often speaks out about the potential dangers of AI, also said he felt the risk of AI wiping out humanity is "much lower" than 10%, in reference to a figure cited by an Anthropic researcher earlier this year.
-"My view is the chance is much lower than that. And, two, I don't think probabilities are the right way to think about this," Amodei said.
-Evan Hubinger, who is a top researcher at Anthropic, warned in September that AI was advancing so quickly he believed there was a greater than 10% chance it could "kill all humans" within the next decade.
-When asked if the company considers any of its AI models to be too dangerous or unpredictable to release, Amodei said "no".
-Amodei was one of the leading tech executives, alongside OpenAI's Sam Altman and Alphabet's Sundar Pichai, who met Australian Prime Minister Anthony Albanese on the sidelines of the G20 summit in Florida on Sunday.
-It came after a wave of cyber-attacks targeted major Australian companies.
-"Humans must remain in control of this new technology. The world faces great uncertainty and challenges right now. This is one of them," Albanese told reporters.
-Amodei was last week named Time magazine's 2026 Person Of the Year.
-"More than anyone else, Amodei is the author of this dizzying moment", in the rapidly expanding capabilities of AI, the publication said.
-Also last week, Anthropic raised its assessment of catastrophic risks from automated AI research from "low" to "uncertain".
-The firm added that the risk of catastrophic harm from AI systems acting against human intentions has increased since a previous assessment in August, although it still classifies that risk as "low."
-In November, Anthropic became one of the most valuable public companies in the world after its shares began trading on the stock market.
-Despite swinging sharply since then, the company's share price is currently more than 40% higher than at their initial public offering (IPO), giving the firm a stock market value of almost $1.6tn (£1.24tn).
-Get our flagship newsletter with all the headlines you need to start the day. Sign up here.
-Related topics
-- Published9 September
-- Published10 September`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-14T04:45:19+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e107/live/14a09ba0-f76a-11f1-8ba1-7542c16ae33b.jpg",
-    readTime: 7,
-  },
-  {
-    id: "finish-it-all-up-trump-says-u-s-could-g-c0aa19e5",
-    title: "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
-    titleJa: "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
-    summaryJa: "Trump's remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill.",
-    bodyOriginal: `President Donald Trump said Sunday that the U.S. might go on the "offensive" against Iran while signaling he would veto a defense bill that comes with restrictions on U.S. military operations against Tehran.
-Speaking alongside Saudi Defense Minister Prince Khalid bin Salman in Doral, Florida, ahead of the Group of 20 summit, Trump said he would "have to" veto a defense bill that contains restrictions on military operations. "Because we may go offensive and just finish it all up," he said.
-The president did not announce a decision to resume strikes but called any effort to curtail military capabilities in the prolonged conflict "unpatriotic."
-"Why would the Democrats want us to lose a war that it's like impossible to lose?" he said.
-The remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill. Sen. Tammy Duckworth, D-Ill., told CBS' Face the Nation earlier Sunday that she wanted limits on offensive operations included in the defense bill and would vote against it without them.
-Trump signed a stopgap bill on Saturday that averted a government shutdown, which left out the amendments advocated by Democrats to end funding for offensive military actions against Iran.
-The House of Representatives had voted 213–208 on Thursday for a war-powers resolution directing Trump to withdraw U.S. forces involved in hostilities against Iran, unless authorized by Congress. Four Republicans joined in support of the resolution. The Trump administration has pushed back against the resolution, saying it would create "immediate, material risks to U.S. forces and missions, as well as those of our allies and partners."
-Trump's meeting with the Saudi defense minister came as Riyadh seeks to avert further escalation, according to a senior Saudi official cited by Axios, as the Iran-affiliated Houthi group targets energy and civil infrastructure in the Gulf country.
-Trump is also set to host Israel's new Prime Minister Gadi Eisenkot at his Mar-a-Lago resort this week, for talks expected to cover the ongoing war in the Middle East.
-Crossfire
-Iran's Islamic Revolutionary Guard Corps said Monday that they launched missiles and drones at a U.S. communications center at Kuwait's Ali Al Salem Air Base. In a statement carried by Iran's state news agency IRNA, the IRGC claimed that the attack destroyed the facility, which it said was used to control U.S. drones.
-Separately, the Kuwaiti Army said that its air defenses were responding to hostile drones, without identifying where the drones came from or whether the American base was hit. CNBC has reached out to the U.S. Central Command for comment.
-American forces continue to enforce a naval blockade of Iranian ports, as U.S. lawmakers seek to limit further offensive action without congressional approval.
-Diplomatic negotiations on a peace deal appear to have stalled as shipping traffic through the Strait of Hormuz, a critical route for world energy flows, has been substantially squeezed, keeping energy prices elevated.
-The U.K. Maritime Trade Operations, or UKMTO, reported Monday that a tanker was struck off the coast of Oman while navigating through the strait and caught fire onboard. That added to at least 10 known attacks on vessels in the Strait of Hormuz and the Gulf of Oman this month, according to posts by the agency.
-Iran's Revolutionary Guard Navy claimed Sunday that five tankers had struck mines and caught fire, raising its earlier tally of three. U.S. Central Command later disputed the claim, saying no vessels had struck mines in internationally recognized shipping lanes. "All primary transit routes through the strait were cleared of sea mines by U.S. forces earlier this year and remain clear today."
-Separately, the Joint Maritime Information Center said the reported mine strikes had not been confirmed, and it identified the Captain Leon as the tanker struck by an unidentified projectile near Oman on Friday and said its crew was safe.`,
-    bodyJa: `President Donald Trump said Sunday that the U.S. might go on the "offensive" against Iran while signaling he would veto a defense bill that comes with restrictions on U.S. military operations against Tehran.
-Speaking alongside Saudi Defense Minister Prince Khalid bin Salman in Doral, Florida, ahead of the Group of 20 summit, Trump said he would "have to" veto a defense bill that contains restrictions on military operations. "Because we may go offensive and just finish it all up," he said.
-The president did not announce a decision to resume strikes but called any effort to curtail military capabilities in the prolonged conflict "unpatriotic."
-"Why would the Democrats want us to lose a war that it's like impossible to lose?" he said.
-The remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill. Sen. Tammy Duckworth, D-Ill., told CBS' Face the Nation earlier Sunday that she wanted limits on offensive operations included in the defense bill and would vote against it without them.
-Trump signed a stopgap bill on Saturday that averted a government shutdown, which left out the amendments advocated by Democrats to end funding for offensive military actions against Iran.
-The House of Representatives had voted 213–208 on Thursday for a war-powers resolution directing Trump to withdraw U.S. forces involved in hostilities against Iran, unless authorized by Congress. Four Republicans joined in support of the resolution. The Trump administration has pushed back against the resolution, saying it would create "immediate, material risks to U.S. forces and missions, as well as those of our allies and partners."
-Trump's meeting with the Saudi defense minister came as Riyadh seeks to avert further escalation, according to a senior Saudi official cited by Axios, as the Iran-affiliated Houthi group targets energy and civil infrastructure in the Gulf country.
-Trump is also set to host Israel's new Prime Minister Gadi Eisenkot at his Mar-a-Lago resort this week, for talks expected to cover the ongoing war in the Middle East.
-Crossfire
-Iran's Islamic Revolutionary Guard Corps said Monday that they launched missiles and drones at a U.S. communications center at Kuwait's Ali Al Salem Air Base. In a statement carried by Iran's state news agency IRNA, the IRGC claimed that the attack destroyed the facility, which it said was used to control U.S. drones.
-Separately, the Kuwaiti Army said that its air defenses were responding to hostile drones, without identifying where the drones came from or whether the American base was hit. CNBC has reached out to the U.S. Central Command for comment.
-American forces continue to enforce a naval blockade of Iranian ports, as U.S. lawmakers seek to limit further offensive action without congressional approval.
-Diplomatic negotiations on a peace deal appear to have stalled as shipping traffic through the Strait of Hormuz, a critical route for world energy flows, has been substantially squeezed, keeping energy prices elevated.
-The U.K. Maritime Trade Operations, or UKMTO, reported Monday that a tanker was struck off the coast of Oman while navigating through the strait and caught fire onboard. That added to at least 10 known attacks on vessels in the Strait of Hormuz and the Gulf of Oman this month, according to posts by the agency.
-Iran's Revolutionary Guard Navy claimed Sunday that five tankers had struck mines and caught fire, raising its earlier tally of three. U.S. Central Command later disputed the claim, saying no vessels had struck mines in internationally recognized shipping lanes. "All primary transit routes through the strait were cleared of sea mines by U.S. forces earlier this year and remain clear today."
-Separately, the Joint Maritime Information Center said the reported mine strikes had not been confirmed, and it identified the Captain Leon as the tanker struck by an unidentified projectile near Oman on Friday and said its crew was safe.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
-    publishedAt: "2026-12-14T04:25:20+00:00",
-    category: "エネルギー",
-    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "should-i-ask-my-family-to-pay-towards-ch-e6b0c82c",
-    title: "Should I ask my family to pay towards Christmas dinner?",
-    titleJa: "Should I ask my family to pay towards Christmas dinner?",
-    summaryJa: "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
-    bodyOriginal: `Should I ask my family to pay towards Christmas dinner?
-- Published
-Hosting friends and family at Christmas can be expensive, from stocking up on festive nibbles and drinks to preparing the big Yuletide meal.
-Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.
-Here, experts share their tips on how to broach the subject so you don't end up footing the whole bill and feeling resentful.
-1. Have the money conversation before anyone starts shopping
-There should be no stigma attached to asking people to share the cost of Christmas, given how many are struggling with the cost of living, says Jasmine Birtles, founder of MoneyMagpie, a personal finance website.
-However, she advises having the conversation long before anyone starts shopping.
-Agree a shared budget for Christmas dinner, or decide who will pay for what in terms of food and drink. But remember - asking everyone to contribute the same amount won't always be fair.
-"Keep contributions to what the poorest members of the party can manage," says Birtles, adding that if someone is struggling, consider letting it go. "Relationships are more important than money in the long run."
-Whitney Ainscough, a content creator from Liverpool, sparked debate recently after posting that she had charged her family for Christmas dinner for the past three years at £25 per adult and £15 per child.
-The 33-year-old says the contribution doesn't just cover the food, but also the electricity used to prepare the meal.
-"Nobody complains," she tells the BBC. "I love to host. They've got an invitation. If they're willing to pay, then why not?"
-2. Ask guests to bring a dish
-Some people find the idea of asking loved ones for cash a step too far, however.
-"It's not a restaurant," says Ashleigh Cox, 35, from Kent. "You're supposed to be hosting, it's Christmas."
-She does think it's important to contribute, however, and usually brings dessert when her parents host on Christmas Day.
-Many families spread costs this way, says money expert Martyn James. He thinks it works well because it makes people feel more "involved" in the big day.
-But he says it's important you all agree what you are bringing in advance, as "no-one wants a war over who made the best trifle or yule log".
-Are you already spending too much? Here's how to stop
-- Published7 days ago
-3. Use 'bill-splitting' apps
-If you are going to ask for cash contributions, it's worth asking guests to pay an agreed amount into your account before Christmas arrives. That way, you avoid having to pay the bill upfront and then wait months to be reimbursed.
-"One person can manage the shopping, but keep receipts and make the spending transparent," says Birtles.
-Alternatively, bill-splitting apps such as Splitwise or HyperJar can help groups work out who owes what "without awkward demands for cash", says James.
-"These can be set anonymously, so you aren't shaming any late payers. They are also great for Christmas drinks and events where certain friends or colleagues are adverse to getting a round in."
-Get in touch
-Will you be sharing the cost of Christmas dinner? What tips do you have for an affordable Christmas meal?`,
-    bodyJa: `Should I ask my family to pay towards Christmas dinner?
-- Published
-Hosting friends and family at Christmas can be expensive, from stocking up on festive nibbles and drinks to preparing the big Yuletide meal.
-Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.
-Here, experts share their tips on how to broach the subject so you don't end up footing the whole bill and feeling resentful.
-1. Have the money conversation before anyone starts shopping
-There should be no stigma attached to asking people to share the cost of Christmas, given how many are struggling with the cost of living, says Jasmine Birtles, founder of MoneyMagpie, a personal finance website.
-However, she advises having the conversation long before anyone starts shopping.
-Agree a shared budget for Christmas dinner, or decide who will pay for what in terms of food and drink. But remember - asking everyone to contribute the same amount won't always be fair.
-"Keep contributions to what the poorest members of the party can manage," says Birtles, adding that if someone is struggling, consider letting it go. "Relationships are more important than money in the long run."
-Whitney Ainscough, a content creator from Liverpool, sparked debate recently after posting that she had charged her family for Christmas dinner for the past three years at £25 per adult and £15 per child.
-The 33-year-old says the contribution doesn't just cover the food, but also the electricity used to prepare the meal.
-"Nobody complains," she tells the BBC. "I love to host. They've got an invitation. If they're willing to pay, then why not?"
-2. Ask guests to bring a dish
-Some people find the idea of asking loved ones for cash a step too far, however.
-"It's not a restaurant," says Ashleigh Cox, 35, from Kent. "You're supposed to be hosting, it's Christmas."
-She does think it's important to contribute, however, and usually brings dessert when her parents host on Christmas Day.
-Many families spread costs this way, says money expert Martyn James. He thinks it works well because it makes people feel more "involved" in the big day.
-But he says it's important you all agree what you are bringing in advance, as "no-one wants a war over who made the best trifle or yule log".
-Are you already spending too much? Here's how to stop
-- Published7 days ago
-3. Use 'bill-splitting' apps
-If you are going to ask for cash contributions, it's worth asking guests to pay an agreed amount into your account before Christmas arrives. That way, you avoid having to pay the bill upfront and then wait months to be reimbursed.
-"One person can manage the shopping, but keep receipts and make the spending transparent," says Birtles.
-Alternatively, bill-splitting apps such as Splitwise or HyperJar can help groups work out who owes what "without awkward demands for cash", says James.
-"These can be set anonymously, so you aren't shaming any late payers. They are also great for Christmas drinks and events where certain friends or colleagues are adverse to getting a round in."
-Get in touch
-Will you be sharing the cost of Christmas dinner? What tips do you have for an affordable Christmas meal?`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-14T00:01:45+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7a6/live/cfb1a900-f30c-11f1-88b9-059a8c8889e3.jpg",
-    readTime: 8,
   },
 ];
 
