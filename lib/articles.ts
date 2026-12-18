@@ -15,6 +15,296 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: "japan-raises-rates-to-fresh-31-year-high-a8de8fa4",
+    title: "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+    titleJa: "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+    summaryJa: "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
+    bodyOriginal: `The Bank of Japan raised its policy rate by 25 basis points to a 31-year high of 1.5%, as core inflation hit its highest level in a year. The vote to hike was 7-2 in favor, with board members Torichiro Asada and Ayano Sato dissenting.
+The widely expected rate hike came as Japan's core inflation rose to 2.6% in November and high oil prices continued to feed through to durable goods in the country.
+The inflation figure was in line with forecasts, while headline inflation climbed to 2.5% from 2.3%. The so called "core-core" inflation metric — which excludes fresh food and energy — held steady at 2.2%.
+The BOJ said that CPI has been rising as upward pressure on business transactions spread to consumer prices and companies continue to pass on wage increases to selling prices.
+Energy prices jumped 7.7% year on year, appearing to be the largest inflation driver. Durable goods prices climbed 4.3% year on year, their fastest increase since June 2023.
+The high energy inflation also fed through to fuel and utilities bills, which saw a jump of 8.9% from 3.4% in the previous month.
+In a statement, the Bank of Japan flagged developments in the Middle East, rising demand tied to artificial intelligence and shifts in exchange rates as risks to its inflation outlook, which is expected to deviate beyond its 2% target.
+The yen is currently hovering around 161 to the dollar, in what some experts have said is "intervention territory for Tokyo."
+"The BOJ's challenge is no longer simply bringing inflation to 2%, but preventing it from moving materially beyond that level as a weaker yen and the global AI boom reshape Japan's inflation outlook," said Krishna Bhimavarapu, APAC Economist at State Street Investment Management. "Today's hike to 1.5% reinforces that shift."
+Following the decision, the Nikkei 225 was up 1.17%, while the yen strengthened to 161.06 against the greenback. The 10-year yields for Japanese Government Bonds crept up 4.7 basis points to 2.707%.
+"The Bank of Japan is likely to continue to gradually raise interest rates in 2027 until it reaches a level it considers to be neutral," said Sam Jochim, an economist at Swiss asset management firm EFG International.
+Jochim said that a 2% policy rate is a "natural place" for the BOJ to pause and take stock of its policy normalization, projecting that two rate hikes in the first half of 2027 are likely before a pause.`,
+    bodyJa: `The Bank of Japan raised its policy rate by 25 basis points to a 31-year high of 1.5%, as core inflation hit its highest level in a year. The vote to hike was 7-2 in favor, with board members Torichiro Asada and Ayano Sato dissenting.
+The widely expected rate hike came as Japan's core inflation rose to 2.6% in November and high oil prices continued to feed through to durable goods in the country.
+The inflation figure was in line with forecasts, while headline inflation climbed to 2.5% from 2.3%. The so called "core-core" inflation metric — which excludes fresh food and energy — held steady at 2.2%.
+The BOJ said that CPI has been rising as upward pressure on business transactions spread to consumer prices and companies continue to pass on wage increases to selling prices.
+Energy prices jumped 7.7% year on year, appearing to be the largest inflation driver. Durable goods prices climbed 4.3% year on year, their fastest increase since June 2023.
+The high energy inflation also fed through to fuel and utilities bills, which saw a jump of 8.9% from 3.4% in the previous month.
+In a statement, the Bank of Japan flagged developments in the Middle East, rising demand tied to artificial intelligence and shifts in exchange rates as risks to its inflation outlook, which is expected to deviate beyond its 2% target.
+The yen is currently hovering around 161 to the dollar, in what some experts have said is "intervention territory for Tokyo."
+"The BOJ's challenge is no longer simply bringing inflation to 2%, but preventing it from moving materially beyond that level as a weaker yen and the global AI boom reshape Japan's inflation outlook," said Krishna Bhimavarapu, APAC Economist at State Street Investment Management. "Today's hike to 1.5% reinforces that shift."
+Following the decision, the Nikkei 225 was up 1.17%, while the yen strengthened to 161.06 against the greenback. The 10-year yields for Japanese Government Bonds crept up 4.7 basis points to 2.707%.
+"The Bank of Japan is likely to continue to gradually raise interest rates in 2027 until it reaches a level it considers to be neutral," said Sam Jochim, an economist at Swiss asset management firm EFG International.
+Jochim said that a 2% policy rate is a "natural place" for the BOJ to pause and take stock of its policy normalization, projecting that two rate hikes in the first half of 2027 are likely before a pause.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+    publishedAt: "2026-12-18T03:58:03+00:00",
+    category: "エネルギー",
+    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
+    readTime: 6,
+  },
+  {
+    id: "crypto-thefts-soar-past-9bn-to-new-high-5d2ff40d",
+    title: "Crypto thefts soar past $9bn to new high, researchers say",
+    titleJa: "Crypto thefts soar past $9bn to new high, researchers say",
+    summaryJa: "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+    bodyOriginal: `Crypto thefts soar past $9bn to new high, researchers say
+- Published
+Cryptocurrency thefts more than doubled in 2026 to at least $9bn (£7bn), marking a record that has been fuelled by major heists, according to two major market intelligence firms.
+A part of the stolen sum was linked to an unprecedented $6.3bn heist on the Binance exchange in October - believed to be the biggest crypto hack ever.
+Blockchain research company Chainalysis said on Thursday that hackers linked to North Korea were believed to have been behind nearly $8bn in stolen funds this year across more than 40 attacks.
+Pyongyang has repeatedly denied any involvement in such thefts, calling them part of a "sinister attempt" by the US to damage its public image.
+Research firm TRM said this week that 2026 was "biggest year in history in terms of the total value stolen by criminals."
+Crypto losses as a result of cyber-attacks rose by 210% from 2025, with the number of hacks nearly tripling this year, TRM wrote in a blog post.
+Cryptocurrency is a type of digital asset that uses a distributed ledger called a blockchain to enable a secure transaction. But attackers have targeted users or devices with connected to digital wallets to steal the crypto, which can then be difficult to recover.
+The use of artificial intelligence (AI) has also helped attackers make their schemes more convincing, the firm said.
+The UK's National Cyber Security Centre also reported last month that new AI models can help attackers find software flaws faster and execute attacks at a greater scale.
+The largest crypto attack in history took place this year. North Korean hackers have been blamed for targeting a Binance engineer's laptop, allowing them to make unauthorised withdrawals of up to $6.3bn.
+The attack was linked to a North Korean hacking unit called TraderTraitor.
+They are also known as the Lazarus Group, which was linked to an earlier record-setting hack on the Bybit crypto exchange in 2025, when attackers made away with $1.5bn.
+North Korea has been accused of relying on cyber-crime to finance its heavily-sanctioned economy.
+The nation runs a sophisticated ecosystem that recruits promising students into its hacking units, research groups like the S Rajaratnam School of International Studies think tank have said.
+Chainalysis said that North Korea has emerged as a "major force behind these losses", combining "social engineering, sophisticated technical exploits, and complex networks to move and obscure stolen funds."
+Earlier this month, Bitcoin, the world's biggest cryptocurrency, hit a two-year low due to fears about the potential impact of AI on online security systems.
+Bitcoin's value has fallen by nearly 50% this year so far.
+Major technology firms like OpenAI, Google and Microsoft also issued warnings calling for stronger cyber-security standards to keep data like bank transfers and personal communications safe.
+There are also fears that next-generation quantum computers could be used by hackers to crack the complex mathematics used to guard crypto wallets and allow attackers to steal their contents.
+- Published30 October
+- Published3 December`,
+    bodyJa: `Crypto thefts soar past $9bn to new high, researchers say
+- Published
+Cryptocurrency thefts more than doubled in 2026 to at least $9bn (£7bn), marking a record that has been fuelled by major heists, according to two major market intelligence firms.
+A part of the stolen sum was linked to an unprecedented $6.3bn heist on the Binance exchange in October - believed to be the biggest crypto hack ever.
+Blockchain research company Chainalysis said on Thursday that hackers linked to North Korea were believed to have been behind nearly $8bn in stolen funds this year across more than 40 attacks.
+Pyongyang has repeatedly denied any involvement in such thefts, calling them part of a "sinister attempt" by the US to damage its public image.
+Research firm TRM said this week that 2026 was "biggest year in history in terms of the total value stolen by criminals."
+Crypto losses as a result of cyber-attacks rose by 210% from 2025, with the number of hacks nearly tripling this year, TRM wrote in a blog post.
+Cryptocurrency is a type of digital asset that uses a distributed ledger called a blockchain to enable a secure transaction. But attackers have targeted users or devices with connected to digital wallets to steal the crypto, which can then be difficult to recover.
+The use of artificial intelligence (AI) has also helped attackers make their schemes more convincing, the firm said.
+The UK's National Cyber Security Centre also reported last month that new AI models can help attackers find software flaws faster and execute attacks at a greater scale.
+The largest crypto attack in history took place this year. North Korean hackers have been blamed for targeting a Binance engineer's laptop, allowing them to make unauthorised withdrawals of up to $6.3bn.
+The attack was linked to a North Korean hacking unit called TraderTraitor.
+They are also known as the Lazarus Group, which was linked to an earlier record-setting hack on the Bybit crypto exchange in 2025, when attackers made away with $1.5bn.
+North Korea has been accused of relying on cyber-crime to finance its heavily-sanctioned economy.
+The nation runs a sophisticated ecosystem that recruits promising students into its hacking units, research groups like the S Rajaratnam School of International Studies think tank have said.
+Chainalysis said that North Korea has emerged as a "major force behind these losses", combining "social engineering, sophisticated technical exploits, and complex networks to move and obscure stolen funds."
+Earlier this month, Bitcoin, the world's biggest cryptocurrency, hit a two-year low due to fears about the potential impact of AI on online security systems.
+Bitcoin's value has fallen by nearly 50% this year so far.
+Major technology firms like OpenAI, Google and Microsoft also issued warnings calling for stronger cyber-security standards to keep data like bank transfers and personal communications safe.
+There are also fears that next-generation quantum computers could be used by hackers to crack the complex mathematics used to guard crypto wallets and allow attackers to steal their contents.
+- Published30 October
+- Published3 December`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-18T02:13:28+00:00",
+    category: "金融政策",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg",
+    readTime: 8,
+  },
+  {
+    id: "micron-s-days-of-blowout-earnings-foreca-f62f88f6",
+    title: "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+    titleJa: "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+    summaryJa: "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
+    bodyOriginal: `Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.`,
+    bodyJa: `Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.`,
+    source: "MarketWatch",
+    sourceUrl: "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+    publishedAt: "2026-12-18T01:07:00+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.mktw.net/im-51502756",
+    readTime: 2,
+  },
+  {
+    id: "why-some-cyclists-run-red-lights-and-wha-6d39cb8f",
+    title: "Why some cyclists run red lights - and what could stop them",
+    titleJa: "Why some cyclists run red lights - and what could stop them",
+    summaryJa: "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
+    bodyOriginal: `It's 08:00 on a Tuesday morning, where the Upper Tooting Road meets a side street, Ansell Road, in south London. For the past four years, this junction has been named by the London Cycling Campaign as the most dangerous in the capital for cyclists.
+It's not difficult to see why. A steady stream of brave souls on two wheels are dicing with trouble as they weave their way along a specially installed blue cycleway - the dedicated lanes that criss-cross the capital, supposedly to keep people safer - as a succession of cars on Ansell Road cut across the bike lane to turn into the main road.
+And yet despite the notoriety of this stretch of tarmac, a few yards further along the road is a crossroads where I see cyclist after cyclist ignoring the red traffic light to carry on through.
+It might seem extraordinary that so many would take this risk so close to a notorious blackspot. But here "it's just an everyday thing", says Shanice Khan, outside a nearby pub. She often meets friends after work, and in the summer she says they would all try to count the cyclists jumping red lights, "but would just give up trying after a while".
+There are plenty of people who aren't quite as sanguine. Cyclists jumping red lights is a regular bugbear among road users - even some cyclists turn irate at the mention of those "who give us all a bad name", as one cycling commuter waiting patiently at the crossroads puts it to me.
+The number of journeys made on bicycles is growing to an estimated three million in the UK every day, more than half of them in the capital.
+It's being driven in part by the rise of delivery riders and the popularity of cycle hire schemes in towns and cities across Britain. One of the big cycle hire players, Lime, recently surveyed 1,000 cyclists and found that 52% admitted they run red lights at least occasionally, while 25% said they do it often. The research also found that 10% of cyclists were responsible for two thirds of red-light jumps.
+With non-compliance apparently so extensive, and numerous policy documents devoted to trying to reverse the trend, there is no shortage of solutions being explored.
+One is to ramp up enforcement. In October, City of London Police launched an operation that saw cyclists caught riding through red lights in the Square Mile given the choice of watching a "hard-hitting road safety film" in a gazebo-covered "sin bin", or face an immediate fine. The video includes warnings about the dangers posed to blind and visually impaired pedestrians.
+Others have suggested re-designing the roads, doubling penalty fines and re-programming traffic lights.
+But why do some cyclists jump red lights in the first place? What does the evidence tell us about how best to deal with it - and could behavioural science play a role?
+What makes a red-light jumper
+While the issue is often presented on social media as part of a culture war between cyclists and motorists, there is a consensus even among cycling campaigners that jumping red lights is unacceptable. Simon Munk from the London Cycling Campaign says he can understand the frustration among road users.
+"It can be very annoying," he says. "Most cyclists we speak to - and I'm choosing my language carefully here - shall we just say, aren't happy about it."
+Nonetheless, he adds: "I've seen no direct evidence that the bad behaviour of a minority is causing more collisions."
+So who jumps red lights and why?
+Of the cyclists who admitted jumping lights, 13% said they didn't even realise it was illegal, says Ella Jenkins, a behavioural scientist at Thinks Insight & Strategy, who conducted the Lime study.
+The gig economy is also an issue, she believes. "These riders are under time pressure and are paid per drop," adds Jenkins. She says she even heard from delivery drivers who said their employers offer to pay the fines if they get caught: "They joke that it's more or less in their business model."
+Jenkins suggests the rise of hire bike schemes may also play a role. "Lots of people who use dockless bikes pay by the minute, so time is high in people's minds. They think red lights cost them money." Lime's Stef Lehmann points out that "this type of model is the industry standard globally" and not all its customers pay by the minute.
+Psychology may also play a role to play in explaining the phenomenon. "Some people don't know how risky it is to run a red light, or they simply don't care," argues Pete Dyson, a behavioural science researcher at the University of Bath.
+A "pack mentality" on the roads can mean that those with bad habits can pass them on to others, he says: "If they're in a big group and someone does it, then it becomes accepted behaviour."
+He has also found that - perhaps surprisingly - the culprits were often people with much more experience on two wheels.
+"They think because they've been cycling for years then they can do it safely," explains Dyson, who also worked on the Lime study. According to Jenkins, the key factors that influenced these riders' decision to break the rules were "poor infrastructure and low enforcement".
+And given the finding that a tenth of cyclists were responsible for two thirds of red-light jumps, it follows that focusing on these riders is likely to have the greatest impact, Jenkins says.
+Going Dutch
+There have been countless attempts to re-draw the roadmap with a greater focus on cycling - London's 280 miles of cycleways, for starters. But lessons from abroad could yield some answers too.
+Take Utrecht in the Netherlands - currently top of the respected Copenhagenize index of bike-friendly cities (no UK city features in the top 30).
+Its historic centre operates with barely any motor traffic, and one-third of all trips in the city are made by bicycle. There are also more than 100,000 parking spaces for bikes, which helps to keep the pavements clear.
+Because cycling is taken so seriously as a mass transit option, there is generally a high compliance level with the rules. Some do still ignore red lights, especially at minor crossings, but across the Netherlands the offence carries a €120 (£100) fine, which acts as a deterrent.
+It does seem to be widely agreed that the biggest long-term change that would make a difference in the UK would be a complete re-think and re-design of the road infrastructure.
+Munk says another problem is that despite a big rise in the use of two wheels in recent years, the infrastructure hasn't kept up - meaning bike lanes have become increasingly overcrowded.
+"We've got a road network not originally designed for such volumes of cyclists," he adds. "It adds up to a lot of queuing, jostling and frustration.
+"That needs bringing into the 21st Century."
+While costly and likely to take time, that could mean more car-free routes, dedicated cycle traffic lights, and more "bike boxes" - the areas where cyclists can stop ahead of cars and lorries.
+The theory behind all this is that, if there were less conflict between vehicles and cyclists at junctions, people would feel safer and would be more likely to adhere to the rules. And less motor traffic could reduce the need for so many traffic lights, too.
+In 1982, the US state of Idaho brought in a law allowing cyclists to treat a red light as a stop sign, so they have to stop and check the road and proceed if it is clear. The rule now applies in several other US states.
+France and Belgium allow cyclists to pass through signposted red or amber lights on smaller roads. And Germany and Denmark sometimes allow a turn off a main road onto a smaller road if deemed safe to do so, again even if a light is red.
+Another suggestion is that cities adopt so-called "green waves", where traffic lights on a route are deliberately programmed to turn green one by one and allow a continuous flow of traffic - as long as a cyclist maintains a safe consistent speed to "ride the wave".
+Others say that if cycle hire schemes charged their customers by the distance they have covered, rather than by the minute, another incentive to jump red lights would be removed.
+Lime's Stef Lehmann warns, however, that such a shift in policy could "have unintended consequences such as people taking short cuts the wrong way down a one-way street, or cutting across roundabouts to try and shorten the distance".
+A distance-based charging model could also potentially mean someone holding onto a bike for a long period of time, yet not covering any distance, she adds.
+"Bike hoarding wouldn't be good for business," she explains. "So it's a more complicated problem than people realise, with no perfect solution."
+Carrots and sticks
+But in the short term, more could also be expected of cyclists themselves.
+A few ideas have been floated in focus groups run by Jenkins: such as licence plates, or ID numbers, for hire bikes. She says there's strong support for beefing up fines as well - up to £500.
+In total, "72% of people we surveyed said harsher fines and sentences would deter behaviour such as jumping red lights", Jenkins notes. "Despite large numbers freely admitting they do it themselves."
+Dyson advocates offering some kind of voluntary training for less experienced cyclists: "That could be offered by charities, and in a digital space, maybe. There's an argument that hire companies could help fund that too," he adds.
+Hire firms could also find themselves in the firing line, with widespread support for the idea of bringing in corporate fines if the companies fail to do more to ensure their customers - or staff, in the case of delivery firms - respect the rules.
+"As the largest operator we feel we have a responsibility, but it needs a wider societal effort," says Stef Lehmann of Lime. "In terms of our role it's a bit of carrot and a bit of stick."
+More from InDepth
+The firm has installed billboards at busy junctions and teams regularly target red-light jumping hot-spots alongside the police to stop and speak to cyclists. It has also handed out free helmets and offers training with the Bikeability scheme.
+Enforcement has also ramped up. City of London Police issued double the number of fines last year compared to the previous 12 months.
+Back in Tooting, Shanice Khan watches on as another wave of cyclists creeps through a red light at the crossroads.
+"It's strangely entertaining, if it wasn't so scary as well," she says.
+"I just feel like it's only a matter of time before I witness a serious accident here, which is a real worry."
+BBC InDepth is the home on the website and app for the best analysis, with fresh perspectives that challenge assumptions and deep reporting on the biggest issues of the day. Emma Barnett and John Simpson bring their pick of the most thought-provoking deep reads and analysis, every Saturday. Sign up for the newsletter here
+Get in touch
+Are you personally affected by the issues raised in this story?`,
+    bodyJa: `It's 08:00 on a Tuesday morning, where the Upper Tooting Road meets a side street, Ansell Road, in south London. For the past four years, this junction has been named by the London Cycling Campaign as the most dangerous in the capital for cyclists.
+It's not difficult to see why. A steady stream of brave souls on two wheels are dicing with trouble as they weave their way along a specially installed blue cycleway - the dedicated lanes that criss-cross the capital, supposedly to keep people safer - as a succession of cars on Ansell Road cut across the bike lane to turn into the main road.
+And yet despite the notoriety of this stretch of tarmac, a few yards further along the road is a crossroads where I see cyclist after cyclist ignoring the red traffic light to carry on through.
+It might seem extraordinary that so many would take this risk so close to a notorious blackspot. But here "it's just an everyday thing", says Shanice Khan, outside a nearby pub. She often meets friends after work, and in the summer she says they would all try to count the cyclists jumping red lights, "but would just give up trying after a while".
+There are plenty of people who aren't quite as sanguine. Cyclists jumping red lights is a regular bugbear among road users - even some cyclists turn irate at the mention of those "who give us all a bad name", as one cycling commuter waiting patiently at the crossroads puts it to me.
+The number of journeys made on bicycles is growing to an estimated three million in the UK every day, more than half of them in the capital.
+It's being driven in part by the rise of delivery riders and the popularity of cycle hire schemes in towns and cities across Britain. One of the big cycle hire players, Lime, recently surveyed 1,000 cyclists and found that 52% admitted they run red lights at least occasionally, while 25% said they do it often. The research also found that 10% of cyclists were responsible for two thirds of red-light jumps.
+With non-compliance apparently so extensive, and numerous policy documents devoted to trying to reverse the trend, there is no shortage of solutions being explored.
+One is to ramp up enforcement. In October, City of London Police launched an operation that saw cyclists caught riding through red lights in the Square Mile given the choice of watching a "hard-hitting road safety film" in a gazebo-covered "sin bin", or face an immediate fine. The video includes warnings about the dangers posed to blind and visually impaired pedestrians.
+Others have suggested re-designing the roads, doubling penalty fines and re-programming traffic lights.
+But why do some cyclists jump red lights in the first place? What does the evidence tell us about how best to deal with it - and could behavioural science play a role?
+What makes a red-light jumper
+While the issue is often presented on social media as part of a culture war between cyclists and motorists, there is a consensus even among cycling campaigners that jumping red lights is unacceptable. Simon Munk from the London Cycling Campaign says he can understand the frustration among road users.
+"It can be very annoying," he says. "Most cyclists we speak to - and I'm choosing my language carefully here - shall we just say, aren't happy about it."
+Nonetheless, he adds: "I've seen no direct evidence that the bad behaviour of a minority is causing more collisions."
+So who jumps red lights and why?
+Of the cyclists who admitted jumping lights, 13% said they didn't even realise it was illegal, says Ella Jenkins, a behavioural scientist at Thinks Insight & Strategy, who conducted the Lime study.
+The gig economy is also an issue, she believes. "These riders are under time pressure and are paid per drop," adds Jenkins. She says she even heard from delivery drivers who said their employers offer to pay the fines if they get caught: "They joke that it's more or less in their business model."
+Jenkins suggests the rise of hire bike schemes may also play a role. "Lots of people who use dockless bikes pay by the minute, so time is high in people's minds. They think red lights cost them money." Lime's Stef Lehmann points out that "this type of model is the industry standard globally" and not all its customers pay by the minute.
+Psychology may also play a role to play in explaining the phenomenon. "Some people don't know how risky it is to run a red light, or they simply don't care," argues Pete Dyson, a behavioural science researcher at the University of Bath.
+A "pack mentality" on the roads can mean that those with bad habits can pass them on to others, he says: "If they're in a big group and someone does it, then it becomes accepted behaviour."
+He has also found that - perhaps surprisingly - the culprits were often people with much more experience on two wheels.
+"They think because they've been cycling for years then they can do it safely," explains Dyson, who also worked on the Lime study. According to Jenkins, the key factors that influenced these riders' decision to break the rules were "poor infrastructure and low enforcement".
+And given the finding that a tenth of cyclists were responsible for two thirds of red-light jumps, it follows that focusing on these riders is likely to have the greatest impact, Jenkins says.
+Going Dutch
+There have been countless attempts to re-draw the roadmap with a greater focus on cycling - London's 280 miles of cycleways, for starters. But lessons from abroad could yield some answers too.
+Take Utrecht in the Netherlands - currently top of the respected Copenhagenize index of bike-friendly cities (no UK city features in the top 30).
+Its historic centre operates with barely any motor traffic, and one-third of all trips in the city are made by bicycle. There are also more than 100,000 parking spaces for bikes, which helps to keep the pavements clear.
+Because cycling is taken so seriously as a mass transit option, there is generally a high compliance level with the rules. Some do still ignore red lights, especially at minor crossings, but across the Netherlands the offence carries a €120 (£100) fine, which acts as a deterrent.
+It does seem to be widely agreed that the biggest long-term change that would make a difference in the UK would be a complete re-think and re-design of the road infrastructure.
+Munk says another problem is that despite a big rise in the use of two wheels in recent years, the infrastructure hasn't kept up - meaning bike lanes have become increasingly overcrowded.
+"We've got a road network not originally designed for such volumes of cyclists," he adds. "It adds up to a lot of queuing, jostling and frustration.
+"That needs bringing into the 21st Century."
+While costly and likely to take time, that could mean more car-free routes, dedicated cycle traffic lights, and more "bike boxes" - the areas where cyclists can stop ahead of cars and lorries.
+The theory behind all this is that, if there were less conflict between vehicles and cyclists at junctions, people would feel safer and would be more likely to adhere to the rules. And less motor traffic could reduce the need for so many traffic lights, too.
+In 1982, the US state of Idaho brought in a law allowing cyclists to treat a red light as a stop sign, so they have to stop and check the road and proceed if it is clear. The rule now applies in several other US states.
+France and Belgium allow cyclists to pass through signposted red or amber lights on smaller roads. And Germany and Denmark sometimes allow a turn off a main road onto a smaller road if deemed safe to do so, again even if a light is red.
+Another suggestion is that cities adopt so-called "green waves", where traffic lights on a route are deliberately programmed to turn green one by one and allow a continuous flow of traffic - as long as a cyclist maintains a safe consistent speed to "ride the wave".
+Others say that if cycle hire schemes charged their customers by the distance they have covered, rather than by the minute, another incentive to jump red lights would be removed.
+Lime's Stef Lehmann warns, however, that such a shift in policy could "have unintended consequences such as people taking short cuts the wrong way down a one-way street, or cutting across roundabouts to try and shorten the distance".
+A distance-based charging model could also potentially mean someone holding onto a bike for a long period of time, yet not covering any distance, she adds.
+"Bike hoarding wouldn't be good for business," she explains. "So it's a more complicated problem than people realise, with no perfect solution."
+Carrots and sticks
+But in the short term, more could also be expected of cyclists themselves.
+A few ideas have been floated in focus groups run by Jenkins: such as licence plates, or ID numbers, for hire bikes. She says there's strong support for beefing up fines as well - up to £500.
+In total, "72% of people we surveyed said harsher fines and sentences would deter behaviour such as jumping red lights", Jenkins notes. "Despite large numbers freely admitting they do it themselves."
+Dyson advocates offering some kind of voluntary training for less experienced cyclists: "That could be offered by charities, and in a digital space, maybe. There's an argument that hire companies could help fund that too," he adds.
+Hire firms could also find themselves in the firing line, with widespread support for the idea of bringing in corporate fines if the companies fail to do more to ensure their customers - or staff, in the case of delivery firms - respect the rules.
+"As the largest operator we feel we have a responsibility, but it needs a wider societal effort," says Stef Lehmann of Lime. "In terms of our role it's a bit of carrot and a bit of stick."
+More from InDepth
+The firm has installed billboards at busy junctions and teams regularly target red-light jumping hot-spots alongside the police to stop and speak to cyclists. It has also handed out free helmets and offers training with the Bikeability scheme.
+Enforcement has also ramped up. City of London Police issued double the number of fines last year compared to the previous 12 months.
+Back in Tooting, Shanice Khan watches on as another wave of cyclists creeps through a red light at the crossroads.
+"It's strangely entertaining, if it wasn't so scary as well," she says.
+"I just feel like it's only a matter of time before I witness a serious accident here, which is a real worry."
+BBC InDepth is the home on the website and app for the best analysis, with fresh perspectives that challenge assumptions and deep reporting on the biggest issues of the day. Emma Barnett and John Simpson bring their pick of the most thought-provoking deep reads and analysis, every Saturday. Sign up for the newsletter here
+Get in touch
+Are you personally affected by the issues raised in this story?`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-18T00:01:55+00:00",
+    category: "自動車",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e86/live/80c0f6b0-fa0b-11f1-83aa-1be806eb3ef7.jpg",
+    readTime: 10,
+  },
+  {
+    id: "my-son-will-receive-a-300-000-settlement-513719a7",
+    title: "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+    titleJa: "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+    summaryJa: "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
+    bodyOriginal: `“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”`,
+    bodyJa: `“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”`,
+    source: "MarketWatch",
+    sourceUrl: "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+    publishedAt: "2026-12-18T00:00:00+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.mktw.net/im-40530185",
+    readTime: 2,
+  },
+  {
+    id: "fda-approves-novo-s-next-generation-obes-1b1cfeea",
+    title: "FDA approves Novo's next-generation obesity injection, Glemway",
+    titleJa: "FDA approves Novo's next-generation obesity injection, Glemway",
+    summaryJa: "It's the first approval of a product that combines GLP-1 – the active ingredient in Novo's Wegovy – with another compound that targets the amylin pathway.",
+    bodyOriginal: `The Food and Drug Administration on Thursday approved Novo's next-generation obesity injection, Glemway, which aims to improve upon the weight loss and other benefits offered by its existing GLP-1 shots.
+Novo plans to launch the drug in the U.S. in early January. It's cleared for patients with obesity alongside a reduced-calorie diet and increased physical activity.
+It's the first approval of a single product that combines GLP-1 – specifically the active ingredient in Novo's Wegovy and Ozempic – with another compound called cagrilintide that targets the amylin pathway, a second hormone involved with satiety.
+But Novo faces a bigger test after the FDA's green light. Wall Street is watching closely to see whether this new drug can help Novo win back any ground against Eli Lilly's Zepbound – the dominant obesity drug in the U.S. market by both prescription volume and revenue – when it enters the market, likely early next year.
+Investors wiped billions off Novo's market value earlier this year, when results from a head-to-head phase 3 trial showed that Glemway failed to show superior or even equivalent weight loss to Zepbound.
+Still, Novo maintains that the new drug is an important new treatment option for patients that will expand the broader weight loss drug market. Obesity is "not one size fits all," and only a small share – 9% to 10% – of patients eligible for obesity medicines are receiving treatment, estimates Dr. Jason Brett, Novo's principal medical head.
+Some patients don't respond to or see enough results on existing GLP-1 products. But Novo has shown that adding an amylin pathway can boost weight loss beyond what GLP-1 biology achieves on its own, potentially reaching those who haven't seen enough results.
+"We do see this also as another opportunity to expand and grow the market and really bring more people in who could improve their health and benefit with treatment," Brett told CNBC in an interview ahead of the approval, likening the dynamic to the launch of the company's Wegovy pill.
+He also defended the drug's "clinically meaningful and substantial weight loss" in trials, which "many patients are going to want and are going to benefit from."
+The drug has shown average weight loss of almost 23%, or 54 pounds, at 68 weeks in adults with obesity, according to late-stage results that assumed all people stayed on treatment.
+The holistic health benefits that Glemway has demonstrated in clinical trials and analyses, such as improvements in physical function or anti-inflammatory effects, are also key considerations for patients, Brett said.
+Similar to other GLP-1 products, the drug carries a boxed warning about thyroid C-cell tumors, including cancers.
+People who pay with cash can access Glemway for $149 for one prescription fill, then $299 for all doses, Novo said in a release. The company expects the medicine to be available through select telehealth platforms in late December.
+In early January, the product will become more widely available through the company's own direct-to-consumer platform, Novocare, Amazon Pharmacy and retail pharmacies like Costco and CVS.`,
+    bodyJa: `The Food and Drug Administration on Thursday approved Novo's next-generation obesity injection, Glemway, which aims to improve upon the weight loss and other benefits offered by its existing GLP-1 shots.
+Novo plans to launch the drug in the U.S. in early January. It's cleared for patients with obesity alongside a reduced-calorie diet and increased physical activity.
+It's the first approval of a single product that combines GLP-1 – specifically the active ingredient in Novo's Wegovy and Ozempic – with another compound called cagrilintide that targets the amylin pathway, a second hormone involved with satiety.
+But Novo faces a bigger test after the FDA's green light. Wall Street is watching closely to see whether this new drug can help Novo win back any ground against Eli Lilly's Zepbound – the dominant obesity drug in the U.S. market by both prescription volume and revenue – when it enters the market, likely early next year.
+Investors wiped billions off Novo's market value earlier this year, when results from a head-to-head phase 3 trial showed that Glemway failed to show superior or even equivalent weight loss to Zepbound.
+Still, Novo maintains that the new drug is an important new treatment option for patients that will expand the broader weight loss drug market. Obesity is "not one size fits all," and only a small share – 9% to 10% – of patients eligible for obesity medicines are receiving treatment, estimates Dr. Jason Brett, Novo's principal medical head.
+Some patients don't respond to or see enough results on existing GLP-1 products. But Novo has shown that adding an amylin pathway can boost weight loss beyond what GLP-1 biology achieves on its own, potentially reaching those who haven't seen enough results.
+"We do see this also as another opportunity to expand and grow the market and really bring more people in who could improve their health and benefit with treatment," Brett told CNBC in an interview ahead of the approval, likening the dynamic to the launch of the company's Wegovy pill.
+He also defended the drug's "clinically meaningful and substantial weight loss" in trials, which "many patients are going to want and are going to benefit from."
+The drug has shown average weight loss of almost 23%, or 54 pounds, at 68 weeks in adults with obesity, according to late-stage results that assumed all people stayed on treatment.
+The holistic health benefits that Glemway has demonstrated in clinical trials and analyses, such as improvements in physical function or anti-inflammatory effects, are also key considerations for patients, Brett said.
+Similar to other GLP-1 products, the drug carries a boxed warning about thyroid C-cell tumors, including cancers.
+People who pay with cash can access Glemway for $149 for one prescription fill, then $299 for all doses, Novo said in a release. The company expects the medicine to be available through select telehealth platforms in late December.
+In early January, the product will become more widely available through the company's own direct-to-consumer platform, Novocare, Amazon Pharmacy and retail pharmacies like Costco and CVS.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
+    publishedAt: "2026-12-17T23:15:12+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 8,
+  },
+  {
     id: "micron-beats-on-earnings-as-revenue-more-6538ced5",
     title: "Micron beats on earnings as revenue more than quadruples. Stock still drops",
     titleJa: "Micron beats on earnings as revenue more than quadruples. Stock still drops",
@@ -473,6 +763,32 @@ Sign up for our Politics Essential newsletter to keep up with the inner workings
     readTime: 10,
   },
   {
+    id: "nvidia-options-did-something-interesting-85590d14",
+    title: "Nvidia options did something interesting during Lutnick's testimony",
+    titleJa: "Nvidia options did something interesting during Lutnick's testimony",
+    summaryJa: "Traders' response to Commerce Secretary Howard Lutnick's testimony to congress could not be more different than during Nvidia CEO Jensen Huang's two weeks ago, judging by options flows around Nvidia",
+    bodyOriginal: `Traders' response to Commerce Secretary Howard Lutnick's testimony to Congress could not be more different than during Nvidia CEO Jensen Huang's two weeks ago, judging by options flows around the stock.
+As stocks staged one of their biggest rallies in the past three months, trading in Nvidia options jumped to 50% higher than the 30-day average, according to Cboe data – that's a stark shift from the subdued trading session that occurred during Huang's testimony. About 3.5 million Nvidia options traded during Lutnick's testimony, compared to just 2 million during Huang's.
+Not only are traders not frozen this time around, they're actively bullish.
+Of the $1.6 billion in options premium traded on Nvidia Thursday, $1.1 billion was tied to calls, SpotGamma data show. Traders likely bought 930,000 calls, compared to 380,000 puts, according to Cboe LiveVol data.
+While there were no single trades above $5 million by noon on the day of Huang's testimony, there were eight trades of that size on the tape by 12:10 E.T. Thursday.
+The biggest single trade of the day was someone collecting $13 million selling 6,000 200-strike calls in Nvidia expiring Jan. 2029, SpotGamma data show. With Nvidia trading at $137, it's a bet that gives the stock a 45% berth to rally over the next two years.
+Seven of the top 10 most heavily bought contracts Thursday were calls, SpotGamma data show, all but one expiring on Friday. Looking further out, the contract with the biggest volume, traded more than 100,000 times, was the 170-strike call expiring Jan. 15.`,
+    bodyJa: `Traders' response to Commerce Secretary Howard Lutnick's testimony to Congress could not be more different than during Nvidia CEO Jensen Huang's two weeks ago, judging by options flows around the stock.
+As stocks staged one of their biggest rallies in the past three months, trading in Nvidia options jumped to 50% higher than the 30-day average, according to Cboe data – that's a stark shift from the subdued trading session that occurred during Huang's testimony. About 3.5 million Nvidia options traded during Lutnick's testimony, compared to just 2 million during Huang's.
+Not only are traders not frozen this time around, they're actively bullish.
+Of the $1.6 billion in options premium traded on Nvidia Thursday, $1.1 billion was tied to calls, SpotGamma data show. Traders likely bought 930,000 calls, compared to 380,000 puts, according to Cboe LiveVol data.
+While there were no single trades above $5 million by noon on the day of Huang's testimony, there were eight trades of that size on the tape by 12:10 E.T. Thursday.
+The biggest single trade of the day was someone collecting $13 million selling 6,000 200-strike calls in Nvidia expiring Jan. 2029, SpotGamma data show. With Nvidia trading at $137, it's a bet that gives the stock a 45% berth to rally over the next two years.
+Seven of the top 10 most heavily bought contracts Thursday were calls, SpotGamma data show, all but one expiring on Friday. Looking further out, the contract with the biggest volume, traded more than 100,000 times, was the 170-strike call expiring Jan. 15.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html",
+    publishedAt: "2026-12-17T19:19:18+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 4,
+  },
+  {
     id: "congress-overrides-trump-veto-of-epstein-7f5b6896",
     title: "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
     titleJa: "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
@@ -515,6 +831,226 @@ Democrats as well as some Republicans have accused the DOJ of failing to comply 
     category: "テクノロジー",
     imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
     readTime: 8,
+  },
+  {
+    id: "housing-health-and-welfare-bbc-reporters-11443e5d",
+    title: "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+    titleJa: "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+    summaryJa: "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
+    bodyOriginal: `Housing, health and welfare: BBC reporters on what PM's plan means for you
+- Published
+Andy Burnham has set out a wide range of measures in his 10-year plan, which he says will deliver a clear vision for the UK and give people "hope again".
+The 200-page plan includes announcements on welfare, housing, education and social care.
+Here, BBC reporters take a look at some of the measures and how they might affect you.
+Council homes £60bn spending boost but unclear how many will be built
+With more than 1.25m households in England waiting for a council house, the commitment to spend £60bn on council homes over a decade should allow more families to get secure, affordable accommodation.
+The promise builds on some success that Labour has already had - more than 16,500 properties for social rent were built in 2025/26. This is an increase of 35% and the highest figure since 2012/13.
+The 10-year plan does not give any detail on how many homes will be built but there is a promise of more specifics in the new year.
+But to give a sense of the challenge, the National Housing Federation has calculated that England needs to build 90,000 social homes each year for a decade, to meet the demand.
+In 2024, JLL - a real estate and investment firm - calculated it would cost £205bn to clear the council house waiting list in England.
+Far-reaching welfare reform promised but light on detail
+Hot on the heels of the Milburn Review, which Andy Burnham said was a watershed moment for young people out of work, there are further far-reaching plans on welfare reform in the 10-year plan.
+It says that "rather than leaving young people on long-term benefits, we will create a much more active and personalised system".
+That could create further complexity in a benefits system which critics and charities say is already extremely tough to navigate.
+For older people, a new "time-limited, higher-rate Employment Insurance" is suggested.
+The idea is to give some financial breathing space to those made redundant, and have previously paid into the scheme, so they can re-skill and look for a different job.
+But it is light on detail about how this would work, how much it would cost, and who would be eligible.
+At a glance: What's in the 10-year plan?
+- Published14 hours ago
+Funding of £400m for social care to help prevent hospital admissions
+Burnham announced that from April 2028, people who are frail or at risk will be able to get wraparound support to try to keep them out of hospital.
+He describes this as a down payment on a future National Care Service in England.
+The government is allocating £400m for support, which could include medical help at home, or home adjustments, for instance, fitting houses or flats with grab rails or stair lifts to keep people safe.
+The additional help will also be available for people in care homes.
+This should ease pressures on the NHS, but there will now be a lot of number crunching to see whether £400m will be enough to provide the level of help needed.
+Significant support announced for hospices
+A key thread running through the plan is ending "top-down" management of public services and revitalising local community and charity providers.
+Support for hospices in England is a prime example, and highly significant. This will involve £100 million extra a year for five years.
+BBC News has reported financial challenges for hospices over the last two years which have resulted in bed closures and job cuts. Hospices are charities and the NHS only provides about a third of their funding.
+The representative body Hospice UK said there was an overall deficit in the sector of £70 million for the last financial year - it said the new funding will allow care to be expanded to help reduce hospital admissions.
+In a similar vein is the plan for Neighbourhood Support Teams and local health centres in England aimed at shifting care away from hospitals. These will involve care workers, health staff, employment advisers and others under one roof in local communities.
+Plan to scrap the Lords prompts rare Buckingham Palace statement
+Under the 10-year plan, the government would scrap the House of Lords and replace it with a senate of nations and regions. The BBC understands the prime minister shared this proposal with Buckingham Palace earlier this week.
+A Palace spokesperson said it was now "discussing with government further details about the practicalities of what is proposed, the means of reaching that point, the proposed future relationship between the two Houses, and how the existing strengths of the Upper Chamber, including in terms of experience and legislative scrutiny, will be safeguarded".
+An official statement from a Palace spokesperson is a relatively rare occurrence - especially when surrounding a point of party political division.
+They are usually saved for major announcements or if the Palace is dealing with a lot of questions and interest and feels the need to clarify its position - as it was today over the scrapping of the House of Lords.
+The mood of the statement seems to show an unsettled Royal Household - a Palace laying out its concerns for the House of Lords plan and where issues need to be clarified from its perspective.
+As a constitutional monarch it is not the King's role to directly involve himself in politics - but he is consulted on matters of significance and can offer guidance and the view of someone with decades of experience in public life.
+Removing most dangerous foreign criminals to third country is ambitious
+Arguably the most ambitious justice measure in the package is a plan to deport the most dangerous convicted foreign criminals to third countries - meaning somewhere other than their own nation or the UK.
+That's because sometimes an offender has come from a nation that practices torture or other cruel punishments that the UK has long legally stood against - and so our laws prohibit us sending them home.
+This is completely new and ambitious - but not impossible. Denmark is doing it already - with Kosovo having agreed to take 300 foreign offenders from 2027.
+For the UK to pull off the same, it will require some really impressive diplomat persuasion backed by a great big payment to the host country.
+The PM's plan says: "This will provide a lawful removal route for convicted foreign criminals who cannot currently be returned to their home countries because of legal or diplomatic barriers."
+What it does not say is what will happen to that criminal at the end of the sentence. Will a host country be happy to keep them forever?
+Smartphone use for younger children under the spotlight
+As part of measures it says are aimed at "reclaiming childhood" the government will consult on new guidance advising that children of primary school age or younger should not have smartphones.
+The communication regulator Ofcom says data suggests phone ownership rises rapidly from primary to secondary school, with a notable jump in phone ownership from 56% of 10-year-olds to 83% of 11-year-olds.
+Nearly all phones owned by children are smartphones, its research suggests.
+It is not yet clear who the guidance will be for, when it is published in January. But the government says it is going to work with parents, communities and schools on what the right age for smartphone ownership should be.
+But even if they have the money to buy a smartphone themselves, it is difficult for children to buy a phone - UK mobile operators will not sell a phone or contract directly to under 16-year-old children.
+Most phones owned by very young children will have been provided to them by an adult, and whether guidance alone will change that behaviour remains to be seen.
+The BBC understands the guidance will apply to England only. It will be up to the Scottish and Welsh governments whether they introduce something similar.
+Questions on how mandatory sex education for 16- 18 year-olds will be implemented
+The prime minister plans to make lessons on healthy relationships and sex education mandatory for 16- to 18-year-olds in England.
+It is not the first time the government has raised this, having backed a bill already that would legally require all further education providers to teach relationships and sex education (RSE) to under-18s.
+Primary pupils in England are taught about relationships and secondary students must be taught RSE, but further education and sixth form colleges do not have to teach it.
+Campaigners including TV celebrity and "revenge porn" victim Georgia Harrison say the change would combat the "poison" young people are exposed to online at the age, when many first start having sex.
+The bill is due to be discussed further in the Commons but the Conservatives have already said there are "significant questions" about its implementation across the further education sector.
+The sector is already getting to grips with other changes from a prime minister who has, throughout today, stressed the importance of investing in young people.
+He has 10 years to roll out this plan and, with changes to technical and vocational education on the horizon, colleges will need to wait to see where sex education ranks in the list of priorities.
+Analysis: Burnham's 10-year plan felt like the launch of a personal manifesto
+- Published15 hours ago
+Watch: BBC presses PM on after plan announcement
+- Published15 hours ago
+Greater checks for privately owned water companies
+Water companies in England have been consistently used by Burnham as an example of what can go wrong when you put essential services in private hands.
+As part of his plan, water companies that, in his words, "seriously and persistently fail customers or the environment" will either be nationalised or end up being owned by their customers in a mutual or not-for-profit structure as seen in Wales.
+His plan does allow for private ownership to survive but with greater checks on how much money they can borrow, plus a beefed-up consumer watchdog.
+He has also promised greater public ownership and control of the energy system with the establishment of the Great British Grid.
+More devolution could be complicated
+Burnham's plan contains plenty of promises about moving power away from Westminster - but little detail about how that will actually happen.
+The plan says Burnham's government will oversee the largest transfer of power in the history of England, with devolution deals covering every corner by 2028.
+At one point, ministers had hoped that a more detailed document - titled "Rewiring the State" - would be published alongside today's plan.
+But we will now have to wait until the new year for that.
+What is clear is that under Burnham's long-term vision, there will be far more mayors, with far more powers, likely to include the ability to raise and spend a lot more money than is currently possible.
+But as we have seen with the recent local government reorganisation plans, this stuff is complicated.
+Forcing these changes through the system could take up an awful lot of bandwidth in Whitehall and beyond.
+Plan 'will not move dial on big issues facing our society,' says Welsh first minister
+Wales is mentioned a total of 15 times in the plan. Because decisions on housing, health, education and much of transport are taken by the Welsh Government, many of the new policies will not apply in Wales.
+Some of the announcements echo things already happening here. Bus travel is already moving towards publicly controlled routes, timetables and fares. The largest water company, Dŵr Cymru, already operates under a not-for-profit model.
+When it comes to building more council houses, changes to sex education or making bus travel free for some teenagers, it will be up the Plaid Cymru government in the Senedd.
+Burnham says he wants to work with Plaid to "re-industrialise" Wales with a focus on making the computer chips needed to power AI and supporting the transition to green steel-making in Port Talbot.
+Welsh First Minister Rhun ap Iorwerth said the plan was "published with no consultation whatsoever with the Welsh Government [and] will not move the dial on the big issues facing our society".
+Burnham's plan raises questions for Scotland
+Large parts of the plan do not apply in Scotland - which in many ways simply reflects the reality of the UK constitution in the 21st Century. Housing, health and education are devolved to the Scottish Parliament, as are policing and the structure and funding of local government.
+The water supply and some rail services - notably ScotRail and the Caledonian Sleeper - are already in Scottish public ownership, and the Scottish government already subsidises many bus fares.
+That does not mean nothing is changing in Scotland. First Minister John Swinney has embarked on wide-ranging reforms of health boards and councils.
+The Scottish National Party leader has also made repeated, personal promises to tackle violence against women and girls, a pledge echoed by the prime minister in the Commons.
+But there are many questions which arise from Burnham's plan.
+What do AI clusters for Scotland mean when planning for data centres is devolved? How do the plans for "local growth" intersect with devolved responsibilities?
+PM's big pitch won't make headlines in Northern Ireland
+As far as reaction to the prime minister's plan goes, in Northern Ireland the verdict so far has effectively been: "Nothing to see here."
+Most of the issues Burnham talked about today are devolved policies to the legislative assembly at Stormont, meaning they will not automatically apply and would require the local governing executive to take its own decisions.
+In a press release the Northern Ireland Office, which represents the government locally, pointed to commitments to increase defence spending that would be a boost to the manufacturing sector.
+The plan reiterated the government's commitment to increase defence spending commitments between now and 2035, with a target date for 3% of GDP spent on defence by 2030 and 3.5% by 2035.
+But much of the language is woolly and vague, and the plan contains little by way of treats in the political stockings.
+With more than eight months of this financial year and still no budget agreed for the Northern Ireland executive due to a row with Westminster over funding, Burnham's big pitch will not make any headlines here when we are facing a Christmas crisis with Northern Ireland's finances.
+Plan is not a fully fledged growth strategy
+There are ideas here for a different type of economy, but it is not a fully-fledged growth plan or strategy.
+Perhaps the biggest decision in the 10-year plan is the decision not to spend extra money, in overall terms. Where extra cash has been allocated today, it has been cut from elsewhere. The budget for carbon capture schemes will be cut back to fund council housing. More widely the fine trade-offs and decisions of the Spending Review will come next Autumn. The significant gap on the target to spend 3.5% of the economy on defence continues to loom over all spending decisions.
+The section on AI is big on safety, and less so on the jobs impact of the imminent wave of automation predicted by the tech companies.
+Nonetheless there are some big economic ambitions. From becoming one of the "world's leading manufacturers of the chips upon which AI depends" to the PM's favourite phrase "growth in every postcode" to bringing energy costs in line with Europe and a closer relationship will the EU. If all of these pledges are delivered, there could be a big impact on the economy.`,
+    bodyJa: `Housing, health and welfare: BBC reporters on what PM's plan means for you
+- Published
+Andy Burnham has set out a wide range of measures in his 10-year plan, which he says will deliver a clear vision for the UK and give people "hope again".
+The 200-page plan includes announcements on welfare, housing, education and social care.
+Here, BBC reporters take a look at some of the measures and how they might affect you.
+Council homes £60bn spending boost but unclear how many will be built
+With more than 1.25m households in England waiting for a council house, the commitment to spend £60bn on council homes over a decade should allow more families to get secure, affordable accommodation.
+The promise builds on some success that Labour has already had - more than 16,500 properties for social rent were built in 2025/26. This is an increase of 35% and the highest figure since 2012/13.
+The 10-year plan does not give any detail on how many homes will be built but there is a promise of more specifics in the new year.
+But to give a sense of the challenge, the National Housing Federation has calculated that England needs to build 90,000 social homes each year for a decade, to meet the demand.
+In 2024, JLL - a real estate and investment firm - calculated it would cost £205bn to clear the council house waiting list in England.
+Far-reaching welfare reform promised but light on detail
+Hot on the heels of the Milburn Review, which Andy Burnham said was a watershed moment for young people out of work, there are further far-reaching plans on welfare reform in the 10-year plan.
+It says that "rather than leaving young people on long-term benefits, we will create a much more active and personalised system".
+That could create further complexity in a benefits system which critics and charities say is already extremely tough to navigate.
+For older people, a new "time-limited, higher-rate Employment Insurance" is suggested.
+The idea is to give some financial breathing space to those made redundant, and have previously paid into the scheme, so they can re-skill and look for a different job.
+But it is light on detail about how this would work, how much it would cost, and who would be eligible.
+At a glance: What's in the 10-year plan?
+- Published14 hours ago
+Funding of £400m for social care to help prevent hospital admissions
+Burnham announced that from April 2028, people who are frail or at risk will be able to get wraparound support to try to keep them out of hospital.
+He describes this as a down payment on a future National Care Service in England.
+The government is allocating £400m for support, which could include medical help at home, or home adjustments, for instance, fitting houses or flats with grab rails or stair lifts to keep people safe.
+The additional help will also be available for people in care homes.
+This should ease pressures on the NHS, but there will now be a lot of number crunching to see whether £400m will be enough to provide the level of help needed.
+Significant support announced for hospices
+A key thread running through the plan is ending "top-down" management of public services and revitalising local community and charity providers.
+Support for hospices in England is a prime example, and highly significant. This will involve £100 million extra a year for five years.
+BBC News has reported financial challenges for hospices over the last two years which have resulted in bed closures and job cuts. Hospices are charities and the NHS only provides about a third of their funding.
+The representative body Hospice UK said there was an overall deficit in the sector of £70 million for the last financial year - it said the new funding will allow care to be expanded to help reduce hospital admissions.
+In a similar vein is the plan for Neighbourhood Support Teams and local health centres in England aimed at shifting care away from hospitals. These will involve care workers, health staff, employment advisers and others under one roof in local communities.
+Plan to scrap the Lords prompts rare Buckingham Palace statement
+Under the 10-year plan, the government would scrap the House of Lords and replace it with a senate of nations and regions. The BBC understands the prime minister shared this proposal with Buckingham Palace earlier this week.
+A Palace spokesperson said it was now "discussing with government further details about the practicalities of what is proposed, the means of reaching that point, the proposed future relationship between the two Houses, and how the existing strengths of the Upper Chamber, including in terms of experience and legislative scrutiny, will be safeguarded".
+An official statement from a Palace spokesperson is a relatively rare occurrence - especially when surrounding a point of party political division.
+They are usually saved for major announcements or if the Palace is dealing with a lot of questions and interest and feels the need to clarify its position - as it was today over the scrapping of the House of Lords.
+The mood of the statement seems to show an unsettled Royal Household - a Palace laying out its concerns for the House of Lords plan and where issues need to be clarified from its perspective.
+As a constitutional monarch it is not the King's role to directly involve himself in politics - but he is consulted on matters of significance and can offer guidance and the view of someone with decades of experience in public life.
+Removing most dangerous foreign criminals to third country is ambitious
+Arguably the most ambitious justice measure in the package is a plan to deport the most dangerous convicted foreign criminals to third countries - meaning somewhere other than their own nation or the UK.
+That's because sometimes an offender has come from a nation that practices torture or other cruel punishments that the UK has long legally stood against - and so our laws prohibit us sending them home.
+This is completely new and ambitious - but not impossible. Denmark is doing it already - with Kosovo having agreed to take 300 foreign offenders from 2027.
+For the UK to pull off the same, it will require some really impressive diplomat persuasion backed by a great big payment to the host country.
+The PM's plan says: "This will provide a lawful removal route for convicted foreign criminals who cannot currently be returned to their home countries because of legal or diplomatic barriers."
+What it does not say is what will happen to that criminal at the end of the sentence. Will a host country be happy to keep them forever?
+Smartphone use for younger children under the spotlight
+As part of measures it says are aimed at "reclaiming childhood" the government will consult on new guidance advising that children of primary school age or younger should not have smartphones.
+The communication regulator Ofcom says data suggests phone ownership rises rapidly from primary to secondary school, with a notable jump in phone ownership from 56% of 10-year-olds to 83% of 11-year-olds.
+Nearly all phones owned by children are smartphones, its research suggests.
+It is not yet clear who the guidance will be for, when it is published in January. But the government says it is going to work with parents, communities and schools on what the right age for smartphone ownership should be.
+But even if they have the money to buy a smartphone themselves, it is difficult for children to buy a phone - UK mobile operators will not sell a phone or contract directly to under 16-year-old children.
+Most phones owned by very young children will have been provided to them by an adult, and whether guidance alone will change that behaviour remains to be seen.
+The BBC understands the guidance will apply to England only. It will be up to the Scottish and Welsh governments whether they introduce something similar.
+Questions on how mandatory sex education for 16- 18 year-olds will be implemented
+The prime minister plans to make lessons on healthy relationships and sex education mandatory for 16- to 18-year-olds in England.
+It is not the first time the government has raised this, having backed a bill already that would legally require all further education providers to teach relationships and sex education (RSE) to under-18s.
+Primary pupils in England are taught about relationships and secondary students must be taught RSE, but further education and sixth form colleges do not have to teach it.
+Campaigners including TV celebrity and "revenge porn" victim Georgia Harrison say the change would combat the "poison" young people are exposed to online at the age, when many first start having sex.
+The bill is due to be discussed further in the Commons but the Conservatives have already said there are "significant questions" about its implementation across the further education sector.
+The sector is already getting to grips with other changes from a prime minister who has, throughout today, stressed the importance of investing in young people.
+He has 10 years to roll out this plan and, with changes to technical and vocational education on the horizon, colleges will need to wait to see where sex education ranks in the list of priorities.
+Analysis: Burnham's 10-year plan felt like the launch of a personal manifesto
+- Published15 hours ago
+Watch: BBC presses PM on after plan announcement
+- Published15 hours ago
+Greater checks for privately owned water companies
+Water companies in England have been consistently used by Burnham as an example of what can go wrong when you put essential services in private hands.
+As part of his plan, water companies that, in his words, "seriously and persistently fail customers or the environment" will either be nationalised or end up being owned by their customers in a mutual or not-for-profit structure as seen in Wales.
+His plan does allow for private ownership to survive but with greater checks on how much money they can borrow, plus a beefed-up consumer watchdog.
+He has also promised greater public ownership and control of the energy system with the establishment of the Great British Grid.
+More devolution could be complicated
+Burnham's plan contains plenty of promises about moving power away from Westminster - but little detail about how that will actually happen.
+The plan says Burnham's government will oversee the largest transfer of power in the history of England, with devolution deals covering every corner by 2028.
+At one point, ministers had hoped that a more detailed document - titled "Rewiring the State" - would be published alongside today's plan.
+But we will now have to wait until the new year for that.
+What is clear is that under Burnham's long-term vision, there will be far more mayors, with far more powers, likely to include the ability to raise and spend a lot more money than is currently possible.
+But as we have seen with the recent local government reorganisation plans, this stuff is complicated.
+Forcing these changes through the system could take up an awful lot of bandwidth in Whitehall and beyond.
+Plan 'will not move dial on big issues facing our society,' says Welsh first minister
+Wales is mentioned a total of 15 times in the plan. Because decisions on housing, health, education and much of transport are taken by the Welsh Government, many of the new policies will not apply in Wales.
+Some of the announcements echo things already happening here. Bus travel is already moving towards publicly controlled routes, timetables and fares. The largest water company, Dŵr Cymru, already operates under a not-for-profit model.
+When it comes to building more council houses, changes to sex education or making bus travel free for some teenagers, it will be up the Plaid Cymru government in the Senedd.
+Burnham says he wants to work with Plaid to "re-industrialise" Wales with a focus on making the computer chips needed to power AI and supporting the transition to green steel-making in Port Talbot.
+Welsh First Minister Rhun ap Iorwerth said the plan was "published with no consultation whatsoever with the Welsh Government [and] will not move the dial on the big issues facing our society".
+Burnham's plan raises questions for Scotland
+Large parts of the plan do not apply in Scotland - which in many ways simply reflects the reality of the UK constitution in the 21st Century. Housing, health and education are devolved to the Scottish Parliament, as are policing and the structure and funding of local government.
+The water supply and some rail services - notably ScotRail and the Caledonian Sleeper - are already in Scottish public ownership, and the Scottish government already subsidises many bus fares.
+That does not mean nothing is changing in Scotland. First Minister John Swinney has embarked on wide-ranging reforms of health boards and councils.
+The Scottish National Party leader has also made repeated, personal promises to tackle violence against women and girls, a pledge echoed by the prime minister in the Commons.
+But there are many questions which arise from Burnham's plan.
+What do AI clusters for Scotland mean when planning for data centres is devolved? How do the plans for "local growth" intersect with devolved responsibilities?
+PM's big pitch won't make headlines in Northern Ireland
+As far as reaction to the prime minister's plan goes, in Northern Ireland the verdict so far has effectively been: "Nothing to see here."
+Most of the issues Burnham talked about today are devolved policies to the legislative assembly at Stormont, meaning they will not automatically apply and would require the local governing executive to take its own decisions.
+In a press release the Northern Ireland Office, which represents the government locally, pointed to commitments to increase defence spending that would be a boost to the manufacturing sector.
+The plan reiterated the government's commitment to increase defence spending commitments between now and 2035, with a target date for 3% of GDP spent on defence by 2030 and 3.5% by 2035.
+But much of the language is woolly and vague, and the plan contains little by way of treats in the political stockings.
+With more than eight months of this financial year and still no budget agreed for the Northern Ireland executive due to a row with Westminster over funding, Burnham's big pitch will not make any headlines here when we are facing a Christmas crisis with Northern Ireland's finances.
+Plan is not a fully fledged growth strategy
+There are ideas here for a different type of economy, but it is not a fully-fledged growth plan or strategy.
+Perhaps the biggest decision in the 10-year plan is the decision not to spend extra money, in overall terms. Where extra cash has been allocated today, it has been cut from elsewhere. The budget for carbon capture schemes will be cut back to fund council housing. More widely the fine trade-offs and decisions of the Spending Review will come next Autumn. The significant gap on the target to spend 3.5% of the economy on defence continues to loom over all spending decisions.
+The section on AI is big on safety, and less so on the jobs impact of the imminent wave of automation predicted by the tech companies.
+Nonetheless there are some big economic ambitions. From becoming one of the "world's leading manufacturers of the chips upon which AI depends" to the PM's favourite phrase "growth in every postcode" to bringing energy costs in line with Europe and a closer relationship will the EU. If all of these pledges are delivered, there could be a big impact on the economy.`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-17T17:26:57+00:00",
+    category: "エネルギー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85b4/live/1214fc30-fa32-11f1-b7e9-fba478f7680d.jpg",
+    readTime: 10,
   },
   {
     id: "moderna-merck-say-individualized-cancer-fd6c35f6",
@@ -2203,516 +2739,6 @@ Have you been affected by the issues discussed in this story?`,
     category: "エネルギー",
     imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/73aa/live/9eb3d5f0-a8dd-11f0-a522-95977dce8b09.jpg",
     readTime: 10,
-  },
-  {
-    id: "uk-inflation-rate-remains-at-3-6-d1d1c646",
-    title: "UK inflation rate remains at 3.6%",
-    titleJa: "UK inflation rate remains at 3.6%",
-    summaryJa: "The conflict in the Middle East has pushed up oil prices this year, contributing to higher prices.",
-    bodyOriginal: `UK inflation rate remains at 3.6%
-- Published
-Inflation stayed at 3.6% in the year to November, bringing to an end four months of back to back rises.
-The latest figure from the Office for National Statistics (ONS) showed prices were continuing to rise at the same pace overall, despite sharp falls in petrol and diesel prices in November.
-Cheaper fuel helped temper overall price rises, making up for steeper increases in the cost of food and clothing, the ONS said.
-The Bank of England will be looking closely at where prices were rising at it meets to decide whether to raise UK interest rates on Thursday.
-Many observers had expected a slight increase last month, adding to the argument for higher rates to curb economic activity and slow future price rises.
-"Inflation was unchanged in November with a fall in fuel prices at the pump more than offsetting a rise in clothing costs, as some retailers cut back on discounting," said ONS deputy director for prices Chris Jenkins.
-Annual food price inflation also rose for the first time since March, as higher oil prices earlier in the year fed through to supermarket shelves.
-A steady inflation rate does not mean prices are no longer rising, only that the rate at which they are going up is not accelerating. The higher cost of food and clothing puts a squeeze on lower income households in particular, which spend more of their budgets on essentials.
-A lower-than-expected inflation figure muddies the waters for policymakers at the Bank of England, who will decide whether to put up interest rates this week.
-The central bank was expected to raise interest rates to get ahead of higher prices already expected next year, including a big jump in January's household energy price cap.
-However, lower international oil and gas prices in the last couple of months, and some weaker economic indicators in UK are likely to give them pause for thought.
-UK growth flatlined in October and figures this week showed wage growth slowing.
-Suren Thiru, chief economist at ICAEW said if policymakers did get cold feet over a rate rise it would only be a "temporary reprieve".
-"January's eye-watering increase in Ofgem's energy price cap [is] likely to propel inflation above 4%, despite the recent easing in oil and gas prices," he said.
-Prices have been rising more steeply every month since June, after the outbreak of the war in the Middle East pushed up the wholesale cost of oil and gas.
-Chief Secretary to the Treasury Emma Reynolds acknowledged the pressure people are under and said the government acted in the Budget to "give families some immediate breathing space" including a £100 payment to 20 million households.
-Reynolds added that the government was also reforming the energy system to "protect Britain from future global shocks".
-Related topics
-- Published23 hours ago
-- Published4 December
-- Published18 November`,
-    bodyJa: `UK inflation rate remains at 3.6%
-- Published
-Inflation stayed at 3.6% in the year to November, bringing to an end four months of back to back rises.
-The latest figure from the Office for National Statistics (ONS) showed prices were continuing to rise at the same pace overall, despite sharp falls in petrol and diesel prices in November.
-Cheaper fuel helped temper overall price rises, making up for steeper increases in the cost of food and clothing, the ONS said.
-The Bank of England will be looking closely at where prices were rising at it meets to decide whether to raise UK interest rates on Thursday.
-Many observers had expected a slight increase last month, adding to the argument for higher rates to curb economic activity and slow future price rises.
-"Inflation was unchanged in November with a fall in fuel prices at the pump more than offsetting a rise in clothing costs, as some retailers cut back on discounting," said ONS deputy director for prices Chris Jenkins.
-Annual food price inflation also rose for the first time since March, as higher oil prices earlier in the year fed through to supermarket shelves.
-A steady inflation rate does not mean prices are no longer rising, only that the rate at which they are going up is not accelerating. The higher cost of food and clothing puts a squeeze on lower income households in particular, which spend more of their budgets on essentials.
-A lower-than-expected inflation figure muddies the waters for policymakers at the Bank of England, who will decide whether to put up interest rates this week.
-The central bank was expected to raise interest rates to get ahead of higher prices already expected next year, including a big jump in January's household energy price cap.
-However, lower international oil and gas prices in the last couple of months, and some weaker economic indicators in UK are likely to give them pause for thought.
-UK growth flatlined in October and figures this week showed wage growth slowing.
-Suren Thiru, chief economist at ICAEW said if policymakers did get cold feet over a rate rise it would only be a "temporary reprieve".
-"January's eye-watering increase in Ofgem's energy price cap [is] likely to propel inflation above 4%, despite the recent easing in oil and gas prices," he said.
-Prices have been rising more steeply every month since June, after the outbreak of the war in the Middle East pushed up the wholesale cost of oil and gas.
-Chief Secretary to the Treasury Emma Reynolds acknowledged the pressure people are under and said the government acted in the Budget to "give families some immediate breathing space" including a £100 payment to 20 million households.
-Reynolds added that the government was also reforming the energy system to "protect Britain from future global shocks".
-Related topics
-- Published23 hours ago
-- Published4 December
-- Published18 November`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-16T08:13:47+00:00",
-    category: "エネルギー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/811b/live/09501600-f91c-11f1-82c0-4df17a7fd7e0.jpg",
-    readTime: 7,
-  },
-  {
-    id: "government-to-propose-150-fee-on-all-hou-3edefab8",
-    title: "Government to propose £150 fee on all households to fund BBC",
-    titleJa: "Government to propose £150 fee on all households to fund BBC",
-    summaryJa: "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
-    bodyOriginal: `Government to propose £150 fee on all households to fund BBC
-- Published
-Prime Minister Andy Burnham has said he plans to introduce a "universal fee" for households to fund the BBC, replacing the current TV licence.
-He said the £150-a-year charge would be "the first cut in the licence fee in the history of the BBC", down from £180 currently.
-Speaking to BBC News before the government sets out its preferred funding model for the corporation on Wednesday, Burnham said "everybody will be asked to contribute" under the new system. If approved by Parliament, it would come into effect from 2028.
-It remains unclear how the new system will be enforced, with Conservative leader Kemi Badenoch describing the idea as a "TV poll tax on every family".
-"At the moment, 95% of people are using BBC services, 80% paying the licence fee. Obviously, that gives us a problem with the sustainability of the BBC," Burnham told the BBC at the G20 leaders' summit in Miami, Florida.
-"So the deal in the future is everyone has to contribute, but a permanently lower licence fee in return."
-He said this represented a 20% cut on the current licence fee, adding it was due to rise to £186 next year.
-BBC audience figures for 2025/26 show that 94% of UK adults use BBC TV/iPlayer, radio or online services on average per month.
-Asked how it would be enforced, Burnham said the £150 universal fee would be within "the existing system" with "significant sanctions" for those who do not pay.
-He said it would "be an easier system to enforce" because it would apply to all, rather than only to live TV and those who use BBC iPlayer.
-Burnham called it "my decision", and added: "I think it's the right decision - it's a good deal for everybody."
-People who "might struggle to pay the licence fee will get help", he added.
-'Needed now more than ever'
-Culture Secretary Lisa Nandy is expected to announce the plan in Parliament on Wednesday afternoon and the government is set to publish a white paper, an official policy document.
-If approved, Burnham said it would take effect from 2028, the start of the new BBC charter period.
-The charter sets out the BBC's mission and public purpose, while also outlining the corporation's governance and regulatory arrangements.
-Burnham said he wanted to "secure the future" of the BBC as it "is needed now more than it's ever been needed".
-"I've just been in rooms here in Miami where Russian representatives have made wildly inaccurate claims, highly insulting claims about President Zelensky and the Ukrainian government, the Ukrainian people," he said.
-"And it has to be called out. And if we didn't have a trusted news organisation known around the world able to do that, the world would be less safe than it is."
-Burnham said "we need to see action on inflated salaries" among the BBC's top earners while not "shrinking back" on the content people enjoy.
-The corporation is in the midst of a widespread cost-cutting programme, which aims to save £500m by 2028.
-Roger Mosey, the former head of BBC Television News, told BBC Breakfast that while the news means consumers will get a cheaper licence fee, the 20% cut means BBC will need to "drive evasion avoidance up" quickly.
-He said: "My biggest worry, as a former BBC person, is the BBC going to have enough cash?"
-He added: "Ok fine for the prime minister to say everyone's got to pay it, but the big question is how and will they. And if you look at social media at the moment, there is quite a big lobby that says we're not going to pay the licence fee anyway round."
-David Elstein, a former Channel 5 executive, told BBC Radio 4's Today programme that Burnham's proposal looked "severely impractical".
-He said the BBC would have to knock on "millions of doors" to chase payments, and the possibility of people being prosecuted for non-payment is not going to make "either the BBC or Andy Burnham very popular".
-Debate over alternatives
-In the lead-up to the government announcing its preferred option for funding the BBC, a number of other potential funding models faced scrutiny in the media.
-One option was requiring a TV licence to watch on-demand streaming services like Amazon Prime and Netflix, something which would have applied to viewers even if they did not consume BBC services.
-That was met with strong criticism, however, with more than a million people signing a petition against it.
-Another proposal floated was tying a household levy to council tax, a suggestion which was opposed by the Scottish government, who said it would "cut across" its devolved tax responsibility, and local authorities in England, who said it could lead to an increase in non-payment of council taxes.
-Speaking to the BBC's Sunday with Laura Kuenssberg programme, BBC director general Matt Brittin said of the council tax idea: "I don't think that mechanic is great, but I do think there is merit in having a universal BBC that is for everyone, funded by everyone."
-Tory leader Kemi Badenoch has said she was against the idea of charging people who do not use the BBC.
-Writing on X on Tuesday night, she said: "Andy Burnham's £150 TV poll tax on every family would be a direct breach of the 2024 manifesto promise that 'Labour will not increase taxes on working people'".
-Burnham said this was "completely wrong" because he was cutting the licence fee.
-On X, Reform leader Nigel Farage wrote: "This will end in disaster for Andy Burnham... Reform will fight this every step of the way and abolish the licence fee."
-Speaking on Tuesday, BBC chairman Samir Shah said: "I agree with what the director general said - the licence fee is a busted idea, it really is.
-"If we stick to that, our revenue will just keep going down and down, and down, and we will become [diminished], and with all the consequences of that.
-"Alternatives are just difficult, every alternative has a series of difficulties with it and it's really a question...the government has to decide."
-Elsewhere in his interview, Burnham described as "not acceptable" a leak of a memo written by the UK's ambassador to Washington that said Donald Trump's "'friendship' with Putin" was blocking progress to ending the Ukraine war.
-He vowed "criminal sanctions if we can find out" who is responsible.
-Burnham also again defended his comment saying the UK did not seek the "strategic defeat" of Russia, following criticism from former Prime Minister Boris Johnson.
-"If you turn it around the other way and said 'we seek the strategic defeat of Russia' that is tantamount to declaring war. We've never said that," he said.
-What does the licence fee pay for?
-The income from the licence fee funds the BBC's public service broadcasting operations, including:
-eight national TV channels
-the Welsh-language public service TV channel S4C
-multiple national and local radio stations and two-thirds of the World Service budget
-BBC iPlayer
-the BBC website and the BBC News website
-podcasts
-apps including those covering news, sports, CBeebies and weather
-How much is the BBC licence fee and how could it change?
-- Published11 hours ago
-Chris Mason: Five big moments for PM before Christmas break
-- Published5 days ago
-Household levy being considered for BBC funding, minister confirms
-- Published8 December
-Sign up for our Politics Essential newsletter to keep up with the inner workings of Westminster and beyond.`,
-    bodyJa: `Government to propose £150 fee on all households to fund BBC
-- Published
-Prime Minister Andy Burnham has said he plans to introduce a "universal fee" for households to fund the BBC, replacing the current TV licence.
-He said the £150-a-year charge would be "the first cut in the licence fee in the history of the BBC", down from £180 currently.
-Speaking to BBC News before the government sets out its preferred funding model for the corporation on Wednesday, Burnham said "everybody will be asked to contribute" under the new system. If approved by Parliament, it would come into effect from 2028.
-It remains unclear how the new system will be enforced, with Conservative leader Kemi Badenoch describing the idea as a "TV poll tax on every family".
-"At the moment, 95% of people are using BBC services, 80% paying the licence fee. Obviously, that gives us a problem with the sustainability of the BBC," Burnham told the BBC at the G20 leaders' summit in Miami, Florida.
-"So the deal in the future is everyone has to contribute, but a permanently lower licence fee in return."
-He said this represented a 20% cut on the current licence fee, adding it was due to rise to £186 next year.
-BBC audience figures for 2025/26 show that 94% of UK adults use BBC TV/iPlayer, radio or online services on average per month.
-Asked how it would be enforced, Burnham said the £150 universal fee would be within "the existing system" with "significant sanctions" for those who do not pay.
-He said it would "be an easier system to enforce" because it would apply to all, rather than only to live TV and those who use BBC iPlayer.
-Burnham called it "my decision", and added: "I think it's the right decision - it's a good deal for everybody."
-People who "might struggle to pay the licence fee will get help", he added.
-'Needed now more than ever'
-Culture Secretary Lisa Nandy is expected to announce the plan in Parliament on Wednesday afternoon and the government is set to publish a white paper, an official policy document.
-If approved, Burnham said it would take effect from 2028, the start of the new BBC charter period.
-The charter sets out the BBC's mission and public purpose, while also outlining the corporation's governance and regulatory arrangements.
-Burnham said he wanted to "secure the future" of the BBC as it "is needed now more than it's ever been needed".
-"I've just been in rooms here in Miami where Russian representatives have made wildly inaccurate claims, highly insulting claims about President Zelensky and the Ukrainian government, the Ukrainian people," he said.
-"And it has to be called out. And if we didn't have a trusted news organisation known around the world able to do that, the world would be less safe than it is."
-Burnham said "we need to see action on inflated salaries" among the BBC's top earners while not "shrinking back" on the content people enjoy.
-The corporation is in the midst of a widespread cost-cutting programme, which aims to save £500m by 2028.
-Roger Mosey, the former head of BBC Television News, told BBC Breakfast that while the news means consumers will get a cheaper licence fee, the 20% cut means BBC will need to "drive evasion avoidance up" quickly.
-He said: "My biggest worry, as a former BBC person, is the BBC going to have enough cash?"
-He added: "Ok fine for the prime minister to say everyone's got to pay it, but the big question is how and will they. And if you look at social media at the moment, there is quite a big lobby that says we're not going to pay the licence fee anyway round."
-David Elstein, a former Channel 5 executive, told BBC Radio 4's Today programme that Burnham's proposal looked "severely impractical".
-He said the BBC would have to knock on "millions of doors" to chase payments, and the possibility of people being prosecuted for non-payment is not going to make "either the BBC or Andy Burnham very popular".
-Debate over alternatives
-In the lead-up to the government announcing its preferred option for funding the BBC, a number of other potential funding models faced scrutiny in the media.
-One option was requiring a TV licence to watch on-demand streaming services like Amazon Prime and Netflix, something which would have applied to viewers even if they did not consume BBC services.
-That was met with strong criticism, however, with more than a million people signing a petition against it.
-Another proposal floated was tying a household levy to council tax, a suggestion which was opposed by the Scottish government, who said it would "cut across" its devolved tax responsibility, and local authorities in England, who said it could lead to an increase in non-payment of council taxes.
-Speaking to the BBC's Sunday with Laura Kuenssberg programme, BBC director general Matt Brittin said of the council tax idea: "I don't think that mechanic is great, but I do think there is merit in having a universal BBC that is for everyone, funded by everyone."
-Tory leader Kemi Badenoch has said she was against the idea of charging people who do not use the BBC.
-Writing on X on Tuesday night, she said: "Andy Burnham's £150 TV poll tax on every family would be a direct breach of the 2024 manifesto promise that 'Labour will not increase taxes on working people'".
-Burnham said this was "completely wrong" because he was cutting the licence fee.
-On X, Reform leader Nigel Farage wrote: "This will end in disaster for Andy Burnham... Reform will fight this every step of the way and abolish the licence fee."
-Speaking on Tuesday, BBC chairman Samir Shah said: "I agree with what the director general said - the licence fee is a busted idea, it really is.
-"If we stick to that, our revenue will just keep going down and down, and down, and we will become [diminished], and with all the consequences of that.
-"Alternatives are just difficult, every alternative has a series of difficulties with it and it's really a question...the government has to decide."
-Elsewhere in his interview, Burnham described as "not acceptable" a leak of a memo written by the UK's ambassador to Washington that said Donald Trump's "'friendship' with Putin" was blocking progress to ending the Ukraine war.
-He vowed "criminal sanctions if we can find out" who is responsible.
-Burnham also again defended his comment saying the UK did not seek the "strategic defeat" of Russia, following criticism from former Prime Minister Boris Johnson.
-"If you turn it around the other way and said 'we seek the strategic defeat of Russia' that is tantamount to declaring war. We've never said that," he said.
-What does the licence fee pay for?
-The income from the licence fee funds the BBC's public service broadcasting operations, including:
-eight national TV channels
-the Welsh-language public service TV channel S4C
-multiple national and local radio stations and two-thirds of the World Service budget
-BBC iPlayer
-the BBC website and the BBC News website
-podcasts
-apps including those covering news, sports, CBeebies and weather
-How much is the BBC licence fee and how could it change?
-- Published11 hours ago
-Chris Mason: Five big moments for PM before Christmas break
-- Published5 days ago
-Household levy being considered for BBC funding, minister confirms
-- Published8 December
-Sign up for our Politics Essential newsletter to keep up with the inner workings of Westminster and beyond.`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-16T07:59:26+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/417a/live/64f87ec0-f921-11f1-82c0-4df17a7fd7e0.jpg",
-    readTime: 10,
-  },
-  {
-    id: "trump-tells-xi-u-s-is-willing-to-export-551a921b",
-    title: "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
-    titleJa: "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
-    summaryJa: "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
-    bodyOriginal: `President Donald Trump told his counterpart Xi Jinping on Tuesday that the U.S. was willing to export more chips to China, according to an account on their meeting published by Chinese state news agency Xinhua.
-The leaders agreed to cooperate on chips during a private dinner at Trump's Doral resort near Miami, the agency reported, without giving details which chips Trump meant or whether Washington would change its export restrictions.
-The dinner followed a Reuters report that Nvidia had told Chinese customers it was suspending shipments of several artificial intelligence chips it is allowed to sell under U.S. export rules.
-Deborah Elms, head of trade policy at the Hinrich Foundation, told CNBC's "Access Middle East" that scrutiny of Nvidia could prompt the incoming U.S. Congress to take a closer look at chip sales to China and consider changes to export controls.
-She said trade in AI-related goods and data center construction helped drive growth across Asia in 2026, leaving the region exposed if that activity slows next year.
-The tariff truce is due to expire Jan. 10. Before the dinner, U.S. Trade Representative Jamieson Greer told Reuters a short extension was possible and said Washington wanted China to improve the flow of rare earths and other critical minerals. Xinhua's account of the dinner did not mention an extension.
-"I think we're back to where we were two days ago, which is we have an unstable truce in place that is meant to be sustained across 2027," Elms said. She added that any extension could be as short as two months.
-Trump and Xi have met four times this year, allowing them to steady the relationship when tensions rose, Elms said. With few meetings on the calendar for 2027, she said it was unclear how the two countries would manage another dispute over chips, rare earths or shipping fees.
-"We don't seem to have a process for managing much of this relationship beyond a sort of convivial dinner that's hosted between the two leaders directly," she said.
-Xi called for both countries to respect each other's core interests and major concerns, while remaining committed to a constructive, stable relationship, Xinhua reported.
-The leaders also discussed Taiwan, Japan and the Korean Peninsula, Xinhua reported, adding that Trump told Xi that U.S. policy toward Taiwan was unchanged and that Washington did not support the views or actions of Taiwan's leader.
-The White House did not immediately respond to a request for comment.`,
-    bodyJa: `President Donald Trump told his counterpart Xi Jinping on Tuesday that the U.S. was willing to export more chips to China, according to an account on their meeting published by Chinese state news agency Xinhua.
-The leaders agreed to cooperate on chips during a private dinner at Trump's Doral resort near Miami, the agency reported, without giving details which chips Trump meant or whether Washington would change its export restrictions.
-The dinner followed a Reuters report that Nvidia had told Chinese customers it was suspending shipments of several artificial intelligence chips it is allowed to sell under U.S. export rules.
-Deborah Elms, head of trade policy at the Hinrich Foundation, told CNBC's "Access Middle East" that scrutiny of Nvidia could prompt the incoming U.S. Congress to take a closer look at chip sales to China and consider changes to export controls.
-She said trade in AI-related goods and data center construction helped drive growth across Asia in 2026, leaving the region exposed if that activity slows next year.
-The tariff truce is due to expire Jan. 10. Before the dinner, U.S. Trade Representative Jamieson Greer told Reuters a short extension was possible and said Washington wanted China to improve the flow of rare earths and other critical minerals. Xinhua's account of the dinner did not mention an extension.
-"I think we're back to where we were two days ago, which is we have an unstable truce in place that is meant to be sustained across 2027," Elms said. She added that any extension could be as short as two months.
-Trump and Xi have met four times this year, allowing them to steady the relationship when tensions rose, Elms said. With few meetings on the calendar for 2027, she said it was unclear how the two countries would manage another dispute over chips, rare earths or shipping fees.
-"We don't seem to have a process for managing much of this relationship beyond a sort of convivial dinner that's hosted between the two leaders directly," she said.
-Xi called for both countries to respect each other's core interests and major concerns, while remaining committed to a constructive, stable relationship, Xinhua reported.
-The leaders also discussed Taiwan, Japan and the Korean Peninsula, Xinhua reported, adding that Trump told Xi that U.S. policy toward Taiwan was unchanged and that Washington did not support the views or actions of Taiwan's leader.
-The White House did not immediately respond to a request for comment.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
-    publishedAt: "2026-12-16T07:58:06+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 6,
-  },
-  {
-    id: "tesco-plans-grocery-deliveries-by-drone-0d0c3f74",
-    title: "Tesco plans grocery deliveries by drone",
-    titleJa: "Tesco plans grocery deliveries by drone",
-    summaryJa: "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
-    bodyOriginal: `Tesco plans grocery deliveries by drone
-- Published
-Tesco is planning to deliver groceries by drone to customers' homes in a trial in Lancashire.
-The UK's biggest retailer has submitted a planning application to Chorley Borough Council for a drone base at its Tesco Extra supermarket on the outskirts of the town.
-Orders would be flown directly to customers living within 3km of the store. The drones would carry packages weighing up to 1.25kg, with customers able to order items such as meal deals, milk, bread, fruit and medicines.
-If the trial gets the go-ahead and proves successful, it could be an important step towards the wider use of drones for deliveries.
-Amazon already operates commercial drone deliveries in Darlington, now serving about 8,000 eligible households.
-Tesco is proposing a trial specifically around small grocery orders, including fresh food and other everyday essentials.
-"Customers are looking for convenience in many different ways. Drone technology could help us offer another flexible option for customers who need a small number of items quickly," said Tom Kemp, head of group innovation at Tesco.
-He said the trial would help Tesco understand how the technology works in a real grocery environment and whether it could eventually become part of how the business serves shoppers in the future.
-For instance, customers could order a lunchtime meal deal or ingredients for dinner.
-The drone would hover above an eligible customer's garden, lowering the groceries to the ground in a small cardboard box attached to a cable before flying away.
-The trial is the first of its kind for a supermarket in the UK.
-In 2020, Tesco ran a drone delivery pilot in County Galway in the Republic of Ireland, working with Irish operator Manna.
-Why Chorley?
-Chorley was chosen because the Civil Aviation Authority (CAA) has already approved industry-led trials in the area to test how multiple drones can safely share the same airspace.
-The trials are testing how different operators can co-ordinate their flights to avoid collisions, using what is effectively a form of air traffic control for drones.
-It is part of wider efforts to modernise UK airspace and enable drones to operate safely over longer distances, beyond the sight of their pilots, paving the way for more routine commercial drone deliveries.
-Tesco has partnered with Wing, a drone delivery company owned by Google's parent company Alphabet, which already delivers groceries for Walmart in parts of the US and is participating in the Chorley programme.
-Wing's chief business officer, Heather Rivera, described the partnership as a "major milestone" in bringing "fast, sustainable logistics to the UK".
-For the trial, customers seeking a drone delivery would order via Wing's own app.
-Tesco said Wing already had permission from the CAA to operate in Chorley and that no further aviation approval was currently required.
-However, Tesco still needs planning permission from Chorley Borough Council to establish a dedicated drone base at the supermarket.
-It is unclear how long that process will take.
-The retailer wants up to five drones operating at any one time, flying beyond the direct sight of their operators.
-Tesco hopes to operate the service from 9am until dusk, Monday to Friday, handling dozens of orders a day.
-But the big question is, if Tesco gets the go-ahead from the local council, whether enough customers will want their groceries delivered by drone.
-Tesco already offers rapid grocery deliveries through Whoosh and has more recently teamed up with Deliveroo.
-It is early days, and the technology will only really take off if there's enough demand to make it commercially viable.`,
-    bodyJa: `Tesco plans grocery deliveries by drone
-- Published
-Tesco is planning to deliver groceries by drone to customers' homes in a trial in Lancashire.
-The UK's biggest retailer has submitted a planning application to Chorley Borough Council for a drone base at its Tesco Extra supermarket on the outskirts of the town.
-Orders would be flown directly to customers living within 3km of the store. The drones would carry packages weighing up to 1.25kg, with customers able to order items such as meal deals, milk, bread, fruit and medicines.
-If the trial gets the go-ahead and proves successful, it could be an important step towards the wider use of drones for deliveries.
-Amazon already operates commercial drone deliveries in Darlington, now serving about 8,000 eligible households.
-Tesco is proposing a trial specifically around small grocery orders, including fresh food and other everyday essentials.
-"Customers are looking for convenience in many different ways. Drone technology could help us offer another flexible option for customers who need a small number of items quickly," said Tom Kemp, head of group innovation at Tesco.
-He said the trial would help Tesco understand how the technology works in a real grocery environment and whether it could eventually become part of how the business serves shoppers in the future.
-For instance, customers could order a lunchtime meal deal or ingredients for dinner.
-The drone would hover above an eligible customer's garden, lowering the groceries to the ground in a small cardboard box attached to a cable before flying away.
-The trial is the first of its kind for a supermarket in the UK.
-In 2020, Tesco ran a drone delivery pilot in County Galway in the Republic of Ireland, working with Irish operator Manna.
-Why Chorley?
-Chorley was chosen because the Civil Aviation Authority (CAA) has already approved industry-led trials in the area to test how multiple drones can safely share the same airspace.
-The trials are testing how different operators can co-ordinate their flights to avoid collisions, using what is effectively a form of air traffic control for drones.
-It is part of wider efforts to modernise UK airspace and enable drones to operate safely over longer distances, beyond the sight of their pilots, paving the way for more routine commercial drone deliveries.
-Tesco has partnered with Wing, a drone delivery company owned by Google's parent company Alphabet, which already delivers groceries for Walmart in parts of the US and is participating in the Chorley programme.
-Wing's chief business officer, Heather Rivera, described the partnership as a "major milestone" in bringing "fast, sustainable logistics to the UK".
-For the trial, customers seeking a drone delivery would order via Wing's own app.
-Tesco said Wing already had permission from the CAA to operate in Chorley and that no further aviation approval was currently required.
-However, Tesco still needs planning permission from Chorley Borough Council to establish a dedicated drone base at the supermarket.
-It is unclear how long that process will take.
-The retailer wants up to five drones operating at any one time, flying beyond the direct sight of their operators.
-Tesco hopes to operate the service from 9am until dusk, Monday to Friday, handling dozens of orders a day.
-But the big question is, if Tesco gets the go-ahead from the local council, whether enough customers will want their groceries delivered by drone.
-Tesco already offers rapid grocery deliveries through Whoosh and has more recently teamed up with Deliveroo.
-It is early days, and the technology will only really take off if there's enough demand to make it commercially viable.`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-16T07:44:32+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a48/live/92822700-f927-11f1-8195-9b194497d3ab.jpg",
-    readTime: 9,
-  },
-  {
-    id: "putin-wants-to-make-a-deal-trump-says-b-9851fd34",
-    title: "‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not",
-    titleJa: "‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not",
-    summaryJa: "Speaking after the G20 summit in Florida, Trump described his assessment of Putin and Zelenskyy as a gut feeling and acknowledged he could be wrong.",
-    bodyOriginal: `U.S. President Donald Trump said Tuesday he believes Russia's Vladimir Putin wants a deal to end the Ukraine war, while expressing doubts over Ukrainian President Volodymyr Zelenskyy's willingness to reach an agreement.
-Speaking after the G20 summit in Doral, Florida, Trump described his assessment as a gut feeling.
-"I believe that Putin wants to make a deal. I don't believe that Zelenskyy wants to make a deal," he said. "Now, I may be wrong. But I just don't believe it."
-Zelenskyy told Reuters in an interview that he was open to talks with Putin, adding that Trump had urged him in a Friday call to travel to Moscow.
-Zelenskyy declined, but said he was willing to meet Putin in a neutral country: "I said, 'Look, it's not serious ... He [Putin] will never come to Kyiv. I will never come to Moscow.'"
-Putin, who addressed the G20 summit by video on Monday, claimed that Russia had not invaded Ukraine and added a peace treaty would require the government in Kyiv to "reaffirm its legitimacy."
-European leaders rejected Putin's account and urged him to end the war.
-It's not a secret that the United States team is trying to save his [Putin's] face politically ... It's a huge historical mistake.Volodymyr ZelenskyyPresident of Ukraine
-Zelenskyy also told Reuters he would resign and forgo reelection if Russia agreed to end the war. "If the price is me, I'm ready yesterday," he said. "I will go out and will say that I will never go to elections."
-Asked about that offer, Trump replied, "Well, then he should do it. Let him do it, you know. He talks about it," and called for Ukraine to hold an election.
-Zelenskyy was elected in 2019. His five-year term was due to end in 2024, but Ukrainian law bars elections while martial law is in force. The constitution provides for the president to remain in office until an elected successor takes over.
-In a July-August poll by the Kyiv International Institute of Sociology, 57% said elections should only be held after a final peace agreement ending the war. Another 23% backed holding a vote after a ceasefire with reliable security guarantees, while 15% favored voting before a ceasefire.
-Zelenskyy said that Washington found it easier to press Ukraine for concessions, even as the Russian president had no interest in ending the war.
-"It's not a secret that the United States team is trying to save his [Putin's] face politically," Zelenskyy said. "It's a huge historical mistake."
-Russia launched its full-scale invasion of Ukraine in February 2022. The Center for Strategic and International Studies estimated in a July report that Russian forces had suffered about 1.4 million battlefield casualties through June 2026, including up to 450,000 deaths.
-"Russian fatalities in Ukraine are more than four times greater than all U.S. fatalities in all wars combined since World War II, and more than nine times greater than all Soviet and Russian fatalities in all wars combined since World War II," CSIS wrote.`,
-    bodyJa: `U.S. President Donald Trump said Tuesday he believes Russia's Vladimir Putin wants a deal to end the Ukraine war, while expressing doubts over Ukrainian President Volodymyr Zelenskyy's willingness to reach an agreement.
-Speaking after the G20 summit in Doral, Florida, Trump described his assessment as a gut feeling.
-"I believe that Putin wants to make a deal. I don't believe that Zelenskyy wants to make a deal," he said. "Now, I may be wrong. But I just don't believe it."
-Zelenskyy told Reuters in an interview that he was open to talks with Putin, adding that Trump had urged him in a Friday call to travel to Moscow.
-Zelenskyy declined, but said he was willing to meet Putin in a neutral country: "I said, 'Look, it's not serious ... He [Putin] will never come to Kyiv. I will never come to Moscow.'"
-Putin, who addressed the G20 summit by video on Monday, claimed that Russia had not invaded Ukraine and added a peace treaty would require the government in Kyiv to "reaffirm its legitimacy."
-European leaders rejected Putin's account and urged him to end the war.
-It's not a secret that the United States team is trying to save his [Putin's] face politically ... It's a huge historical mistake.Volodymyr ZelenskyyPresident of Ukraine
-Zelenskyy also told Reuters he would resign and forgo reelection if Russia agreed to end the war. "If the price is me, I'm ready yesterday," he said. "I will go out and will say that I will never go to elections."
-Asked about that offer, Trump replied, "Well, then he should do it. Let him do it, you know. He talks about it," and called for Ukraine to hold an election.
-Zelenskyy was elected in 2019. His five-year term was due to end in 2024, but Ukrainian law bars elections while martial law is in force. The constitution provides for the president to remain in office until an elected successor takes over.
-In a July-August poll by the Kyiv International Institute of Sociology, 57% said elections should only be held after a final peace agreement ending the war. Another 23% backed holding a vote after a ceasefire with reliable security guarantees, while 15% favored voting before a ceasefire.
-Zelenskyy said that Washington found it easier to press Ukraine for concessions, even as the Russian president had no interest in ending the war.
-"It's not a secret that the United States team is trying to save his [Putin's] face politically," Zelenskyy said. "It's a huge historical mistake."
-Russia launched its full-scale invasion of Ukraine in February 2022. The Center for Strategic and International Studies estimated in a July report that Russian forces had suffered about 1.4 million battlefield casualties through June 2026, including up to 450,000 deaths.
-"Russian fatalities in Ukraine are more than four times greater than all U.S. fatalities in all wars combined since World War II, and more than nine times greater than all Soviet and Russian fatalities in all wars combined since World War II," CSIS wrote.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
-    publishedAt: "2026-12-16T07:26:47+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 7,
-  },
-  {
-    id: "nvidia-s-huang-admitted-to-affairs-with-554e71d4",
-    title: "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-    titleJa: "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-    summaryJa: "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
-    bodyOriginal: `Nvidia CEO Jensen Huang admitted to having sex with additional foreign nationals, including at least one woman from Taiwan and one from Slovenia, in a closed-door hearing with House lawmakers on Thursday, people familiar with his testimony said.
-Huang made the new disclosure of his sexual relationships with the foreign nationals before the House Intelligence Committee, the people familiar said, requesting anonymity due to the closed-door meeting and sensitive nature of the testimony.
-Three people described the nationalities of the women the CEO disclosed in his closed-door testimony. Huang's sexual relationship with a Slovenian national had not been previously reported; the New York Times reported earlier Tuesday that at least one was a Taiwanese woman.
-The revelation is likely to spur further investigations into Huang, an ally of President Donald Trump, who took credit for reinstating the CEO after he resigned under pressure following news of an affair with a Chinese national who some U.S. government officials have suspected of spying.
-It is unclear if Huang shared the identities of the women or the timing of the sexual relationships. The information Huang gave the Intelligence Committee adds to already mounting questions among lawmakers about whether his testimonies before several congressional committees contradicted each other.
-In his closed-door testimony before leaders of the House Foreign Affairs Committee and the House Select Committee on the Chinese Communist Party on Dec. 1, Huang gave answers some lawmakers said were evasive. Asked repeatedly whether he had any additional affairs with foreign nationals or U.S. citizens beyond Megaspeed executive Alice Huang, the alleged Chinese spy, between 2023 to today, Huang did not directly answer, according to a transcript of the interview released by the committees.
-"I don't believe so," Huang said multiple times in response to a line of questioning from House Foreign Affairs Committee Chairman Brian Mast, R-Fla., according to the transcript.
-Lawmakers from both parties said after Huang appeared before House and Senate committees in December that they remain deeply dissatisfied with the CEO's avowed lack of knowledge about the alleged smuggling of Nvidia chips by Megaspeed into China.
-A spokesman for Nvidia said Huang's comments across closed-door testimonies did not contradict each other.
-"Jensen Huang's HFAC testimony that he did not have other affairs with foreign nationals after 2023 is accurate," John Rizzo, a Nvidia spokesperson, said in a statement for this story. "None of his congressional testimony contradicts that."
-Democratic Rep. Jim Himes, D-Conn., the likely incoming chairman of the House Intelligence Committee, declined to comment when asked about the additional affairs.
-"The Intelligence Committee was under executive session, and we're not allowed to discuss what happens in executive session, and I'm not gonna break the rules of the committee I'm about to chair," Himes told reporters Tuesday.`,
-    bodyJa: `Nvidia CEO Jensen Huang admitted to having sex with additional foreign nationals, including at least one woman from Taiwan and one from Slovenia, in a closed-door hearing with House lawmakers on Thursday, people familiar with his testimony said.
-Huang made the new disclosure of his sexual relationships with the foreign nationals before the House Intelligence Committee, the people familiar said, requesting anonymity due to the closed-door meeting and sensitive nature of the testimony.
-Three people described the nationalities of the women the CEO disclosed in his closed-door testimony. Huang's sexual relationship with a Slovenian national had not been previously reported; the New York Times reported earlier Tuesday that at least one was a Taiwanese woman.
-The revelation is likely to spur further investigations into Huang, an ally of President Donald Trump, who took credit for reinstating the CEO after he resigned under pressure following news of an affair with a Chinese national who some U.S. government officials have suspected of spying.
-It is unclear if Huang shared the identities of the women or the timing of the sexual relationships. The information Huang gave the Intelligence Committee adds to already mounting questions among lawmakers about whether his testimonies before several congressional committees contradicted each other.
-In his closed-door testimony before leaders of the House Foreign Affairs Committee and the House Select Committee on the Chinese Communist Party on Dec. 1, Huang gave answers some lawmakers said were evasive. Asked repeatedly whether he had any additional affairs with foreign nationals or U.S. citizens beyond Megaspeed executive Alice Huang, the alleged Chinese spy, between 2023 to today, Huang did not directly answer, according to a transcript of the interview released by the committees.
-"I don't believe so," Huang said multiple times in response to a line of questioning from House Foreign Affairs Committee Chairman Brian Mast, R-Fla., according to the transcript.
-Lawmakers from both parties said after Huang appeared before House and Senate committees in December that they remain deeply dissatisfied with the CEO's avowed lack of knowledge about the alleged smuggling of Nvidia chips by Megaspeed into China.
-A spokesman for Nvidia said Huang's comments across closed-door testimonies did not contradict each other.
-"Jensen Huang's HFAC testimony that he did not have other affairs with foreign nationals after 2023 is accurate," John Rizzo, a Nvidia spokesperson, said in a statement for this story. "None of his congressional testimony contradicts that."
-Democratic Rep. Jim Himes, D-Conn., the likely incoming chairman of the House Intelligence Committee, declined to comment when asked about the additional affairs.
-"The Intelligence Committee was under executive session, and we're not allowed to discuss what happens in executive session, and I'm not gonna break the rules of the committee I'm about to chair," Himes told reporters Tuesday.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-    publishedAt: "2026-12-16T07:25:17+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 8,
-  },
-  {
-    id: "the-key-questions-us-commerce-secretary-ea54fecb",
-    title: "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-    titleJa: "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-    summaryJa: "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
-    bodyOriginal: `The key questions US Commerce Secretary Lutnick could face over Nvidia scandal
-- Published
-US Commerce Secretary Howard Lutnick will head to Capitol Hill on Thursday for what is expected to be a gruelling hearing on his department's potentially significant role in the ongoing Nvidia scandal.
-Lutnick's hearing before the Senate's banking committee comes after Nvidia chief executive Jensen Huang answered questions from the same committee earlier this month about his affair with an alleged spy, his security clearance and what he knew about his company's computer chips making their way illegally to China.
-Senators are unlikely to give Lutnick, a close ally of President Donald Trump, an easy time. It is the Commerce Department, after all, that is responsible for carrying out US laws - and controls - on exporting technology.
-So what questions could its leader face?
-1. Why was Megaspeed not blacklisted by the Commerce Department sooner?
-US lawmakers have already repeatedly asked why Singaporean tech firm Megaspeed was not blocked earlier by the Commerce Department from doing business with any US company.
-The department had been investigating Megaspeed since 2024 for suspected violations of US export controls involving its purchase of billions of dollars' worth of Nvidia chips.
-Nvidia decided to stop selling to Megaspeed around the middle of 2025, the company has said.
-But the Commerce Department only decided to blacklist the company recently, after reports revealed that Huang had an extramarital affair with a Megaspeed executive who is suspected of being an intelligence asset for China.
-Senators are likely to press Lutnick on why his department allowed Megaspeed to continue doing business with US companies for so long, and why it seemed to act only after Nvidia was engulfed in scandal.
-2. What did the department know about Nvidia's chips reaching China?
-Since 2022, the US has effectively banned all Chinese entities from buying advanced computer chips from companies in the US.
-Nvidia's chips, which have been crucial to the development of AI models, are among the most sought-after. They can quickly process the huge amounts of data AI technology requires, making them appealing far beyond Silicon Valley.
-Despite the restrictions, Nvidia chips are believed to have been diverted into China through Megaspeed, according to US government lawyers.
-Huang also acknowledged during several rounds of questioning from lawmakers that his company's prized technology had improperly ended up in China. He maintained that he did not know how that happened and largely blamed Nvidia's customers.
-Senators can be expected to press Lutnick on when exactly his department knew that Nvidia's advanced chips were making their way into China.
-If he holds that Commerce Department was unaware of the activity, Lutnick will likely be peppered with questions, as well as pointed comments, about how his agency could have failed to carry out its responsibilities.
-The committee recently wrote to Lutnick and directed his department to preserve all records related to Nvidia and Megaspeed.
-Lutnick will also probably be pressed on what he knew about Nvidia's business with firms in Asia and how he made decisions related to the company.
-3. Did Lutnick's family stand to make any personal gain?
-Lutnick became a billionaire through his previous work as an investment banker. Before becoming commerce secretary, he led investment firm Cantor Fitzgerald.
-He transferred control of the firm to his two sons in 2025, and put his ownership stakes in a trust that will benefit them financially.
-The firm's investments include Nvidia.
-Lawmakers will be able to question Lutnick about the extent of Cantor Fitzgerald's investments in Nvidia, as well as how those investments may have coloured decisions he made as a cabinet member.
-Cantor Fitzgerald has insisted, external that a "substantial majority" of its Nvidia holdings were linked to equity swaps arranged on behalf of its clients.
-Equity swaps are a common way for investors to hedge against potential losses on the stock market, and can also help lower costs for hedge funds and banks.
-Cantor's investment position in Nvidia has decreased since last year only because its clients have decided to reduce their hedge positions, rather than because it decided to sell its holdings, the firm has said.
-Democrats on several congressional committees are already looking into, external Cantor Fitzgerald's operations given its direct ties to Lutnick and have demanded the firm hand over records to help their investigations.
-4. Is Lutnick ultimately responsible?
-Most of the toughest questions will revolve around who in his department is responsible for keeping vital US technology out of the hands of adversaries.
-Nvidia was doing business with Megaspeed throughout Lutnick's tenure as secretary. Senators can be expected to ask how much power he had to intervene if and when any wrongdoing was suspected.
-"It looks like... all roads lead to Lutnick, but I'll entertain any meaningful discussion where somebody made a bad decision," a Republican member of the Senate Banking Committee, Thom Tillis, said on Sunday on NBC's Meet the Press, external.
-He described powerful US chips ending up in China as one of several "lapses" at the Commerce Department under Lutnick's leadership.
-"The problem I have with Commerce and Lutnick is it seems to be a series of bad decisions," he said. "And that's what we have to get to this week."
-The BBC has contacted the Commerce Department for comment.
-- Published4 days ago
-- Published1 December`,
-    bodyJa: `The key questions US Commerce Secretary Lutnick could face over Nvidia scandal
-- Published
-US Commerce Secretary Howard Lutnick will head to Capitol Hill on Thursday for what is expected to be a gruelling hearing on his department's potentially significant role in the ongoing Nvidia scandal.
-Lutnick's hearing before the Senate's banking committee comes after Nvidia chief executive Jensen Huang answered questions from the same committee earlier this month about his affair with an alleged spy, his security clearance and what he knew about his company's computer chips making their way illegally to China.
-Senators are unlikely to give Lutnick, a close ally of President Donald Trump, an easy time. It is the Commerce Department, after all, that is responsible for carrying out US laws - and controls - on exporting technology.
-So what questions could its leader face?
-1. Why was Megaspeed not blacklisted by the Commerce Department sooner?
-US lawmakers have already repeatedly asked why Singaporean tech firm Megaspeed was not blocked earlier by the Commerce Department from doing business with any US company.
-The department had been investigating Megaspeed since 2024 for suspected violations of US export controls involving its purchase of billions of dollars' worth of Nvidia chips.
-Nvidia decided to stop selling to Megaspeed around the middle of 2025, the company has said.
-But the Commerce Department only decided to blacklist the company recently, after reports revealed that Huang had an extramarital affair with a Megaspeed executive who is suspected of being an intelligence asset for China.
-Senators are likely to press Lutnick on why his department allowed Megaspeed to continue doing business with US companies for so long, and why it seemed to act only after Nvidia was engulfed in scandal.
-2. What did the department know about Nvidia's chips reaching China?
-Since 2022, the US has effectively banned all Chinese entities from buying advanced computer chips from companies in the US.
-Nvidia's chips, which have been crucial to the development of AI models, are among the most sought-after. They can quickly process the huge amounts of data AI technology requires, making them appealing far beyond Silicon Valley.
-Despite the restrictions, Nvidia chips are believed to have been diverted into China through Megaspeed, according to US government lawyers.
-Huang also acknowledged during several rounds of questioning from lawmakers that his company's prized technology had improperly ended up in China. He maintained that he did not know how that happened and largely blamed Nvidia's customers.
-Senators can be expected to press Lutnick on when exactly his department knew that Nvidia's advanced chips were making their way into China.
-If he holds that Commerce Department was unaware of the activity, Lutnick will likely be peppered with questions, as well as pointed comments, about how his agency could have failed to carry out its responsibilities.
-The committee recently wrote to Lutnick and directed his department to preserve all records related to Nvidia and Megaspeed.
-Lutnick will also probably be pressed on what he knew about Nvidia's business with firms in Asia and how he made decisions related to the company.
-3. Did Lutnick's family stand to make any personal gain?
-Lutnick became a billionaire through his previous work as an investment banker. Before becoming commerce secretary, he led investment firm Cantor Fitzgerald.
-He transferred control of the firm to his two sons in 2025, and put his ownership stakes in a trust that will benefit them financially.
-The firm's investments include Nvidia.
-Lawmakers will be able to question Lutnick about the extent of Cantor Fitzgerald's investments in Nvidia, as well as how those investments may have coloured decisions he made as a cabinet member.
-Cantor Fitzgerald has insisted, external that a "substantial majority" of its Nvidia holdings were linked to equity swaps arranged on behalf of its clients.
-Equity swaps are a common way for investors to hedge against potential losses on the stock market, and can also help lower costs for hedge funds and banks.
-Cantor's investment position in Nvidia has decreased since last year only because its clients have decided to reduce their hedge positions, rather than because it decided to sell its holdings, the firm has said.
-Democrats on several congressional committees are already looking into, external Cantor Fitzgerald's operations given its direct ties to Lutnick and have demanded the firm hand over records to help their investigations.
-4. Is Lutnick ultimately responsible?
-Most of the toughest questions will revolve around who in his department is responsible for keeping vital US technology out of the hands of adversaries.
-Nvidia was doing business with Megaspeed throughout Lutnick's tenure as secretary. Senators can be expected to ask how much power he had to intervene if and when any wrongdoing was suspected.
-"It looks like... all roads lead to Lutnick, but I'll entertain any meaningful discussion where somebody made a bad decision," a Republican member of the Senate Banking Committee, Thom Tillis, said on Sunday on NBC's Meet the Press, external.
-He described powerful US chips ending up in China as one of several "lapses" at the Commerce Department under Lutnick's leadership.
-"The problem I have with Commerce and Lutnick is it seems to be a series of bad decisions," he said. "And that's what we have to get to this week."
-The BBC has contacted the Commerce Department for comment.
-- Published4 days ago
-- Published1 December`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-16T05:55:59+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
-    readTime: 10,
-  },
-  {
-    id: "kourtney-kardashian-barker-s-lemme-suppl-7dc2adaa",
-    title: "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-    titleJa: "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-    summaryJa: "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
-    bodyOriginal: `Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal
-- Published
-Kourtney Kardashian Barker's Lemme vitamin and supplement brand is being bought by German rival the Quality Group (TQG).
-The financial details of the deal have not been disclosed publicly, but according to Women's Wear Daily, it is valued at around $1bn (£780m).
-Lemme was co-founded by reality TV personality and businesswoman Kardashian Barker in 2022 with public relations executive Simon Huck and entrepreneur Nir Liberboim.
-Its products include probiotic, melatonin gummies and dietary supplements aimed at the women's wellness market.
-The firm has grown rapidly since it was launched just over four years ago, helped by Kardashian Barker's celebrity status boosting its profile.
-Like her younger sisters Kim and Khloé, Kardashian Barker is hugely popular on social media, with more than than 200 million followers on Instagram alone.
-Lemme promotes itself as a science-backed brand, highlighting its advisory team and chief medical officer, Dr Kathleen Valenton, to counter scepticism around celebrity-endorsed supplements.
-It said that, with strong sales at retailers like Target and Ulta Beauty, it expected its annual revenue to top $250m this year.
-"Lemme has built an exceptional brand with strong consumer loyalty and impressive growth," said TQG chief executive Heikki Takala.
-Under the deal, all three co-founders will remain involved in the business, with Kardashian Barker continuing to lead creative development and product innovation, while Huck and Liberboim will stay on as co-CEOs.
-TQG develops and markets supplements through a number of brands, including ESN, More Nutrition and RAW Nutrition.
-Headquartered in Germany, it employs more than 1,600 people and generated over $1.9bn of revenue in the year ending October 2026, according to a release announcing the deal.
-The company is backed by funds advised by investment firm CVC.`,
-    bodyJa: `Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal
-- Published
-Kourtney Kardashian Barker's Lemme vitamin and supplement brand is being bought by German rival the Quality Group (TQG).
-The financial details of the deal have not been disclosed publicly, but according to Women's Wear Daily, it is valued at around $1bn (£780m).
-Lemme was co-founded by reality TV personality and businesswoman Kardashian Barker in 2022 with public relations executive Simon Huck and entrepreneur Nir Liberboim.
-Its products include probiotic, melatonin gummies and dietary supplements aimed at the women's wellness market.
-The firm has grown rapidly since it was launched just over four years ago, helped by Kardashian Barker's celebrity status boosting its profile.
-Like her younger sisters Kim and Khloé, Kardashian Barker is hugely popular on social media, with more than than 200 million followers on Instagram alone.
-Lemme promotes itself as a science-backed brand, highlighting its advisory team and chief medical officer, Dr Kathleen Valenton, to counter scepticism around celebrity-endorsed supplements.
-It said that, with strong sales at retailers like Target and Ulta Beauty, it expected its annual revenue to top $250m this year.
-"Lemme has built an exceptional brand with strong consumer loyalty and impressive growth," said TQG chief executive Heikki Takala.
-Under the deal, all three co-founders will remain involved in the business, with Kardashian Barker continuing to lead creative development and product innovation, while Huck and Liberboim will stay on as co-CEOs.
-TQG develops and markets supplements through a number of brands, including ESN, More Nutrition and RAW Nutrition.
-Headquartered in Germany, it employs more than 1,600 people and generated over $1.9bn of revenue in the year ending October 2026, according to a release announcing the deal.
-The company is backed by funds advised by investment firm CVC.`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-16T03:00:46+00:00",
-    category: "マクロ経済",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0b2/live/a351f390-f921-11f1-8195-9b194497d3ab.jpg",
-    readTime: 5,
   },
 ];
 
