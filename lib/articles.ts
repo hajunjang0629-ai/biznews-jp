@@ -15,6 +15,424 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: "romania-accuses-russia-of-attacking-thre-73dd59f0",
+    title: "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+    titleJa: "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+    summaryJa: "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+    bodyOriginal: `Romania accuses Russia of attacking three cargo ships in Nato country's waters
+- Published
+Russia is to blame for Friday's drone attacks on three cargo ships off the coast of Romania, the Nato country's president has said amid growing concern across Europe over Russian attacks against countries backing Ukraine.
+In a statement on Saturday, President Nicușor Dan said that, based on their flight paths, there "is no doubt" that the drones responsible were launched from Crimea, the Ukrainian peninsula Russia occupied in 2014.
+Russia - which launched a full-scale invasion of its neighbour in February 2022 - has denied targeting merchant shipping in the area.
+Romanian officials said Friday's attack on the cargo ships in the western Black Sea, close to the border with Ukraine, came in three waves - one in the morning and two more in the afternoon.
+Ukraine strikes Russian bridge to Crimea, Russia says
+- Published11 hours ago
+Russia accused of using AI to lure foreigners into Ukraine war
+- Published2 days ago
+According to reports, the Turkish captain of one of the ships is still missing at sea. The first engineer reported seeing him jump overboard, to escape a blaze.
+The Black Sea is now the deadliest shipping route in the world, outstripping the risks seafarers face in the Strait of Hormuz, according to the Financial Times, external. The route is an important lifeline for Ukraine grain and other exports.
+Dozens of sailors have been killed in the Black Sea and Sea of Azov this year, external, compared to 24 confirmed fatalities in the Strait, a report from the International Maritime Organization said in September.
+Eighteen cargo ships have been struck in the past 10 weeks along the shipping route off the coasts of Romania and Bulgaria, both Nato member countries.
+"All these incidents come within the context of Russia's war of aggression against Ukraine," Dan said.
+"We cannot fail to observe and condemn the fact that the frequency of these events has been increasing significantly since the summer of this year," he added.
+Later on Saturday, a Romanian F-16 warplane shot down a drone in the country's airspace over the Black Sea, the defence ministry said. Romania, which shares a 614-km (381-mile) land border with Ukraine, began shooting down drones that entered its territory earlier this year.
+The Romanian secret service also said that this week alone they had foiled several Kremlin plots against weapons factories and military airbases.
+Dan said Romania was in "permanent contact" with Nato at both political and military levels as it confronts these attacks in its waters.
+Ukraine has repeatedly accused Moscow of attacking cargo ships in the region, while Russia has said it is targeting vessels delivering weapons and dual-use cargo to Ukrainian ports.
+Russia has been accused of being behind a recent increase in sabotage attempts and cyber-attacks against defence-related and infrastructure facilities across Europe.
+In September, a man appeared in court accused of planning to "torch" UK drone factories on behalf of Russia's intelligence services in an alleged sabotage plot.
+Germany blamed Russia for a drone attack at Leipzig's airport in August, and Estonia has also accused Moscow of being behind an attempted arson attack at a drone factory in November.
+Earlier this month UK Prime Minister Andy Burnham said it was "almost certain" that Russia had been behind a cyber-attack on Britain's energy sector in June.
+Britain has since sanctioned what is known as Centre 16, a Russian intelligence (FSB) unit which it believes was behind the attack.
+The same FSB unit is believed by the UK and EU to have been behind an offensive cyber-operation against Poland's energy grid in December 2025.
+Had that attack been successful, it could have left some 500,000 Poles without electricity in the middle of winter, according to the UK government.
+Hybrid warfare or hybrid attacks are loose terms which tend to describe non-military methods, for example cyberattacks, sabotage or misinformation, designed to exert pressure and destabilise an adversary.
+These are quite often employed using proxies, but Russia always denies involvement in such attacks despite growing evidence to the contrary.
+EU president António Costa strongly condemned what he called "Russian drone attacks targeting commercial vessels in Romania's territorial waters".
+Posting on X, Costa said "these reckless actions pose a serious threat to maritime security and freedom".
+He stressed that EU leaders had "made clear that Russia must agree to safe passage for civilian vessels in the Black Sea".
+On Friday, foreign ministers from eight countries - including the UK, France and Germany - called for an immediate ceasefire against marine traffic in the Black Sea carrying grain exports and agreed to co-ordinate closely to ensure "that vital agricultural products reach global markets".
+The Kremlin has previously rejected calls by European nations and the US for a naval ceasefire in the region, also blaming Ukraine for attacking Russian merchant ships there.
+Additional reporting by Nick Thorpe
+Related topics
+- Published2 days ago`,
+    bodyJa: `Romania accuses Russia of attacking three cargo ships in Nato country's waters
+- Published
+Russia is to blame for Friday's drone attacks on three cargo ships off the coast of Romania, the Nato country's president has said amid growing concern across Europe over Russian attacks against countries backing Ukraine.
+In a statement on Saturday, President Nicușor Dan said that, based on their flight paths, there "is no doubt" that the drones responsible were launched from Crimea, the Ukrainian peninsula Russia occupied in 2014.
+Russia - which launched a full-scale invasion of its neighbour in February 2022 - has denied targeting merchant shipping in the area.
+Romanian officials said Friday's attack on the cargo ships in the western Black Sea, close to the border with Ukraine, came in three waves - one in the morning and two more in the afternoon.
+Ukraine strikes Russian bridge to Crimea, Russia says
+- Published11 hours ago
+Russia accused of using AI to lure foreigners into Ukraine war
+- Published2 days ago
+According to reports, the Turkish captain of one of the ships is still missing at sea. The first engineer reported seeing him jump overboard, to escape a blaze.
+The Black Sea is now the deadliest shipping route in the world, outstripping the risks seafarers face in the Strait of Hormuz, according to the Financial Times, external. The route is an important lifeline for Ukraine grain and other exports.
+Dozens of sailors have been killed in the Black Sea and Sea of Azov this year, external, compared to 24 confirmed fatalities in the Strait, a report from the International Maritime Organization said in September.
+Eighteen cargo ships have been struck in the past 10 weeks along the shipping route off the coasts of Romania and Bulgaria, both Nato member countries.
+"All these incidents come within the context of Russia's war of aggression against Ukraine," Dan said.
+"We cannot fail to observe and condemn the fact that the frequency of these events has been increasing significantly since the summer of this year," he added.
+Later on Saturday, a Romanian F-16 warplane shot down a drone in the country's airspace over the Black Sea, the defence ministry said. Romania, which shares a 614-km (381-mile) land border with Ukraine, began shooting down drones that entered its territory earlier this year.
+The Romanian secret service also said that this week alone they had foiled several Kremlin plots against weapons factories and military airbases.
+Dan said Romania was in "permanent contact" with Nato at both political and military levels as it confronts these attacks in its waters.
+Ukraine has repeatedly accused Moscow of attacking cargo ships in the region, while Russia has said it is targeting vessels delivering weapons and dual-use cargo to Ukrainian ports.
+Russia has been accused of being behind a recent increase in sabotage attempts and cyber-attacks against defence-related and infrastructure facilities across Europe.
+In September, a man appeared in court accused of planning to "torch" UK drone factories on behalf of Russia's intelligence services in an alleged sabotage plot.
+Germany blamed Russia for a drone attack at Leipzig's airport in August, and Estonia has also accused Moscow of being behind an attempted arson attack at a drone factory in November.
+Earlier this month UK Prime Minister Andy Burnham said it was "almost certain" that Russia had been behind a cyber-attack on Britain's energy sector in June.
+Britain has since sanctioned what is known as Centre 16, a Russian intelligence (FSB) unit which it believes was behind the attack.
+The same FSB unit is believed by the UK and EU to have been behind an offensive cyber-operation against Poland's energy grid in December 2025.
+Had that attack been successful, it could have left some 500,000 Poles without electricity in the middle of winter, according to the UK government.
+Hybrid warfare or hybrid attacks are loose terms which tend to describe non-military methods, for example cyberattacks, sabotage or misinformation, designed to exert pressure and destabilise an adversary.
+These are quite often employed using proxies, but Russia always denies involvement in such attacks despite growing evidence to the contrary.
+EU president António Costa strongly condemned what he called "Russian drone attacks targeting commercial vessels in Romania's territorial waters".
+Posting on X, Costa said "these reckless actions pose a serious threat to maritime security and freedom".
+He stressed that EU leaders had "made clear that Russia must agree to safe passage for civilian vessels in the Black Sea".
+On Friday, foreign ministers from eight countries - including the UK, France and Germany - called for an immediate ceasefire against marine traffic in the Black Sea carrying grain exports and agreed to co-ordinate closely to ensure "that vital agricultural products reach global markets".
+The Kremlin has previously rejected calls by European nations and the US for a naval ceasefire in the region, also blaming Ukraine for attacking Russian merchant ships there.
+Additional reporting by Nick Thorpe
+Related topics
+- Published2 days ago`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-19T16:20:25+00:00",
+    category: "エネルギー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
+    readTime: 10,
+  },
+  {
+    id: "ukraine-says-it-has-identified-suspect-i-f3310ff6",
+    title: "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+    titleJa: "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+    summaryJa: "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+    bodyOriginal: `Ukraine says it has identified suspect in Kyiv car bomb that killed senior general
+- Published
+Ukraine says it has identified the suspect of a car bomb which killed a top general in the capital Kyiv last week.
+Ukraine's security service SBU said he was a 66-year-old "native of Russia", who had taken the car to Kyiv before the attack and fled the country before the blast.
+The attack, which killed two other senior military officials as well as the car's driver, was part of a Russian "trap", the SBU said.
+"Since the perpetrator is hiding abroad, measures are under way to bring him to justice," the SBU said on Telegram. It has not released the man's name. Russia has not yet responded.
+After the car bomb on 11 December, the Ukrainian president said the suspect was a "retired" military officer with "no connection to the war, but numerous ties to Russia".
+By the time of the attack, the man had already left Ukraine - first to Poland and then to Belarus, Volodymyr Zelensky said on Telegram at the time.
+Brig Gen Serhiy Sirchenko, Lt Col Bogdan Kalyniuk and Maj Viktor Romaniuk were the three military figures killed in the attack.
+The Ukrainian security service is carrying out the investigation alongside the police and city prosecutors.
+The suspect was a native of the Tomsk region of Russia, "who resided in Myrnohrad, Donetsk region, and worked for Russian intelligence agencies", the SBU said, without giving other details. Ukrainian media say he has Russian and Ukrainian citizenship.
+He had brought the car to Ukraine and registered it under his name in the run up to the attack, the SBU said, and later taken it to Kyiv "following instructions from his handler in Russia".
+The secret service said Moscow had created an elaborate trap comprising of personal invitations to a "fictitious international forum dedicated to the defence industry".
+The senior servicemen were lured into the rigged car under the guise of being transferred to the event venue.
+The vehicle had been fitted with an audio monitoring device and a GSM module so that Russian intelligence could track and detonate it remotely.
+Earlier this month, Ukrainian and Polish authorities said they had uncovered a sabotage network preparing a series of attacks against Ukrainian military personnel in Ukraine and the rest of Europe.
+In Russia, several high-ranking military figures have been targeted in the past few years, although Ukraine's security services rarely admit involvement in attacks.
+Russia launched a full-scale invasion of Ukraine in February 2022.`,
+    bodyJa: `Ukraine says it has identified suspect in Kyiv car bomb that killed senior general
+- Published
+Ukraine says it has identified the suspect of a car bomb which killed a top general in the capital Kyiv last week.
+Ukraine's security service SBU said he was a 66-year-old "native of Russia", who had taken the car to Kyiv before the attack and fled the country before the blast.
+The attack, which killed two other senior military officials as well as the car's driver, was part of a Russian "trap", the SBU said.
+"Since the perpetrator is hiding abroad, measures are under way to bring him to justice," the SBU said on Telegram. It has not released the man's name. Russia has not yet responded.
+After the car bomb on 11 December, the Ukrainian president said the suspect was a "retired" military officer with "no connection to the war, but numerous ties to Russia".
+By the time of the attack, the man had already left Ukraine - first to Poland and then to Belarus, Volodymyr Zelensky said on Telegram at the time.
+Brig Gen Serhiy Sirchenko, Lt Col Bogdan Kalyniuk and Maj Viktor Romaniuk were the three military figures killed in the attack.
+The Ukrainian security service is carrying out the investigation alongside the police and city prosecutors.
+The suspect was a native of the Tomsk region of Russia, "who resided in Myrnohrad, Donetsk region, and worked for Russian intelligence agencies", the SBU said, without giving other details. Ukrainian media say he has Russian and Ukrainian citizenship.
+He had brought the car to Ukraine and registered it under his name in the run up to the attack, the SBU said, and later taken it to Kyiv "following instructions from his handler in Russia".
+The secret service said Moscow had created an elaborate trap comprising of personal invitations to a "fictitious international forum dedicated to the defence industry".
+The senior servicemen were lured into the rigged car under the guise of being transferred to the event venue.
+The vehicle had been fitted with an audio monitoring device and a GSM module so that Russian intelligence could track and detonate it remotely.
+Earlier this month, Ukrainian and Polish authorities said they had uncovered a sabotage network preparing a series of attacks against Ukrainian military personnel in Ukraine and the rest of Europe.
+In Russia, several high-ranking military figures have been targeted in the past few years, although Ukraine's security services rarely admit involvement in attacks.
+Russia launched a full-scale invasion of Ukraine in February 2022.`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-19T15:59:59+00:00",
+    category: "自動車",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg",
+    readTime: 6,
+  },
+  {
+    id: "wired-headphones-and-digital-cameras-are-bdfb9500",
+    title: "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.",
+    titleJa: "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.",
+    summaryJa: "78% of Gen Z shoppers want nostalgic, screen-free gifts this holiday. Here’s why we’re returning to retro devices and analog everything.",
+    bodyOriginal: `78% of Gen Z shoppers want nostalgic, screen-free gifts this holiday. Here’s why we’re returning to retro devices and analog everything.`,
+    bodyJa: `78% of Gen Z shoppers want nostalgic, screen-free gifts this holiday. Here’s why we’re returning to retro devices and analog everything.`,
+    source: "MarketWatch",
+    sourceUrl: "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
+    publishedAt: "2026-12-19T15:13:00+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.mktw.net/im-27939126",
+    readTime: 2,
+  },
+  {
+    id: "congress-could-take-another-crack-at-imp-73db374b",
+    title: "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
+    titleJa: "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
+    summaryJa: "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.",
+    bodyOriginal: `A fresh round of changes aimed at improving the nation's retirement savings system could be on the agenda in the next session of Congress.
+With Democrats poised to take control of both the House and Senate in January, two longtime backers of retirement savings legislation are in line to lead the tax-writing committees that would consider many of the proposals: Rep. Richard Neal, D-Mass., will chair the House Ways and Means Committee, and Sen. Ron Wyden, D-Ore., is expected to be chairman of the Senate Finance Committee.
+Retirement savings policy is an area that historically has drawn bipartisan support. Two sweeping pieces of retirement savings legislation enacted in recent years — the Secure Act of 2019 and Secure 2.0 in 2022 — passed with overwhelming support from both parties.
+Among other things, the laws raised the age at which retirees must begin taking required minimum distributions from retirement accounts, expanded access to workplace retirement plans for part-time workers and boosted catch-up contribution limits for certain older savers.
+Ryan Carey, a spokesman for Wyden, said the senator is "hopeful and optimistic that Democrats and Republicans can work together on another package of retirement savings policies in the coming Congress."
+The timing is right to start thinking about the next iteration of changes that are necessary for the system.Shai AkabasSenior vice president of economic policy and chief economist for the Bipartisan Policy Center
+Enough time has passed to evaluate what Secure 2.0 accomplished and where gaps remain, said Shai Akabas, senior vice president of economic policy and chief economist for the Bipartisan Policy Center, a think tank.
+"The timing is right to start thinking about the next iteration of changes that are necessary for the system," Akabas said.
+While the legislative timeline and the scope of a possible Secure 3.0 remain uncertain, here's a look at a few of the key proposals that could be part of it.
+Improving access to retirement savings plans is a top goal
+To retirement policy experts, one of the biggest shortcomings of the U.S. retirement savings system is access to an employer-sponsored plan.
+Workers are far more likely to save when their employer offers a plan: About 90% of workers with access to a 401(k) or similar plan said they were saving for retirement, compared with 53% of workers whose employers didn't offer one, according to a Transamerica Center for Retirement Studies report released in October.
+Some of the changes brought about by the original Secure Act and Secure 2.0 were aimed at improving access to retirement savings plans. Yet as of March about 35 million private-sector workers — 28% — still lacked access to a plan through their jobs, according to the Bureau of Labor Statistics, down from 32% in 2018.
+Other research puts that figure much higher: An estimated 55 million private-sector workers didn't have access to an employer plan as of December 2024, according to a September analysis of Census Bureau data by the Economic Innovation Group, a think tank.
+Secure 2.0 generally required newly created 401(k) and 403(b) plans to automatically enroll new employees. However, companies aren't required to create those plans in the first place. Experts say Congress could do more to address that coverage gap.
+"If you want to improve access, there are two ways you can do it. You can either ask employers to facilitate [individual retirement account] contributions, or you can ask employers to open a plan," said Fiona Greig, global head of policy and research at Vanguard, which released a paper in November detailing what the mutual fund giant would like to see in any new round of retirement legislation.
+"If you work for a company that does not offer a plan, or you work for a company that has a plan for which you are not eligible, we are recommending that the [company] facilitate payroll deductions into an IRA for those workers," Greig said.
+Interest in auto-enrollment in IRAs
+There's a precedent for that idea: Seventeen state legislatures have adopted so-called auto-IRA programs, which generally require all but the smallest employers to either offer a 401(k) or facilitate enrolling their workers in IRAs — typically the Roth version — through payroll deductions.
+Neal, the next Ways and Means chairman, who was also an architect of both Secure laws, has introduced versions of auto-IRA legislation for nearly two decades. Some experts say they hope it is revived in the next Congress.
+"We would love to see [either] that exact bill or a form of that bill passed under a Secure 3.0 package," said Will Hansen, chief government affairs officer of the American Retirement Association, a trade group for retirement plan professionals. He is also executive director of the Plan Sponsor Council of America, which is part of the association.
+President Donald Trump also addressed the issue in an April executive order, asking the Treasury Department to develop legislative recommendations to expand access for workers without a retirement plan through their jobs. Trump's order also directed the agency to set up a website by Jan. 1 to help those workers find low-cost IRAs that accept the federal Saver's Match — a Secure 2.0 creation intended to bolster retirement savings among lower- and moderate-income workers.
+"I think that is a step in the right direction, but there's a lot more that can only be done legislatively, and so we're awaiting [Treasury's] legislative recommendations," Akabas said.
+The agency did not respond to a CNBC email asking for a timeline.
+A bipartisan bill currently in both the House and Senate, called the Retirement Savings for Americans Act, takes a different route to expanding coverage. It would establish a federally administered retirement savings program for workers who lack access to a workplace retirement plan, including independent contractors. It would feature auto-enrollment and government contributions for qualifying workers.
+Current bipartisan bills may be reintroduced
+Other bipartisan measures, a sampling of which are below, in the current Congress may also offer clues about what a third Secure Act could include. Of course, they all would need to be reintroduced once the next Congress convenes.
+- The Helping Young Americans Save for Retirement Act would lower the age at which employers must allow eligible workers to participate in 401(k) plans from 21 to 18 years old.
+- The Retirement Rollover Flexibility Act would allow savers to roll money from eligible Roth IRAs into Roth accounts in workplace retirement plans — something generally prohibited under current law.
+- The Auto Reenroll Act of 2025 would make it easier for employers to periodically automatically re-enroll workers who previously opted out of their workplace retirement plan. Workers could still opt out again.
+- The Emergency Savings Enhancement Act would build on a Secure 2.0 provision that allows employers to offer emergency savings accounts linked to retirement plans. The bill would double the contribution limit to $5,000 from $2,500 and would broaden employee eligibility.
+- The Charity Parity Act would allow individuals age 70½ or older to make qualified charitable distributions directly from 401(k)s. Currently, such tax-free distributions, which can count toward required minimum distributions, are only allowed from IRAs.
+"Private-sector retirement security policy has traditionally been a very bipartisan area for federal policymakers, and I think it continues to be so," Akabas said. "In this era of divided government, there will be a desire from both parties to look for places where they can get easy wins, and this is as ripe as any."`,
+    bodyJa: `A fresh round of changes aimed at improving the nation's retirement savings system could be on the agenda in the next session of Congress.
+With Democrats poised to take control of both the House and Senate in January, two longtime backers of retirement savings legislation are in line to lead the tax-writing committees that would consider many of the proposals: Rep. Richard Neal, D-Mass., will chair the House Ways and Means Committee, and Sen. Ron Wyden, D-Ore., is expected to be chairman of the Senate Finance Committee.
+Retirement savings policy is an area that historically has drawn bipartisan support. Two sweeping pieces of retirement savings legislation enacted in recent years — the Secure Act of 2019 and Secure 2.0 in 2022 — passed with overwhelming support from both parties.
+Among other things, the laws raised the age at which retirees must begin taking required minimum distributions from retirement accounts, expanded access to workplace retirement plans for part-time workers and boosted catch-up contribution limits for certain older savers.
+Ryan Carey, a spokesman for Wyden, said the senator is "hopeful and optimistic that Democrats and Republicans can work together on another package of retirement savings policies in the coming Congress."
+The timing is right to start thinking about the next iteration of changes that are necessary for the system.Shai AkabasSenior vice president of economic policy and chief economist for the Bipartisan Policy Center
+Enough time has passed to evaluate what Secure 2.0 accomplished and where gaps remain, said Shai Akabas, senior vice president of economic policy and chief economist for the Bipartisan Policy Center, a think tank.
+"The timing is right to start thinking about the next iteration of changes that are necessary for the system," Akabas said.
+While the legislative timeline and the scope of a possible Secure 3.0 remain uncertain, here's a look at a few of the key proposals that could be part of it.
+Improving access to retirement savings plans is a top goal
+To retirement policy experts, one of the biggest shortcomings of the U.S. retirement savings system is access to an employer-sponsored plan.
+Workers are far more likely to save when their employer offers a plan: About 90% of workers with access to a 401(k) or similar plan said they were saving for retirement, compared with 53% of workers whose employers didn't offer one, according to a Transamerica Center for Retirement Studies report released in October.
+Some of the changes brought about by the original Secure Act and Secure 2.0 were aimed at improving access to retirement savings plans. Yet as of March about 35 million private-sector workers — 28% — still lacked access to a plan through their jobs, according to the Bureau of Labor Statistics, down from 32% in 2018.
+Other research puts that figure much higher: An estimated 55 million private-sector workers didn't have access to an employer plan as of December 2024, according to a September analysis of Census Bureau data by the Economic Innovation Group, a think tank.
+Secure 2.0 generally required newly created 401(k) and 403(b) plans to automatically enroll new employees. However, companies aren't required to create those plans in the first place. Experts say Congress could do more to address that coverage gap.
+"If you want to improve access, there are two ways you can do it. You can either ask employers to facilitate [individual retirement account] contributions, or you can ask employers to open a plan," said Fiona Greig, global head of policy and research at Vanguard, which released a paper in November detailing what the mutual fund giant would like to see in any new round of retirement legislation.
+"If you work for a company that does not offer a plan, or you work for a company that has a plan for which you are not eligible, we are recommending that the [company] facilitate payroll deductions into an IRA for those workers," Greig said.
+Interest in auto-enrollment in IRAs
+There's a precedent for that idea: Seventeen state legislatures have adopted so-called auto-IRA programs, which generally require all but the smallest employers to either offer a 401(k) or facilitate enrolling their workers in IRAs — typically the Roth version — through payroll deductions.
+Neal, the next Ways and Means chairman, who was also an architect of both Secure laws, has introduced versions of auto-IRA legislation for nearly two decades. Some experts say they hope it is revived in the next Congress.
+"We would love to see [either] that exact bill or a form of that bill passed under a Secure 3.0 package," said Will Hansen, chief government affairs officer of the American Retirement Association, a trade group for retirement plan professionals. He is also executive director of the Plan Sponsor Council of America, which is part of the association.
+President Donald Trump also addressed the issue in an April executive order, asking the Treasury Department to develop legislative recommendations to expand access for workers without a retirement plan through their jobs. Trump's order also directed the agency to set up a website by Jan. 1 to help those workers find low-cost IRAs that accept the federal Saver's Match — a Secure 2.0 creation intended to bolster retirement savings among lower- and moderate-income workers.
+"I think that is a step in the right direction, but there's a lot more that can only be done legislatively, and so we're awaiting [Treasury's] legislative recommendations," Akabas said.
+The agency did not respond to a CNBC email asking for a timeline.
+A bipartisan bill currently in both the House and Senate, called the Retirement Savings for Americans Act, takes a different route to expanding coverage. It would establish a federally administered retirement savings program for workers who lack access to a workplace retirement plan, including independent contractors. It would feature auto-enrollment and government contributions for qualifying workers.
+Current bipartisan bills may be reintroduced
+Other bipartisan measures, a sampling of which are below, in the current Congress may also offer clues about what a third Secure Act could include. Of course, they all would need to be reintroduced once the next Congress convenes.
+- The Helping Young Americans Save for Retirement Act would lower the age at which employers must allow eligible workers to participate in 401(k) plans from 21 to 18 years old.
+- The Retirement Rollover Flexibility Act would allow savers to roll money from eligible Roth IRAs into Roth accounts in workplace retirement plans — something generally prohibited under current law.
+- The Auto Reenroll Act of 2025 would make it easier for employers to periodically automatically re-enroll workers who previously opted out of their workplace retirement plan. Workers could still opt out again.
+- The Emergency Savings Enhancement Act would build on a Secure 2.0 provision that allows employers to offer emergency savings accounts linked to retirement plans. The bill would double the contribution limit to $5,000 from $2,500 and would broaden employee eligibility.
+- The Charity Parity Act would allow individuals age 70½ or older to make qualified charitable distributions directly from 401(k)s. Currently, such tax-free distributions, which can count toward required minimum distributions, are only allowed from IRAs.
+"Private-sector retirement security policy has traditionally been a very bipartisan area for federal policymakers, and I think it continues to be so," Akabas said. "In this era of divided government, there will be a desire from both parties to look for places where they can get easy wins, and this is as ripe as any."`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
+    publishedAt: "2026-12-19T14:30:01+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "sydney-to-host-william-s-environmental-e-1ace05c7",
+    title: "Sydney to host William's environmental Earthshot Prize in 2027",
+    titleJa: "Sydney to host William's environmental Earthshot Prize in 2027",
+    summaryJa: "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+    bodyOriginal: `Sydney to host William's environmental Earthshot Prize in 2027
+- Published
+The Australian city of Sydney has been picked to host next year's Earthshot Prize, the Prince of Wales's award for environmental innovations.
+It will be the first time the prize, which was founded by Prince William in 2020 and gives a million pounds to five projects each year, will be hosted in the Pacific region.
+The prince said he was "delighted" by the choice of host, adding: "The region is on the frontline of so many of the challenges our planet faces, yet from Indigenous rangers protecting ancient deserts to communities reviving entire ocean ecosystems, people are rising to meet them."
+This year's prize-giving ceremony was hosted by Mumbai, India in November.
+Among this year's winners was a project protecting marine wildlife in the waters around the small Pacific island nation of Niue.
+Prince William announced next year's host city in a short film featuring a number of well-known Australians.
+"I am utterly thrilled that you are coming to my home country," singer Kylie Minogue can be seen telling the prince. She previously performed at the Earthshot Prize Award Ceremony in Rio de Janeiro in 2025.
+"There have been so many amazing climate solutions and innovations coming out of Australia, we are world leaders," said actress Cate Blanchett. "How wonderful the prize is coming home."
+News that Earthshot Prize was heading next to Australia was perhaps one of the worst-kept royal secrets after Prince William was heard telling guests in Mumbai: "Big year next year, Australia!"
+There is speculation that his attendance at the award ceremony, likely to be towards the end of next year, could form part of an official trip to Australia.
+The Prince and Princess of Wales last visited Australia in 2014 with their eldest son, Prince George, who was then eight months old. The royal couple have not yet taken all three of their children on an overseas royal tour.
+It is understood a final decision has not yet been made on an official visit.
+Catherine travelled with Prince William to Mumbai for the 2026 Earthshot Prize – the first time she had joined her husband on a visit outside the UK since undergoing treatment for cancer.
+Although based in Australia, the award will celebrate work being done across the region.
+As well as the project in Niue, another Pacific region project to have previously won the prize was a network of indigenous women who were combining traditional knowledge and digital technology at the Great Barrier Reef.
+The Earthshot Prize is aimed at giving budding environmental projects the funding to develop and scale up.
+Five million-pound prizes are handed out each year in five different categories, from ocean revival to climate action, inspired by the UN's sustainable development goals.
+Previous host cities of the Earthshot Prize have included London, Boston, Singapore and Cape Town.
+- Published17 November
+- Published17 November
+- Published22 October`,
+    bodyJa: `Sydney to host William's environmental Earthshot Prize in 2027
+- Published
+The Australian city of Sydney has been picked to host next year's Earthshot Prize, the Prince of Wales's award for environmental innovations.
+It will be the first time the prize, which was founded by Prince William in 2020 and gives a million pounds to five projects each year, will be hosted in the Pacific region.
+The prince said he was "delighted" by the choice of host, adding: "The region is on the frontline of so many of the challenges our planet faces, yet from Indigenous rangers protecting ancient deserts to communities reviving entire ocean ecosystems, people are rising to meet them."
+This year's prize-giving ceremony was hosted by Mumbai, India in November.
+Among this year's winners was a project protecting marine wildlife in the waters around the small Pacific island nation of Niue.
+Prince William announced next year's host city in a short film featuring a number of well-known Australians.
+"I am utterly thrilled that you are coming to my home country," singer Kylie Minogue can be seen telling the prince. She previously performed at the Earthshot Prize Award Ceremony in Rio de Janeiro in 2025.
+"There have been so many amazing climate solutions and innovations coming out of Australia, we are world leaders," said actress Cate Blanchett. "How wonderful the prize is coming home."
+News that Earthshot Prize was heading next to Australia was perhaps one of the worst-kept royal secrets after Prince William was heard telling guests in Mumbai: "Big year next year, Australia!"
+There is speculation that his attendance at the award ceremony, likely to be towards the end of next year, could form part of an official trip to Australia.
+The Prince and Princess of Wales last visited Australia in 2014 with their eldest son, Prince George, who was then eight months old. The royal couple have not yet taken all three of their children on an overseas royal tour.
+It is understood a final decision has not yet been made on an official visit.
+Catherine travelled with Prince William to Mumbai for the 2026 Earthshot Prize – the first time she had joined her husband on a visit outside the UK since undergoing treatment for cancer.
+Although based in Australia, the award will celebrate work being done across the region.
+As well as the project in Niue, another Pacific region project to have previously won the prize was a network of indigenous women who were combining traditional knowledge and digital technology at the Great Barrier Reef.
+The Earthshot Prize is aimed at giving budding environmental projects the funding to develop and scale up.
+Five million-pound prizes are handed out each year in five different categories, from ocean revival to climate action, inspired by the UN's sustainable development goals.
+Previous host cities of the Earthshot Prize have included London, Boston, Singapore and Cape Town.
+- Published17 November
+- Published17 November
+- Published22 October`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-19T13:01:23+00:00",
+    category: "貿易",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68f9/live/c6b55a90-fb77-11f1-83aa-1be806eb3ef7.jpg",
+    readTime: 7,
+  },
+  {
+    id: "democrats-disagree-on-how-urgently-to-pu-59bdce8c",
+    title: "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
+    titleJa: "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
+    summaryJa: "A recent CNBC survey shows policy gaps between voters who identify with the Democratic Socialists of America and other Democrats.",
+    bodyOriginal: `Voters aligned with the Democratic Socialists of America differ sharply from other Democrats on the urgency of several policy priorities, like Medicare for All, taxing billionaires, abolishing ICE and raising the federal minimum wage, according to new polling data from CNBC's All-America Economic Survey.
+The disparities could complicate the job of presumptive House Speaker Hakeem Jeffries, who is expected to take the helm on Jan. 3 with the largest Democratic majority in decades, while contending with a vocal progressive minority seeking to push the party to the left.
+"There are a lot of gaps here between the DSA and the non-DSA," said Jay Campbell, partner at Hart Research Associates, the Democratic pollster for the survey. "The far left Democrats are emboldened, and they are speaking of high expectations."
+The survey was conducted Dec. 4 through Dec. 8 and captured responses from 217 voters who identified with the DSA, and 211 who were non-DSA Democrats.
+Sixty-five percent of DSA-aligned Democrats said Medicare for All was a "crucial" priority in the survey, compared to only 33% of non-DSA Democrats. Fifty-five percent of DSA-aligned Democrats polled said raising corporate taxes was a "crucial" priority for Democrats and 58% said the same of taxing billionaires. Among non-DSA Democrats, just 33% identified raising corporate taxes as crucial and 41% said the same of taxing billionaires.
+Similar gaps emerged on other Democratic priorities. Fifty-one percent of DSA-aligned respondents said raising the federal minimum wage to at least $15 an hour was crucial, compared to just 34% of non-DSA Democrats. Fifty-eight percent of DSA Democrats said abolishing Immigration and Customs Enforcement was crucial, while just 33% of other Democrats said the same.
+The survey also shows areas of broad agreement among Democrats when considering those who ranked key issues as either "crucial" or "major" priorities.
+The gap between DSA-aligned Democrats and other Democrats shrinks to single digits on corporate taxes and to 13 percentage points on raising the federal minimum wage. There's broad agreement on ending the war in Iran, lowering prices and removing tariffs.
+The gap also narrows on Medicare for All, the DSA group's top priority.
+Ninety-three percent of DSA-affiliated Democrats believe it is a crucial or major issue for the new majority, while 80% of non-DSA Democrats say the same.
+"Non-DSA Democrats do believe in Medicare for all. There's a lot of support for that. It's just not as high a priority for them as...corruption and lowering prices," Campbell said. "The question is how long, how patient will DSA Democrats be."
+Jeffries will face pressure from the left
+Democrats' 260-seat House majority gives Jeffries some cushion. It would take a large group of House progressives to hold up legislative priorities, though anything that does advance out of Congress is subject to a veto from President Donald Trump.
+Jeffries, through a spokesperson, did not respond to a request for comment. But he's vowed since the election to keep an "open-door" policy and focus on consensus issues, like bringing down costs and holding the Trump administration accountable.
+And even before taking the gavel, Jeffries notched a win earlier this week when a group of seven incoming progressive lawmakers who had withheld support for his speakership — five of whom are DSA members — reversed their position and endorsed him.
+But maintaining that support as Democrats begin advancing legislation could be difficult.
+Jeffries has publicly said that within their first year in power Democrats would work to raise the minimum wage and cut funding for ICE. But his plans on healthcare differ from some progressives in the caucus.
+He's called for reversing Medicaid cuts, restoring enhanced Affordable Care Act tax subsidies that lapsed earlier this year and extending Medicare availability to children. But he's stopped short of endorsing the single-payer system progressives favor.
+Other top Democrats expressed optimism that Jeffries could unite the caucus.
+"I think Speaker Jeffries is going to be viewed as a uniter, somebody who's bringing our caucus together," Rep. Jim McGovern, D-Mass., who will lead the House Rules Committee next year, told CNBC. "We don't have to agree on every single issue amongst all Democrats. The point is that people need to be listened to, respected, and need to be given an opportunity to make their case."`,
+    bodyJa: `Voters aligned with the Democratic Socialists of America differ sharply from other Democrats on the urgency of several policy priorities, like Medicare for All, taxing billionaires, abolishing ICE and raising the federal minimum wage, according to new polling data from CNBC's All-America Economic Survey.
+The disparities could complicate the job of presumptive House Speaker Hakeem Jeffries, who is expected to take the helm on Jan. 3 with the largest Democratic majority in decades, while contending with a vocal progressive minority seeking to push the party to the left.
+"There are a lot of gaps here between the DSA and the non-DSA," said Jay Campbell, partner at Hart Research Associates, the Democratic pollster for the survey. "The far left Democrats are emboldened, and they are speaking of high expectations."
+The survey was conducted Dec. 4 through Dec. 8 and captured responses from 217 voters who identified with the DSA, and 211 who were non-DSA Democrats.
+Sixty-five percent of DSA-aligned Democrats said Medicare for All was a "crucial" priority in the survey, compared to only 33% of non-DSA Democrats. Fifty-five percent of DSA-aligned Democrats polled said raising corporate taxes was a "crucial" priority for Democrats and 58% said the same of taxing billionaires. Among non-DSA Democrats, just 33% identified raising corporate taxes as crucial and 41% said the same of taxing billionaires.
+Similar gaps emerged on other Democratic priorities. Fifty-one percent of DSA-aligned respondents said raising the federal minimum wage to at least $15 an hour was crucial, compared to just 34% of non-DSA Democrats. Fifty-eight percent of DSA Democrats said abolishing Immigration and Customs Enforcement was crucial, while just 33% of other Democrats said the same.
+The survey also shows areas of broad agreement among Democrats when considering those who ranked key issues as either "crucial" or "major" priorities.
+The gap between DSA-aligned Democrats and other Democrats shrinks to single digits on corporate taxes and to 13 percentage points on raising the federal minimum wage. There's broad agreement on ending the war in Iran, lowering prices and removing tariffs.
+The gap also narrows on Medicare for All, the DSA group's top priority.
+Ninety-three percent of DSA-affiliated Democrats believe it is a crucial or major issue for the new majority, while 80% of non-DSA Democrats say the same.
+"Non-DSA Democrats do believe in Medicare for all. There's a lot of support for that. It's just not as high a priority for them as...corruption and lowering prices," Campbell said. "The question is how long, how patient will DSA Democrats be."
+Jeffries will face pressure from the left
+Democrats' 260-seat House majority gives Jeffries some cushion. It would take a large group of House progressives to hold up legislative priorities, though anything that does advance out of Congress is subject to a veto from President Donald Trump.
+Jeffries, through a spokesperson, did not respond to a request for comment. But he's vowed since the election to keep an "open-door" policy and focus on consensus issues, like bringing down costs and holding the Trump administration accountable.
+And even before taking the gavel, Jeffries notched a win earlier this week when a group of seven incoming progressive lawmakers who had withheld support for his speakership — five of whom are DSA members — reversed their position and endorsed him.
+But maintaining that support as Democrats begin advancing legislation could be difficult.
+Jeffries has publicly said that within their first year in power Democrats would work to raise the minimum wage and cut funding for ICE. But his plans on healthcare differ from some progressives in the caucus.
+He's called for reversing Medicaid cuts, restoring enhanced Affordable Care Act tax subsidies that lapsed earlier this year and extending Medicare availability to children. But he's stopped short of endorsing the single-payer system progressives favor.
+Other top Democrats expressed optimism that Jeffries could unite the caucus.
+"I think Speaker Jeffries is going to be viewed as a uniter, somebody who's bringing our caucus together," Rep. Jim McGovern, D-Mass., who will lead the House Rules Committee next year, told CNBC. "We don't have to agree on every single issue amongst all Democrats. The point is that people need to be listened to, respected, and need to be given an opportunity to make their case."`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
+    publishedAt: "2026-12-19T13:00:01+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "avengers-doomsday-puts-ceo-josh-d-amaro-d653ce09",
+    title: "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
+    titleJa: "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
+    summaryJa: "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
+    bodyOriginal: `When Josh D'Amaro took the reins as CEO of the Walt Disney Company in March, he faced a stagnating stock price and investor concerns about the more-than-100-year-old company's ability to adapt to an evolving media industry.
+D'Amaro vowed to reinvigorate the entertainment giant by putting Disney+, the company's streaming app, at the center of its various businesses and by better integrating its sprawling divisions in what he dubbed a "One Disney" strategy.
+"Disney+ will continue to evolve beyond a traditional streaming service to become the digital centerpiece of our company: a portal that connects our stories, experiences, games, films and more in entirely new ways," D'Amaro said during his first shareholders meeting in March.
+The rollout of "Avengers: Doomsday," which debuted in theaters Friday, puts D'Amaro's strategy in focus.
+The digital centerpiece
+Disney+ remains one of the leading streaming platforms, in large part due to its deep library of beloved, family-friendly content. But ahead of the highly anticipated "Avengers: Doomsday" release, Disney began adding other features to the app that extend beyond its film and TV portfolio.
+Disney announced on Monday that short-form videos made by content creators about the latest Marvel installment would be featured on the app beginning this week. The addition of the user-generated, vertical videos comes after Disney struck a content-sharing agreement with TikTok earlier in the year.
+"The best storytellers are fans first," Disney Chief Marketing and Brand Officer Asad Ayaz said in a press release announcing the partnership. "This collaboration creates a new bridge between the stories we tell and the creativity they inspire, giving creators a bigger stage to share what they've made, and audiences more to discover on Disney+ every day."
+Disney also partnered with Fandango to allow fans to buy seats for "Avengers: Doomsday" through the Disney+ platform with a dedicated tickets tab on the app.
+And the company made an Avengers-themed WWE wrestling match available to U.S. Disney+ subscribers on Wednesday. The event took place at a multiday event at ESPN Wide World of Sports Complex in Florida and featured stars from the WWE, NXT and AAA, according to a news release.
+"WWE and Marvel are both known for larger-than-life characters and storytelling, making this a natural opportunity to bring those worlds together in a unique way for fans," Brent Colborne, vice president of programming and content strategy at Disney-owned ESPN, said in the release.
+WWE is owned by TKO Group, and ESPN has the U.S. rights to some marquee WWE events through a deal that began in September 2025.
+D'Amaro said during the company's fourth-quarter earnings call that its "ambition is to connect Disney+ more closely with the whole company," teasing future integrations of theme parks, merchandise and games into the app.
+"We know that those are places where fans are already spending a lot of their time and a lot of their money, and we think a stronger connection makes each side just more valuable," he said in November.
+Streaming has become more important to Disney and its peers as revenue from linear television has faded over the past decade. Entertainment streaming revenue at Disney, which includes Hulu in addition to Disney+, made up nearly a quarter of the company's total revenue in the fourth quarter of 2026, according to its latest earnings report.
+But LightShed Partners co-founder and media analyst Rich Greenfield told CNBC in an interview that the company still needs to get users spending "more time inside of the Disney+ app."
+"How do you increase engagement with the app? That is their single greatest challenge," he said.
+The magic of Disney
+D'Amaro said during Disney's third-quarter earnings call in August that promoting the company's franchises "across multiple consumer touch points" was central to its strategy.
+"We're the only entertainment company with global scale in both the physical and digital worlds," he said.
+The popularity of the Avengers franchise is fueling innovations in the company's theme parks, video games and merchandising.
+Disney's Avengers Campus at its Disney California Adventure park is expanding and set to double in size in 2028. The company is also developing Marvel attractions at Hong Kong Disneyland and Shanghai Disneyland, according to its fourth-quarter shareholder letter.
+In retail merchandising, Marvel is one of 12 Disney franchises that generates more than $1 billion each in annual global sales.
+Toymaker Hasbro, which licenses Marvel properties for toys and collectibles, said sales of Marvel products were up more than 35% year-over-year during the third quarter of 2026. The bump in revenue is likely tied to anticipation for "Doomsday" and the release of "Spider-Man: Brand New Day," which hit theaters in July.
+Disney is also working with Epic Games, the video game company it took a $1.5 billion stake in back in 2024, to develop video games based on iconic Disney intellectual property. The latest release brings Doomsday Island to Fortnite Reload and premiered on Thursday.
+Disney said Friday its Avengers-related games reach more than 180 million monthly active players.
+Content is still king
+But Sean Diffley, a media analyst at Morgan Stanley, told CNBC in an interview that content is still the "engine that keeps the train running" for Disney.
+That makes theatrical releases like "Avengers: Doomsday" vital to the Disney flywheel.
+Five of the top 10 highest-grossing films of all time at the domestic box office are part of the Marvel Cinematic Universe, according to Rentrak data.
+"Avengers: Doomsday" collected a record $75 million in Thursday domestic preview sales, according to Disney, and is projected to pull in as much as $375 million in box office receipts during its debut weekend, according to some industry estimates.
+However, box office sales make up less than 5% of Disney's total revenue, Diffley noted. That's where Disney's other divisions, and Disney+ in particular, come in.
+Marvel Studios viewing on Disney+ more than doubled in the most recent quarter, with subscribers streaming more than 2.6 billion hours of Marvel content during the full fiscal year of 2026, according to Disney's fourth-quarter shareholder letter.
+And while no Marvel films premiered on streaming during the period, viewing of Marvel films grew 12% between January and October, compared to the same period in 2025, according to Nielsen data published by Disney.
+"[Disney's strategy is] becoming more immersive, more interactive, more personalized," he said. "Ultimately that will drive an experience that monetizes better over time."`,
+    bodyJa: `When Josh D'Amaro took the reins as CEO of the Walt Disney Company in March, he faced a stagnating stock price and investor concerns about the more-than-100-year-old company's ability to adapt to an evolving media industry.
+D'Amaro vowed to reinvigorate the entertainment giant by putting Disney+, the company's streaming app, at the center of its various businesses and by better integrating its sprawling divisions in what he dubbed a "One Disney" strategy.
+"Disney+ will continue to evolve beyond a traditional streaming service to become the digital centerpiece of our company: a portal that connects our stories, experiences, games, films and more in entirely new ways," D'Amaro said during his first shareholders meeting in March.
+The rollout of "Avengers: Doomsday," which debuted in theaters Friday, puts D'Amaro's strategy in focus.
+The digital centerpiece
+Disney+ remains one of the leading streaming platforms, in large part due to its deep library of beloved, family-friendly content. But ahead of the highly anticipated "Avengers: Doomsday" release, Disney began adding other features to the app that extend beyond its film and TV portfolio.
+Disney announced on Monday that short-form videos made by content creators about the latest Marvel installment would be featured on the app beginning this week. The addition of the user-generated, vertical videos comes after Disney struck a content-sharing agreement with TikTok earlier in the year.
+"The best storytellers are fans first," Disney Chief Marketing and Brand Officer Asad Ayaz said in a press release announcing the partnership. "This collaboration creates a new bridge between the stories we tell and the creativity they inspire, giving creators a bigger stage to share what they've made, and audiences more to discover on Disney+ every day."
+Disney also partnered with Fandango to allow fans to buy seats for "Avengers: Doomsday" through the Disney+ platform with a dedicated tickets tab on the app.
+And the company made an Avengers-themed WWE wrestling match available to U.S. Disney+ subscribers on Wednesday. The event took place at a multiday event at ESPN Wide World of Sports Complex in Florida and featured stars from the WWE, NXT and AAA, according to a news release.
+"WWE and Marvel are both known for larger-than-life characters and storytelling, making this a natural opportunity to bring those worlds together in a unique way for fans," Brent Colborne, vice president of programming and content strategy at Disney-owned ESPN, said in the release.
+WWE is owned by TKO Group, and ESPN has the U.S. rights to some marquee WWE events through a deal that began in September 2025.
+D'Amaro said during the company's fourth-quarter earnings call that its "ambition is to connect Disney+ more closely with the whole company," teasing future integrations of theme parks, merchandise and games into the app.
+"We know that those are places where fans are already spending a lot of their time and a lot of their money, and we think a stronger connection makes each side just more valuable," he said in November.
+Streaming has become more important to Disney and its peers as revenue from linear television has faded over the past decade. Entertainment streaming revenue at Disney, which includes Hulu in addition to Disney+, made up nearly a quarter of the company's total revenue in the fourth quarter of 2026, according to its latest earnings report.
+But LightShed Partners co-founder and media analyst Rich Greenfield told CNBC in an interview that the company still needs to get users spending "more time inside of the Disney+ app."
+"How do you increase engagement with the app? That is their single greatest challenge," he said.
+The magic of Disney
+D'Amaro said during Disney's third-quarter earnings call in August that promoting the company's franchises "across multiple consumer touch points" was central to its strategy.
+"We're the only entertainment company with global scale in both the physical and digital worlds," he said.
+The popularity of the Avengers franchise is fueling innovations in the company's theme parks, video games and merchandising.
+Disney's Avengers Campus at its Disney California Adventure park is expanding and set to double in size in 2028. The company is also developing Marvel attractions at Hong Kong Disneyland and Shanghai Disneyland, according to its fourth-quarter shareholder letter.
+In retail merchandising, Marvel is one of 12 Disney franchises that generates more than $1 billion each in annual global sales.
+Toymaker Hasbro, which licenses Marvel properties for toys and collectibles, said sales of Marvel products were up more than 35% year-over-year during the third quarter of 2026. The bump in revenue is likely tied to anticipation for "Doomsday" and the release of "Spider-Man: Brand New Day," which hit theaters in July.
+Disney is also working with Epic Games, the video game company it took a $1.5 billion stake in back in 2024, to develop video games based on iconic Disney intellectual property. The latest release brings Doomsday Island to Fortnite Reload and premiered on Thursday.
+Disney said Friday its Avengers-related games reach more than 180 million monthly active players.
+Content is still king
+But Sean Diffley, a media analyst at Morgan Stanley, told CNBC in an interview that content is still the "engine that keeps the train running" for Disney.
+That makes theatrical releases like "Avengers: Doomsday" vital to the Disney flywheel.
+Five of the top 10 highest-grossing films of all time at the domestic box office are part of the Marvel Cinematic Universe, according to Rentrak data.
+"Avengers: Doomsday" collected a record $75 million in Thursday domestic preview sales, according to Disney, and is projected to pull in as much as $375 million in box office receipts during its debut weekend, according to some industry estimates.
+However, box office sales make up less than 5% of Disney's total revenue, Diffley noted. That's where Disney's other divisions, and Disney+ in particular, come in.
+Marvel Studios viewing on Disney+ more than doubled in the most recent quarter, with subscribers streaming more than 2.6 billion hours of Marvel content during the full fiscal year of 2026, according to Disney's fourth-quarter shareholder letter.
+And while no Marvel films premiered on streaming during the period, viewing of Marvel films grew 12% between January and October, compared to the same period in 2025, according to Nielsen data published by Disney.
+"[Disney's strategy is] becoming more immersive, more interactive, more personalized," he said. "Ultimately that will drive an experience that monetizes better over time."`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
+    publishedAt: "2026-12-19T12:00:01+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 10,
+  },
+  {
     id: "how-a-bootleg-console-only-version-of-gt-4beed9f6",
     title: "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
     titleJa: "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
@@ -781,6 +1199,134 @@ He was reinstated as CEO by Nvidia's board less than two weeks later after encou
     category: "金融政策",
     imageUrl: "https://images.mktw.net/im-45894442",
     readTime: 2,
+  },
+  {
+    id: "chocolate-beer-and-auto-parts-once-fuele-18468cac",
+    title: "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+    titleJa: "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+    summaryJa: "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
+    bodyOriginal: `An abandoned Nestlé factory in upstate New York, roughly 90 miles south of the Canadian border by car, shows no outward connection to the artificial intelligence boom.
+Shuttered in 2003, the last surviving edifice of the plant, a three-story structure with punctured windows and crumbling brick, sits across the street from an Aldi supermarket and a vacant lot. Other asbestos-ridden buildings tied to the 127-year-old facility were torn down in the 2010s, erasing the remains of the chocolate business that once employed more than 1,500 people.
+It's now a construction site, as crews work to demolish the last vestiges of Nestlé's operations. In their place, the city of Fulton, population just over 11,000, is planning to build a manufacturing incubator, alongside hotel and retail space, all in support of an ambitious buildout for trillion-dollar memory chipmaker Micron.
+Seventeen miles southeast of Fulton, in the Syracuse suburb of Clay, New York, Micron has broken ground on a planned $100 billion megafab to manufacture the kinds of advanced memory chips needed for AI systems, smartphones and PCs. The project, consisting of four fabs on a plot spanning roughly 1,400 acres, is expected to take more than 20 years to complete and is unlike anything the state of New York has ever seen. In October 2022, then-President Joe Biden called it "one of the most significant investments in American history."
+In this corner of upstate New York, which has been decimated by the slow death of the old economy, Micron and its supporters are trying to sell a vision of reindustrialization. Where Fulton residents currently find empty parking lots and truck yards near the site of a shuttered Miller brewery or old food processing plant, opportunity abounds.
+There hasn't been much of that in Fulton for a long time. About one-fifth of the city's population has left since 1960, and decades of Rust Belt decline have pushed almost a quarter of those who remain below the poverty line, according to the Census Bureau.
+"We had a lot of doubters, early on," said Scott Gatzemeier, Micron's head of U.S. expansion, in an interview. "This region, unfortunately, has had some large employers leave."
+In Micron's favor, the megafab project has managed to sidestep the prevailing AI antipathy that's infected the data center buildout and led voters in November's midterm elections to reject much of the industry's growth plans. According to a poll conducted in May by Data for Progress, 70% of voters in Onondaga County, home to Clay, supported construction of the fabs.
+Democratic Gov. Kathy Hochul, in her successful reelection bid, touted the expected jobs Micron will bring, as did Rep. John Mannion, a Democrat representing the district that includes Syracuse and its suburbs. But fears remain around soaring housing costs, water requirements and pollution.
+"If I am concerned about anything, it's about the impact on the environment," said Christopher Klamm, a resident of Syracuse who works as a graphic designer for a nonprofit. "Overall, I think it's going to bring a lot of prosperity to the area, which is very well needed."
+The megafab aims to directly employ 9,000 people and bring about 50,000 permanent new jobs overall, while big data centers more commonly hire just dozens or hundreds of long-term employees. That's because chip fabrication requires on-the-ground engineering and manufacturing.
+With prosperity comes a dose of reality. The memory industry is notorious for its boom-and-bust cycles, including in the very recent past. In 2023, Micron's revenue was slashed in half following a similar drop in its stock price as the company worked through a supply glut sparked by surging demand in the Covid pandemic. Micron cut about 15% of its workforce.
+The region that makes up Fulton, Syracuse and dozens of other nearby cities knows what it's like when big manufacturing bets go bust, as major employers like Carrier and Chrysler left over the past 20-plus years, contributing to the economic decline.
+"We need to keep our eye on having a diversified economy," said Robert Simpson, CEO of CenterState Corporation for Economic Opportunity, a newly formed chamber of commerce for the region. "Having all of our eggs in Micron's basket or even in the memory manufacturing basket doesn't make a whole lot of economic sense."
+CNBC traveled to Fulton and Clay to speak with residents, businesspeople, local officials and Micron employees about the company's effort to avoid past mistakes in its historic reindustrialization effort.
+'Never thought it would happen'
+Headquartered more than 2,000 miles west in Boise, Idaho, Micron found its way to central New York via the CHIPS and Science Act signed by the Biden administration in 2022. The legislation, designed to bring critical manufacturing to the U.S., granted Micron $4.6 billion for two of four fabs and gave the company a 25% investment tax credit, which was increased to 35% in 2025 by President Donald Trump's "big beautiful bill."
+The U.S. accounted for 90% of dynamic random access memory, or DRAM, manufactured in the 1970s, according to Micron. But the industry moved to Taiwan, China and South Korea, which is home to Micron's two bigger competitors, Samsung and SK Hynix. Now, the company says just 2% of DRAM is made in the U.S.
+In searching for U.S. manufacturing locations, Gatzemeier said Micron looked at 13 other sites across 11 states. New York lobbied hard under the leadership of Hochul and Democratic Sen. Chuck Schumer, New York's senior senator. The state threw in $5.5 billion in funds from its Green CHIPS Act, and Onondaga County provided about $1.76 billion in sales tax exemptions and another $283.9 million in property tax breaks.
+"I never thought it would happen in my lifetime that we'd be bringing this industry — that was invented in the U.S. — back," said Gatzemeier, in an interview in Boise.
+Hochul, a native of Buffalo, called Micron's plans "a win for Upstate and a win for New York," telling CNBC by email that the Green CHIPS program is "creating thousands of good-paying jobs in the semiconductor industry and ensuring New Yorkers in local communities directly benefit."
+Micron expects the first two fabs will cost $48 billion through 2033, the year the second facility is projected to come online. The first fab could start initial production as early as 2029, ahead of schedule, according to Gatzemeier, despite three years of delays due to longer construction cycles, labor shortages, and prolonged permitting and environmental reviews.
+Construction on the first fab started in January. Workers are digging 42 feet down into hundreds of acres of wetlands across the site, filling in the earth with stone, gravel and 300,000 cubic yards of concrete.
+What was a marshy swath of trees separating a sparse residential area from bustling strip malls is now a giant plot littered with cranes, drill rigs and 600 workers in hard hats. That number could reach 6,000 by 2027 or 2028, according to Jeffrey Maidment, Micron's construction director for the site, for development of the first two fabs, an upgraded power station and two wastewater treatment plants.
+The third and fourth fabs are expected to cost $52 billion, with construction to take place from 2033 to 2043. However, those facilities aren't tied to federal grants. Gatzemeier said that the latter two fabs will be built out "in line with market demand," adding that he sees "the need for four fabs."
+Ryan McMahon, the Onondaga County executive who was instrumental in shoring up the land in Clay for Micron, says the project could be even bigger.
+"I can't see a scenario where we don't get four," McMahon told CNBC. "The question is, do we get a fifth or a sixth in the future, in my opinion, because the company is doing so well."
+Micron's financial trajectory suggests no slowdown in demand for its memory. Revenue more than quadrupled in the quarter ended Dec. 3 to $63.6 billion, and net income increased ninefold to $47.2 billion.
+Even with its stock down 24% in the fourth quarter due to a broad AI infrastructure sell-off, Micron's market cap is still up more than 17-fold since ChatGPT's release in late 2022. Analysts expect revenue in the current fiscal year, which started in September, to more than double before growth slows to 15% the following year, according to FactSet, as AI giants pay top dollar to lock in multiyear contracts.
+Transforming the area
+On Thursday, Micron said it will spend $25 billion over 10 years on a new fab for advanced packaging in Marcy, New York, on a site that SK Hynix had previously planned to use for a memory fab.
+In addition to the Micron effect, central New York is getting a boost from GlobalFoundries, which is expanding its manufacturing presence just north of Albany, and from struggling chipmaker Wolfspeed, which opened a fab outside of Utica in 2022. CenterState's Simpson expects to see upward of 125,000 new residents over the next 15 years.
+That rapid growth brings its own set of challenges, notably the increased cost of living. The median price for a home in central New York sat at $265,000 as of October, according to the Greater Syracuse Association of Realtors, up from $165,000 in February 2022, before Micron arrived.
+Rental prices in and around Syracuse are climbing at some of the fastest rates in the country, up 26% year over year in Oswego County, home to Fulton, as of November, compared with the nationwide average increase of 3.1%, according to Zillow.
+"People know that the initial influx of folks coming to central New York may need to rent," Donna Jordan, a local real estate agent at Howard Hanna, told CNBC. "There are a lot of people purchasing properties as investments for rentals right now in our market."
+Jordan said a Micron executive moving to the area and looking to buy a home recently told her, "You guys have no idea what's coming."
+One of Jordan's properties, a 1,700-square-foot, four-bedroom house built in 1810, sits across the road from Micron's megafab. The dull white facade is all that's visible from the outside, and the online description provides no added detail of the exterior or interior, but calls the house a "rare and highly strategic investment property positioned directly across from the future Micron project site." The property is listed for $2.25 million.
+"I do worry about people having the ability to buy a home," Jordan said. "If you can't afford to rent and you can't afford to buy, what's the solution? So we have to find a solution."
+Then there's all the infrastructure and water required.
+Assuming all four fabs get built, Micron said they would need an estimated 48 million gallons of water per day. Once they're complete, the county wastewater plant is permitted to increase discharge allowed into the Oneida River from 10 million to 30.8 million gallons per day.
+While Micron is paying for the wastewater treatment plants and electricity grid upgrades related to its fabs, some financial burden could land on the community.
+In rural Oswego County, there's a sewer line being built, dubbed the Southern Oswego County Regional Interceptor Sewer, or SOCRIS. This summer, facing a budget crisis, Fulton was set to raise its water, sewage and refuse rates for residents, though the measure was rescinded after public backlash. Locals could still end up having to pay higher rates once SOCRIS comes online.
+"What we're doing right now is finding out what is affordable for people," said Austin Wheelock, executive director of Operation Oswego County, an economic development agency. Because it's a rural county, Wheelock said cost per ratepayer may be too high, and he noted that his organization has contacted Micron about using community investment funds to lessen the burden.
+Micron is investing $250 million alongside state and local contributions into a half-billion-dollar fund for community projects. The company has so far disbursed $50 million, including $30 million into a housing fund, $2.2 million to pay for a new bus route in Clay and millions of dollars for technical education programs, like a new magnet high school called Syracuse STEAM.
+The Great Lakes region is home to about one-fifth of the world's fresh water, portions of which have been famously mismanaged due to centuries of heavy industry and residential waste management. Onondaga Lake, just south of Lake Ontario, was once the most polluted lake in America and remains a designated Superfund site.
+John Davis, an electrician who lives in Syracuse, said, "Growing up around Onondaga Lake and all the pollution issues that we've had to deal with over the generations there, it's always something that's on a local person's mind."
+Of particular concern is the contamination from per- and polyfluoroalkyl substances, or PFAS, also known as "forever chemicals." Jobs to Move America and a local partner, Neighbors for a Better Micron, filed two lawsuits in 2026 challenging the site's environmental permits over PFAS water and air contamination concerns.
+Paul Sindberg, counsel to one of the plaintiffs, said in an email that the suits "aim not to stop the project but to ensure it moves forward with a clear and binding plan in place for environmental issues like PFAS."
+A Micron spokesperson said by email that the company will install treatment systems in Clay to reduce PFAS contamination before wastewater enters the county's treatment system.
+Bob Smith, who lives in Onondaga County and has been in the area since 1966, said the community is "lucky to get" Micron.
+"If I'm worried about anything, it's all the infrastructure we need to take care of it," said Smith, a partner at a Syracuse law firm. "But I think in the long run, it'll pay for itself many times over," he said, adding that it's been "20 or 30 years with nobody coming to town and helping the economy out."
+The ruins of the old Nestlé factory are emblematic of that view, and serve as a constant reminder of a prosperous past.
+Bob MacMartin, a resident of Clay since 1979, spent decades commuting the 17 miles between his home and Fulton, where he worked for 20 years at the Nestlé plant. Of his former employer's departure, MacMartin said, "It really hurt the area."
+MacMartin has such fond memories of his experience that, as a retiree, he serves as president of the Fulton Chocolate Works Museum Committee, a nonprofit that organizes reunions for former Nestlé employees and showcases the region's role in the history of the chocolate industry.
+In considering Micron's ambitions, MacMartin said he ponders whether the company can "turn things around" economically such that his kids might be able to stay in the area.
+For the most part, he just hopes Micron will be a "good neighbor."
+"That's all I can do is hope," he said.
+WATCH: Micron's $50 billion buildout in its hometown of Boise is minting millionaires`,
+    bodyJa: `An abandoned Nestlé factory in upstate New York, roughly 90 miles south of the Canadian border by car, shows no outward connection to the artificial intelligence boom.
+Shuttered in 2003, the last surviving edifice of the plant, a three-story structure with punctured windows and crumbling brick, sits across the street from an Aldi supermarket and a vacant lot. Other asbestos-ridden buildings tied to the 127-year-old facility were torn down in the 2010s, erasing the remains of the chocolate business that once employed more than 1,500 people.
+It's now a construction site, as crews work to demolish the last vestiges of Nestlé's operations. In their place, the city of Fulton, population just over 11,000, is planning to build a manufacturing incubator, alongside hotel and retail space, all in support of an ambitious buildout for trillion-dollar memory chipmaker Micron.
+Seventeen miles southeast of Fulton, in the Syracuse suburb of Clay, New York, Micron has broken ground on a planned $100 billion megafab to manufacture the kinds of advanced memory chips needed for AI systems, smartphones and PCs. The project, consisting of four fabs on a plot spanning roughly 1,400 acres, is expected to take more than 20 years to complete and is unlike anything the state of New York has ever seen. In October 2022, then-President Joe Biden called it "one of the most significant investments in American history."
+In this corner of upstate New York, which has been decimated by the slow death of the old economy, Micron and its supporters are trying to sell a vision of reindustrialization. Where Fulton residents currently find empty parking lots and truck yards near the site of a shuttered Miller brewery or old food processing plant, opportunity abounds.
+There hasn't been much of that in Fulton for a long time. About one-fifth of the city's population has left since 1960, and decades of Rust Belt decline have pushed almost a quarter of those who remain below the poverty line, according to the Census Bureau.
+"We had a lot of doubters, early on," said Scott Gatzemeier, Micron's head of U.S. expansion, in an interview. "This region, unfortunately, has had some large employers leave."
+In Micron's favor, the megafab project has managed to sidestep the prevailing AI antipathy that's infected the data center buildout and led voters in November's midterm elections to reject much of the industry's growth plans. According to a poll conducted in May by Data for Progress, 70% of voters in Onondaga County, home to Clay, supported construction of the fabs.
+Democratic Gov. Kathy Hochul, in her successful reelection bid, touted the expected jobs Micron will bring, as did Rep. John Mannion, a Democrat representing the district that includes Syracuse and its suburbs. But fears remain around soaring housing costs, water requirements and pollution.
+"If I am concerned about anything, it's about the impact on the environment," said Christopher Klamm, a resident of Syracuse who works as a graphic designer for a nonprofit. "Overall, I think it's going to bring a lot of prosperity to the area, which is very well needed."
+The megafab aims to directly employ 9,000 people and bring about 50,000 permanent new jobs overall, while big data centers more commonly hire just dozens or hundreds of long-term employees. That's because chip fabrication requires on-the-ground engineering and manufacturing.
+With prosperity comes a dose of reality. The memory industry is notorious for its boom-and-bust cycles, including in the very recent past. In 2023, Micron's revenue was slashed in half following a similar drop in its stock price as the company worked through a supply glut sparked by surging demand in the Covid pandemic. Micron cut about 15% of its workforce.
+The region that makes up Fulton, Syracuse and dozens of other nearby cities knows what it's like when big manufacturing bets go bust, as major employers like Carrier and Chrysler left over the past 20-plus years, contributing to the economic decline.
+"We need to keep our eye on having a diversified economy," said Robert Simpson, CEO of CenterState Corporation for Economic Opportunity, a newly formed chamber of commerce for the region. "Having all of our eggs in Micron's basket or even in the memory manufacturing basket doesn't make a whole lot of economic sense."
+CNBC traveled to Fulton and Clay to speak with residents, businesspeople, local officials and Micron employees about the company's effort to avoid past mistakes in its historic reindustrialization effort.
+'Never thought it would happen'
+Headquartered more than 2,000 miles west in Boise, Idaho, Micron found its way to central New York via the CHIPS and Science Act signed by the Biden administration in 2022. The legislation, designed to bring critical manufacturing to the U.S., granted Micron $4.6 billion for two of four fabs and gave the company a 25% investment tax credit, which was increased to 35% in 2025 by President Donald Trump's "big beautiful bill."
+The U.S. accounted for 90% of dynamic random access memory, or DRAM, manufactured in the 1970s, according to Micron. But the industry moved to Taiwan, China and South Korea, which is home to Micron's two bigger competitors, Samsung and SK Hynix. Now, the company says just 2% of DRAM is made in the U.S.
+In searching for U.S. manufacturing locations, Gatzemeier said Micron looked at 13 other sites across 11 states. New York lobbied hard under the leadership of Hochul and Democratic Sen. Chuck Schumer, New York's senior senator. The state threw in $5.5 billion in funds from its Green CHIPS Act, and Onondaga County provided about $1.76 billion in sales tax exemptions and another $283.9 million in property tax breaks.
+"I never thought it would happen in my lifetime that we'd be bringing this industry — that was invented in the U.S. — back," said Gatzemeier, in an interview in Boise.
+Hochul, a native of Buffalo, called Micron's plans "a win for Upstate and a win for New York," telling CNBC by email that the Green CHIPS program is "creating thousands of good-paying jobs in the semiconductor industry and ensuring New Yorkers in local communities directly benefit."
+Micron expects the first two fabs will cost $48 billion through 2033, the year the second facility is projected to come online. The first fab could start initial production as early as 2029, ahead of schedule, according to Gatzemeier, despite three years of delays due to longer construction cycles, labor shortages, and prolonged permitting and environmental reviews.
+Construction on the first fab started in January. Workers are digging 42 feet down into hundreds of acres of wetlands across the site, filling in the earth with stone, gravel and 300,000 cubic yards of concrete.
+What was a marshy swath of trees separating a sparse residential area from bustling strip malls is now a giant plot littered with cranes, drill rigs and 600 workers in hard hats. That number could reach 6,000 by 2027 or 2028, according to Jeffrey Maidment, Micron's construction director for the site, for development of the first two fabs, an upgraded power station and two wastewater treatment plants.
+The third and fourth fabs are expected to cost $52 billion, with construction to take place from 2033 to 2043. However, those facilities aren't tied to federal grants. Gatzemeier said that the latter two fabs will be built out "in line with market demand," adding that he sees "the need for four fabs."
+Ryan McMahon, the Onondaga County executive who was instrumental in shoring up the land in Clay for Micron, says the project could be even bigger.
+"I can't see a scenario where we don't get four," McMahon told CNBC. "The question is, do we get a fifth or a sixth in the future, in my opinion, because the company is doing so well."
+Micron's financial trajectory suggests no slowdown in demand for its memory. Revenue more than quadrupled in the quarter ended Dec. 3 to $63.6 billion, and net income increased ninefold to $47.2 billion.
+Even with its stock down 24% in the fourth quarter due to a broad AI infrastructure sell-off, Micron's market cap is still up more than 17-fold since ChatGPT's release in late 2022. Analysts expect revenue in the current fiscal year, which started in September, to more than double before growth slows to 15% the following year, according to FactSet, as AI giants pay top dollar to lock in multiyear contracts.
+Transforming the area
+On Thursday, Micron said it will spend $25 billion over 10 years on a new fab for advanced packaging in Marcy, New York, on a site that SK Hynix had previously planned to use for a memory fab.
+In addition to the Micron effect, central New York is getting a boost from GlobalFoundries, which is expanding its manufacturing presence just north of Albany, and from struggling chipmaker Wolfspeed, which opened a fab outside of Utica in 2022. CenterState's Simpson expects to see upward of 125,000 new residents over the next 15 years.
+That rapid growth brings its own set of challenges, notably the increased cost of living. The median price for a home in central New York sat at $265,000 as of October, according to the Greater Syracuse Association of Realtors, up from $165,000 in February 2022, before Micron arrived.
+Rental prices in and around Syracuse are climbing at some of the fastest rates in the country, up 26% year over year in Oswego County, home to Fulton, as of November, compared with the nationwide average increase of 3.1%, according to Zillow.
+"People know that the initial influx of folks coming to central New York may need to rent," Donna Jordan, a local real estate agent at Howard Hanna, told CNBC. "There are a lot of people purchasing properties as investments for rentals right now in our market."
+Jordan said a Micron executive moving to the area and looking to buy a home recently told her, "You guys have no idea what's coming."
+One of Jordan's properties, a 1,700-square-foot, four-bedroom house built in 1810, sits across the road from Micron's megafab. The dull white facade is all that's visible from the outside, and the online description provides no added detail of the exterior or interior, but calls the house a "rare and highly strategic investment property positioned directly across from the future Micron project site." The property is listed for $2.25 million.
+"I do worry about people having the ability to buy a home," Jordan said. "If you can't afford to rent and you can't afford to buy, what's the solution? So we have to find a solution."
+Then there's all the infrastructure and water required.
+Assuming all four fabs get built, Micron said they would need an estimated 48 million gallons of water per day. Once they're complete, the county wastewater plant is permitted to increase discharge allowed into the Oneida River from 10 million to 30.8 million gallons per day.
+While Micron is paying for the wastewater treatment plants and electricity grid upgrades related to its fabs, some financial burden could land on the community.
+In rural Oswego County, there's a sewer line being built, dubbed the Southern Oswego County Regional Interceptor Sewer, or SOCRIS. This summer, facing a budget crisis, Fulton was set to raise its water, sewage and refuse rates for residents, though the measure was rescinded after public backlash. Locals could still end up having to pay higher rates once SOCRIS comes online.
+"What we're doing right now is finding out what is affordable for people," said Austin Wheelock, executive director of Operation Oswego County, an economic development agency. Because it's a rural county, Wheelock said cost per ratepayer may be too high, and he noted that his organization has contacted Micron about using community investment funds to lessen the burden.
+Micron is investing $250 million alongside state and local contributions into a half-billion-dollar fund for community projects. The company has so far disbursed $50 million, including $30 million into a housing fund, $2.2 million to pay for a new bus route in Clay and millions of dollars for technical education programs, like a new magnet high school called Syracuse STEAM.
+The Great Lakes region is home to about one-fifth of the world's fresh water, portions of which have been famously mismanaged due to centuries of heavy industry and residential waste management. Onondaga Lake, just south of Lake Ontario, was once the most polluted lake in America and remains a designated Superfund site.
+John Davis, an electrician who lives in Syracuse, said, "Growing up around Onondaga Lake and all the pollution issues that we've had to deal with over the generations there, it's always something that's on a local person's mind."
+Of particular concern is the contamination from per- and polyfluoroalkyl substances, or PFAS, also known as "forever chemicals." Jobs to Move America and a local partner, Neighbors for a Better Micron, filed two lawsuits in 2026 challenging the site's environmental permits over PFAS water and air contamination concerns.
+Paul Sindberg, counsel to one of the plaintiffs, said in an email that the suits "aim not to stop the project but to ensure it moves forward with a clear and binding plan in place for environmental issues like PFAS."
+A Micron spokesperson said by email that the company will install treatment systems in Clay to reduce PFAS contamination before wastewater enters the county's treatment system.
+Bob Smith, who lives in Onondaga County and has been in the area since 1966, said the community is "lucky to get" Micron.
+"If I'm worried about anything, it's all the infrastructure we need to take care of it," said Smith, a partner at a Syracuse law firm. "But I think in the long run, it'll pay for itself many times over," he said, adding that it's been "20 or 30 years with nobody coming to town and helping the economy out."
+The ruins of the old Nestlé factory are emblematic of that view, and serve as a constant reminder of a prosperous past.
+Bob MacMartin, a resident of Clay since 1979, spent decades commuting the 17 miles between his home and Fulton, where he worked for 20 years at the Nestlé plant. Of his former employer's departure, MacMartin said, "It really hurt the area."
+MacMartin has such fond memories of his experience that, as a retiree, he serves as president of the Fulton Chocolate Works Museum Committee, a nonprofit that organizes reunions for former Nestlé employees and showcases the region's role in the history of the chocolate industry.
+In considering Micron's ambitions, MacMartin said he ponders whether the company can "turn things around" economically such that his kids might be able to stay in the area.
+For the most part, he just hopes Micron will be a "good neighbor."
+"That's all I can do is hope," he said.
+WATCH: Micron's $50 billion buildout in its hometown of Boise is minting millionaires`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+    publishedAt: "2026-12-18T21:26:06+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 10,
   },
   {
     id: "microsoft-accelerates-post-quantum-crypt-925300ee",
@@ -1746,496 +2292,6 @@ Technology of Business
     publishedAt: "2026-12-18T00:02:50+00:00",
     category: "金融政策",
     imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg",
-    readTime: 10,
-  },
-  {
-    id: "why-some-cyclists-run-red-lights-and-wha-6d39cb8f",
-    title: "Why some cyclists run red lights - and what could stop them",
-    titleJa: "Why some cyclists run red lights - and what could stop them",
-    summaryJa: "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
-    bodyOriginal: `It's 08:00 on a Tuesday morning, where the Upper Tooting Road meets a side street, Ansell Road, in south London. For the past four years, this junction has been named by the London Cycling Campaign as the most dangerous in the capital for cyclists.
-It's not difficult to see why. A steady stream of brave souls on two wheels are dicing with trouble as they weave their way along a specially installed blue cycleway - the dedicated lanes that criss-cross the capital, supposedly to keep people safer - as a succession of cars on Ansell Road cut across the bike lane to turn into the main road.
-And yet despite the notoriety of this stretch of tarmac, a few yards further along the road is a crossroads where I see cyclist after cyclist ignoring the red traffic light to carry on through.
-It might seem extraordinary that so many would take this risk so close to a notorious blackspot. But here "it's just an everyday thing", says Shanice Khan, outside a nearby pub. She often meets friends after work, and in the summer she says they would all try to count the cyclists jumping red lights, "but would just give up trying after a while".
-There are plenty of people who aren't quite as sanguine. Cyclists jumping red lights is a regular bugbear among road users - even some cyclists turn irate at the mention of those "who give us all a bad name", as one cycling commuter waiting patiently at the crossroads puts it to me.
-The number of journeys made on bicycles is growing to an estimated three million in the UK every day, more than half of them in the capital.
-It's being driven in part by the rise of delivery riders and the popularity of cycle hire schemes in towns and cities across Britain. One of the big cycle hire players, Lime, recently surveyed 1,000 cyclists and found that 52% admitted they run red lights at least occasionally, while 25% said they do it often. The research also found that 10% of cyclists were responsible for two thirds of red-light jumps.
-With non-compliance apparently so extensive, and numerous policy documents devoted to trying to reverse the trend, there is no shortage of solutions being explored.
-One is to ramp up enforcement. In October, City of London Police launched an operation that saw cyclists caught riding through red lights in the Square Mile given the choice of watching a "hard-hitting road safety film" in a gazebo-covered "sin bin", or face an immediate fine. The video includes warnings about the dangers posed to blind and visually impaired pedestrians.
-Others have suggested re-designing the roads, doubling penalty fines and re-programming traffic lights.
-But why do some cyclists jump red lights in the first place? What does the evidence tell us about how best to deal with it - and could behavioural science play a role?
-What makes a red-light jumper
-While the issue is often presented on social media as part of a culture war between cyclists and motorists, there is a consensus even among cycling campaigners that jumping red lights is unacceptable. Simon Munk from the London Cycling Campaign says he can understand the frustration among road users.
-"It can be very annoying," he says. "Most cyclists we speak to - and I'm choosing my language carefully here - shall we just say, aren't happy about it."
-Nonetheless, he adds: "I've seen no direct evidence that the bad behaviour of a minority is causing more collisions."
-So who jumps red lights and why?
-Of the cyclists who admitted jumping lights, 13% said they didn't even realise it was illegal, says Ella Jenkins, a behavioural scientist at Thinks Insight & Strategy, who conducted the Lime study.
-The gig economy is also an issue, she believes. "These riders are under time pressure and are paid per drop," adds Jenkins. She says she even heard from delivery drivers who said their employers offer to pay the fines if they get caught: "They joke that it's more or less in their business model."
-Jenkins suggests the rise of hire bike schemes may also play a role. "Lots of people who use dockless bikes pay by the minute, so time is high in people's minds. They think red lights cost them money." Lime's Stef Lehmann points out that "this type of model is the industry standard globally" and not all its customers pay by the minute.
-Psychology may also play a role to play in explaining the phenomenon. "Some people don't know how risky it is to run a red light, or they simply don't care," argues Pete Dyson, a behavioural science researcher at the University of Bath.
-A "pack mentality" on the roads can mean that those with bad habits can pass them on to others, he says: "If they're in a big group and someone does it, then it becomes accepted behaviour."
-He has also found that - perhaps surprisingly - the culprits were often people with much more experience on two wheels.
-"They think because they've been cycling for years then they can do it safely," explains Dyson, who also worked on the Lime study. According to Jenkins, the key factors that influenced these riders' decision to break the rules were "poor infrastructure and low enforcement".
-And given the finding that a tenth of cyclists were responsible for two thirds of red-light jumps, it follows that focusing on these riders is likely to have the greatest impact, Jenkins says.
-Going Dutch
-There have been countless attempts to re-draw the roadmap with a greater focus on cycling - London's 280 miles of cycleways, for starters. But lessons from abroad could yield some answers too.
-Take Utrecht in the Netherlands - currently top of the respected Copenhagenize index of bike-friendly cities (no UK city features in the top 30).
-Its historic centre operates with barely any motor traffic, and one-third of all trips in the city are made by bicycle. There are also more than 100,000 parking spaces for bikes, which helps to keep the pavements clear.
-Because cycling is taken so seriously as a mass transit option, there is generally a high compliance level with the rules. Some do still ignore red lights, especially at minor crossings, but across the Netherlands the offence carries a €120 (£100) fine, which acts as a deterrent.
-It does seem to be widely agreed that the biggest long-term change that would make a difference in the UK would be a complete re-think and re-design of the road infrastructure.
-Munk says another problem is that despite a big rise in the use of two wheels in recent years, the infrastructure hasn't kept up - meaning bike lanes have become increasingly overcrowded.
-"We've got a road network not originally designed for such volumes of cyclists," he adds. "It adds up to a lot of queuing, jostling and frustration.
-"That needs bringing into the 21st Century."
-While costly and likely to take time, that could mean more car-free routes, dedicated cycle traffic lights, and more "bike boxes" - the areas where cyclists can stop ahead of cars and lorries.
-The theory behind all this is that, if there were less conflict between vehicles and cyclists at junctions, people would feel safer and would be more likely to adhere to the rules. And less motor traffic could reduce the need for so many traffic lights, too.
-In 1982, the US state of Idaho brought in a law allowing cyclists to treat a red light as a stop sign, so they have to stop and check the road and proceed if it is clear. The rule now applies in several other US states.
-France and Belgium allow cyclists to pass through signposted red or amber lights on smaller roads. And Germany and Denmark sometimes allow a turn off a main road onto a smaller road if deemed safe to do so, again even if a light is red.
-Another suggestion is that cities adopt so-called "green waves", where traffic lights on a route are deliberately programmed to turn green one by one and allow a continuous flow of traffic - as long as a cyclist maintains a safe consistent speed to "ride the wave".
-Others say that if cycle hire schemes charged their customers by the distance they have covered, rather than by the minute, another incentive to jump red lights would be removed.
-Lime's Stef Lehmann warns, however, that such a shift in policy could "have unintended consequences such as people taking short cuts the wrong way down a one-way street, or cutting across roundabouts to try and shorten the distance".
-A distance-based charging model could also potentially mean someone holding onto a bike for a long period of time, yet not covering any distance, she adds.
-"Bike hoarding wouldn't be good for business," she explains. "So it's a more complicated problem than people realise, with no perfect solution."
-Carrots and sticks
-But in the short term, more could also be expected of cyclists themselves.
-A few ideas have been floated in focus groups run by Jenkins: such as licence plates, or ID numbers, for hire bikes. She says there's strong support for beefing up fines as well - up to £500.
-In total, "72% of people we surveyed said harsher fines and sentences would deter behaviour such as jumping red lights", Jenkins notes. "Despite large numbers freely admitting they do it themselves."
-Dyson advocates offering some kind of voluntary training for less experienced cyclists: "That could be offered by charities, and in a digital space, maybe. There's an argument that hire companies could help fund that too," he adds.
-Hire firms could also find themselves in the firing line, with widespread support for the idea of bringing in corporate fines if the companies fail to do more to ensure their customers - or staff, in the case of delivery firms - respect the rules.
-"As the largest operator we feel we have a responsibility, but it needs a wider societal effort," says Stef Lehmann of Lime. "In terms of our role it's a bit of carrot and a bit of stick."
-More from InDepth
-The firm has installed billboards at busy junctions and teams regularly target red-light jumping hot-spots alongside the police to stop and speak to cyclists. It has also handed out free helmets and offers training with the Bikeability scheme.
-Enforcement has also ramped up. City of London Police issued double the number of fines last year compared to the previous 12 months.
-Back in Tooting, Shanice Khan watches on as another wave of cyclists creeps through a red light at the crossroads.
-"It's strangely entertaining, if it wasn't so scary as well," she says.
-"I just feel like it's only a matter of time before I witness a serious accident here, which is a real worry."
-BBC InDepth is the home on the website and app for the best analysis, with fresh perspectives that challenge assumptions and deep reporting on the biggest issues of the day. Emma Barnett and John Simpson bring their pick of the most thought-provoking deep reads and analysis, every Saturday. Sign up for the newsletter here
-Get in touch
-Are you personally affected by the issues raised in this story?`,
-    bodyJa: `It's 08:00 on a Tuesday morning, where the Upper Tooting Road meets a side street, Ansell Road, in south London. For the past four years, this junction has been named by the London Cycling Campaign as the most dangerous in the capital for cyclists.
-It's not difficult to see why. A steady stream of brave souls on two wheels are dicing with trouble as they weave their way along a specially installed blue cycleway - the dedicated lanes that criss-cross the capital, supposedly to keep people safer - as a succession of cars on Ansell Road cut across the bike lane to turn into the main road.
-And yet despite the notoriety of this stretch of tarmac, a few yards further along the road is a crossroads where I see cyclist after cyclist ignoring the red traffic light to carry on through.
-It might seem extraordinary that so many would take this risk so close to a notorious blackspot. But here "it's just an everyday thing", says Shanice Khan, outside a nearby pub. She often meets friends after work, and in the summer she says they would all try to count the cyclists jumping red lights, "but would just give up trying after a while".
-There are plenty of people who aren't quite as sanguine. Cyclists jumping red lights is a regular bugbear among road users - even some cyclists turn irate at the mention of those "who give us all a bad name", as one cycling commuter waiting patiently at the crossroads puts it to me.
-The number of journeys made on bicycles is growing to an estimated three million in the UK every day, more than half of them in the capital.
-It's being driven in part by the rise of delivery riders and the popularity of cycle hire schemes in towns and cities across Britain. One of the big cycle hire players, Lime, recently surveyed 1,000 cyclists and found that 52% admitted they run red lights at least occasionally, while 25% said they do it often. The research also found that 10% of cyclists were responsible for two thirds of red-light jumps.
-With non-compliance apparently so extensive, and numerous policy documents devoted to trying to reverse the trend, there is no shortage of solutions being explored.
-One is to ramp up enforcement. In October, City of London Police launched an operation that saw cyclists caught riding through red lights in the Square Mile given the choice of watching a "hard-hitting road safety film" in a gazebo-covered "sin bin", or face an immediate fine. The video includes warnings about the dangers posed to blind and visually impaired pedestrians.
-Others have suggested re-designing the roads, doubling penalty fines and re-programming traffic lights.
-But why do some cyclists jump red lights in the first place? What does the evidence tell us about how best to deal with it - and could behavioural science play a role?
-What makes a red-light jumper
-While the issue is often presented on social media as part of a culture war between cyclists and motorists, there is a consensus even among cycling campaigners that jumping red lights is unacceptable. Simon Munk from the London Cycling Campaign says he can understand the frustration among road users.
-"It can be very annoying," he says. "Most cyclists we speak to - and I'm choosing my language carefully here - shall we just say, aren't happy about it."
-Nonetheless, he adds: "I've seen no direct evidence that the bad behaviour of a minority is causing more collisions."
-So who jumps red lights and why?
-Of the cyclists who admitted jumping lights, 13% said they didn't even realise it was illegal, says Ella Jenkins, a behavioural scientist at Thinks Insight & Strategy, who conducted the Lime study.
-The gig economy is also an issue, she believes. "These riders are under time pressure and are paid per drop," adds Jenkins. She says she even heard from delivery drivers who said their employers offer to pay the fines if they get caught: "They joke that it's more or less in their business model."
-Jenkins suggests the rise of hire bike schemes may also play a role. "Lots of people who use dockless bikes pay by the minute, so time is high in people's minds. They think red lights cost them money." Lime's Stef Lehmann points out that "this type of model is the industry standard globally" and not all its customers pay by the minute.
-Psychology may also play a role to play in explaining the phenomenon. "Some people don't know how risky it is to run a red light, or they simply don't care," argues Pete Dyson, a behavioural science researcher at the University of Bath.
-A "pack mentality" on the roads can mean that those with bad habits can pass them on to others, he says: "If they're in a big group and someone does it, then it becomes accepted behaviour."
-He has also found that - perhaps surprisingly - the culprits were often people with much more experience on two wheels.
-"They think because they've been cycling for years then they can do it safely," explains Dyson, who also worked on the Lime study. According to Jenkins, the key factors that influenced these riders' decision to break the rules were "poor infrastructure and low enforcement".
-And given the finding that a tenth of cyclists were responsible for two thirds of red-light jumps, it follows that focusing on these riders is likely to have the greatest impact, Jenkins says.
-Going Dutch
-There have been countless attempts to re-draw the roadmap with a greater focus on cycling - London's 280 miles of cycleways, for starters. But lessons from abroad could yield some answers too.
-Take Utrecht in the Netherlands - currently top of the respected Copenhagenize index of bike-friendly cities (no UK city features in the top 30).
-Its historic centre operates with barely any motor traffic, and one-third of all trips in the city are made by bicycle. There are also more than 100,000 parking spaces for bikes, which helps to keep the pavements clear.
-Because cycling is taken so seriously as a mass transit option, there is generally a high compliance level with the rules. Some do still ignore red lights, especially at minor crossings, but across the Netherlands the offence carries a €120 (£100) fine, which acts as a deterrent.
-It does seem to be widely agreed that the biggest long-term change that would make a difference in the UK would be a complete re-think and re-design of the road infrastructure.
-Munk says another problem is that despite a big rise in the use of two wheels in recent years, the infrastructure hasn't kept up - meaning bike lanes have become increasingly overcrowded.
-"We've got a road network not originally designed for such volumes of cyclists," he adds. "It adds up to a lot of queuing, jostling and frustration.
-"That needs bringing into the 21st Century."
-While costly and likely to take time, that could mean more car-free routes, dedicated cycle traffic lights, and more "bike boxes" - the areas where cyclists can stop ahead of cars and lorries.
-The theory behind all this is that, if there were less conflict between vehicles and cyclists at junctions, people would feel safer and would be more likely to adhere to the rules. And less motor traffic could reduce the need for so many traffic lights, too.
-In 1982, the US state of Idaho brought in a law allowing cyclists to treat a red light as a stop sign, so they have to stop and check the road and proceed if it is clear. The rule now applies in several other US states.
-France and Belgium allow cyclists to pass through signposted red or amber lights on smaller roads. And Germany and Denmark sometimes allow a turn off a main road onto a smaller road if deemed safe to do so, again even if a light is red.
-Another suggestion is that cities adopt so-called "green waves", where traffic lights on a route are deliberately programmed to turn green one by one and allow a continuous flow of traffic - as long as a cyclist maintains a safe consistent speed to "ride the wave".
-Others say that if cycle hire schemes charged their customers by the distance they have covered, rather than by the minute, another incentive to jump red lights would be removed.
-Lime's Stef Lehmann warns, however, that such a shift in policy could "have unintended consequences such as people taking short cuts the wrong way down a one-way street, or cutting across roundabouts to try and shorten the distance".
-A distance-based charging model could also potentially mean someone holding onto a bike for a long period of time, yet not covering any distance, she adds.
-"Bike hoarding wouldn't be good for business," she explains. "So it's a more complicated problem than people realise, with no perfect solution."
-Carrots and sticks
-But in the short term, more could also be expected of cyclists themselves.
-A few ideas have been floated in focus groups run by Jenkins: such as licence plates, or ID numbers, for hire bikes. She says there's strong support for beefing up fines as well - up to £500.
-In total, "72% of people we surveyed said harsher fines and sentences would deter behaviour such as jumping red lights", Jenkins notes. "Despite large numbers freely admitting they do it themselves."
-Dyson advocates offering some kind of voluntary training for less experienced cyclists: "That could be offered by charities, and in a digital space, maybe. There's an argument that hire companies could help fund that too," he adds.
-Hire firms could also find themselves in the firing line, with widespread support for the idea of bringing in corporate fines if the companies fail to do more to ensure their customers - or staff, in the case of delivery firms - respect the rules.
-"As the largest operator we feel we have a responsibility, but it needs a wider societal effort," says Stef Lehmann of Lime. "In terms of our role it's a bit of carrot and a bit of stick."
-More from InDepth
-The firm has installed billboards at busy junctions and teams regularly target red-light jumping hot-spots alongside the police to stop and speak to cyclists. It has also handed out free helmets and offers training with the Bikeability scheme.
-Enforcement has also ramped up. City of London Police issued double the number of fines last year compared to the previous 12 months.
-Back in Tooting, Shanice Khan watches on as another wave of cyclists creeps through a red light at the crossroads.
-"It's strangely entertaining, if it wasn't so scary as well," she says.
-"I just feel like it's only a matter of time before I witness a serious accident here, which is a real worry."
-BBC InDepth is the home on the website and app for the best analysis, with fresh perspectives that challenge assumptions and deep reporting on the biggest issues of the day. Emma Barnett and John Simpson bring their pick of the most thought-provoking deep reads and analysis, every Saturday. Sign up for the newsletter here
-Get in touch
-Are you personally affected by the issues raised in this story?`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-18T00:01:55+00:00",
-    category: "自動車",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e86/live/80c0f6b0-fa0b-11f1-83aa-1be806eb3ef7.jpg",
-    readTime: 10,
-  },
-  {
-    id: "my-son-will-receive-a-300-000-settlement-513719a7",
-    title: "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-    titleJa: "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-    summaryJa: "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
-    bodyOriginal: `“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”`,
-    bodyJa: `“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”`,
-    source: "MarketWatch",
-    sourceUrl: "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-    publishedAt: "2026-12-18T00:00:00+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.mktw.net/im-40530185",
-    readTime: 2,
-  },
-  {
-    id: "fda-approves-novo-s-next-generation-obes-1b1cfeea",
-    title: "FDA approves Novo's next-generation obesity injection, Glemway",
-    titleJa: "FDA approves Novo's next-generation obesity injection, Glemway",
-    summaryJa: "It's the first approval of a product that combines GLP-1 – the active ingredient in Novo's Wegovy – with another compound that targets the amylin pathway.",
-    bodyOriginal: `The Food and Drug Administration on Thursday approved Novo's next-generation obesity injection, Glemway, which aims to improve upon the weight loss and other benefits offered by its existing GLP-1 shots.
-Novo plans to launch the drug in the U.S. in early January. It's cleared for patients with obesity alongside a reduced-calorie diet and increased physical activity.
-It's the first approval of a single product that combines GLP-1 – specifically the active ingredient in Novo's Wegovy and Ozempic – with another compound called cagrilintide that targets the amylin pathway, a second hormone involved with satiety.
-But Novo faces a bigger test after the FDA's green light. Wall Street is watching closely to see whether this new drug can help Novo win back any ground against Eli Lilly's Zepbound – the dominant obesity drug in the U.S. market by both prescription volume and revenue – when it enters the market, likely early next year.
-Investors wiped billions off Novo's market value earlier this year, when results from a head-to-head phase 3 trial showed that Glemway failed to show superior or even equivalent weight loss to Zepbound.
-Still, Novo maintains that the new drug is an important new treatment option for patients that will expand the broader weight loss drug market. Obesity is "not one size fits all," and only a small share – 9% to 10% – of patients eligible for obesity medicines are receiving treatment, estimates Dr. Jason Brett, Novo's principal medical head.
-Some patients don't respond to or see enough results on existing GLP-1 products. But Novo has shown that adding an amylin pathway can boost weight loss beyond what GLP-1 biology achieves on its own, potentially reaching those who haven't seen enough results.
-"We do see this also as another opportunity to expand and grow the market and really bring more people in who could improve their health and benefit with treatment," Brett told CNBC in an interview ahead of the approval, likening the dynamic to the launch of the company's Wegovy pill.
-He also defended the drug's "clinically meaningful and substantial weight loss" in trials, which "many patients are going to want and are going to benefit from."
-The drug has shown average weight loss of almost 23%, or 54 pounds, at 68 weeks in adults with obesity, according to late-stage results that assumed all people stayed on treatment.
-The holistic health benefits that Glemway has demonstrated in clinical trials and analyses, such as improvements in physical function or anti-inflammatory effects, are also key considerations for patients, Brett said.
-Similar to other GLP-1 products, the drug carries a boxed warning about thyroid C-cell tumors, including cancers.
-People who pay with cash can access Glemway for $149 for one prescription fill, then $299 for all doses, Novo said in a release. The company expects the medicine to be available through select telehealth platforms in late December.
-In early January, the product will become more widely available through the company's own direct-to-consumer platform, Novocare, Amazon Pharmacy and retail pharmacies like Costco and CVS.`,
-    bodyJa: `The Food and Drug Administration on Thursday approved Novo's next-generation obesity injection, Glemway, which aims to improve upon the weight loss and other benefits offered by its existing GLP-1 shots.
-Novo plans to launch the drug in the U.S. in early January. It's cleared for patients with obesity alongside a reduced-calorie diet and increased physical activity.
-It's the first approval of a single product that combines GLP-1 – specifically the active ingredient in Novo's Wegovy and Ozempic – with another compound called cagrilintide that targets the amylin pathway, a second hormone involved with satiety.
-But Novo faces a bigger test after the FDA's green light. Wall Street is watching closely to see whether this new drug can help Novo win back any ground against Eli Lilly's Zepbound – the dominant obesity drug in the U.S. market by both prescription volume and revenue – when it enters the market, likely early next year.
-Investors wiped billions off Novo's market value earlier this year, when results from a head-to-head phase 3 trial showed that Glemway failed to show superior or even equivalent weight loss to Zepbound.
-Still, Novo maintains that the new drug is an important new treatment option for patients that will expand the broader weight loss drug market. Obesity is "not one size fits all," and only a small share – 9% to 10% – of patients eligible for obesity medicines are receiving treatment, estimates Dr. Jason Brett, Novo's principal medical head.
-Some patients don't respond to or see enough results on existing GLP-1 products. But Novo has shown that adding an amylin pathway can boost weight loss beyond what GLP-1 biology achieves on its own, potentially reaching those who haven't seen enough results.
-"We do see this also as another opportunity to expand and grow the market and really bring more people in who could improve their health and benefit with treatment," Brett told CNBC in an interview ahead of the approval, likening the dynamic to the launch of the company's Wegovy pill.
-He also defended the drug's "clinically meaningful and substantial weight loss" in trials, which "many patients are going to want and are going to benefit from."
-The drug has shown average weight loss of almost 23%, or 54 pounds, at 68 weeks in adults with obesity, according to late-stage results that assumed all people stayed on treatment.
-The holistic health benefits that Glemway has demonstrated in clinical trials and analyses, such as improvements in physical function or anti-inflammatory effects, are also key considerations for patients, Brett said.
-Similar to other GLP-1 products, the drug carries a boxed warning about thyroid C-cell tumors, including cancers.
-People who pay with cash can access Glemway for $149 for one prescription fill, then $299 for all doses, Novo said in a release. The company expects the medicine to be available through select telehealth platforms in late December.
-In early January, the product will become more widely available through the company's own direct-to-consumer platform, Novocare, Amazon Pharmacy and retail pharmacies like Costco and CVS.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
-    publishedAt: "2026-12-17T23:15:12+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 8,
-  },
-  {
-    id: "micron-beats-on-earnings-as-revenue-more-6538ced5",
-    title: "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-    titleJa: "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-    summaryJa: "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
-    bodyOriginal: `Micron reported earnings and revenue that topped estimates amid a continued surge in demand for memory chips. The stock, which is up about 200% this year, slid more than 5% in extended trading.
-Here's how the company did relative to LSEG consensus:
-- Earnings per share: $39.93 adjusted vs. $38.34 expected
-- Revenue: $63.61 billion vs. $62.12 billion expected
-Revenue more than quadrupled in the fiscal first quarter from $13.64 billion a year earlier, according to a statement. Gross margin, or the percent of revenue remaining after accounting for the cost of goods sold, jumped to 86.7% from 56% in the same quarter last year.
-For the fiscal second quarter, Micron forecast revenue of about $68 billion and earnings per share of $43.15. Analysts polled by LSEG had expected $67.64 billion in revenue and earnings of $42.33 per share. The forecast suggests year-over-year sales will almost triple in the current period.
-Heading into the report, Micron shares were down about 20% in the fourth calendar quarter, though they've still tripled this year as the memory maker continues to benefit from the artificial intelligence boom.
-Micron is one of only three global companies that make dynamic random access memory, or DRAM, at scale. DRAM is stacked to make high-bandwidth memory, the advanced type of memory chips in highest demand because of AI.
-Micron's two competitors SK Hynix and Samsung are both undergoing massive buildouts in their home country of South Korea to keep up with soaring demand from AI that's caused a global shortage and skyrocketing prices for DRAM.
-Net income soared to $47.2 billion, or $41.19 per share, from $5.24 billion, or $4.60 per share, a year ago. Micron said its board authorized a $36 billion increase to the company's repurchase program.
-Micron CEO Sanjay Mehrotra said memory supply remains constrained.
-"Despite certain factors impacting our demand outlook, industry fundamentals remain strong," Mehrotra wrote in prepared remarks ahead of the earnings call. "We still see supply-demand conditions remaining tight in calendar 2027 and 2028."
-Apple announced an $8.5 billion deal with Micron on Wednesday, to make memory for its cellular modems at Micron's expanding memory chip fab in Virginia. Micron's Virginia factory has long been the only U.S. facility making DRAM.
-That will change next year when Micron begins production at the first of two new $25 billion chip fabs under construction in its hometown of Boise, Idaho. Micron told CNBC that the first tool went into the Boise fab on Dec. 1.
-Micron has also poured concrete at the first of four new memory fabs in Clay, New York, where the total $100 billion investment is bringing 9,000 direct jobs to a region that was once a manufacturing hub. On Thursday, Micron also announced a $25 billion fab in nearby Marcy, New York, that will be its first U.S. facility for advanced packaging high-bandwidth memory.
-Memory is notorious for its boom-and-bust cycles. Just three years ago, excess supply caused Micron's revenue to plummet 50% and the company cut 15% of its workforce.
-For now, demand shows no sign of slowing, and the company says customers are locking in unprecedented long-term contracts through 2031. Micron's market cap topped $1 trillion for the first time ever this year.
-WATCH: Micron’s $50 billion buildout in its hometown of Boise is minting millionaires`,
-    bodyJa: `Micron reported earnings and revenue that topped estimates amid a continued surge in demand for memory chips. The stock, which is up about 200% this year, slid more than 5% in extended trading.
-Here's how the company did relative to LSEG consensus:
-- Earnings per share: $39.93 adjusted vs. $38.34 expected
-- Revenue: $63.61 billion vs. $62.12 billion expected
-Revenue more than quadrupled in the fiscal first quarter from $13.64 billion a year earlier, according to a statement. Gross margin, or the percent of revenue remaining after accounting for the cost of goods sold, jumped to 86.7% from 56% in the same quarter last year.
-For the fiscal second quarter, Micron forecast revenue of about $68 billion and earnings per share of $43.15. Analysts polled by LSEG had expected $67.64 billion in revenue and earnings of $42.33 per share. The forecast suggests year-over-year sales will almost triple in the current period.
-Heading into the report, Micron shares were down about 20% in the fourth calendar quarter, though they've still tripled this year as the memory maker continues to benefit from the artificial intelligence boom.
-Micron is one of only three global companies that make dynamic random access memory, or DRAM, at scale. DRAM is stacked to make high-bandwidth memory, the advanced type of memory chips in highest demand because of AI.
-Micron's two competitors SK Hynix and Samsung are both undergoing massive buildouts in their home country of South Korea to keep up with soaring demand from AI that's caused a global shortage and skyrocketing prices for DRAM.
-Net income soared to $47.2 billion, or $41.19 per share, from $5.24 billion, or $4.60 per share, a year ago. Micron said its board authorized a $36 billion increase to the company's repurchase program.
-Micron CEO Sanjay Mehrotra said memory supply remains constrained.
-"Despite certain factors impacting our demand outlook, industry fundamentals remain strong," Mehrotra wrote in prepared remarks ahead of the earnings call. "We still see supply-demand conditions remaining tight in calendar 2027 and 2028."
-Apple announced an $8.5 billion deal with Micron on Wednesday, to make memory for its cellular modems at Micron's expanding memory chip fab in Virginia. Micron's Virginia factory has long been the only U.S. facility making DRAM.
-That will change next year when Micron begins production at the first of two new $25 billion chip fabs under construction in its hometown of Boise, Idaho. Micron told CNBC that the first tool went into the Boise fab on Dec. 1.
-Micron has also poured concrete at the first of four new memory fabs in Clay, New York, where the total $100 billion investment is bringing 9,000 direct jobs to a region that was once a manufacturing hub. On Thursday, Micron also announced a $25 billion fab in nearby Marcy, New York, that will be its first U.S. facility for advanced packaging high-bandwidth memory.
-Memory is notorious for its boom-and-bust cycles. Just three years ago, excess supply caused Micron's revenue to plummet 50% and the company cut 15% of its workforce.
-For now, demand shows no sign of slowing, and the company says customers are locking in unprecedented long-term contracts through 2031. Micron's market cap topped $1 trillion for the first time ever this year.
-WATCH: Micron’s $50 billion buildout in its hometown of Boise is minting millionaires`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-    publishedAt: "2026-12-17T21:58:10+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 8,
-  },
-  {
-    id: "census-data-flashes-a-warning-for-social-808bcba3",
-    title: "Census data flashes a warning for Social Security and healthcare",
-    titleJa: "Census data flashes a warning for Social Security and healthcare",
-    summaryJa: "Why an aging America faces a double threat from the first net drop in migration since the 1930s",
-    bodyOriginal: `Why an aging America faces a double threat from the first net drop in migration since the 1930s`,
-    bodyJa: `Why an aging America faces a double threat from the first net drop in migration since the 1930s`,
-    source: "MarketWatch",
-    sourceUrl: "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories",
-    publishedAt: "2026-12-17T21:47:00+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.mktw.net/im-80222934",
-    readTime: 2,
-  },
-  {
-    id: "nike-misses-earnings-and-revenue-estimat-539c2ed1",
-    title: "Nike misses earnings and revenue estimates as sales drop in all key markets",
-    titleJa: "Nike misses earnings and revenue estimates as sales drop in all key markets",
-    summaryJa: "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
-    bodyOriginal: `Nike on Thursday posted quarterly earnings and revenue that narrowly missed expectations as sales slid in all of its major markets.
-Even so, the sportswear retailer reaffirmed its full fiscal year outlook. Nike said it expects revenue will fall by a high single-digit percentage. It also anticipates adjusted earnings per share will come in between $1.15 and $1.35 for the year.
-"We know we have significant work ahead to execute our strategy across our portfolio, strengthen marketplace health, earn consumer demand and build a better Nike," CEO Elliott Hill said in a statement.
-Here's what Nike reported for its fiscal second quarter compared with what Wall Street was expecting, based on a survey of analysts from LSEG:
-- Earnings per share: 37 cents vs. 38 cents expected
-- Revenue: $11.02 billion vs. $11.10 billion expected
-Companywide revenue dropped 11% to $11.02 billion for the quarter.
-The company posted net income of $543 million, or 37 cents per share, down from $792 million, or 53 cents per share, in the prior-year period.
-Nike said its revenue in North America fell 8% to $5.21 billion during the period. Meanwhile, revenue for its struggling Greater China segment plunged 29% to $1.01 billion.
-The company also said revenues for its Converse brand were down 27%, coming in at $218 million, with declines across all territories.
-The drop in sales comes as Nike tries to pull off a turnaround under Hill. As it reported its fiscal first-quarter earnings, Nike announced a restructuring, which resulted in its third round of layoffs announced this year. The timing for those layoffs has not yet been announced.
-The company also said it would reorganize into three geographic segments and open a global campus in India as part of its new strategy, dubbed Pace. Nike has said Pace is expected to drive roughly $2.5 billion in annualized run-rate savings by fiscal 2031.
-At its investor day last month, its first in nine years, the company said it's targeting roughly $5 billion in incremental revenue growth from fiscal 2027 through fiscal 2031. Executives said higher-quality revenue, gross margin expansion and productivity improvements would help it reach its goals.
-Shares of Nike have fallen nearly 50% this year.`,
-    bodyJa: `Nike on Thursday posted quarterly earnings and revenue that narrowly missed expectations as sales slid in all of its major markets.
-Even so, the sportswear retailer reaffirmed its full fiscal year outlook. Nike said it expects revenue will fall by a high single-digit percentage. It also anticipates adjusted earnings per share will come in between $1.15 and $1.35 for the year.
-"We know we have significant work ahead to execute our strategy across our portfolio, strengthen marketplace health, earn consumer demand and build a better Nike," CEO Elliott Hill said in a statement.
-Here's what Nike reported for its fiscal second quarter compared with what Wall Street was expecting, based on a survey of analysts from LSEG:
-- Earnings per share: 37 cents vs. 38 cents expected
-- Revenue: $11.02 billion vs. $11.10 billion expected
-Companywide revenue dropped 11% to $11.02 billion for the quarter.
-The company posted net income of $543 million, or 37 cents per share, down from $792 million, or 53 cents per share, in the prior-year period.
-Nike said its revenue in North America fell 8% to $5.21 billion during the period. Meanwhile, revenue for its struggling Greater China segment plunged 29% to $1.01 billion.
-The company also said revenues for its Converse brand were down 27%, coming in at $218 million, with declines across all territories.
-The drop in sales comes as Nike tries to pull off a turnaround under Hill. As it reported its fiscal first-quarter earnings, Nike announced a restructuring, which resulted in its third round of layoffs announced this year. The timing for those layoffs has not yet been announced.
-The company also said it would reorganize into three geographic segments and open a global campus in India as part of its new strategy, dubbed Pace. Nike has said Pace is expected to drive roughly $2.5 billion in annualized run-rate savings by fiscal 2031.
-At its investor day last month, its first in nine years, the company said it's targeting roughly $5 billion in incremental revenue growth from fiscal 2027 through fiscal 2031. Executives said higher-quality revenue, gross margin expansion and productivity improvements would help it reach its goals.
-Shares of Nike have fallen nearly 50% this year.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-    publishedAt: "2026-12-17T21:36:52+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
-    readTime: 6,
-  },
-  {
-    id: "lutnick-faces-calls-to-quit-as-he-reject-ab69f1ba",
-    title: "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-    titleJa: "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-    summaryJa: "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-    bodyOriginal: `Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing
-- Published
-US Commerce Secretary Howard Lutnick has rejected blame for the smuggling of advanced AI chips to China and denied being weak on national security during a fiery congressional hearing in which he faced calls to resign.
-Over three hours before the Senate Banking Committee, Lutnick pushed back on allegations that he was too slow to blacklist Megaspeed, a Singaporean company at the heart of the congressional inquiry.
-Lutnick acknowledged that chip "smuggling happens", but insisted he had worked to close loopholes.
-The commerce secretary also dismissed as "fake news" reports that he might have delayed export controls in order to benefit business interests linked to his family.
-In one striking exchange in Thursday's hearing, Lutnick said he expected Alice Huang, an alleged Chinese spy who had an affair with Nvidia chief executive Jensen Huang, to be indicted - that is, formally charged - in the US "very soon".
-However, Attorney General Todd Blanche gave no indication of pending charges when asked about the matter.
-"That's not knowledge I have and it depends on the status of any investigation," the top US prosecutor told reporters. Alice Huang's whereabouts are unclear.
-Nvidia's advanced chips have become crucial to the global race to develop artificial intelligence.
-The company's most sophisticated chips have been barred from sale to China since late 2022 amid fears they could help Beijing accelerate their AI capabilities, including on military technology.
-Nvidia has faced mounting scrutiny since reports emerged in October of Jensen Huang's affair with Alice Huang.
-Jensen Huang has acknowledged during his own congressional testimony that Nvidia chips reached China, but insisted they were not diverted by the company or its direct customers.
-Central to Thursday's hearing was how those chips were getting to China, and whether Lutnick's commerce department had done enough to stop them.
-The biggest revelations of Jensen Huang's week in Washington
-- Published5 December
-Senators from both parties challenged Lutnick over why his agency had waited until last month to add Megaspeed to the so-called US entity list, which restricts exports and transfers without a licence.
-Lutnick insisted it had only "determined recently" that Megaspeed had been smuggling advanced AI chips to China.
-But he also sought to shift responsibility for the delay to Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer, who led trade negotiations with Beijing.
-"The trade team of Secretary Bessent and Ambassador Greer interfaces with China... it's them who makes the decision," Lutnick said.
-He described as "completely wrong" Bessent's assertion that it was the commerce department that was responsible for the delay.
-'You're hurting your country'
-But his explanation appeared to satisfy neither Republicans nor Democrats.
-Republican Senator John Kennedy accused Lutnick of undermining national security through his department's failure to enforce export restrictions against Megaspeed.
-"I think, Mr Secretary, that you're really hurting the president of the United States and I think you're hurting your country," Kennedy said.
-He added that Lutnick had put US President Donald Trump "in a really bad spot".
-Lutnick called the criticism "just not fair".
-Senator Dave McCormick, a Pennsylvania Republican, pointedly asked Lutnick whether his actions had benefited his former firm, Cantor Fitzgerald, now run by his sons.
-"Absolutely not," Lutnick said.
-The exchanges seemed aimed at signalling that Republicans would back any decision that Trump might make to fire the commerce secretary.
-'Whine and complain'
-Democratic Senator Andy Kim of New Jersey went further, calling for Lutnick to resign.
-Senator Lisa Blunt Rochester of Delaware said she hoped Trump "watches this and realises that you are not fit for this job".
-Lutnick also appeared to break with Trump's previous defence of Jensen Huang when senators asked why the Department of Justice should not investigate the Nvidia chief executive.
-"We should investigate him," Lutnick replied.
-Democratic Senator Elizabeth Warren accused Lutnick of pointing "fingers at everyone else in the administration".
-"Your response has been to whine and complain," she said.
-"You seem to be a liability to national security and I do not understand why you are still Secretary of Commerce."
-Senate Banking Committee Chairman Tim Scott, a South Carolina Republican, said Nvidia's board should be next to testify.
-He also said Bessent and Greer would be asked to appear before the committee, too.
-Lutnick's testimony did not hurt Nvidia shares.
-The company's stock rose by nearly 12% on Thursday.
-But it is still about two-thirds of the peak last seen before reports emerged of Huang's relationship with Alice Huang.
-Thursday's was not Lutnick's first appearance before Congress amid controversy.
-He has testified twice this year about his association with convicted sex offender Jeffrey Epstein.
-The two were neighbours in New York, and Lutnick has acknowledged briefly visiting Epstein's Caribbean island.
-But he has denied having close ties to Epstein and he has not been accused of wrongdoing by Epstein's victims.
-Related topics
-- Published2 days ago
-- Published6 days ago`,
-    bodyJa: `Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing
-- Published
-US Commerce Secretary Howard Lutnick has rejected blame for the smuggling of advanced AI chips to China and denied being weak on national security during a fiery congressional hearing in which he faced calls to resign.
-Over three hours before the Senate Banking Committee, Lutnick pushed back on allegations that he was too slow to blacklist Megaspeed, a Singaporean company at the heart of the congressional inquiry.
-Lutnick acknowledged that chip "smuggling happens", but insisted he had worked to close loopholes.
-The commerce secretary also dismissed as "fake news" reports that he might have delayed export controls in order to benefit business interests linked to his family.
-In one striking exchange in Thursday's hearing, Lutnick said he expected Alice Huang, an alleged Chinese spy who had an affair with Nvidia chief executive Jensen Huang, to be indicted - that is, formally charged - in the US "very soon".
-However, Attorney General Todd Blanche gave no indication of pending charges when asked about the matter.
-"That's not knowledge I have and it depends on the status of any investigation," the top US prosecutor told reporters. Alice Huang's whereabouts are unclear.
-Nvidia's advanced chips have become crucial to the global race to develop artificial intelligence.
-The company's most sophisticated chips have been barred from sale to China since late 2022 amid fears they could help Beijing accelerate their AI capabilities, including on military technology.
-Nvidia has faced mounting scrutiny since reports emerged in October of Jensen Huang's affair with Alice Huang.
-Jensen Huang has acknowledged during his own congressional testimony that Nvidia chips reached China, but insisted they were not diverted by the company or its direct customers.
-Central to Thursday's hearing was how those chips were getting to China, and whether Lutnick's commerce department had done enough to stop them.
-The biggest revelations of Jensen Huang's week in Washington
-- Published5 December
-Senators from both parties challenged Lutnick over why his agency had waited until last month to add Megaspeed to the so-called US entity list, which restricts exports and transfers without a licence.
-Lutnick insisted it had only "determined recently" that Megaspeed had been smuggling advanced AI chips to China.
-But he also sought to shift responsibility for the delay to Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer, who led trade negotiations with Beijing.
-"The trade team of Secretary Bessent and Ambassador Greer interfaces with China... it's them who makes the decision," Lutnick said.
-He described as "completely wrong" Bessent's assertion that it was the commerce department that was responsible for the delay.
-'You're hurting your country'
-But his explanation appeared to satisfy neither Republicans nor Democrats.
-Republican Senator John Kennedy accused Lutnick of undermining national security through his department's failure to enforce export restrictions against Megaspeed.
-"I think, Mr Secretary, that you're really hurting the president of the United States and I think you're hurting your country," Kennedy said.
-He added that Lutnick had put US President Donald Trump "in a really bad spot".
-Lutnick called the criticism "just not fair".
-Senator Dave McCormick, a Pennsylvania Republican, pointedly asked Lutnick whether his actions had benefited his former firm, Cantor Fitzgerald, now run by his sons.
-"Absolutely not," Lutnick said.
-The exchanges seemed aimed at signalling that Republicans would back any decision that Trump might make to fire the commerce secretary.
-'Whine and complain'
-Democratic Senator Andy Kim of New Jersey went further, calling for Lutnick to resign.
-Senator Lisa Blunt Rochester of Delaware said she hoped Trump "watches this and realises that you are not fit for this job".
-Lutnick also appeared to break with Trump's previous defence of Jensen Huang when senators asked why the Department of Justice should not investigate the Nvidia chief executive.
-"We should investigate him," Lutnick replied.
-Democratic Senator Elizabeth Warren accused Lutnick of pointing "fingers at everyone else in the administration".
-"Your response has been to whine and complain," she said.
-"You seem to be a liability to national security and I do not understand why you are still Secretary of Commerce."
-Senate Banking Committee Chairman Tim Scott, a South Carolina Republican, said Nvidia's board should be next to testify.
-He also said Bessent and Greer would be asked to appear before the committee, too.
-Lutnick's testimony did not hurt Nvidia shares.
-The company's stock rose by nearly 12% on Thursday.
-But it is still about two-thirds of the peak last seen before reports emerged of Huang's relationship with Alice Huang.
-Thursday's was not Lutnick's first appearance before Congress amid controversy.
-He has testified twice this year about his association with convicted sex offender Jeffrey Epstein.
-The two were neighbours in New York, and Lutnick has acknowledged briefly visiting Epstein's Caribbean island.
-But he has denied having close ties to Epstein and he has not been accused of wrongdoing by Epstein's victims.
-Related topics
-- Published2 days ago
-- Published6 days ago`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-17T21:20:29+00:00",
-    category: "金融政策",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
-    readTime: 10,
-  },
-  {
-    id: "that-s-not-nice-six-takeaways-from-howa-edc3693d",
-    title: "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
-    titleJa: "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
-    summaryJa: "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.",
-    bodyOriginal: `In a little more than three hours of Senate testimony, Commerce Secretary Howard Lutnick was by turns combative, defensive and quick to deflect blame as lawmakers pressed him on his relationship with Nvidia CEO Jensen Huang and what he knew about the diversion of advanced artificial intelligence chips to China.
-At one point during the grilling, Sen. Jack Reed, D-R.I., asked Lutnick about potential financial conflicts of interest related to Cantor Fitzgerald, Lutnick's former investment firm that is now run by his sons. The firm was involved in a private financing round for USA Rare Earth, a company the Commerce Department has agreed to provide with up to $1.6 billion in federal funding and loans.
-"That's not nice. I divested, and I'm serving America," Lutnick, who ran the firm before he joined the Cabinet, said.
-"I think you're serving your own self-interest, frankly," Reed responded. "Mr. Secretary, you're not nice."
-It was one of several tense exchanges during the hearing, in which Lutnick appeared to have few friends even on the Republican side of the dais.
-From his place in the hot seat, Lutnick spread the blame around for Commerce's perceived slow response to warnings that Megaspeed, the Singapore-based company at the center of the Jensen Huang scandal, was smuggling chips to China.
-And he made a surprising disclosure. Lutnick started the hearing by stating that Alice Huang — the former Megaspeed executive, suspected spy and former mistress of the Nvidia CEO — would likely soon be indicted. The Department of Justice, in response, told CNBC it does not comment on the status of ongoing investigations.
-Lutnick's is the last in a series of Nvidia-related Capitol Hill appearances in the 119th Congress. But his testimony — as well as that of Jensen Huang and Nvidia general counsel Tim Teter — raised additional questions. And Lutnick, Trump administration officials and Nvidia executives will be subjects of intense scrutiny when Democrats take control of Congress on Jan. 3.
-Here are six takeaways from the hearing:
-Lutnick blames 'trade team' on Megaspeed
-The simmering tensions between Lutnick and Treasury Secretary Scott Bessent are unlikely to cool following the hearing.
-As lawmakers sought answers on why Commerce didn't put Megaspeed on a trade blacklist until after the Nvidia scandal broke, Lutnick repeatedly referred to Bessent and U.S. Trade Representative Jamieson Greer as the "trade team" and said they were responsible for the decision. Lutnick used the term "trade team" more than three dozen times over the course of his testimony, according to a CNBC analysis. And the Commerce secretary made clear that he doesn't consider himself to be part of that team.
-Lutnick also said Bessent made a "mistake" in a Nov. 13 interview with CNBC when he effectively blamed the Commerce Department for failing to blacklist Megaspeed.
-"He was wrong when he said that on television," Lutnick told ranking member Sen. Elizabeth Warren, D-Mass.
-'No-sell' vs 'entity list'
-Lutnick tried repeatedly to make the case that there was little difference between Nvidia putting Megaspeed on its own internal "no-sell" list — which Lutnick said it did in June 2025 — and the Commerce Department putting the company on its "entity list," which effectively blacklists Megaspeed from U.S. exports and has the force of the U.S. government behind it.
-"The concept that somehow the entity list, which is public, and the no-sell list … is different, is just not the law. The law is the same. The only difference is one is public, and one is private," Lutnick said.
-But lawmakers were largely skeptical.
-"There is a stark difference in a private no-sell and a public entities list, because it could apply just to that company versus every single U.S. supplier," Sen. Katie Britt, R-Ala., said. "These things are not the same."
-Lutnick's timing also doesn't add up with closed-door testimony Teter gave to a pair of House committees on Dec. 2. Teter told lawmakers he was "certain" Nvidia put Megaspeed on its no-sell list in October 2025.
-Unusual indictment announcement
-Lutnick early in his testimony took the unconventional step of announcing that he expected an indictment of Alice Huang and Kang Wei, an associate of hers who has been described as her spouse.
-"These indictments demonstrate the investigative work of the BIS and the prosecutorial work of the Department of Justice," Lutnick said, referring to the Bureau of Industry and Security, a subagency of Commerce responsible for export controls. "I think these are coming very, very soon."
-Attorney General Todd Blanche declined to comment on Lutnick's claim later Thursday, but told reporters at a roundtable that he didn't authorize anyone to discuss potential DOJ charges, according to MS NOW.
-Sen. Angela Alsobrooks, D-Md., who noted she is a former prosecutor, asked Lutnick whether he had cleared his announcement with the DOJ.
-"I cleared my sentence, which is 'I expect,'" Lutnick said.
-Some lawmakers said the revelation was inappropriate given that usual protocol is to issue an indictment before announcing it.
-"He's just covering his ass. He doesn't care about potentially compromising both the investigation [and] compromising leads," Sen. Ruben Gallego, D-Ariz., told CNBC as the hearing was underway.
-Open to investigation of Nvidia CEO
-Lutnick told lawmakers he didn't think Jensen Huang should be indicted for his actions, but he was open to the idea that the Nvidia CEO should be investigated.
-"You realize how crazy this is. The biggest corporation in the world, maybe the most powerful CEO in the world, has an affair with the CEO of Megaspeed, who's illegally trafficking billions of dollars of chips that he makes to China, our biggest adversary. Why would the DOJ not investigate?" Sen. Jim Banks, R-Ind., asked.
-"It sounds suspicious and worthy of investigation," Lutnick responded.
-Trump had told Nvidia that Huang did not pose a national security risk, but the extent of a government probe to come to that determination has been unclear.
-Lawmakers from both parties leave unsatisfied
-Senators made clear on Thursday they would press for better answers on the Nvidia scandal in the new year.
-Before questioning began, committee Chair Tim Scott, R-S.C., announced he was calling Teter and Jeffrey Kessler, who leads BIS, to testify and threatened subpoenas if they don't agree to show voluntarily.
-At the end of the hearing, Scott said he would also like to hear from Bessent and Greer. Warren, who will chair the committee in the next Congress, told reporters after the hearing she would also like to hear from Secretary of State and National Security Advisor Marco Rubio.
-"I'm not sure that many of us are completely confident that we have all the information. Frankly, I'm very confident that we don't have all the information," Scott said.
-Testimony sparked a Nvidia stock rally
-Despite Lutnick's grilling, Nvidia stock rallied on Thursday as he testified before the committee. Nvidia stock was up more than 11% Thursday afternoon, outpacing the Nasdaq Composite Index, which saw a gain of just under 4%.
-—Garrett Downs, Luke Fountain, Kevin Breuninger and Eamon Javers contributed to this story.`,
-    bodyJa: `In a little more than three hours of Senate testimony, Commerce Secretary Howard Lutnick was by turns combative, defensive and quick to deflect blame as lawmakers pressed him on his relationship with Nvidia CEO Jensen Huang and what he knew about the diversion of advanced artificial intelligence chips to China.
-At one point during the grilling, Sen. Jack Reed, D-R.I., asked Lutnick about potential financial conflicts of interest related to Cantor Fitzgerald, Lutnick's former investment firm that is now run by his sons. The firm was involved in a private financing round for USA Rare Earth, a company the Commerce Department has agreed to provide with up to $1.6 billion in federal funding and loans.
-"That's not nice. I divested, and I'm serving America," Lutnick, who ran the firm before he joined the Cabinet, said.
-"I think you're serving your own self-interest, frankly," Reed responded. "Mr. Secretary, you're not nice."
-It was one of several tense exchanges during the hearing, in which Lutnick appeared to have few friends even on the Republican side of the dais.
-From his place in the hot seat, Lutnick spread the blame around for Commerce's perceived slow response to warnings that Megaspeed, the Singapore-based company at the center of the Jensen Huang scandal, was smuggling chips to China.
-And he made a surprising disclosure. Lutnick started the hearing by stating that Alice Huang — the former Megaspeed executive, suspected spy and former mistress of the Nvidia CEO — would likely soon be indicted. The Department of Justice, in response, told CNBC it does not comment on the status of ongoing investigations.
-Lutnick's is the last in a series of Nvidia-related Capitol Hill appearances in the 119th Congress. But his testimony — as well as that of Jensen Huang and Nvidia general counsel Tim Teter — raised additional questions. And Lutnick, Trump administration officials and Nvidia executives will be subjects of intense scrutiny when Democrats take control of Congress on Jan. 3.
-Here are six takeaways from the hearing:
-Lutnick blames 'trade team' on Megaspeed
-The simmering tensions between Lutnick and Treasury Secretary Scott Bessent are unlikely to cool following the hearing.
-As lawmakers sought answers on why Commerce didn't put Megaspeed on a trade blacklist until after the Nvidia scandal broke, Lutnick repeatedly referred to Bessent and U.S. Trade Representative Jamieson Greer as the "trade team" and said they were responsible for the decision. Lutnick used the term "trade team" more than three dozen times over the course of his testimony, according to a CNBC analysis. And the Commerce secretary made clear that he doesn't consider himself to be part of that team.
-Lutnick also said Bessent made a "mistake" in a Nov. 13 interview with CNBC when he effectively blamed the Commerce Department for failing to blacklist Megaspeed.
-"He was wrong when he said that on television," Lutnick told ranking member Sen. Elizabeth Warren, D-Mass.
-'No-sell' vs 'entity list'
-Lutnick tried repeatedly to make the case that there was little difference between Nvidia putting Megaspeed on its own internal "no-sell" list — which Lutnick said it did in June 2025 — and the Commerce Department putting the company on its "entity list," which effectively blacklists Megaspeed from U.S. exports and has the force of the U.S. government behind it.
-"The concept that somehow the entity list, which is public, and the no-sell list … is different, is just not the law. The law is the same. The only difference is one is public, and one is private," Lutnick said.
-But lawmakers were largely skeptical.
-"There is a stark difference in a private no-sell and a public entities list, because it could apply just to that company versus every single U.S. supplier," Sen. Katie Britt, R-Ala., said. "These things are not the same."
-Lutnick's timing also doesn't add up with closed-door testimony Teter gave to a pair of House committees on Dec. 2. Teter told lawmakers he was "certain" Nvidia put Megaspeed on its no-sell list in October 2025.
-Unusual indictment announcement
-Lutnick early in his testimony took the unconventional step of announcing that he expected an indictment of Alice Huang and Kang Wei, an associate of hers who has been described as her spouse.
-"These indictments demonstrate the investigative work of the BIS and the prosecutorial work of the Department of Justice," Lutnick said, referring to the Bureau of Industry and Security, a subagency of Commerce responsible for export controls. "I think these are coming very, very soon."
-Attorney General Todd Blanche declined to comment on Lutnick's claim later Thursday, but told reporters at a roundtable that he didn't authorize anyone to discuss potential DOJ charges, according to MS NOW.
-Sen. Angela Alsobrooks, D-Md., who noted she is a former prosecutor, asked Lutnick whether he had cleared his announcement with the DOJ.
-"I cleared my sentence, which is 'I expect,'" Lutnick said.
-Some lawmakers said the revelation was inappropriate given that usual protocol is to issue an indictment before announcing it.
-"He's just covering his ass. He doesn't care about potentially compromising both the investigation [and] compromising leads," Sen. Ruben Gallego, D-Ariz., told CNBC as the hearing was underway.
-Open to investigation of Nvidia CEO
-Lutnick told lawmakers he didn't think Jensen Huang should be indicted for his actions, but he was open to the idea that the Nvidia CEO should be investigated.
-"You realize how crazy this is. The biggest corporation in the world, maybe the most powerful CEO in the world, has an affair with the CEO of Megaspeed, who's illegally trafficking billions of dollars of chips that he makes to China, our biggest adversary. Why would the DOJ not investigate?" Sen. Jim Banks, R-Ind., asked.
-"It sounds suspicious and worthy of investigation," Lutnick responded.
-Trump had told Nvidia that Huang did not pose a national security risk, but the extent of a government probe to come to that determination has been unclear.
-Lawmakers from both parties leave unsatisfied
-Senators made clear on Thursday they would press for better answers on the Nvidia scandal in the new year.
-Before questioning began, committee Chair Tim Scott, R-S.C., announced he was calling Teter and Jeffrey Kessler, who leads BIS, to testify and threatened subpoenas if they don't agree to show voluntarily.
-At the end of the hearing, Scott said he would also like to hear from Bessent and Greer. Warren, who will chair the committee in the next Congress, told reporters after the hearing she would also like to hear from Secretary of State and National Security Advisor Marco Rubio.
-"I'm not sure that many of us are completely confident that we have all the information. Frankly, I'm very confident that we don't have all the information," Scott said.
-Testimony sparked a Nvidia stock rally
-Despite Lutnick's grilling, Nvidia stock rallied on Thursday as he testified before the committee. Nvidia stock was up more than 11% Thursday afternoon, outpacing the Nasdaq Composite Index, which saw a gain of just under 4%.
-—Garrett Downs, Luke Fountain, Kevin Breuninger and Eamon Javers contributed to this story.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
-    publishedAt: "2026-12-17T21:15:30+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
     readTime: 10,
   },
 ];
