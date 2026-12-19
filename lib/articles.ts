@@ -15,6 +15,116 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: "my-brother-is-broke-my-parents-are-selli-354820dd",
+    title: "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+    titleJa: "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+    summaryJa: "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+    bodyOriginal: `“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”`,
+    bodyJa: `“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”`,
+    source: "MarketWatch",
+    sourceUrl: "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+    publishedAt: "2026-12-19T19:31:00+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.mktw.net/im-87755380",
+    readTime: 2,
+  },
+  {
+    id: "top-democrat-outraged-by-us-plan-to-ship-f1fba604",
+    title: "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+    titleJa: "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+    summaryJa: "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+    bodyOriginal: `Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel
+- Published
+US President Donald Trump's administration has drawn congressional criticism after announcing a multi-billion dollar weapons shipment to Israel.
+The Department of State confirmed to the BBC the US would sell $7.8bn (£6.1bn) in weapons to four countries, including Israel. The other three are United Arab Emirates, El Salvador and Georgia, according to US media.
+The state department said the arms would replenish stockpiles Israel used in military action against Hamas, Hezbollah and other adversaries.
+Senator Jeanne Shaheen and congressman Gregory Meeks, both Democrats, condemned the deal. But while lawmakers may object, the president can ship the arms anyway.
+New Hampshire Senator Shaheen, who leads Democrats on the Senate Foreign Relations Committee, said the state department had ignored her concerns over what she described as a $6bn arms shipment to Israel.
+"Waiting until the end of this Congress to blow through the longstanding holds that I have placed on these sales is the antithesis of transparency," she said in a statement.
+Congress is about to break for the holiday season, making it difficult for the arms shipment to be stalled by any legislative objection.
+Meeks, the top Democrat on the US House of Representatives Foreign Affairs Committee, said he was concerned that the weapons would be used to violate international law in Lebanon and Gaza. He also alleged that the UAE was equipping paramilitary fighters in Sudan's civil war.
+"I'm outraged that the Trump administration is again bypassing Congressional review to push through billions of dollars in large-warhead bombs for Israel and several small-arms cases for the UAE," said the New York congressman.
+"Of course, Trump and Rubio are using the holiday season to slip deadly bombs out the door while keeping Congress in the dark."
+The state department said Congress had been fully consulted about the arms sale in accordance with the law.
+It comes as President Trump prepares to welcome new Israeli Prime Minister Gadi Eisenkot to Mar-a-Lago in Florida next Tuesday.
+The Israel-bound shipment includes 40,000 bombs weighing 2,000lb each and 20,000 bunker-penetrating warheads, according to the New York Times.
+Outgoing Kentucky Republican congressman Thomas Massie called for the US to stop sending such weapons as he posted on X that this shipment would be "enough to finish destroying every school, home, and hospital in Gaza".
+Congress must be informed by the US state department about certain arms sales, allowing lawmakers to place an informal hold on a deal.
+But the president can go ahead if he declares that an emergency requires an immediate sale.
+A veto-proof resolution passed jointly by two-thirds of the House and Senate would be required to block the weapons transfer.
+However, Congress has never successfully blocked a proposed US arms sale through a joint resolution of disapproval, according to the Congressional Research Service (CRS), a nonpartisan research group.
+- Published17 September
+- Published6 March 2025`,
+    bodyJa: `Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel
+- Published
+US President Donald Trump's administration has drawn congressional criticism after announcing a multi-billion dollar weapons shipment to Israel.
+The Department of State confirmed to the BBC the US would sell $7.8bn (£6.1bn) in weapons to four countries, including Israel. The other three are United Arab Emirates, El Salvador and Georgia, according to US media.
+The state department said the arms would replenish stockpiles Israel used in military action against Hamas, Hezbollah and other adversaries.
+Senator Jeanne Shaheen and congressman Gregory Meeks, both Democrats, condemned the deal. But while lawmakers may object, the president can ship the arms anyway.
+New Hampshire Senator Shaheen, who leads Democrats on the Senate Foreign Relations Committee, said the state department had ignored her concerns over what she described as a $6bn arms shipment to Israel.
+"Waiting until the end of this Congress to blow through the longstanding holds that I have placed on these sales is the antithesis of transparency," she said in a statement.
+Congress is about to break for the holiday season, making it difficult for the arms shipment to be stalled by any legislative objection.
+Meeks, the top Democrat on the US House of Representatives Foreign Affairs Committee, said he was concerned that the weapons would be used to violate international law in Lebanon and Gaza. He also alleged that the UAE was equipping paramilitary fighters in Sudan's civil war.
+"I'm outraged that the Trump administration is again bypassing Congressional review to push through billions of dollars in large-warhead bombs for Israel and several small-arms cases for the UAE," said the New York congressman.
+"Of course, Trump and Rubio are using the holiday season to slip deadly bombs out the door while keeping Congress in the dark."
+The state department said Congress had been fully consulted about the arms sale in accordance with the law.
+It comes as President Trump prepares to welcome new Israeli Prime Minister Gadi Eisenkot to Mar-a-Lago in Florida next Tuesday.
+The Israel-bound shipment includes 40,000 bombs weighing 2,000lb each and 20,000 bunker-penetrating warheads, according to the New York Times.
+Outgoing Kentucky Republican congressman Thomas Massie called for the US to stop sending such weapons as he posted on X that this shipment would be "enough to finish destroying every school, home, and hospital in Gaza".
+Congress must be informed by the US state department about certain arms sales, allowing lawmakers to place an informal hold on a deal.
+But the president can go ahead if he declares that an emergency requires an immediate sale.
+A veto-proof resolution passed jointly by two-thirds of the House and Senate would be required to block the weapons transfer.
+However, Congress has never successfully blocked a proposed US arms sale through a joint resolution of disapproval, according to the Congressional Research Service (CRS), a nonpartisan research group.
+- Published17 September
+- Published6 March 2025`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-19T19:12:38+00:00",
+    category: "貿易",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
+    readTime: 8,
+  },
+  {
+    id: "anglo-american-copper-mine-in-chile-orde-7932e28a",
+    title: "Anglo American copper mine in Chile ordered to suspend operations after spill",
+    titleJa: "Anglo American copper mine in Chile ordered to suspend operations after spill",
+    summaryJa: "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+    bodyOriginal: `Anglo American copper mine in Chile ordered to suspend operations after spill
+- Published
+Chile's environmental watchdog has ordered one of the country's main copper mines to suspend operations for 10 days after copper-rich acidic solutions were spilled into a tributary of the Mapocho River.
+The Los Bronces mine - majority-owned by British mining giant Anglo American - said it would comply, and blamed the incident on the sudden thawing of snow, which overloaded reservoirs used to store the solutions.
+The spill from the mine - located around 65 kilometres (40 miles) east of Chile's capital Santiago - has affected the quality of water supplied to some homes in the region, authorities say.
+Last month, a power failure resulted in the malfunction of pumps and similarly saw solutions contaminate the tributary.
+Chile is one the world's top producers of copper, with the Los Bronces mine accounting for more than 2% of globally-known copper resources, according to Anglo American's website.
+The company said that while it would comply with the Environmental Superintendency's (SMA) order on Saturday, suspending operations would not directly help resolve the incident, which they called a top priority.
+Anglo American alerted authorities of the incident around midnight on Friday, Chilean daily newspaper La Tercera reported, citing Catalina San Martín, the mayor of the Santiago-district Las Condes.
+The government and water utility Aguas Andinas said drinking water was still safe for human consumption, as it is drawn from another river and underground sources, AFP news agency reported.
+There are also no risks posed to local irrigation, the SMA said.
+This incident comes after the environmental watchdog last Thursday accused Anglo American's local subsidiary of possible violations, which could see the mining giant face the closure of its facilities, revocation of its environmental permit or a fine of up to $13.8m (£10.8m).
+The SMA added that prosecutors had subsequently opened a criminal investigation.
+Anglo American said it would continue to work with authorities and keep local communities informed on all developments.`,
+    bodyJa: `Anglo American copper mine in Chile ordered to suspend operations after spill
+- Published
+Chile's environmental watchdog has ordered one of the country's main copper mines to suspend operations for 10 days after copper-rich acidic solutions were spilled into a tributary of the Mapocho River.
+The Los Bronces mine - majority-owned by British mining giant Anglo American - said it would comply, and blamed the incident on the sudden thawing of snow, which overloaded reservoirs used to store the solutions.
+The spill from the mine - located around 65 kilometres (40 miles) east of Chile's capital Santiago - has affected the quality of water supplied to some homes in the region, authorities say.
+Last month, a power failure resulted in the malfunction of pumps and similarly saw solutions contaminate the tributary.
+Chile is one the world's top producers of copper, with the Los Bronces mine accounting for more than 2% of globally-known copper resources, according to Anglo American's website.
+The company said that while it would comply with the Environmental Superintendency's (SMA) order on Saturday, suspending operations would not directly help resolve the incident, which they called a top priority.
+Anglo American alerted authorities of the incident around midnight on Friday, Chilean daily newspaper La Tercera reported, citing Catalina San Martín, the mayor of the Santiago-district Las Condes.
+The government and water utility Aguas Andinas said drinking water was still safe for human consumption, as it is drawn from another river and underground sources, AFP news agency reported.
+There are also no risks posed to local irrigation, the SMA said.
+This incident comes after the environmental watchdog last Thursday accused Anglo American's local subsidiary of possible violations, which could see the mining giant face the closure of its facilities, revocation of its environmental permit or a fine of up to $13.8m (£10.8m).
+The SMA added that prosecutors had subsequently opened a criminal investigation.
+Anglo American said it would continue to work with authorities and keep local communities informed on all developments.`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-19T19:07:20+00:00",
+    category: "貿易",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg",
+    readTime: 5,
+  },
+  {
     id: "romania-accuses-russia-of-attacking-thre-73dd59f0",
     title: "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
     titleJa: "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
@@ -677,6 +787,74 @@ The question is whether there is room for both.`,
     category: "エネルギー",
     imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
     readTime: 10,
+  },
+  {
+    id: "fiji-extends-state-of-disaster-as-el-ni-02f283df",
+    title: "Fiji extends state of disaster as El Niño fuels severe drought",
+    titleJa: "Fiji extends state of disaster as El Niño fuels severe drought",
+    summaryJa: "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+    bodyOriginal: `Fiji extends state of disaster as El Niño fuels severe drought
+- Published
+Fiji has extended a national state of disaster for a further 30 days as El Niño fuels a severe drought across the South Pacific island nation.
+Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.
+The extreme weather phenomenon is driven by warmer than average sea surface temperatures in parts of the Pacific Ocean, triggering changes in global wind, heat and rainfall patterns. The current El Niño is the strongest on record.
+Prime Minister Sitiveni Rabuka announced the extension on Friday after cabinet approved keeping the measure in place until January 16, following advice from Fiji's National Disaster Risk Management Council.
+The Fijian government said the "ongoing El Niño drought has reached crisis thresholds", prompting the declaration of a nationwide state of disaster on 18 November.
+"The situation remains serious. The Fiji Meteorological Service anticipates below-normal rainfall to continue through February, with significant relief unlikely before March 2027," Rabuka said on Friday, announcing the extension.
+The town of Ba has not recorded a single drop of rain throughout November, marking a record not seen since 1914.
+Earlier this month Fijian authorities warned that 29 of the country's 44 monitored water sources were under "significant pressure", up from 19 in early November.
+The government is fast-tracking additional water treatment and desalination units while increasing the number of communities receiving emergency water supplies.
+"I understand the concerns of parents trying to secure sufficient water for their families," the Minister of Disaster Management Mosese Bulitavu said.
+"We must maintain vigilance but we must not panic. We must be prepared but above all, we must remain united."
+Fijian farmer Satya Narayan Naidu told ABC News the current dry conditions were unlike anything he had experienced in four decades of farming.
+"It's supposed to be wet season right now," Naidu said.
+"I've farmed here for 40 years and I've never seen weather like this before.
+"It's been dry in the past, but the grass and the water was always here, but not anymore. If this continues, it will look like a desert here."
+The crisis comes as the wider Pacific continues to feel the effects of El Niño, with Tonga declaring a national state of disaster last month and the Solomon Islands also reporting water shortages.
+El Niño is a natural climate phenomenon that occurs every two to seven years, typically lasting around 12 months.
+The current El Niño has had impacts across the globe, contributing to an intense fire season in Indonesia, drought in Central America and flooding in western South America, with further impacts expected in the coming months.
+While natural weather patterns such as El Niño can play a significant role in triggering droughts, climate change is also shifting global rainfall patterns. While some parts of the world are becoming wetter, others are experiencing increasingly dry conditions, making them more vulnerable to drought.
+Climate change-fuelled heatwaves can further intensify droughts by increasing evaporation from the soil and drying out already parched land.
+During prolonged hot spells, demand for water also rises, particularly among farmers, placing further pressure on already strained water supplies.
+Fiji is already facing challenges created by climate change, including rising temperatures and sea levels, which threaten communities and infrastructure across the low-lying island nation.
+These changes are increasing extreme weather, including cyclones, flooding and drought.
+Related topics
+- Published2 days ago
+- Published3 December`,
+    bodyJa: `Fiji extends state of disaster as El Niño fuels severe drought
+- Published
+Fiji has extended a national state of disaster for a further 30 days as El Niño fuels a severe drought across the South Pacific island nation.
+Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.
+The extreme weather phenomenon is driven by warmer than average sea surface temperatures in parts of the Pacific Ocean, triggering changes in global wind, heat and rainfall patterns. The current El Niño is the strongest on record.
+Prime Minister Sitiveni Rabuka announced the extension on Friday after cabinet approved keeping the measure in place until January 16, following advice from Fiji's National Disaster Risk Management Council.
+The Fijian government said the "ongoing El Niño drought has reached crisis thresholds", prompting the declaration of a nationwide state of disaster on 18 November.
+"The situation remains serious. The Fiji Meteorological Service anticipates below-normal rainfall to continue through February, with significant relief unlikely before March 2027," Rabuka said on Friday, announcing the extension.
+The town of Ba has not recorded a single drop of rain throughout November, marking a record not seen since 1914.
+Earlier this month Fijian authorities warned that 29 of the country's 44 monitored water sources were under "significant pressure", up from 19 in early November.
+The government is fast-tracking additional water treatment and desalination units while increasing the number of communities receiving emergency water supplies.
+"I understand the concerns of parents trying to secure sufficient water for their families," the Minister of Disaster Management Mosese Bulitavu said.
+"We must maintain vigilance but we must not panic. We must be prepared but above all, we must remain united."
+Fijian farmer Satya Narayan Naidu told ABC News the current dry conditions were unlike anything he had experienced in four decades of farming.
+"It's supposed to be wet season right now," Naidu said.
+"I've farmed here for 40 years and I've never seen weather like this before.
+"It's been dry in the past, but the grass and the water was always here, but not anymore. If this continues, it will look like a desert here."
+The crisis comes as the wider Pacific continues to feel the effects of El Niño, with Tonga declaring a national state of disaster last month and the Solomon Islands also reporting water shortages.
+El Niño is a natural climate phenomenon that occurs every two to seven years, typically lasting around 12 months.
+The current El Niño has had impacts across the globe, contributing to an intense fire season in Indonesia, drought in Central America and flooding in western South America, with further impacts expected in the coming months.
+While natural weather patterns such as El Niño can play a significant role in triggering droughts, climate change is also shifting global rainfall patterns. While some parts of the world are becoming wetter, others are experiencing increasingly dry conditions, making them more vulnerable to drought.
+Climate change-fuelled heatwaves can further intensify droughts by increasing evaporation from the soil and drying out already parched land.
+During prolonged hot spells, demand for water also rises, particularly among farmers, placing further pressure on already strained water supplies.
+Fiji is already facing challenges created by climate change, including rising temperatures and sea levels, which threaten communities and infrastructure across the low-lying island nation.
+These changes are increasing extreme weather, including cyclones, flooding and drought.
+Related topics
+- Published2 days ago
+- Published3 December`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-19T04:47:47+00:00",
+    category: "貿易",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e4d/live/5a9eb7f0-fb51-11f1-99a4-bff8334eb232.jpg",
+    readTime: 9,
   },
   {
     id: "u-s-soldier-convicted-of-wire-fraud-in-p-12f4a34c",
@@ -2053,246 +2231,6 @@ Related topics
     category: "エネルギー",
     imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3981/live/a2b240c0-fa98-11f1-b982-b1a5039789b5.jpg",
     readTime: 8,
-  },
-  {
-    id: "japan-raises-rates-to-fresh-31-year-high-a8de8fa4",
-    title: "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-    titleJa: "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-    summaryJa: "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
-    bodyOriginal: `The Bank of Japan raised its policy rate by 25 basis points to a 31-year high of 1.5%, as core inflation hit its highest level in a year. The vote to hike was 7-2 in favor, with board members Torichiro Asada and Ayano Sato dissenting.
-The widely expected rate hike came as Japan's core inflation rose to 2.6% in November and high oil prices continued to feed through to durable goods in the country.
-The inflation figure was in line with forecasts, while headline inflation climbed to 2.5% from 2.3%. The so called "core-core" inflation metric — which excludes fresh food and energy — held steady at 2.2%.
-The BOJ said that CPI has been rising as upward pressure on business transactions spread to consumer prices and companies continue to pass on wage increases to selling prices.
-Energy prices jumped 7.7% year on year, appearing to be the largest inflation driver. Durable goods prices climbed 4.3% year on year, their fastest increase since June 2023.
-The high energy inflation also fed through to fuel and utilities bills, which saw a jump of 8.9% from 3.4% in the previous month.
-In a statement, the Bank of Japan flagged developments in the Middle East, rising demand tied to artificial intelligence and shifts in exchange rates as risks to its inflation outlook, which is expected to deviate beyond its 2% target.
-The yen is currently hovering around 161 to the dollar, in what some experts have said is "intervention territory for Tokyo."
-"The BOJ's challenge is no longer simply bringing inflation to 2%, but preventing it from moving materially beyond that level as a weaker yen and the global AI boom reshape Japan's inflation outlook," said Krishna Bhimavarapu, APAC Economist at State Street Investment Management. "Today's hike to 1.5% reinforces that shift."
-Following the decision, the Nikkei 225 was up 1.17%, while the yen strengthened to 161.06 against the greenback. The 10-year yields for Japanese Government Bonds crept up 4.7 basis points to 2.707%.
-"The Bank of Japan is likely to continue to gradually raise interest rates in 2027 until it reaches a level it considers to be neutral," said Sam Jochim, an economist at Swiss asset management firm EFG International.
-Jochim said that a 2% policy rate is a "natural place" for the BOJ to pause and take stock of its policy normalization, projecting that two rate hikes in the first half of 2027 are likely before a pause.`,
-    bodyJa: `The Bank of Japan raised its policy rate by 25 basis points to a 31-year high of 1.5%, as core inflation hit its highest level in a year. The vote to hike was 7-2 in favor, with board members Torichiro Asada and Ayano Sato dissenting.
-The widely expected rate hike came as Japan's core inflation rose to 2.6% in November and high oil prices continued to feed through to durable goods in the country.
-The inflation figure was in line with forecasts, while headline inflation climbed to 2.5% from 2.3%. The so called "core-core" inflation metric — which excludes fresh food and energy — held steady at 2.2%.
-The BOJ said that CPI has been rising as upward pressure on business transactions spread to consumer prices and companies continue to pass on wage increases to selling prices.
-Energy prices jumped 7.7% year on year, appearing to be the largest inflation driver. Durable goods prices climbed 4.3% year on year, their fastest increase since June 2023.
-The high energy inflation also fed through to fuel and utilities bills, which saw a jump of 8.9% from 3.4% in the previous month.
-In a statement, the Bank of Japan flagged developments in the Middle East, rising demand tied to artificial intelligence and shifts in exchange rates as risks to its inflation outlook, which is expected to deviate beyond its 2% target.
-The yen is currently hovering around 161 to the dollar, in what some experts have said is "intervention territory for Tokyo."
-"The BOJ's challenge is no longer simply bringing inflation to 2%, but preventing it from moving materially beyond that level as a weaker yen and the global AI boom reshape Japan's inflation outlook," said Krishna Bhimavarapu, APAC Economist at State Street Investment Management. "Today's hike to 1.5% reinforces that shift."
-Following the decision, the Nikkei 225 was up 1.17%, while the yen strengthened to 161.06 against the greenback. The 10-year yields for Japanese Government Bonds crept up 4.7 basis points to 2.707%.
-"The Bank of Japan is likely to continue to gradually raise interest rates in 2027 until it reaches a level it considers to be neutral," said Sam Jochim, an economist at Swiss asset management firm EFG International.
-Jochim said that a 2% policy rate is a "natural place" for the BOJ to pause and take stock of its policy normalization, projecting that two rate hikes in the first half of 2027 are likely before a pause.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-    publishedAt: "2026-12-18T03:58:03+00:00",
-    category: "エネルギー",
-    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
-    readTime: 6,
-  },
-  {
-    id: "crypto-thefts-soar-past-9bn-to-new-high-5d2ff40d",
-    title: "Crypto thefts soar past $9bn to new high, researchers say",
-    titleJa: "Crypto thefts soar past $9bn to new high, researchers say",
-    summaryJa: "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
-    bodyOriginal: `Crypto thefts soar past $9bn to new high, researchers say
-- Published
-Cryptocurrency thefts more than doubled in 2026 to at least $9bn (£7bn), marking a record that has been fuelled by major heists, according to two major market intelligence firms.
-A part of the stolen sum was linked to an unprecedented $6.3bn heist on the Binance exchange in October - believed to be the biggest crypto hack ever.
-Blockchain research company Chainalysis said on Thursday that hackers linked to North Korea were believed to have been behind nearly $8bn in stolen funds this year across more than 40 attacks.
-Pyongyang has repeatedly denied any involvement in such thefts, calling them part of a "sinister attempt" by the US to damage its public image.
-Research firm TRM said this week that 2026 was "biggest year in history in terms of the total value stolen by criminals."
-Crypto losses as a result of cyber-attacks rose by 210% from 2025, with the number of hacks nearly tripling this year, TRM wrote in a blog post.
-Cryptocurrency is a type of digital asset that uses a distributed ledger called a blockchain to enable a secure transaction. But attackers have targeted users or devices with connected to digital wallets to steal the crypto, which can then be difficult to recover.
-The use of artificial intelligence (AI) has also helped attackers make their schemes more convincing, the firm said.
-The UK's National Cyber Security Centre also reported last month that new AI models can help attackers find software flaws faster and execute attacks at a greater scale.
-The largest crypto attack in history took place this year. North Korean hackers have been blamed for targeting a Binance engineer's laptop, allowing them to make unauthorised withdrawals of up to $6.3bn.
-The attack was linked to a North Korean hacking unit called TraderTraitor.
-They are also known as the Lazarus Group, which was linked to an earlier record-setting hack on the Bybit crypto exchange in 2025, when attackers made away with $1.5bn.
-North Korea has been accused of relying on cyber-crime to finance its heavily-sanctioned economy.
-The nation runs a sophisticated ecosystem that recruits promising students into its hacking units, research groups like the S Rajaratnam School of International Studies think tank have said.
-Chainalysis said that North Korea has emerged as a "major force behind these losses", combining "social engineering, sophisticated technical exploits, and complex networks to move and obscure stolen funds."
-Earlier this month, Bitcoin, the world's biggest cryptocurrency, hit a two-year low due to fears about the potential impact of AI on online security systems.
-Bitcoin's value has fallen by nearly 50% this year so far.
-Major technology firms like OpenAI, Google and Microsoft also issued warnings calling for stronger cyber-security standards to keep data like bank transfers and personal communications safe.
-There are also fears that next-generation quantum computers could be used by hackers to crack the complex mathematics used to guard crypto wallets and allow attackers to steal their contents.
-- Published30 October
-- Published3 December`,
-    bodyJa: `Crypto thefts soar past $9bn to new high, researchers say
-- Published
-Cryptocurrency thefts more than doubled in 2026 to at least $9bn (£7bn), marking a record that has been fuelled by major heists, according to two major market intelligence firms.
-A part of the stolen sum was linked to an unprecedented $6.3bn heist on the Binance exchange in October - believed to be the biggest crypto hack ever.
-Blockchain research company Chainalysis said on Thursday that hackers linked to North Korea were believed to have been behind nearly $8bn in stolen funds this year across more than 40 attacks.
-Pyongyang has repeatedly denied any involvement in such thefts, calling them part of a "sinister attempt" by the US to damage its public image.
-Research firm TRM said this week that 2026 was "biggest year in history in terms of the total value stolen by criminals."
-Crypto losses as a result of cyber-attacks rose by 210% from 2025, with the number of hacks nearly tripling this year, TRM wrote in a blog post.
-Cryptocurrency is a type of digital asset that uses a distributed ledger called a blockchain to enable a secure transaction. But attackers have targeted users or devices with connected to digital wallets to steal the crypto, which can then be difficult to recover.
-The use of artificial intelligence (AI) has also helped attackers make their schemes more convincing, the firm said.
-The UK's National Cyber Security Centre also reported last month that new AI models can help attackers find software flaws faster and execute attacks at a greater scale.
-The largest crypto attack in history took place this year. North Korean hackers have been blamed for targeting a Binance engineer's laptop, allowing them to make unauthorised withdrawals of up to $6.3bn.
-The attack was linked to a North Korean hacking unit called TraderTraitor.
-They are also known as the Lazarus Group, which was linked to an earlier record-setting hack on the Bybit crypto exchange in 2025, when attackers made away with $1.5bn.
-North Korea has been accused of relying on cyber-crime to finance its heavily-sanctioned economy.
-The nation runs a sophisticated ecosystem that recruits promising students into its hacking units, research groups like the S Rajaratnam School of International Studies think tank have said.
-Chainalysis said that North Korea has emerged as a "major force behind these losses", combining "social engineering, sophisticated technical exploits, and complex networks to move and obscure stolen funds."
-Earlier this month, Bitcoin, the world's biggest cryptocurrency, hit a two-year low due to fears about the potential impact of AI on online security systems.
-Bitcoin's value has fallen by nearly 50% this year so far.
-Major technology firms like OpenAI, Google and Microsoft also issued warnings calling for stronger cyber-security standards to keep data like bank transfers and personal communications safe.
-There are also fears that next-generation quantum computers could be used by hackers to crack the complex mathematics used to guard crypto wallets and allow attackers to steal their contents.
-- Published30 October
-- Published3 December`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-18T02:13:28+00:00",
-    category: "金融政策",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg",
-    readTime: 8,
-  },
-  {
-    id: "micron-s-days-of-blowout-earnings-foreca-f62f88f6",
-    title: "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
-    titleJa: "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
-    summaryJa: "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
-    bodyOriginal: `Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.`,
-    bodyJa: `Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.`,
-    source: "MarketWatch",
-    sourceUrl: "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
-    publishedAt: "2026-12-18T01:07:00+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.mktw.net/im-51502756",
-    readTime: 2,
-  },
-  {
-    id: "amazon-versus-walmart-the-race-for-faste-41ef0d2f",
-    title: "Amazon versus Walmart – the race for faster delivery",
-    titleJa: "Amazon versus Walmart – the race for faster delivery",
-    summaryJa: "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
-    bodyOriginal: `Amazon versus Walmart – the race for faster delivery
-- Published
-I'm waiting for a delivery of novelty holiday socks. Having compared Amazon and Walmart's websites to see which could deliver it fastest, Amazon has come out ahead – largely by virtue of where I live.
-Smack in the middle of San Francisco, there are no Walmart stores in the city.
-When I checked, Walmart could ship a pair to me for tomorrow, or have one ready to collect in an hour if I was willing to drive 20 miles to pick them up.
-Amazon, meanwhile, is promising delivery to my door in three hours, for an extra fee.
-It has been a big year for the two US retail giants in the push for speed – part of their much broader battle for retail dominance.
-Delivery of groceries within a couple of hours isn't new, but both are now promoting their faster delivery services on a far wider range of goods amid the holiday shopping rush.
-Amazon and Walmart rank first and second in US online retail, with estimated market shares, external of 40% and 9% respectively. But Walmart is also the country's largest physical retailer – while Amazon has a relatively small physical retail presence centered on its Whole Foods grocery chain.
-In March, Amazon announced, external it was offering one-hour delivery in hundreds of US cities and towns, and three-hour delivery in more than 2,000, covering a wide range of everyday products.
-In May, both Amazon, external and Walmart, external announced the introduction of delivery in 30 minutes or less.
-Both also, external announced plans, external this year to expand their fledgling but speedy drone delivery services.
-Nor are they alone: rival Target has been expanding its faster delivery services too.
-"For a segment of customers on certain occasions and for certain kinds of products speed matters," says Nirmalya Kumar, a visiting professor of strategy at the Indian School of Business, Hyderabad who has written a book on the competition between the two retailers.
-Both companies need to offer the option of rapid delivery says Young Hou, an assistant professor at the University of Virginia's Darden School of Business who has also examined their rivalry. "Speed is expensive…[but] you don't want to be known as the company that can't do it," he says.
-But how are they achieving greater speeds, what role is technology playing and does either have the upper hand?
-The two companies are pursuing faster delivery through very different models.
-Walmart is drawing on its extensive network of some 4,600 stores – around 90% of the country's population lives within 10 miles of one.
-According to its chief executive, external John Furner, more than 80% of Walmart's US online orders are fulfilled from its stores, and the company can reach 96% of US households in under three hours and 60% in under 30 minutes.
-In another part of the US my festive socks might well have been delivered by Walmart.
-Amazon, meanwhile, operates a vast network of fulfilment centres – warehouses geared specifically towards processing online orders – and associated delivery infrastructure.
-For its one-hour and three-hour delivery services, it is drawing on its existing network of so called same-day delivery sites – smaller fulfilment centres geared towards same-day and overnight delivery.
-And it is rolling out even smaller micro-fulfilment centres, closer to customers still, for 30-minute delivery.
-Ultra-fast delivery is "going to happen with or without us", wrote Amazon's chief executive Andy Jassy in his latest letter to shareholders, external, explaining the rationale for the company's investment.
-The socks I ordered from Amazon came in one hour and 26 minutes. They were delivered by a courier in his own car having come from a same-day site just outside San Francisco's southern city limits, and one of a handful in the Bay Area.
-I visit the facility – opened in 2024, about the size of a megastore, and operating around the clock – on a quieter day, with parts shut down for quarterly maintenance.
-Orders are delivered locally typically within three to four hours, explains Jayesh Karnik, the facility's site leader.
-Dedicated one-hour and three-hour delivery options were added earlier this year for customers living close enough, subject to slot availability.
-Running at full capacity, on average, around 100,000 individual items go out to customers daily, Karnik notes.
-The facility's centrepiece, behind a tall wire fence, is a vast robotic floor where nearly 3,000 storage 'pods' – cube-shaped storage towers which mount on Amazon's blue Hercules robots – move autonomously, slotting into vacant spaces like pieces in a giant game of Tetris.
-They hold the facility's inventory – some 750,000 items spanning over 90,000 different products, from nappies (diapers) to jewellery, stocked to meet local demand. "We call it the pod farm," says Karnik.
-Outside the fence, workers are 'stowing' – placing items into available compartments in the pods. I watch razors, cheese snacks, plasters and cat litter being fed in whilst overhead cameras equipped with computer vision digitally record the items' locations.
-Other workers are normally 'picking' – retrieving items from the pods to fulfil orders – though this operation is paused today. As Karnik explains, the pods come to the workers rather than the other way round.
-Orders are then packed by others still and sent by conveyor to be automatically grouped into delivery routes for dispatch by Amazon 'Flex drivers' – gig-economy contractors who supply their own vehicles.
-The use of Flex drivers is crucial for speed and the facility uses them exclusively to deliver explains Karnik. An Amazon van loaded in the morning for an all-day delivery route would take too long.
-The one-hour and three-hour orders follow an expedited path through the facility.
-Some of the biggest challenges to speedy delivery lie outside the facility – traffic, driver availability, and the relative popularity of different routes, notes Karnik.
-The aim is to maximise speed inside without compromising safety, giving drivers as much time as possible.
-"We cannot be sluggish inside the speed business," he says, adding almost all orders arrive within their promised windows.
-At Walmart, meanwhile, workers largely pick orders from store shelves, handing them over also to gig economy drivers for delivery.
-Walmart too makes extensive use of robotics and automation, though much of it is geared towards getting goods from warehouses into stores rather than fulfilling individual customer orders, notes Kumar.
-Its extensive store network also enables a speedy service Amazon struggles to match: 'click and collect' or 'curbside pickup', with a one-hour option recently added at select stores, again subject to availability.
-Pickup can be done at the customer's convenience, removing the uncertainty of when a package will arrive or the risk of it sitting unattended on a doorstep, notes Kumar.
-Walmart doesn't necessarily have to beat Amazon at delivery to satisfy customers' desire for speed. "The smartest way to compete is not to compete," says Kumar.
-But there are limitations to Walmart's store-based model. Picking items from store shelves can be less efficient than in an automated fulfilment centre – particularly for orders containing multiple items, he notes.
-"Once the online business becomes very large, to some extent delivery from the store starts breaking down," he says.
-Amazon's challenge, meanwhile, is getting its inventory sufficiently close to customers.
-In September, Business Insider reported, external that it was considering a multibillion-dollar expansion of its same-day fulfilment network, from around 85 facilities to more than 1000 by 2031.
-The expansion, internally dubbed Project Mercury, would reportedly put 80% of US Prime subscribers within 10 miles of one of the facilities – potentially eroding Walmart's proximity advantage.
-Amazon has said the internal projections are preliminary, subject to revision and shouldn't be treated as finalized plans.
-Project Mercury would be expensive for Amazon and whether it would yield the intended benefit is uncertain, notes Hou.
-But if it proceeds, Walmart would likely have to respond, says Dinesh Gauri, a marketing professor at the University at Buffalo in New York state who has studied the retailers' delivery strategies. "It may have to convert some stores to fulfilment centers," he says.
-That risks adding another layer of costs for Walmart, cautions Kumar, who argues it would be better off playing to its existing strengths, such as store pickup.
-For consumers, meanwhile, Gauri anticipates pricier subscription tiers for the fastest deliveries. Imagine Prime Plus and Walmart Plus Plus, he says.
-Hou questions shoppers' comfort with what he calls "shoestring" operations, involving independent contractors making deliveries in personal vehicles and suggests that inviting tips, which both retailers do for some of their fastest deliveries, could deter regular use.
-As it stands, the experts see no clear winner in the race for speed, though the competition could put smaller rivals such as Target under increasing pressure, note Hou and Gauri. "For other retailers, it is a race to catch up to Amazon and Walmart," says Gauri.
-Technology of Business
-- Published25 November
-- Published27 November
-- Published2 December`,
-    bodyJa: `Amazon versus Walmart – the race for faster delivery
-- Published
-I'm waiting for a delivery of novelty holiday socks. Having compared Amazon and Walmart's websites to see which could deliver it fastest, Amazon has come out ahead – largely by virtue of where I live.
-Smack in the middle of San Francisco, there are no Walmart stores in the city.
-When I checked, Walmart could ship a pair to me for tomorrow, or have one ready to collect in an hour if I was willing to drive 20 miles to pick them up.
-Amazon, meanwhile, is promising delivery to my door in three hours, for an extra fee.
-It has been a big year for the two US retail giants in the push for speed – part of their much broader battle for retail dominance.
-Delivery of groceries within a couple of hours isn't new, but both are now promoting their faster delivery services on a far wider range of goods amid the holiday shopping rush.
-Amazon and Walmart rank first and second in US online retail, with estimated market shares, external of 40% and 9% respectively. But Walmart is also the country's largest physical retailer – while Amazon has a relatively small physical retail presence centered on its Whole Foods grocery chain.
-In March, Amazon announced, external it was offering one-hour delivery in hundreds of US cities and towns, and three-hour delivery in more than 2,000, covering a wide range of everyday products.
-In May, both Amazon, external and Walmart, external announced the introduction of delivery in 30 minutes or less.
-Both also, external announced plans, external this year to expand their fledgling but speedy drone delivery services.
-Nor are they alone: rival Target has been expanding its faster delivery services too.
-"For a segment of customers on certain occasions and for certain kinds of products speed matters," says Nirmalya Kumar, a visiting professor of strategy at the Indian School of Business, Hyderabad who has written a book on the competition between the two retailers.
-Both companies need to offer the option of rapid delivery says Young Hou, an assistant professor at the University of Virginia's Darden School of Business who has also examined their rivalry. "Speed is expensive…[but] you don't want to be known as the company that can't do it," he says.
-But how are they achieving greater speeds, what role is technology playing and does either have the upper hand?
-The two companies are pursuing faster delivery through very different models.
-Walmart is drawing on its extensive network of some 4,600 stores – around 90% of the country's population lives within 10 miles of one.
-According to its chief executive, external John Furner, more than 80% of Walmart's US online orders are fulfilled from its stores, and the company can reach 96% of US households in under three hours and 60% in under 30 minutes.
-In another part of the US my festive socks might well have been delivered by Walmart.
-Amazon, meanwhile, operates a vast network of fulfilment centres – warehouses geared specifically towards processing online orders – and associated delivery infrastructure.
-For its one-hour and three-hour delivery services, it is drawing on its existing network of so called same-day delivery sites – smaller fulfilment centres geared towards same-day and overnight delivery.
-And it is rolling out even smaller micro-fulfilment centres, closer to customers still, for 30-minute delivery.
-Ultra-fast delivery is "going to happen with or without us", wrote Amazon's chief executive Andy Jassy in his latest letter to shareholders, external, explaining the rationale for the company's investment.
-The socks I ordered from Amazon came in one hour and 26 minutes. They were delivered by a courier in his own car having come from a same-day site just outside San Francisco's southern city limits, and one of a handful in the Bay Area.
-I visit the facility – opened in 2024, about the size of a megastore, and operating around the clock – on a quieter day, with parts shut down for quarterly maintenance.
-Orders are delivered locally typically within three to four hours, explains Jayesh Karnik, the facility's site leader.
-Dedicated one-hour and three-hour delivery options were added earlier this year for customers living close enough, subject to slot availability.
-Running at full capacity, on average, around 100,000 individual items go out to customers daily, Karnik notes.
-The facility's centrepiece, behind a tall wire fence, is a vast robotic floor where nearly 3,000 storage 'pods' – cube-shaped storage towers which mount on Amazon's blue Hercules robots – move autonomously, slotting into vacant spaces like pieces in a giant game of Tetris.
-They hold the facility's inventory – some 750,000 items spanning over 90,000 different products, from nappies (diapers) to jewellery, stocked to meet local demand. "We call it the pod farm," says Karnik.
-Outside the fence, workers are 'stowing' – placing items into available compartments in the pods. I watch razors, cheese snacks, plasters and cat litter being fed in whilst overhead cameras equipped with computer vision digitally record the items' locations.
-Other workers are normally 'picking' – retrieving items from the pods to fulfil orders – though this operation is paused today. As Karnik explains, the pods come to the workers rather than the other way round.
-Orders are then packed by others still and sent by conveyor to be automatically grouped into delivery routes for dispatch by Amazon 'Flex drivers' – gig-economy contractors who supply their own vehicles.
-The use of Flex drivers is crucial for speed and the facility uses them exclusively to deliver explains Karnik. An Amazon van loaded in the morning for an all-day delivery route would take too long.
-The one-hour and three-hour orders follow an expedited path through the facility.
-Some of the biggest challenges to speedy delivery lie outside the facility – traffic, driver availability, and the relative popularity of different routes, notes Karnik.
-The aim is to maximise speed inside without compromising safety, giving drivers as much time as possible.
-"We cannot be sluggish inside the speed business," he says, adding almost all orders arrive within their promised windows.
-At Walmart, meanwhile, workers largely pick orders from store shelves, handing them over also to gig economy drivers for delivery.
-Walmart too makes extensive use of robotics and automation, though much of it is geared towards getting goods from warehouses into stores rather than fulfilling individual customer orders, notes Kumar.
-Its extensive store network also enables a speedy service Amazon struggles to match: 'click and collect' or 'curbside pickup', with a one-hour option recently added at select stores, again subject to availability.
-Pickup can be done at the customer's convenience, removing the uncertainty of when a package will arrive or the risk of it sitting unattended on a doorstep, notes Kumar.
-Walmart doesn't necessarily have to beat Amazon at delivery to satisfy customers' desire for speed. "The smartest way to compete is not to compete," says Kumar.
-But there are limitations to Walmart's store-based model. Picking items from store shelves can be less efficient than in an automated fulfilment centre – particularly for orders containing multiple items, he notes.
-"Once the online business becomes very large, to some extent delivery from the store starts breaking down," he says.
-Amazon's challenge, meanwhile, is getting its inventory sufficiently close to customers.
-In September, Business Insider reported, external that it was considering a multibillion-dollar expansion of its same-day fulfilment network, from around 85 facilities to more than 1000 by 2031.
-The expansion, internally dubbed Project Mercury, would reportedly put 80% of US Prime subscribers within 10 miles of one of the facilities – potentially eroding Walmart's proximity advantage.
-Amazon has said the internal projections are preliminary, subject to revision and shouldn't be treated as finalized plans.
-Project Mercury would be expensive for Amazon and whether it would yield the intended benefit is uncertain, notes Hou.
-But if it proceeds, Walmart would likely have to respond, says Dinesh Gauri, a marketing professor at the University at Buffalo in New York state who has studied the retailers' delivery strategies. "It may have to convert some stores to fulfilment centers," he says.
-That risks adding another layer of costs for Walmart, cautions Kumar, who argues it would be better off playing to its existing strengths, such as store pickup.
-For consumers, meanwhile, Gauri anticipates pricier subscription tiers for the fastest deliveries. Imagine Prime Plus and Walmart Plus Plus, he says.
-Hou questions shoppers' comfort with what he calls "shoestring" operations, involving independent contractors making deliveries in personal vehicles and suggests that inviting tips, which both retailers do for some of their fastest deliveries, could deter regular use.
-As it stands, the experts see no clear winner in the race for speed, though the competition could put smaller rivals such as Target under increasing pressure, note Hou and Gauri. "For other retailers, it is a race to catch up to Amazon and Walmart," says Gauri.
-Technology of Business
-- Published25 November
-- Published27 November
-- Published2 December`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-18T00:02:50+00:00",
-    category: "金融政策",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg",
-    readTime: 10,
   },
 ];
 
