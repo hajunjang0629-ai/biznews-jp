@@ -15,6 +15,234 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: "jordan-executes-three-men-over-deadly-ch-f24ae23b",
+    title: "Jordan executes three men over deadly church shooting",
+    titleJa: "Jordan executes three men over deadly church shooting",
+    summaryJa: "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
+    bodyOriginal: `Jordan executes three men over deadly church shooting
+- Published
+Authorities in Jordan have executed three men for carrying out a deadly mass shooting on a church.
+The attack on 23 October killed 10 people and injured dozens who had been attending a Christian funeral at a Greek Orthodox church in Karak governorate.
+The three perpetrators - two Jordanian brothers and their brother-in-law - fled the scene but were arrested three days later. They were convicted and sentenced to death by hanging last month.
+They were executed at dawn on Sunday alongside six others who had also been convicted of "terrorist offences" in separate cases, Jordanian government spokesman Mohammad al-Momani said, making it the country's largest mass execution in nearly a decade.
+The three family members, named by Al-Momani on his X account, were convicted of committing "terrorist acts", possessing weapons, "promoting the ideas of a terrorist organisation" and "conspiracy to commit terrorist acts".
+CCTV footage from the day of the attack showed three men holding guns approaching and firing on St George's church in the village of Hmoud.
+A second video showed dead and wounded people lying on the ground amid chaotic scenes at the church.
+One man who was at the church told BBC Arabic that the attack lasted around 15 minutes.
+The three men fled the scene of the shooting and were later located inside an abandoned house in Karak governorate, south of the capital, Amman.
+They refused to surrender and opened fire on security forces, who returned fire and wounded all three of them, the Public Security Directorate said at the time. No security personnel were hurt in the shootout.
+Karak is home to a sizeable Christian community in the Muslim-majority kingdom.
+It is still unclear why the attackers chose to target that specific church.
+Shortly after the attack, Jordan's King Abdullah II wrote on X: "The terrorist attack against Karak will be met with the harshest retaliation.
+"Those who delude themselves into thinking that they can divide Jordanians with their bullets have no chance in the face of our unity."
+The week after the shooting, Jordan struck what its military said were "terrorist organisations" in Syria in retaliation to the church attack.
+Syrian health officials told state media that five people, including women, children and an elderly man, were killed in the strike on a village in the southern Daraa province. Jordan said its fighter jets had killed and wounded "several terrorists" without giving further details.
+Jordan said it had co-ordinated with the Syrian government, but Syria said it had not been notified in advance.
+Jordan's government spokesman said the executions on Sunday for nine individuals were for five separate cases. It is the biggest mass execution since March 2017 when 15 people were put to death.
+A man convicted for his involvement in a 2016 car bomb attack near Jordan's border with Syria was also among those executed.
+The attack near a makeshift refugee camp in Rukban killed seven members of the Jordanian Armed Forces.
+Al-Momani said several family members of victims who had been killed by the convicted attended the executions at the permission of the Jordanian government.
+Executions in Jordan are carried out by hanging. The kingdom previously observed an unofficial ban on executions from 2006 to 2014, and another pause from 2017 until June this year.
+The European Union has condemned the hangings, describing them as "deeply regrettable" as it called for Jordan to reinstate its moratorium on executions as a first step towards abolishing the death penalty altogether.
+"Those responsible for terrorism must face justice. But even the most heinous crimes cannot justify the death penalty," EU foreign policy chief Kaja Kallas, European Commissioner for Equality Hadja Lahbib and European Commissioner for the Mediterranean Dubravka Šuica said in a joint statement.
+Related topics
+- Published15 November
+- Published27 October`,
+    bodyJa: `Jordan executes three men over deadly church shooting
+- Published
+Authorities in Jordan have executed three men for carrying out a deadly mass shooting on a church.
+The attack on 23 October killed 10 people and injured dozens who had been attending a Christian funeral at a Greek Orthodox church in Karak governorate.
+The three perpetrators - two Jordanian brothers and their brother-in-law - fled the scene but were arrested three days later. They were convicted and sentenced to death by hanging last month.
+They were executed at dawn on Sunday alongside six others who had also been convicted of "terrorist offences" in separate cases, Jordanian government spokesman Mohammad al-Momani said, making it the country's largest mass execution in nearly a decade.
+The three family members, named by Al-Momani on his X account, were convicted of committing "terrorist acts", possessing weapons, "promoting the ideas of a terrorist organisation" and "conspiracy to commit terrorist acts".
+CCTV footage from the day of the attack showed three men holding guns approaching and firing on St George's church in the village of Hmoud.
+A second video showed dead and wounded people lying on the ground amid chaotic scenes at the church.
+One man who was at the church told BBC Arabic that the attack lasted around 15 minutes.
+The three men fled the scene of the shooting and were later located inside an abandoned house in Karak governorate, south of the capital, Amman.
+They refused to surrender and opened fire on security forces, who returned fire and wounded all three of them, the Public Security Directorate said at the time. No security personnel were hurt in the shootout.
+Karak is home to a sizeable Christian community in the Muslim-majority kingdom.
+It is still unclear why the attackers chose to target that specific church.
+Shortly after the attack, Jordan's King Abdullah II wrote on X: "The terrorist attack against Karak will be met with the harshest retaliation.
+"Those who delude themselves into thinking that they can divide Jordanians with their bullets have no chance in the face of our unity."
+The week after the shooting, Jordan struck what its military said were "terrorist organisations" in Syria in retaliation to the church attack.
+Syrian health officials told state media that five people, including women, children and an elderly man, were killed in the strike on a village in the southern Daraa province. Jordan said its fighter jets had killed and wounded "several terrorists" without giving further details.
+Jordan said it had co-ordinated with the Syrian government, but Syria said it had not been notified in advance.
+Jordan's government spokesman said the executions on Sunday for nine individuals were for five separate cases. It is the biggest mass execution since March 2017 when 15 people were put to death.
+A man convicted for his involvement in a 2016 car bomb attack near Jordan's border with Syria was also among those executed.
+The attack near a makeshift refugee camp in Rukban killed seven members of the Jordanian Armed Forces.
+Al-Momani said several family members of victims who had been killed by the convicted attended the executions at the permission of the Jordanian government.
+Executions in Jordan are carried out by hanging. The kingdom previously observed an unofficial ban on executions from 2006 to 2014, and another pause from 2017 until June this year.
+The European Union has condemned the hangings, describing them as "deeply regrettable" as it called for Jordan to reinstate its moratorium on executions as a first step towards abolishing the death penalty altogether.
+"Those responsible for terrorism must face justice. But even the most heinous crimes cannot justify the death penalty," EU foreign policy chief Kaja Kallas, European Commissioner for Equality Hadja Lahbib and European Commissioner for the Mediterranean Dubravka Šuica said in a joint statement.
+Related topics
+- Published15 November
+- Published27 October`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-20T11:32:25+00:00",
+    category: "自動車",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg",
+    readTime: 10,
+  },
+  {
+    id: "iran-bans-sale-of-gta-6-over-violence-an-d5354a9a",
+    title: "Iran bans sale of GTA 6 over violence and nudity",
+    titleJa: "Iran bans sale of GTA 6 over violence and nudity",
+    summaryJa: "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+    bodyOriginal: `Iran bans sale of GTA 6 over violence and nudity
+- Published
+Iran has banned the sale and distribution of Grand Theft Auto VI (GTA 6) over content including violence and nudity, the country's gaming regulator has said.
+Reza Ahmadi, deputy director of Iran's National Foundation for Computer Games, said the game also featured sexual content, drug use and "unconventional relationships" that were unsuitable for children.
+Released globally in November, GTA 6 generated record first-day sales of $3.8bn (£2.9bn), making it the biggest entertainment launch in history.
+Earlier this month, Iraq also banned the game over concerns about "public morals", while Jordan is reportedly considering the same move.
+According to the gaming regulator in Iran, the decision to ban the game was made by the country's Committee for Determining Instances of Criminal Content.
+The committee is a government body responsible for "filtering the flow of information to the Iranian people", according to the US Treasury. It is sanctioned by the US.
+While the regulator reported the ban on Saturday, many Iranians have already bought the game after its release in November, paying about $100 (£78) for a copy, according to AFP news agency.
+The regulator said it would work to prevent disruption to the economic activities of gaming businesses.
+Iraq banned the game on 9 December, saying it contained "material deemed offensive to public morals". The country has imposed a fine of 30 million Iraqi dinars (£15,600) for "each documented violation".
+Jordanian media, external also reported that the country's telecom regulator was moving to ban the game to protect children.
+It is not the first time Iran has banned a computer game. In 2011, it banned Battlefield 3, a first-person shooter that depicted the US Marine fighting in Tehran, Iran's capital.
+The Grand Theft Auto franchise has a reputation for dark themes, violence and adult content. It is known for allowing players to commit a wide range of crimes, from hitting a passer-by to robbing a bank with a rocket launcher. GTA 6 has been assigned a PEGI age rating of 18, which covers 38 European territories.
+It was named game of the year at this year's Game Awards at a ceremony in Los Angeles last week.
+The BBC has contacted Rockstar Games, the developer and publisher of GTA 6, for comment.
+- Published11 December
+- Published19 November
+- Published2 days ago
+- Published1 day ago`,
+    bodyJa: `Iran bans sale of GTA 6 over violence and nudity
+- Published
+Iran has banned the sale and distribution of Grand Theft Auto VI (GTA 6) over content including violence and nudity, the country's gaming regulator has said.
+Reza Ahmadi, deputy director of Iran's National Foundation for Computer Games, said the game also featured sexual content, drug use and "unconventional relationships" that were unsuitable for children.
+Released globally in November, GTA 6 generated record first-day sales of $3.8bn (£2.9bn), making it the biggest entertainment launch in history.
+Earlier this month, Iraq also banned the game over concerns about "public morals", while Jordan is reportedly considering the same move.
+According to the gaming regulator in Iran, the decision to ban the game was made by the country's Committee for Determining Instances of Criminal Content.
+The committee is a government body responsible for "filtering the flow of information to the Iranian people", according to the US Treasury. It is sanctioned by the US.
+While the regulator reported the ban on Saturday, many Iranians have already bought the game after its release in November, paying about $100 (£78) for a copy, according to AFP news agency.
+The regulator said it would work to prevent disruption to the economic activities of gaming businesses.
+Iraq banned the game on 9 December, saying it contained "material deemed offensive to public morals". The country has imposed a fine of 30 million Iraqi dinars (£15,600) for "each documented violation".
+Jordanian media, external also reported that the country's telecom regulator was moving to ban the game to protect children.
+It is not the first time Iran has banned a computer game. In 2011, it banned Battlefield 3, a first-person shooter that depicted the US Marine fighting in Tehran, Iran's capital.
+The Grand Theft Auto franchise has a reputation for dark themes, violence and adult content. It is known for allowing players to commit a wide range of crimes, from hitting a passer-by to robbing a bank with a rocket launcher. GTA 6 has been assigned a PEGI age rating of 18, which covers 38 European territories.
+It was named game of the year at this year's Game Awards at a ceremony in Los Angeles last week.
+The BBC has contacted Rockstar Games, the developer and publisher of GTA 6, for comment.
+- Published11 December
+- Published19 November
+- Published2 days ago
+- Published1 day ago`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-20T09:37:08+00:00",
+    category: "金融政策",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg",
+    readTime: 6,
+  },
+  {
+    id: "australia-s-home-affairs-department-hit-deba3720",
+    title: "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+    titleJa: "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+    summaryJa: "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+    bodyOriginal: `Australia's Home Affairs department hit in latest wave of cyber-attacks
+- Published
+Australia's Department of Home Affairs is responding to a cyber-incident which it says is "affecting a limited number of non-core online services".
+The government department, which is responsible for cyber-security, said on Sunday that, as a precaution, it had taken some online forms and portals offline while investigations continued. The statement didn't specify which services had been impacted.
+It comes amid a series of cyber-attacks targeting Australian organisations in recent weeks.
+Those affected include major retailers, including Woolworths, Kmart, Coles, and Aldi, along with Australia Post, National Australia Bank (NAB), and federal and state government departments.
+The department said in a statement that, "where possible, alternative arrangements have been put in place to allow people to continue accessing affected services".
+Home Affairs and Cyber Security Minister Tony Burke said on Thursday that businesses and governments were dealing with cyber-attacks "at a rate not previously seen".
+He said tools powered by artificial intelligence (AI) were linked to the hacks targeting Woolworths and Australia Post, adding that cyber-crime was being globally "supercharged by criminal gangs".
+Burke also urged Australians to "only buy what they require" during the Christmas rush to prevent panic buying and deeper shortages after cyber-attacks disrupted Woolworths' systems and supply line.
+The Australian retail giant said its online services would not be restored until the new year, while supply-chain disruptions in several states have left some shelves bare a week before Christmas.
+New Zealanders, meanwhile, have been encouraged by their government to stock up on three days' worth of food, toilet paper and cash to ensure they are prepared for a significant cyber-attack.
+It wasn't the first attack on a government department, with Australia's federal Attorney-General's Department confirming a cyber-breach on 11 December affecting its family dispute resolution register.
+Prime Minister Anthony Albanese reassured Australians at the time that his government was well prepared to deal with cyber-attacks.
+"We have the experts, infrastructure, and systems in place right across Australia, and these systems are working well," Albanese told reporters.
+Related topics
+- Published4 days ago`,
+    bodyJa: `Australia's Home Affairs department hit in latest wave of cyber-attacks
+- Published
+Australia's Department of Home Affairs is responding to a cyber-incident which it says is "affecting a limited number of non-core online services".
+The government department, which is responsible for cyber-security, said on Sunday that, as a precaution, it had taken some online forms and portals offline while investigations continued. The statement didn't specify which services had been impacted.
+It comes amid a series of cyber-attacks targeting Australian organisations in recent weeks.
+Those affected include major retailers, including Woolworths, Kmart, Coles, and Aldi, along with Australia Post, National Australia Bank (NAB), and federal and state government departments.
+The department said in a statement that, "where possible, alternative arrangements have been put in place to allow people to continue accessing affected services".
+Home Affairs and Cyber Security Minister Tony Burke said on Thursday that businesses and governments were dealing with cyber-attacks "at a rate not previously seen".
+He said tools powered by artificial intelligence (AI) were linked to the hacks targeting Woolworths and Australia Post, adding that cyber-crime was being globally "supercharged by criminal gangs".
+Burke also urged Australians to "only buy what they require" during the Christmas rush to prevent panic buying and deeper shortages after cyber-attacks disrupted Woolworths' systems and supply line.
+The Australian retail giant said its online services would not be restored until the new year, while supply-chain disruptions in several states have left some shelves bare a week before Christmas.
+New Zealanders, meanwhile, have been encouraged by their government to stock up on three days' worth of food, toilet paper and cash to ensure they are prepared for a significant cyber-attack.
+It wasn't the first attack on a government department, with Australia's federal Attorney-General's Department confirming a cyber-breach on 11 December affecting its family dispute resolution register.
+Prime Minister Anthony Albanese reassured Australians at the time that his government was well prepared to deal with cyber-attacks.
+"We have the experts, infrastructure, and systems in place right across Australia, and these systems are working well," Albanese told reporters.
+Related topics
+- Published4 days ago`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-20T05:26:43+00:00",
+    category: "金融政策",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg",
+    readTime: 6,
+  },
+  {
+    id: "vance-calls-out-hecklers-as-he-s-booed-a-aa51584c",
+    title: "Vance calls out hecklers as he's booed at conservative conference",
+    titleJa: "Vance calls out hecklers as he's booed at conservative conference",
+    summaryJa: "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+    bodyOriginal: `Vance calls out hecklers as he's booed at conservative conference
+- Published
+US Vice-President JD Vance was booed and heckled repeatedly during remarks he made at a conservative conference in Arizona on Saturday.
+"Now I know there are a lot of people out there who are frustrated," Vance said, acknowledging the dissenters in the crowd.
+His speech was focused on setting a future vision for Republicans, who are dealing with the aftermath of massive losses in last month's midterm elections.
+Vance is considered to be a top contender for the Republican nomination for president in 2028. This speech was seen by some as an audition to court Republican voters ahead of the election.
+"I hear the few ankle-biters out there," he said as the protesters chanted their opposition to the war in Iran - a topic which has become the source of intense divisions in conservative politics since President Donald Trump launched the operation with Israel in February.
+At one point, Vance invited one of the taunters to join him on stage, and when they did not, he responded: "All of a sudden he lost his nerve when the vice-president invited him to speak his mind".
+"Here's my challenge to you," Vance said as taunters repeatedly interrupted. "Rather than interrupt the speech that all these thousands of people came to hear, why don't you get your ass on up here and speak for yourself?"
+The protesters were later escorted out of the venue by security staff.
+Vance was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.
+Kirk's wife Erika Kirk now runs the organisation, and at last year's conference she endorsed Vance for president.
+At one point during his remarks, Vance referred Charlie Kirk's practice of engaging in political debates with people he disagreed with: "Let's have the debate, let's have the conversation."
+The vice-president appeared frustrated at some points, but returned to pitching the future of the Republican Party when he spoke, urging the audience to remain engaged.
+He concluded his speech by telling those listening to "save this country".
+"Every time the left tries to convince us that this is an evil nation, we remember the liberty to enjoy the things that make life worth living, ladies and gentlemen," Vance said. "I will fight alongside you. You fight alongside me."
+Vance's pitch to conservatives attending the conference comes as speculation grows about his plans for 2028. Vance has not yet said if he will run for president in the next election.
+He and Secretary of State Marco Rubio are among the Trump administration officials' names floated as potential presidential contenders.
+Follow the twists and turns of Trump's second term with North America correspondent Anthony Zurcher's US Politics Unspun newsletter. Readers in the UK can sign up here. Those outside the UK can sign up here.
+Related topics
+- Published11 April
+- Published5 November
+- Published11 September
+- Published17 November`,
+    bodyJa: `Vance calls out hecklers as he's booed at conservative conference
+- Published
+US Vice-President JD Vance was booed and heckled repeatedly during remarks he made at a conservative conference in Arizona on Saturday.
+"Now I know there are a lot of people out there who are frustrated," Vance said, acknowledging the dissenters in the crowd.
+His speech was focused on setting a future vision for Republicans, who are dealing with the aftermath of massive losses in last month's midterm elections.
+Vance is considered to be a top contender for the Republican nomination for president in 2028. This speech was seen by some as an audition to court Republican voters ahead of the election.
+"I hear the few ankle-biters out there," he said as the protesters chanted their opposition to the war in Iran - a topic which has become the source of intense divisions in conservative politics since President Donald Trump launched the operation with Israel in February.
+At one point, Vance invited one of the taunters to join him on stage, and when they did not, he responded: "All of a sudden he lost his nerve when the vice-president invited him to speak his mind".
+"Here's my challenge to you," Vance said as taunters repeatedly interrupted. "Rather than interrupt the speech that all these thousands of people came to hear, why don't you get your ass on up here and speak for yourself?"
+The protesters were later escorted out of the venue by security staff.
+Vance was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.
+Kirk's wife Erika Kirk now runs the organisation, and at last year's conference she endorsed Vance for president.
+At one point during his remarks, Vance referred Charlie Kirk's practice of engaging in political debates with people he disagreed with: "Let's have the debate, let's have the conversation."
+The vice-president appeared frustrated at some points, but returned to pitching the future of the Republican Party when he spoke, urging the audience to remain engaged.
+He concluded his speech by telling those listening to "save this country".
+"Every time the left tries to convince us that this is an evil nation, we remember the liberty to enjoy the things that make life worth living, ladies and gentlemen," Vance said. "I will fight alongside you. You fight alongside me."
+Vance's pitch to conservatives attending the conference comes as speculation grows about his plans for 2028. Vance has not yet said if he will run for president in the next election.
+He and Secretary of State Marco Rubio are among the Trump administration officials' names floated as potential presidential contenders.
+Follow the twists and turns of Trump's second term with North America correspondent Anthony Zurcher's US Politics Unspun newsletter. Readers in the UK can sign up here. Those outside the UK can sign up here.
+Related topics
+- Published11 April
+- Published5 November
+- Published11 September
+- Published17 November`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-20T04:15:07+00:00",
+    category: "貿易",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7a9/live/c1b48f10-fc13-11f1-b5bf-2ffb2826065f.jpg",
+    readTime: 8,
+  },
+  {
     id: "serbia-seeks-international-help-to-inves-09cf5a73",
     title: "Serbia seeks international help to investigate factory explosion",
     titleJa: "Serbia seeks international help to investigate factory explosion",
@@ -69,6 +297,100 @@ Related topics
     category: "貿易",
     imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
     readTime: 7,
+  },
+  {
+    id: "i-asked-an-ai-bot-to-make-my-phone-calls-cdd3782e",
+    title: "I asked an AI bot to make my phone calls. Here's what happened",
+    titleJa: "I asked an AI bot to make my phone calls. Here's what happened",
+    summaryJa: "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+    bodyOriginal: `I asked an AI bot to make my phone calls. Here's what happened
+- Published
+"We are experiencing a high volume of calls at the moment."
+This has been the stock recorded message greeting frustrated people on customer service phone lines for years.
+But now AI firms large and small have bots to make those calls on our behalf - and millions have started using them.
+All a human has to do is type out a few instructions, and the AI gets to work.
+It dials the number and makes the phone call for you, using a synthetic voice, and figures out how to respond by rapidly analysing what the real person says on the end of the line - all guided by your initial instructions.
+According to security company Pindrop more than 2.6 million calls made by AI - instead of humans - have been made to the businesses it monitors since July in the US alone.
+The trend is in its infancy but I experimented with one service and found great potential - and some pitfalls - of this new wave of AI assistance.
+I tested one called OsmO which works as a plugin through ChatGPT.
+I wanted to give the bot an easy task so I got it to phone my local BBQ restaurant, famous for sticky ribs and sloppy burgers.
+"Call them and ask what vegan options they have," I asked, hoping it might make for a bit of back-and-forth.
+The bot dutifully made the call and kept me updated on how it went.
+It was surprisingly fun and almost voyeuristic - as the phone call was going on, I could read the transcribed call in real-time.
+I was also impressed when the bot asked to double-check that the chicken burger really was vegan. "Yeah, it's a plant based substitute," the bartender said.
+As part of the experiment, I then phoned the restaurant back to see what they thought about me delegating the phone call to AI.
+"I could tell it was AI and it was good, I didn't really mind," the busy bartender said with the loud restaurant in the background.
+Other companies though are not sure how to handle this new trend.
+Like many AI developments, businesses in the US are feeling the wave hit earlier as the new feature has rolled out there first.
+Loretta Worters from the US Insurance Information Institute (III) said its members are trying to gauge how to deal with automated callers while maintaining service levels for customers who prefer to speak directly.
+According to Worters there is also a challenge when attempting to authorise a customer's identity through their bot.
+For example, what is the policy if a bot tries to confirm a human's postcode or the last four digits of their phone number?
+As a direct response, US bank Wells Fargo has updated its terms and conditions to explicitly make customers responsible for any activity that bots do - either online or on the phone - as first reported by Wired, external.
+"Any instructions, actions, or transactions initiated by the AI agent are deemed to have been initiated and authorized directly by you, without further verification, and we have no obligation to investigate the validity or scope of such authority," the new policy reads.
+HSBC users this week were also greeted with a warning not to share login details with AI bots.
+With this in mind I set my AI bot a more complex task - to call my broadband provider and find out how much my monthly bills are set to go up in the new year. I gave it my customer identifier, name and address and off it went.
+But the chat log showed the call handler wasn't comfortable with this level of delegation and hung up after asking the bot to get me on the line.
+Like many AI agents, the bots are only as helpful as the permissions and power you give them over your life, and that comes with increasing levels of jeopardy.
+The UK Association of British Insurers (ABI) described bot calls made by customers as an emerging issue that could put users at risk.
+"As AI firms aren't subject to the same level of regulation as insurers, we'll be engaging with regulators to determine what safeguards might be needed to protect consumers," a spokesperson said.
+The ABI warned consumers about delegating important admin over calls to bots saying: "Make sure you understand both the advantages and risks of this new technology, and always read policy documents yourself."
+Meta announced last month that its AI agent Muse is now able to make calls and Pindrop says it has seen a small but noticeable uptick in the number of calls made by bots as a result - rising to more than 1,000 a month for the businesses it looks after.
+Milos Fulton, chief operating officer at AI call detection company Reality Defender, says it has also recorded a rise in the last year.
+It was hired by a major US healthcare provider that wanted to find a way to screen these calls, which were clogging up the lines and slowing down how long calls take due to confused handlers who weren't sure if they were talking to a human or not.
+The healthcare firm has seen the share of bot calls grow to 3% for consumer calls and 20% for business-to-business calls. The company has had to adapt to the change.
+"The response is evolving going into 2027," said Fulton. "Instead of ending the calls from bots, they're now looking at ways to route AI calls either to low priority queue or to an internal AI agent that receives the signal that it will be speaking to an external agent."
+Nicholas Holland from Pindrop says businesses are weighing up the costs of letting customers use AI bots or not.
+"The effort used to be on the consumer to make the call and wait in line but now that is going away so we are starting to see phone lines clogged up with very thorough and chatty bots. But if you hang up and turn them away that could lead to customers going elsewhere," he said.
+Pindrop's own statistics show that the vast majority of calls being made are non-malicious but concerns are growing that the tech might be misused, for example to disrupt call centres with a flood of bot calls.
+The firm also tracked one bot being used to call 60 financial institutions more than 350 times in total for unknown but likely nefarious reasons.
+Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.`,
+    bodyJa: `I asked an AI bot to make my phone calls. Here's what happened
+- Published
+"We are experiencing a high volume of calls at the moment."
+This has been the stock recorded message greeting frustrated people on customer service phone lines for years.
+But now AI firms large and small have bots to make those calls on our behalf - and millions have started using them.
+All a human has to do is type out a few instructions, and the AI gets to work.
+It dials the number and makes the phone call for you, using a synthetic voice, and figures out how to respond by rapidly analysing what the real person says on the end of the line - all guided by your initial instructions.
+According to security company Pindrop more than 2.6 million calls made by AI - instead of humans - have been made to the businesses it monitors since July in the US alone.
+The trend is in its infancy but I experimented with one service and found great potential - and some pitfalls - of this new wave of AI assistance.
+I tested one called OsmO which works as a plugin through ChatGPT.
+I wanted to give the bot an easy task so I got it to phone my local BBQ restaurant, famous for sticky ribs and sloppy burgers.
+"Call them and ask what vegan options they have," I asked, hoping it might make for a bit of back-and-forth.
+The bot dutifully made the call and kept me updated on how it went.
+It was surprisingly fun and almost voyeuristic - as the phone call was going on, I could read the transcribed call in real-time.
+I was also impressed when the bot asked to double-check that the chicken burger really was vegan. "Yeah, it's a plant based substitute," the bartender said.
+As part of the experiment, I then phoned the restaurant back to see what they thought about me delegating the phone call to AI.
+"I could tell it was AI and it was good, I didn't really mind," the busy bartender said with the loud restaurant in the background.
+Other companies though are not sure how to handle this new trend.
+Like many AI developments, businesses in the US are feeling the wave hit earlier as the new feature has rolled out there first.
+Loretta Worters from the US Insurance Information Institute (III) said its members are trying to gauge how to deal with automated callers while maintaining service levels for customers who prefer to speak directly.
+According to Worters there is also a challenge when attempting to authorise a customer's identity through their bot.
+For example, what is the policy if a bot tries to confirm a human's postcode or the last four digits of their phone number?
+As a direct response, US bank Wells Fargo has updated its terms and conditions to explicitly make customers responsible for any activity that bots do - either online or on the phone - as first reported by Wired, external.
+"Any instructions, actions, or transactions initiated by the AI agent are deemed to have been initiated and authorized directly by you, without further verification, and we have no obligation to investigate the validity or scope of such authority," the new policy reads.
+HSBC users this week were also greeted with a warning not to share login details with AI bots.
+With this in mind I set my AI bot a more complex task - to call my broadband provider and find out how much my monthly bills are set to go up in the new year. I gave it my customer identifier, name and address and off it went.
+But the chat log showed the call handler wasn't comfortable with this level of delegation and hung up after asking the bot to get me on the line.
+Like many AI agents, the bots are only as helpful as the permissions and power you give them over your life, and that comes with increasing levels of jeopardy.
+The UK Association of British Insurers (ABI) described bot calls made by customers as an emerging issue that could put users at risk.
+"As AI firms aren't subject to the same level of regulation as insurers, we'll be engaging with regulators to determine what safeguards might be needed to protect consumers," a spokesperson said.
+The ABI warned consumers about delegating important admin over calls to bots saying: "Make sure you understand both the advantages and risks of this new technology, and always read policy documents yourself."
+Meta announced last month that its AI agent Muse is now able to make calls and Pindrop says it has seen a small but noticeable uptick in the number of calls made by bots as a result - rising to more than 1,000 a month for the businesses it looks after.
+Milos Fulton, chief operating officer at AI call detection company Reality Defender, says it has also recorded a rise in the last year.
+It was hired by a major US healthcare provider that wanted to find a way to screen these calls, which were clogging up the lines and slowing down how long calls take due to confused handlers who weren't sure if they were talking to a human or not.
+The healthcare firm has seen the share of bot calls grow to 3% for consumer calls and 20% for business-to-business calls. The company has had to adapt to the change.
+"The response is evolving going into 2027," said Fulton. "Instead of ending the calls from bots, they're now looking at ways to route AI calls either to low priority queue or to an internal AI agent that receives the signal that it will be speaking to an external agent."
+Nicholas Holland from Pindrop says businesses are weighing up the costs of letting customers use AI bots or not.
+"The effort used to be on the consumer to make the call and wait in line but now that is going away so we are starting to see phone lines clogged up with very thorough and chatty bots. But if you hang up and turn them away that could lead to customers going elsewhere," he said.
+Pindrop's own statistics show that the vast majority of calls being made are non-malicious but concerns are growing that the tech might be misused, for example to disrupt call centres with a flood of bot calls.
+The firm also tracked one bot being used to call 60 financial institutions more than 350 times in total for unknown but likely nefarious reasons.
+Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-20T00:40:33+00:00",
+    category: "金融政策",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
+    readTime: 10,
   },
   {
     id: "police-officers-injured-as-israel-anti-g-6cb7af5a",
@@ -1843,382 +2165,6 @@ Disclosure: CNBC and Kalshi have a commercial relationship that includes custome
     category: "テクノロジー",
     imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
     readTime: 4,
-  },
-  {
-    id: "an-eerie-similarity-to-1929-emerges-as-m-8519cc79",
-    title: "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
-    titleJa: "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
-    summaryJa: "Two days ago, the S&P 500 was less than a half-percent away from going negative on the year.If that happens, it would be the only year in which the index made at least 28 new all-time highs and ended in the red – other than 1929.",
-    bodyOriginal: `Two days ago, the S&P 500 was less than a half-percent away from going negative on the year.
-If that happens, it would be the only year in which the index made at least 28 new all-time highs and ended in the red – other than 1929.
-The hair-raising stat comes from quantitative analysts at S&P Global, who point out the index made 48 records in 1929 before famously crashing in October's "Black Monday," the rout that preceded the roughly three-year-long great depression.
-U.S. stock bulls are hoping the two-day bounce that began midday Wednesday will save them from that fate. The S&P 500 rallied 4.5% from Wednesday's low through Thursday's high, and the Nasdaq 100 Index jumped 6.3%.
-One possible complication options traders see: Friday's simultaneous expiration of options and futures on stocks and indexes – known as triple or quadruple "witching, depending if you count the small market for single-stock futures – that happens on a quarterly basis.
-This one will be the biggest in history, nearing $10 trillion in notional value, according to some estimates.
-"This record options expiration is likely tied to heightened volatility in November, when traders bought puts to hedge their portfolios," Brent Kochuba, CNBC contributor and founder of SpotGamma, wrote to clients Thursday. "Options trading volume spiked especially during the November 5 and November 20 selloffs."
-According to Kochuba's analysis, Friday's expiry will remove more puts than calls, which will reduce "negative gamma" in markets, referring to imbalances by market makers that can exacerbate moves in the stocks. That suggests calmer waters into year-end.
-Looking ahead, the holiday-shortened week ahead could also reduce volatility and help lift the market, Kochuba said during CNBC's Options Action Live on Wednesday.
-"The firepower sitting here to spark a short-cover rally makes a lot of sense," Kochuba added.`,
-    bodyJa: `Two days ago, the S&P 500 was less than a half-percent away from going negative on the year.
-If that happens, it would be the only year in which the index made at least 28 new all-time highs and ended in the red – other than 1929.
-The hair-raising stat comes from quantitative analysts at S&P Global, who point out the index made 48 records in 1929 before famously crashing in October's "Black Monday," the rout that preceded the roughly three-year-long great depression.
-U.S. stock bulls are hoping the two-day bounce that began midday Wednesday will save them from that fate. The S&P 500 rallied 4.5% from Wednesday's low through Thursday's high, and the Nasdaq 100 Index jumped 6.3%.
-One possible complication options traders see: Friday's simultaneous expiration of options and futures on stocks and indexes – known as triple or quadruple "witching, depending if you count the small market for single-stock futures – that happens on a quarterly basis.
-This one will be the biggest in history, nearing $10 trillion in notional value, according to some estimates.
-"This record options expiration is likely tied to heightened volatility in November, when traders bought puts to hedge their portfolios," Brent Kochuba, CNBC contributor and founder of SpotGamma, wrote to clients Thursday. "Options trading volume spiked especially during the November 5 and November 20 selloffs."
-According to Kochuba's analysis, Friday's expiry will remove more puts than calls, which will reduce "negative gamma" in markets, referring to imbalances by market makers that can exacerbate moves in the stocks. That suggests calmer waters into year-end.
-Looking ahead, the holiday-shortened week ahead could also reduce volatility and help lift the market, Kochuba said during CNBC's Options Action Live on Wednesday.
-"The firepower sitting here to spark a short-cover rally makes a lot of sense," Kochuba added.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
-    publishedAt: "2026-12-18T15:15:23+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 5,
-  },
-  {
-    id: "cartel-of-building-firms-overcharged-for-12da9ad4",
-    title: "Cartel of building firms overcharged for schools and hospitals, regulator says",
-    titleJa: "Cartel of building firms overcharged for schools and hospitals, regulator says",
-    summaryJa: "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
-    bodyOriginal: `Cartel of building firms overcharged for schools and hospitals, regulator says
-- Published
-Taxpayers have been overcharged for public projects including hospitals and schools costing millions of pounds due to an illegal cartel operating in the construction sector, the competition regulator found.
-The Competition and Markets Authority (CMA) said a provisional investigation found bids were rigged "on a massive scale", affecting more than 1,100 tenders, including work on care homes, universities, charity sites, shopping centres and housing.
-Contractors bolstered their illegal network using trips abroad, sports events and steakhouse lunches, the CMA said.
-The firms went to "significant lengths" to conceal their activities, it added, using encrypted messaging services and burner phones.
-"We believe the businesses manipulated tenders to make it look like customers were getting a fair deal and went to great lengths to cover their tracks," said Juliette Enser, executive director for competition enforcement at the CMA.
-"We're very concerned that hundreds of schools and many other public bodies may have overpaid for essential building work."
-The CMA said as the findings were provisional it should not be assumed at this stage that the thirteen firms it was naming had broken the law.
-But it outlined evidence it had found covering construction projects across England and Wales, including for the Samaritans, British Heart Foundation, care homes and community centres.
-Work worth £2.9m at London's St Mary's Hospital and £3.5m for council homes in Bedfordshire were two of the largest projects highlighted.
-The evidence suggested firms were agreeing between themselves which would win a contract then inflating the prices they charged to public and charity bodies, the CMA said.
-Longstanding social ties between some of the participants helped them cover their tracks, facilitated by a holiday in Ibiza, a golf trip to Ireland, and trips to rugby matches and restaurants.
-The CMA has previously warned bid rigging could cost taxpayers up to £3.5bn each year. In addition to the extra cost to taxpayers and charities, the CMA said collusion could lead to lower quality work and less pressure to innovate.
-The investigation is part of the CMA's ongoing work to tackle suspected collusion in public procurement using a new "bid rigging intelligence tool" - Brit - which flags up suspicious bidding patterns.
-Enser said the investigation showed Brit's potential and should act as a warning to "anyone who thinks burner phones and encrypted messages are a foolproof way to avoid detection".
-If the provisional findings are confirmed the CMA can fine the firms involved up to 10% of annual turnover. Contractors can also be excluded from future public tenders and may have to compensate customers.
-- Published6 days ago
-- Published19 November
-- Published10 December`,
-    bodyJa: `Cartel of building firms overcharged for schools and hospitals, regulator says
-- Published
-Taxpayers have been overcharged for public projects including hospitals and schools costing millions of pounds due to an illegal cartel operating in the construction sector, the competition regulator found.
-The Competition and Markets Authority (CMA) said a provisional investigation found bids were rigged "on a massive scale", affecting more than 1,100 tenders, including work on care homes, universities, charity sites, shopping centres and housing.
-Contractors bolstered their illegal network using trips abroad, sports events and steakhouse lunches, the CMA said.
-The firms went to "significant lengths" to conceal their activities, it added, using encrypted messaging services and burner phones.
-"We believe the businesses manipulated tenders to make it look like customers were getting a fair deal and went to great lengths to cover their tracks," said Juliette Enser, executive director for competition enforcement at the CMA.
-"We're very concerned that hundreds of schools and many other public bodies may have overpaid for essential building work."
-The CMA said as the findings were provisional it should not be assumed at this stage that the thirteen firms it was naming had broken the law.
-But it outlined evidence it had found covering construction projects across England and Wales, including for the Samaritans, British Heart Foundation, care homes and community centres.
-Work worth £2.9m at London's St Mary's Hospital and £3.5m for council homes in Bedfordshire were two of the largest projects highlighted.
-The evidence suggested firms were agreeing between themselves which would win a contract then inflating the prices they charged to public and charity bodies, the CMA said.
-Longstanding social ties between some of the participants helped them cover their tracks, facilitated by a holiday in Ibiza, a golf trip to Ireland, and trips to rugby matches and restaurants.
-The CMA has previously warned bid rigging could cost taxpayers up to £3.5bn each year. In addition to the extra cost to taxpayers and charities, the CMA said collusion could lead to lower quality work and less pressure to innovate.
-The investigation is part of the CMA's ongoing work to tackle suspected collusion in public procurement using a new "bid rigging intelligence tool" - Brit - which flags up suspicious bidding patterns.
-Enser said the investigation showed Brit's potential and should act as a warning to "anyone who thinks burner phones and encrypted messages are a foolproof way to avoid detection".
-If the provisional findings are confirmed the CMA can fine the firms involved up to 10% of annual turnover. Contractors can also be excluded from future public tenders and may have to compensate customers.
-- Published6 days ago
-- Published19 November
-- Published10 December`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-18T12:20:42+00:00",
-    category: "マクロ経済",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0363/live/6943c6a0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
-    readTime: 7,
-  },
-  {
-    id: "micron-offers-year-end-reassurance-on-ai-54739e3a",
-    title: "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-    titleJa: "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-    summaryJa: "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
-    bodyOriginal: `Despite Wall Street's growing skepticism of the AI buildout, Micron is closing out 2026 with a clear message for investors: There's no slowdown.
-As the last major infrastructure player to report earnings in 2026, Micron topped expectations and narrowly beat estimates for guidance, projecting that year-over-year revenue will almost triple in the current quarter.
-None of that was enough to impress Wall Street, as the stock sank about 7% in extended trading on Thursday. Heading into the report, Micron shares were down roughly 20% for the quarter but still up about 200% for the year, as the AI trade whipsaws.
-Micron's report landed days after software vendor Oracle beat estimates and a week after chipmaker Broadcom topped expectations with 97% year-over-year revenue growth.
-Investors, however, are looking to 2027 and beyond. That's where they see uncertainty, which helps explain the Nasdaq's lackluster performance of late. The benchmark is down slightly in December and has dropped 9% in the fourth quarter as of Thursday's close.
-"Everything on paper looks strong and looks good," said Ben Bajarin, CEO at Creative Strategies, following Micron's report. "I think the market just still has real conservative sentiment."
-Bajarin added, "The concern right now for everybody remains what happens in 2028. What happens in post-peak memory? What does that look like? And I don't think they're going to answer that."
-There are also a lot of wild cards heading into the new year.
-Democrats take over both chambers of Congress in January after sweeping victories in November's midterms. Additionally, dozens of ballot measures passed across the country to restrict AI data center development. Meanwhile, credit markets have tightened making it harder for debt-heavy neoclouds and data center companies to raise money.
-The Nvidia challenge
-And there's Nvidia. The close of the year has been dominated by the Jensen Huang scandal, after the CEO resigned last month before being reinstated by the board 11 days later. With Nvidia facing increased scrutiny surrounding its business in China, the chipmaker's stock has lost most of what it gained upon Huang's return and is down more than 40% from its peak in October.
-Thursday's report from Micron was critical because the memory chipmaker is a bellwether for the AI buildout. It's the only major U.S. developer of high-bandwidth memory, which is a key component in AI systems from Nvidia, Advanced Micro Devices and Broadcom.
-Micron CEO Sanjay Mehrotra indicated his company's HBM is sold out through 2027 and that all pricing has been finalized. HBM is made by stacking layers of dynamic random-access memory (DRAM). During Thursday's earnings call, Mehrotra said he expects DRAM demand to remain "very tight," though the market for NAND flash memory is declining partly due to a weakening consumer market.
-Counterpoint Research sees no letup in U.S. DRAM pricing through 2027, with research director MS Hwang predicting prices of consumer electronics will only go up as a result. Soaring demand has some Micron customers signing unprecedented long-term contracts through 2031.
-Micron also said Thursday that it has its first "large customer" signed on for its next-generation custom HBM5 product currently being developed. Bajarin predicts that Nvidia is likely to be that initial customer.
-"Jensen's going to need to make some very, very bold bets on compute, things that need to pay off, in order to get the luster back," Bajarin said.
-Nvidia didn't immediately respond to a request for comment.
-Micron and its rivals are facing current market conditions by investing more aggressively than ever.
-On Thursday, Micron announced a new $25 billion advanced packaging fab for HBM in Marcy, New York, adding to its existing $100 billion project 60 miles away in Clay, New York, where it's planning four memory chip fabs by 2043.
-A day earlier, two of the only three global companies capable of making the most advanced logic chips for AI also announced new U.S. buildouts. Samsung will build three new chip fabs in Taylor, Texas, adding to its two advanced fabs already underway at the site. Also in Texas, Taiwan Semiconductor Manufacturing Company announced a new $22.6 billion 2-nanometer chip fab.
-Regarding future demand, Bajarin said, "I'm confident in the next two years. After that I think it's hard to predict."
-WATCH: Micron's $50 billion buildout in its hometown of Boise is minting millionaires`,
-    bodyJa: `Despite Wall Street's growing skepticism of the AI buildout, Micron is closing out 2026 with a clear message for investors: There's no slowdown.
-As the last major infrastructure player to report earnings in 2026, Micron topped expectations and narrowly beat estimates for guidance, projecting that year-over-year revenue will almost triple in the current quarter.
-None of that was enough to impress Wall Street, as the stock sank about 7% in extended trading on Thursday. Heading into the report, Micron shares were down roughly 20% for the quarter but still up about 200% for the year, as the AI trade whipsaws.
-Micron's report landed days after software vendor Oracle beat estimates and a week after chipmaker Broadcom topped expectations with 97% year-over-year revenue growth.
-Investors, however, are looking to 2027 and beyond. That's where they see uncertainty, which helps explain the Nasdaq's lackluster performance of late. The benchmark is down slightly in December and has dropped 9% in the fourth quarter as of Thursday's close.
-"Everything on paper looks strong and looks good," said Ben Bajarin, CEO at Creative Strategies, following Micron's report. "I think the market just still has real conservative sentiment."
-Bajarin added, "The concern right now for everybody remains what happens in 2028. What happens in post-peak memory? What does that look like? And I don't think they're going to answer that."
-There are also a lot of wild cards heading into the new year.
-Democrats take over both chambers of Congress in January after sweeping victories in November's midterms. Additionally, dozens of ballot measures passed across the country to restrict AI data center development. Meanwhile, credit markets have tightened making it harder for debt-heavy neoclouds and data center companies to raise money.
-The Nvidia challenge
-And there's Nvidia. The close of the year has been dominated by the Jensen Huang scandal, after the CEO resigned last month before being reinstated by the board 11 days later. With Nvidia facing increased scrutiny surrounding its business in China, the chipmaker's stock has lost most of what it gained upon Huang's return and is down more than 40% from its peak in October.
-Thursday's report from Micron was critical because the memory chipmaker is a bellwether for the AI buildout. It's the only major U.S. developer of high-bandwidth memory, which is a key component in AI systems from Nvidia, Advanced Micro Devices and Broadcom.
-Micron CEO Sanjay Mehrotra indicated his company's HBM is sold out through 2027 and that all pricing has been finalized. HBM is made by stacking layers of dynamic random-access memory (DRAM). During Thursday's earnings call, Mehrotra said he expects DRAM demand to remain "very tight," though the market for NAND flash memory is declining partly due to a weakening consumer market.
-Counterpoint Research sees no letup in U.S. DRAM pricing through 2027, with research director MS Hwang predicting prices of consumer electronics will only go up as a result. Soaring demand has some Micron customers signing unprecedented long-term contracts through 2031.
-Micron also said Thursday that it has its first "large customer" signed on for its next-generation custom HBM5 product currently being developed. Bajarin predicts that Nvidia is likely to be that initial customer.
-"Jensen's going to need to make some very, very bold bets on compute, things that need to pay off, in order to get the luster back," Bajarin said.
-Nvidia didn't immediately respond to a request for comment.
-Micron and its rivals are facing current market conditions by investing more aggressively than ever.
-On Thursday, Micron announced a new $25 billion advanced packaging fab for HBM in Marcy, New York, adding to its existing $100 billion project 60 miles away in Clay, New York, where it's planning four memory chip fabs by 2043.
-A day earlier, two of the only three global companies capable of making the most advanced logic chips for AI also announced new U.S. buildouts. Samsung will build three new chip fabs in Taylor, Texas, adding to its two advanced fabs already underway at the site. Also in Texas, Taiwan Semiconductor Manufacturing Company announced a new $22.6 billion 2-nanometer chip fab.
-Regarding future demand, Bajarin said, "I'm confident in the next two years. After that I think it's hard to predict."
-WATCH: Micron's $50 billion buildout in its hometown of Boise is minting millionaires`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-    publishedAt: "2026-12-18T12:10:24+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "airlines-bet-on-the-rich-like-never-befo-2552c880",
-    title: "Airlines bet on the rich like never before to fuel profits for years to come",
-    titleJa: "Airlines bet on the rich like never before to fuel profits for years to come",
-    summaryJa: "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
-    bodyOriginal: `Airlines are shrinking their coach cabins to make room for growing numbers of travelers who will pay double, if not more, to fly, catering to high spenders in ways not seen since the middle of the last century.
-Airline executives say this shift is the key to steady profits, something that has eluded large carriers' first 100 years in business.
-"I can't change the configuration of my aircraft fast enough," United Airlines CFO Mike Leskinen said at a luncheon at the Wings Club, a nonprofit aviation society, in New York on Nov. 19.
-United has shrunk coach cabin footprints on its aircraft from about 76.5% in 2022 to close to 74% this year, more than other major U.S. airlines, according to aviation data firm Cirium.
-While coach has gotten smaller, airlines have grown business class and premium economy sections as more flyers are shelling out for seats that carriers used to give away through free upgrades for frequent flyers.
-The class divide in the sky has become even more pronounced this year as air travel has become less affordable for many. Airlines have hiked fares nearly 30% year over year, according to the latest inflation data for November, which hasn't fully covered skyrocketing fuel prices from the Iran war and other costs.
-In the second quarter, U.S. fares averaged $445, according to the latest available data from the Transportation Department. That's about 35% of the median weekly wage in the U.S. of $1,258, based on data from the Federal Reserve Bank of St. Louis for that period. A year earlier, tickets were going for $386 on average, or 32% of median wages at the time. Those fares don't include seat fees or baggage fees, which airlines also raised this year.
-Additionally, Spirit Airlines, which was once the largest budget carrier in the U.S. and frequently offered lower fares than larger competitors, collapsed in May.
-Fewer people are passing through U.S. airports this year. Through Dec. 9, 7.4 million fewer people have gone through Transportation Security Administration checkpoints than in the same period of 2025. It's the first annual decline since 2020, the height of the Covid-19 pandemic.
-Next year could be worse for carriers. The International Air Transport Association industry group estimated last week that, globally, airlines' net profit would total $13.9 billion in 2027, down from its forecast of $21.6 billion in net profits this year.
-Still, airline executives have brushed this off, because while fuel has shaved billions off their profits, revenue and fares have surged.
-Sardine-can pushback
-Airlines' priority was long on packing planes, even if they had to cut fares to get there. Cheap fuel during the peak of the fracking boom in the mid-2010s encouraged airlines to expand rapidly.
-"For 20 years the focus was on getting more people onto the plane, and they did it by putting on more seats, and they made every seat the same. It was complete commoditization," said Samuel Engel, a senior lecturer in marketing at Boston University's Questrom School of Business and a senior vice president at consulting firm ICF.
-But then something shifted, and it can be traced back to one American Airlines earnings call in the summer of 2017.
-The carrier was taking heat for Project Oasis, its plan to reduce legroom from 30 inches to 29 inches in a few rows to make space for more extra-legroom seats. It would have been the smallest pitch — the distance from one point of a seat to the same point of the seat in front of it — of any mainstream carrier.
-"We got a lot of pushback from our customers and, most notably, from our team members," then-CEO Doug Parker said on the 2017 earnings call. "While we can convince ourselves that that might be able to produce somewhat higher revenues on the aircraft, what it was doing to our perception with our team wasn't worth it."
-American scrapped the plan.
-Not only were customers irked by ever-cramped cabins, airlines were increasingly finding — especially in the wake of the pandemic — that travelers were willing to pay to fly more comfortably.
-Now airlines are generating more revenue from the front of the plane than before.
-American CEO Robert Isom said at an investor conference in September that 30% of American's seats account for 50% of its revenue.
-Premium ticket revenue, which includes first-class seats, accounted for 44% of Delta Air Lines' passenger revenue in the first nine months of this year, up from a 37% share in the same period of 2022, according to company filings.
-The trend is influencing which aircraft airlines buy and how they configure them as they work to fit more premium seats onboard. Premium economy sections — which sit between economy and business class and have roomier seats, bigger entertainment screens and plated meals — have also become a priority.
-"The biggest 'aha' in the last, I would say, six or seven years, has been premium economy," said Darren Hulst, vice president of sales marketing for North America at plane-maker Boeing. "A dedicated premium economy cabin between coach and business has paid for itself."
-Premium leisure travel
-Spirit at one point had the best margins in the industry and goaded airlines such as United into fare wars to the delight of millions of budget-conscious travelers and the frustration of Wall Street. Those bare-bones tickets came with additional charges for extras such as choosing a seat or checking a bag.
-Eventually, large competitors launched their own basic economy fares, attracting customers with their bigger networks and other perks. United, Delta and other airlines are bringing that model to the front of the cabin now, too.
-But United's Leskinen said customers have changed and now want more premium options.
-The airline has more international service than any U.S. carrier and has added destinations such as Sapporo, Japan, and Bilbao, Spain, to capture customers who have already visited major world capitals.
-Jen Kramer is one of those travelers.
-"Growing up ... I didn't fly anywhere internationally," said Kramer, a software sales director who lives in Jackson Hole, Wyoming. Now, she said, she flies abroad three or four times a year.
-"We went to Japan in January, going to Europe this fall," Kramer said in November.
-She said when possible she flies in premium cabins such as United's Polaris cabin, as she did outbound to Japan. "It made a huge difference in terms of jet lag," she said.
-Rise of the mega-lounge
-Airlines are also catering to wealthier customers even before they board a plane. Enter the mega-lounge.
-Perhaps nowhere is the premium airline revolution more visible than in Houston, where United has opened a 54,000-square-foot club. It's the largest airport lounge in the Americas, though Southwest Airlines said it will open a 70,000-square-foot club in Denver in 2029.
-"I was never a fan of [airport] clubs when I was flying. When I was at JPMorgan, I went to get to the airport five minutes before the flight," said United's Leskinen, who was executive director at JPMorgan's Asset Management business from 2013 to 2017. "But our customers love the clubs."
-American Airlines is now building its biggest Admirals Club at its Charlotte, North Carolina, hub and is expanding its footprints in Dallas, Chicago and elsewhere.
-"Given the slope of the line and people paying for premium experience, wanting a lounge as part of that, credit card ubiquity with it as well ... it just screams for bigger facilities," American Chief Commercial Officer Nat Pieper told CNBC in November.
-Can it continue?
-Delta is the most profitable airline in the U.S. It has positioned itself as the country's luxury carrier and has long bet that travelers will pay more to fly.
-"We believe there's tremendous growth ahead yet in premium overall experience and service," Delta CEO Ed Bastian said in an interview in October. "And remember that just because someone says they're going to be premium doesn't make them a premium experience in the customer's eyes."
-Bastian has noted that this bet on premium travel is backed by an increase in household wealth in recent years.
-As of the end of the third quarter, U.S. household net worth stood at $154.1 trillion, even stripping out real estate equity, up from $116.8 trillion in 2022, according to the U.S. Federal Reserve Bank of St. Louis. Wealth gains in recent years have been particularly sharp for older households, handing airlines a demographic that has both money and time to travel.
-The question is whether that demand for higher-priced options will continue.
-Removing this year's surge in ticket prices, air travel has become more affordable compared with decades ago.
-"In the so-called golden age, especially in the 1960s and '70s, it may have been comfortable [but] it would be much more costly in today's dollars," said Henry Harteveldt, founder of Atmosphere Research Group. "Air travel is also a lot more accessible. We have budget airlines. We have value airlines like JetBlue and Southwest."
-But airline executives said premium travel is here to stay as consumers make travel a more central part of their spending.
-"This is an evolution of the American consumer," Leskinen said. "They want a better experience, just like you see in hotels. And so I don't think we're anywhere close to satiating the demand for the premium cabin."
-Others aren't so sure.
-"Airlines have a history of jumping in the pool just as the water's draining out," said Engel, the lecturer at Boston University. "On the one hand, on the backdrop you have the K-shaped economy, but … we don't know what it looks like when the asset prices deflate."`,
-    bodyJa: `Airlines are shrinking their coach cabins to make room for growing numbers of travelers who will pay double, if not more, to fly, catering to high spenders in ways not seen since the middle of the last century.
-Airline executives say this shift is the key to steady profits, something that has eluded large carriers' first 100 years in business.
-"I can't change the configuration of my aircraft fast enough," United Airlines CFO Mike Leskinen said at a luncheon at the Wings Club, a nonprofit aviation society, in New York on Nov. 19.
-United has shrunk coach cabin footprints on its aircraft from about 76.5% in 2022 to close to 74% this year, more than other major U.S. airlines, according to aviation data firm Cirium.
-While coach has gotten smaller, airlines have grown business class and premium economy sections as more flyers are shelling out for seats that carriers used to give away through free upgrades for frequent flyers.
-The class divide in the sky has become even more pronounced this year as air travel has become less affordable for many. Airlines have hiked fares nearly 30% year over year, according to the latest inflation data for November, which hasn't fully covered skyrocketing fuel prices from the Iran war and other costs.
-In the second quarter, U.S. fares averaged $445, according to the latest available data from the Transportation Department. That's about 35% of the median weekly wage in the U.S. of $1,258, based on data from the Federal Reserve Bank of St. Louis for that period. A year earlier, tickets were going for $386 on average, or 32% of median wages at the time. Those fares don't include seat fees or baggage fees, which airlines also raised this year.
-Additionally, Spirit Airlines, which was once the largest budget carrier in the U.S. and frequently offered lower fares than larger competitors, collapsed in May.
-Fewer people are passing through U.S. airports this year. Through Dec. 9, 7.4 million fewer people have gone through Transportation Security Administration checkpoints than in the same period of 2025. It's the first annual decline since 2020, the height of the Covid-19 pandemic.
-Next year could be worse for carriers. The International Air Transport Association industry group estimated last week that, globally, airlines' net profit would total $13.9 billion in 2027, down from its forecast of $21.6 billion in net profits this year.
-Still, airline executives have brushed this off, because while fuel has shaved billions off their profits, revenue and fares have surged.
-Sardine-can pushback
-Airlines' priority was long on packing planes, even if they had to cut fares to get there. Cheap fuel during the peak of the fracking boom in the mid-2010s encouraged airlines to expand rapidly.
-"For 20 years the focus was on getting more people onto the plane, and they did it by putting on more seats, and they made every seat the same. It was complete commoditization," said Samuel Engel, a senior lecturer in marketing at Boston University's Questrom School of Business and a senior vice president at consulting firm ICF.
-But then something shifted, and it can be traced back to one American Airlines earnings call in the summer of 2017.
-The carrier was taking heat for Project Oasis, its plan to reduce legroom from 30 inches to 29 inches in a few rows to make space for more extra-legroom seats. It would have been the smallest pitch — the distance from one point of a seat to the same point of the seat in front of it — of any mainstream carrier.
-"We got a lot of pushback from our customers and, most notably, from our team members," then-CEO Doug Parker said on the 2017 earnings call. "While we can convince ourselves that that might be able to produce somewhat higher revenues on the aircraft, what it was doing to our perception with our team wasn't worth it."
-American scrapped the plan.
-Not only were customers irked by ever-cramped cabins, airlines were increasingly finding — especially in the wake of the pandemic — that travelers were willing to pay to fly more comfortably.
-Now airlines are generating more revenue from the front of the plane than before.
-American CEO Robert Isom said at an investor conference in September that 30% of American's seats account for 50% of its revenue.
-Premium ticket revenue, which includes first-class seats, accounted for 44% of Delta Air Lines' passenger revenue in the first nine months of this year, up from a 37% share in the same period of 2022, according to company filings.
-The trend is influencing which aircraft airlines buy and how they configure them as they work to fit more premium seats onboard. Premium economy sections — which sit between economy and business class and have roomier seats, bigger entertainment screens and plated meals — have also become a priority.
-"The biggest 'aha' in the last, I would say, six or seven years, has been premium economy," said Darren Hulst, vice president of sales marketing for North America at plane-maker Boeing. "A dedicated premium economy cabin between coach and business has paid for itself."
-Premium leisure travel
-Spirit at one point had the best margins in the industry and goaded airlines such as United into fare wars to the delight of millions of budget-conscious travelers and the frustration of Wall Street. Those bare-bones tickets came with additional charges for extras such as choosing a seat or checking a bag.
-Eventually, large competitors launched their own basic economy fares, attracting customers with their bigger networks and other perks. United, Delta and other airlines are bringing that model to the front of the cabin now, too.
-But United's Leskinen said customers have changed and now want more premium options.
-The airline has more international service than any U.S. carrier and has added destinations such as Sapporo, Japan, and Bilbao, Spain, to capture customers who have already visited major world capitals.
-Jen Kramer is one of those travelers.
-"Growing up ... I didn't fly anywhere internationally," said Kramer, a software sales director who lives in Jackson Hole, Wyoming. Now, she said, she flies abroad three or four times a year.
-"We went to Japan in January, going to Europe this fall," Kramer said in November.
-She said when possible she flies in premium cabins such as United's Polaris cabin, as she did outbound to Japan. "It made a huge difference in terms of jet lag," she said.
-Rise of the mega-lounge
-Airlines are also catering to wealthier customers even before they board a plane. Enter the mega-lounge.
-Perhaps nowhere is the premium airline revolution more visible than in Houston, where United has opened a 54,000-square-foot club. It's the largest airport lounge in the Americas, though Southwest Airlines said it will open a 70,000-square-foot club in Denver in 2029.
-"I was never a fan of [airport] clubs when I was flying. When I was at JPMorgan, I went to get to the airport five minutes before the flight," said United's Leskinen, who was executive director at JPMorgan's Asset Management business from 2013 to 2017. "But our customers love the clubs."
-American Airlines is now building its biggest Admirals Club at its Charlotte, North Carolina, hub and is expanding its footprints in Dallas, Chicago and elsewhere.
-"Given the slope of the line and people paying for premium experience, wanting a lounge as part of that, credit card ubiquity with it as well ... it just screams for bigger facilities," American Chief Commercial Officer Nat Pieper told CNBC in November.
-Can it continue?
-Delta is the most profitable airline in the U.S. It has positioned itself as the country's luxury carrier and has long bet that travelers will pay more to fly.
-"We believe there's tremendous growth ahead yet in premium overall experience and service," Delta CEO Ed Bastian said in an interview in October. "And remember that just because someone says they're going to be premium doesn't make them a premium experience in the customer's eyes."
-Bastian has noted that this bet on premium travel is backed by an increase in household wealth in recent years.
-As of the end of the third quarter, U.S. household net worth stood at $154.1 trillion, even stripping out real estate equity, up from $116.8 trillion in 2022, according to the U.S. Federal Reserve Bank of St. Louis. Wealth gains in recent years have been particularly sharp for older households, handing airlines a demographic that has both money and time to travel.
-The question is whether that demand for higher-priced options will continue.
-Removing this year's surge in ticket prices, air travel has become more affordable compared with decades ago.
-"In the so-called golden age, especially in the 1960s and '70s, it may have been comfortable [but] it would be much more costly in today's dollars," said Henry Harteveldt, founder of Atmosphere Research Group. "Air travel is also a lot more accessible. We have budget airlines. We have value airlines like JetBlue and Southwest."
-But airline executives said premium travel is here to stay as consumers make travel a more central part of their spending.
-"This is an evolution of the American consumer," Leskinen said. "They want a better experience, just like you see in hotels. And so I don't think we're anywhere close to satiating the demand for the premium cabin."
-Others aren't so sure.
-"Airlines have a history of jumping in the pool just as the water's draining out," said Engel, the lecturer at Boston University. "On the one hand, on the backdrop you have the K-shaped economy, but … we don't know what it looks like when the asset prices deflate."`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-    publishedAt: "2026-12-18T12:00:01+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "we-have-never-seen-this-many-cyber-attac-89217499",
-    title: "We have never seen this many cyber-attacks. This is why they're happening",
-    titleJa: "We have never seen this many cyber-attacks. This is why they're happening",
-    summaryJa: "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-    bodyOriginal: `We have never seen this many cyber-attacks. This is why they're happening
-- Published
-Take a look at the image above. Each logo is from an organisation that's been affected by a cyber-attack since the start of November.
-It seems no sector is safe in what is an unprecedented global surge in hacks.
-Crucial government services, including the UK's Department for Work and Pensions (DWP), have been hit.
-So have big brands, travel and transport firms, financial and medical organisations and even cyber-security companies, with varying amounts of damage, disruption or data stolen from them or their suppliers.
-The Information Commission's Office (ICO) says it is set to receive more reports of cyber incidents in 2026 than ever before.
-It said in the months leading up to September, it received 3,270 reports - just 49 less than the record high for a full year, which was recorded in 2023.
-"I've never seen anything like this in my 25 years of reporting on cyber-security," said podcaster Patrick Gray on his latest Risky Business show.
-"I just keep rubbing my eyes. It's never got to a point where I can't keep up with what's going on until now."
-So what has happened to explain this surge?
-The main reason appears to be the arrival of a new powerful AI hacking tool: Artex.
-What is Artex?
-There have been growing fears this year that ever-more powerful AI systems will supercharge hacking.
-Artex appears to be the first tool where that hypothetical risk has become real.
-It allows low-skilled users to turn a chatbot into a persistent hacker capable of carrying out automated cyber-attacks with little human oversight.
-The software was first shared online in July 2026 by a developer using the username Autumn-27.
-It was designed to help security experts bolster their own systems, but criminals quickly downloaded it in their thousands to launch real-world attacks.
-Hacks targeting South Korean banks linked to the tool prompted its creator to take it offline in October.
-The Chinese company that Autumn-27 works for has now put Artex behind a paywall with checks to prevent abuse.
-But it's too late.
-Working versions remain freely available online alongside dozens of similar copycat programs now referred to as Agentic Offensive Frameworks (AOFs).
-"We've seen a clear jump in attack volume and velocity over the last 30 days," says Snehal Antani, CEO of cyber-security firm Horizon3.
-He said what used to take a skilled hacker days or weeks "is now happening in hours".
-"Frameworks like Artex let a single actor stand up fleets of agents with almost no further human input after the initial goal is set," he said.
-Like fighting an octopus
-What makes AOFs so potent isn't their hacking skill - it's their speed and persistence.
-Acting independently, they can simultaneously test multiple potential vulnerabilities in case one of them allows access to a computer server.
-One cyber-attack responder, who sits in high-level UK meetings about the cyber-threat, told me fending off an Artex attack is like "having a punch up with an octopus".
-It's allowing less skilled hackers to break into systems using simple prompts.
-We know this because some careless Artex users have left folders exposed online for researchers to analyse.
-Experts at cyber-security company Have I Been Squatted found one Chinese-speaking criminal's chat history with Artex, powered by the chatbots DeepSeek and Claude.
-The hacker typed just 166 short instructions and his AI agents carried out more than 120,000 actions, day and night.
-They asked it to target "high and critical vulnerabilities only", and told it to "be thorough, miss nothing".
-The logs show the hacker targeting organisations in three countries, successfully stealing private data and passwords from a Japanese university.
-It's not always AI
-Many victim organisations, including the European Commission and the UK's Department for Work and Pensions (DWP), are describing attacks as "AI-enabled".
-But that doesn't necessarily mean criminals are using AOFs like Artex.
-Some hackers might simply be using ordinary AI chatbots for research and translation, much like office workers.
-And some incidents don't involve AI at all.
-The strange and disruptive fridge and freezer hacks in October and November were blamed on poorly protected systems targeted by human hackers.
-And a portion of the ongoing cyber-crime wave is likely to just be a part of the steady drumbeat of ransomware or extortion that we have got used to in the past eight years or so.
-But there is little doubt AI is pouring huge amounts of fuel on the fire, with security flaws being discovered in widely-used software at an alarming rate.
-It is making it difficult for defenders to keep up.
-"The chaos phase of cyber-security is here," says Oege de Moor, founder and CEO of Xbow, which recently used AI to discover a major flaw in Google Chrome and win a $250,000 (£195,000) bounty.
-"We cannot say that AI is behind every breach we've seen over the past month.
-"But the conditions for a sustained increase in cyber-attacks are there: a vast amount of vulnerable software, increasingly accessible offensive capabilities and organisations that cannot fix weaknesses as quickly as attackers can find them."
-'Bumpy ride' ahead
-The good news is cyber-experts say AI tools are not delivering new methods but only making everything faster - and adding scale to attacks.
-The advice is largely the same as it has been for the last few years: keep systems patched, use multi-factor authentication, restrict access to sensitive systems and monitor for suspicious activity - particularly unusual behaviour by automated tools.
-Some cyber-security companies are also boasting that their defensive AI tools are catching up and able to recognise AOF intrusions to repel them in minutes.
-The head of the UK's National Cyber Security Centre recently said he believes AI will ultimately be a net win for cyber-defence, but the next period will be a "bumpy ride".
-In the short to medium term, all these data breaches mean a fresh tsunami of stolen information is entering criminal networks.
-And while victim organisations are being transparent about losing our data, it's us, the public, who are left with the heightened risk of targeted attacks like scams and fraud in the months and years ahead.
-Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.`,
-    bodyJa: `We have never seen this many cyber-attacks. This is why they're happening
-- Published
-Take a look at the image above. Each logo is from an organisation that's been affected by a cyber-attack since the start of November.
-It seems no sector is safe in what is an unprecedented global surge in hacks.
-Crucial government services, including the UK's Department for Work and Pensions (DWP), have been hit.
-So have big brands, travel and transport firms, financial and medical organisations and even cyber-security companies, with varying amounts of damage, disruption or data stolen from them or their suppliers.
-The Information Commission's Office (ICO) says it is set to receive more reports of cyber incidents in 2026 than ever before.
-It said in the months leading up to September, it received 3,270 reports - just 49 less than the record high for a full year, which was recorded in 2023.
-"I've never seen anything like this in my 25 years of reporting on cyber-security," said podcaster Patrick Gray on his latest Risky Business show.
-"I just keep rubbing my eyes. It's never got to a point where I can't keep up with what's going on until now."
-So what has happened to explain this surge?
-The main reason appears to be the arrival of a new powerful AI hacking tool: Artex.
-What is Artex?
-There have been growing fears this year that ever-more powerful AI systems will supercharge hacking.
-Artex appears to be the first tool where that hypothetical risk has become real.
-It allows low-skilled users to turn a chatbot into a persistent hacker capable of carrying out automated cyber-attacks with little human oversight.
-The software was first shared online in July 2026 by a developer using the username Autumn-27.
-It was designed to help security experts bolster their own systems, but criminals quickly downloaded it in their thousands to launch real-world attacks.
-Hacks targeting South Korean banks linked to the tool prompted its creator to take it offline in October.
-The Chinese company that Autumn-27 works for has now put Artex behind a paywall with checks to prevent abuse.
-But it's too late.
-Working versions remain freely available online alongside dozens of similar copycat programs now referred to as Agentic Offensive Frameworks (AOFs).
-"We've seen a clear jump in attack volume and velocity over the last 30 days," says Snehal Antani, CEO of cyber-security firm Horizon3.
-He said what used to take a skilled hacker days or weeks "is now happening in hours".
-"Frameworks like Artex let a single actor stand up fleets of agents with almost no further human input after the initial goal is set," he said.
-Like fighting an octopus
-What makes AOFs so potent isn't their hacking skill - it's their speed and persistence.
-Acting independently, they can simultaneously test multiple potential vulnerabilities in case one of them allows access to a computer server.
-One cyber-attack responder, who sits in high-level UK meetings about the cyber-threat, told me fending off an Artex attack is like "having a punch up with an octopus".
-It's allowing less skilled hackers to break into systems using simple prompts.
-We know this because some careless Artex users have left folders exposed online for researchers to analyse.
-Experts at cyber-security company Have I Been Squatted found one Chinese-speaking criminal's chat history with Artex, powered by the chatbots DeepSeek and Claude.
-The hacker typed just 166 short instructions and his AI agents carried out more than 120,000 actions, day and night.
-They asked it to target "high and critical vulnerabilities only", and told it to "be thorough, miss nothing".
-The logs show the hacker targeting organisations in three countries, successfully stealing private data and passwords from a Japanese university.
-It's not always AI
-Many victim organisations, including the European Commission and the UK's Department for Work and Pensions (DWP), are describing attacks as "AI-enabled".
-But that doesn't necessarily mean criminals are using AOFs like Artex.
-Some hackers might simply be using ordinary AI chatbots for research and translation, much like office workers.
-And some incidents don't involve AI at all.
-The strange and disruptive fridge and freezer hacks in October and November were blamed on poorly protected systems targeted by human hackers.
-And a portion of the ongoing cyber-crime wave is likely to just be a part of the steady drumbeat of ransomware or extortion that we have got used to in the past eight years or so.
-But there is little doubt AI is pouring huge amounts of fuel on the fire, with security flaws being discovered in widely-used software at an alarming rate.
-It is making it difficult for defenders to keep up.
-"The chaos phase of cyber-security is here," says Oege de Moor, founder and CEO of Xbow, which recently used AI to discover a major flaw in Google Chrome and win a $250,000 (£195,000) bounty.
-"We cannot say that AI is behind every breach we've seen over the past month.
-"But the conditions for a sustained increase in cyber-attacks are there: a vast amount of vulnerable software, increasingly accessible offensive capabilities and organisations that cannot fix weaknesses as quickly as attackers can find them."
-'Bumpy ride' ahead
-The good news is cyber-experts say AI tools are not delivering new methods but only making everything faster - and adding scale to attacks.
-The advice is largely the same as it has been for the last few years: keep systems patched, use multi-factor authentication, restrict access to sensitive systems and monitor for suspicious activity - particularly unusual behaviour by automated tools.
-Some cyber-security companies are also boasting that their defensive AI tools are catching up and able to recognise AOF intrusions to repel them in minutes.
-The head of the UK's National Cyber Security Centre recently said he believes AI will ultimately be a net win for cyber-defence, but the next period will be a "bumpy ride".
-In the short to medium term, all these data breaches mean a fresh tsunami of stolen information is entering criminal networks.
-And while victim organisations are being transparent about losing our data, it's us, the public, who are left with the heightened risk of targeted attacks like scams and fraud in the months and years ahead.
-Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-18T11:56:13+00:00",
-    category: "金融政策",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
-    readTime: 10,
   },
 ];
 
