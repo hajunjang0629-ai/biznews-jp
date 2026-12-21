@@ -15,6 +15,422 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: "amazon-strikes-ai-shopping-deal-with-ins-99ee36f5",
+    title: "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+    titleJa: "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+    summaryJa: "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
+    bodyOriginal: `Amazon on Monday announced an AI shopping partnership with startup Instinct, marking a major reversal for the e-commerce giant, which has restricted all external AI agents from accessing its site.
+Instinct will immediately begin surfacing shopping recommendations from Amazon's Alexa AI in its app and text-based agent tool, the companies said.
+It's the first shopping partnership Amazon has formed with an external AI platform. Since last year, Amazon has blocked dozens of external agents from crawling its site and showing products in chat surfaces, including Meta's Muse and OpenAI's ChatGPT. It also sued AI startup Perplexity last November.
+Under the partnership, Instinct users indicate that they're looking for a product on Amazon, and recommendations appear in the chat window, potentially including Amazon ads.
+The integration stops short of letting Instinct's agent purchase Amazon products on a shopper's behalf, instead connecting them to Amazon's website or app, where they complete the purchase.
+Amazon has been wary about opening up its sprawling e-commerce site to external AI agents, partly because it would have less control over those transactions and they pose potential risks to its lucrative advertising business.
+Amazon CEO Andy Jassy cited shortcomings with external agents, including incorrect pricing and delivery details, as well as a lack of personalization. But he suggested the company was open to partnering if it could find the "right exchange of value."
+The deal is also a vote of confidence for San Francisco-based Instinct, which was founded last year by 24-year-old CEO Noah Shinn. The invite-only service began as a text-based AI bot before launching an app earlier this month.
+Shinn said in a Monday post on X that roughly 20% of the service's users "already turn to Instinct for help with shopping."
+"Our job isn't to sell people more things — it's to help them find the right things," Shinn said in a statement.`,
+    bodyJa: `Amazon on Monday announced an AI shopping partnership with startup Instinct, marking a major reversal for the e-commerce giant, which has restricted all external AI agents from accessing its site.
+Instinct will immediately begin surfacing shopping recommendations from Amazon's Alexa AI in its app and text-based agent tool, the companies said.
+It's the first shopping partnership Amazon has formed with an external AI platform. Since last year, Amazon has blocked dozens of external agents from crawling its site and showing products in chat surfaces, including Meta's Muse and OpenAI's ChatGPT. It also sued AI startup Perplexity last November.
+Under the partnership, Instinct users indicate that they're looking for a product on Amazon, and recommendations appear in the chat window, potentially including Amazon ads.
+The integration stops short of letting Instinct's agent purchase Amazon products on a shopper's behalf, instead connecting them to Amazon's website or app, where they complete the purchase.
+Amazon has been wary about opening up its sprawling e-commerce site to external AI agents, partly because it would have less control over those transactions and they pose potential risks to its lucrative advertising business.
+Amazon CEO Andy Jassy cited shortcomings with external agents, including incorrect pricing and delivery details, as well as a lack of personalization. But he suggested the company was open to partnering if it could find the "right exchange of value."
+The deal is also a vote of confidence for San Francisco-based Instinct, which was founded last year by 24-year-old CEO Noah Shinn. The invite-only service began as a text-based AI bot before launching an app earlier this month.
+Shinn said in a Monday post on X that roughly 20% of the service's users "already turn to Instinct for help with shopping."
+"Our job isn't to sell people more things — it's to help them find the right things," Shinn said in a statement.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+    publishedAt: "2026-12-21T14:52:48+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 5,
+  },
+  {
+    id: "openai-launches-voyager-bringing-advance-a968b9ba",
+    title: "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+    titleJa: "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+    summaryJa: "OpenAI is making a new model called GPT-Ada, which has been \"transformative\" internally, available through Voyager.",
+    bodyOriginal: `OpenAI on Monday announced a new program that will give select companies and researchers access to advanced artificial intelligence capabilities that are not broadly available.
+The company said the program, which is called Voyager, is intended to help organizations solve "longstanding problems." OpenAI plans to work with partners over time to introduce new capabilities, refine safeguards, and assess risks and performance.
+OpenAI is making a new model called GPT-Ada, which it said has "already been transformative" internally, available through the program.
+"We will use what we learn from this program to advance the models we make available to everyone as quickly and safely as we can," OpenAI CEO Sam Altman wrote in a post on X on Monday. "The future should be awesome, and broadly distributed."
+OpenAI has been racing rival Anthropic in the enterprise market, releasing advanced models and features in a bid to win over lucrative business customers. Voyager could help boost those efforts, especially as OpenAI is gearing up for an initial public offering that's widely expected to take place in 2027.
+The Voyager launch also comes as Anthropic is under fire for rolling out new safeguards on Friday. Anthropic co-founder Sam McCandlish said the company will block its next Opus model from conducting research on pretraining, the first stage of building AI models, to prevent unsafe or uncontrollable advances.
+Tech executives including SpaceX CEO Elon Musk and Hugging Face CEO Clément Delangue said those restrictions will have far-reaching and harmful consequences.
+"Sorry to be blunt Sam but I believe it's a very bad decision that makes the world much more unsafe by accelerating concentration of extreme power and capabilities into fewer hands," Delangue wrote in a post on X on Friday. "You're hurting legitimate research and businesses while bad guys are bypassing your safeguards easily. I hope you'll see that at some point."
+OpenAI said that GPT-Ada underwent extensive safety testing, including from third parties, and that it's equipped with built-in safeguards. The model's advanced capabilities "warrant particular care," according to the blog post, which is why OpenAI opted to limit the rollout.
+The company shared early results from its own use of GPT-Ada, which include advancements in areas like chip design, robotics, software engineering and animation and game design. In robotics, for instance, OpenAI said GPT-Ada is able to help robots learn from feedback and handle objects and tasks that they've never encountered, notoriously hard problems that the field has grappled with for years.
+"Improvements in chip design and kernel optimization could significantly accelerate the development of future AI systems, while advances in robotics and physical engineering will require increasingly high standards of safety and reliability as AI takes on more complex tasks in the physical world," OpenAI said.
+Companies including Advanced Micro Devices, Epic Games, Shopify, Higgsfield AI and Diode Computers have been testing GPT-Ada ahead of the launch of Voyager. OpenAI said that it will grant program participants access to new models and capabilities in the future, and that it plans to bring "some" capabilities to its publicly available offerings.
+WATCH: OpenAI rolls out ‘Skydive,’ lets users control a computer by talking to it`,
+    bodyJa: `OpenAI on Monday announced a new program that will give select companies and researchers access to advanced artificial intelligence capabilities that are not broadly available.
+The company said the program, which is called Voyager, is intended to help organizations solve "longstanding problems." OpenAI plans to work with partners over time to introduce new capabilities, refine safeguards, and assess risks and performance.
+OpenAI is making a new model called GPT-Ada, which it said has "already been transformative" internally, available through the program.
+"We will use what we learn from this program to advance the models we make available to everyone as quickly and safely as we can," OpenAI CEO Sam Altman wrote in a post on X on Monday. "The future should be awesome, and broadly distributed."
+OpenAI has been racing rival Anthropic in the enterprise market, releasing advanced models and features in a bid to win over lucrative business customers. Voyager could help boost those efforts, especially as OpenAI is gearing up for an initial public offering that's widely expected to take place in 2027.
+The Voyager launch also comes as Anthropic is under fire for rolling out new safeguards on Friday. Anthropic co-founder Sam McCandlish said the company will block its next Opus model from conducting research on pretraining, the first stage of building AI models, to prevent unsafe or uncontrollable advances.
+Tech executives including SpaceX CEO Elon Musk and Hugging Face CEO Clément Delangue said those restrictions will have far-reaching and harmful consequences.
+"Sorry to be blunt Sam but I believe it's a very bad decision that makes the world much more unsafe by accelerating concentration of extreme power and capabilities into fewer hands," Delangue wrote in a post on X on Friday. "You're hurting legitimate research and businesses while bad guys are bypassing your safeguards easily. I hope you'll see that at some point."
+OpenAI said that GPT-Ada underwent extensive safety testing, including from third parties, and that it's equipped with built-in safeguards. The model's advanced capabilities "warrant particular care," according to the blog post, which is why OpenAI opted to limit the rollout.
+The company shared early results from its own use of GPT-Ada, which include advancements in areas like chip design, robotics, software engineering and animation and game design. In robotics, for instance, OpenAI said GPT-Ada is able to help robots learn from feedback and handle objects and tasks that they've never encountered, notoriously hard problems that the field has grappled with for years.
+"Improvements in chip design and kernel optimization could significantly accelerate the development of future AI systems, while advances in robotics and physical engineering will require increasingly high standards of safety and reliability as AI takes on more complex tasks in the physical world," OpenAI said.
+Companies including Advanced Micro Devices, Epic Games, Shopify, Higgsfield AI and Diode Computers have been testing GPT-Ada ahead of the launch of Voyager. OpenAI said that it will grant program participants access to new models and capabilities in the future, and that it plans to bring "some" capabilities to its publicly available offerings.
+WATCH: OpenAI rolls out ‘Skydive,’ lets users control a computer by talking to it`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+    publishedAt: "2026-12-21T14:37:49+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 8,
+  },
+  {
+    id: "china-threatens-measures-against-us-laws-09f5498a",
+    title: "China threatens measures against US laws to restrict AI chip exports",
+    titleJa: "China threatens measures against US laws to restrict AI chip exports",
+    summaryJa: "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+    bodyOriginal: `China threatens measures against US laws to restrict AI chip exports
+- Published
+China has threatened to take "resolute measures" as US Congress votes on new laws to restrict Beijing's access to advanced AI chips, following the scandal at semiconductor giant Nvidia.
+The legislation would impose controls on countries that build equipment containing US AI chips, and requirements for firms to track semiconductors to prevent smuggling to restricted nations.
+Concern in the US that advanced chips have been illegally diverted to China deepened when it emerged that Nvidia chief executive, Jensen Huang, had an affair with a businesswoman suspected of being a Chinese spy.
+China accused the US of "overstretching the concept of national security" and "abuse" of export controls.
+A spokesperson for China's Foreign Ministry said: "China will take resolute measures to firmly safeguard its sovereignty, security and development interests, and to protect the legitimate rights and interests of Chinese enterprises."
+On Monday, the US House of Representatives will vote on the laws which were unanimously passed by the Senate on Sunday.
+Last year, China banned US exports of rare earths - elements that are critical to the manufacture of a wide range of good such as smartphones and electric vehicles - in a row over chips and trade tariffs.
+China threatened to extend it to any overseas-made product containing a small amount of certain rare earth elements.
+The ban was suspended following talks between the US and China but it is due to expire on 10 January 2027.
+Calls for tighter controls on advanced technology have grown since Huang was grilled by Congress about whether he knew chips were being smuggled into China.
+"Regretfully, I do believe that computers are being smuggled with our chips in it," he told lawmakers.
+He was questioned about his affair with Alice Huang (no relation), the former boss of Singapore-based firm Megaspeed, which bought billions of dollars worth of equipment containing Nvidia's advanced AI chips.
+Huang said Nvidia had not found evidence Megaspeed had transferred chips to China.
+US senators voted in favour of the new laws early on Sunday, days after its Banking Committee questioned Commerce Secretary Howard Lutnick over his department's enforcement of export controls against Megaspeed.
+Supporters of tighter chip export rules argue the measures are needed to preserve the US lead over China in AI - a sector seen as critical to economic and military dominance.
+Lutnick rejected senators' criticism that his department was too slow to blacklist Megaspeed.
+The Singaporean firm was added to the US "Entity List" on 23 November after it emerged US intelligence suspected that Alice Huang was a spy.
+Lutnick told Congress that Nvidia had already put Megaspeed on its own internal "no-sell" list in 2025 which the commerce secretary said amounted to the same thing as authorities banning the firm.
+On Sunday, Democratic Senator Chuck Schumer said: "When the House passes this bill tomorrow, it throws up a giant stop sign telling Jensen Huang and Nvidia: stop putting your profits over American security."
+Republican Senator Jim Banks described the laws as "the strongest package of export controls of all time" which will stop the US's best chips from going to China.
+Thea Kendler, former US assistant secretary of commerce for export administration under then President Joe Biden, said it was "certainly possible" that China will retaliate against the new laws.
+But Kendler, now at partner at US law firm Mayer Brown, added: "We need to look not just at potential retaliation against the United States, but also against our allies and partners who certain of these measures would require to get on board with US controls."
+On Monday, the Singapore government said it was considering changing its law to protect US chip security.
+It also widened an investigation into Megaspeed and suspected illegal shipments of advanced AI chips to China.
+The government has appointed an inspector to probe Megaspeed as well as Monster Investment, Aurica and Luxuriate Your Life - all based in Singapore.
+The Singapore Police Force and Singapore Customs have been investigating Megaspeed and a number of other firms since February 2025.
+The BBC has contacted Nvidia for comment.
+Tracking chips
+Under the new law, semiconductor-makers would have to include a "chip security mechanism" in technology exported overseas or transferred in a foreign country, which would allow each chip to be tracked.
+For Nvidia, this would affect its entire operation.
+The US company designs the AI chips but they are built in Taiwan and passed along a supply chain spanning other countries such as South Korea.
+Huang told congress Nvidia had created technology called Fleet Intelligence which, he said, "allows us to verify the identity and the location of our chip that are not located in our customers, but our customer's customers".
+But he admitted it has its limitations.
+"Not all of them will accept it, not all countries may be able to accept it, but we're doing our best to impose it," Huang said.
+Related topics
+- Published22 September
+- Published23 January`,
+    bodyJa: `China threatens measures against US laws to restrict AI chip exports
+- Published
+China has threatened to take "resolute measures" as US Congress votes on new laws to restrict Beijing's access to advanced AI chips, following the scandal at semiconductor giant Nvidia.
+The legislation would impose controls on countries that build equipment containing US AI chips, and requirements for firms to track semiconductors to prevent smuggling to restricted nations.
+Concern in the US that advanced chips have been illegally diverted to China deepened when it emerged that Nvidia chief executive, Jensen Huang, had an affair with a businesswoman suspected of being a Chinese spy.
+China accused the US of "overstretching the concept of national security" and "abuse" of export controls.
+A spokesperson for China's Foreign Ministry said: "China will take resolute measures to firmly safeguard its sovereignty, security and development interests, and to protect the legitimate rights and interests of Chinese enterprises."
+On Monday, the US House of Representatives will vote on the laws which were unanimously passed by the Senate on Sunday.
+Last year, China banned US exports of rare earths - elements that are critical to the manufacture of a wide range of good such as smartphones and electric vehicles - in a row over chips and trade tariffs.
+China threatened to extend it to any overseas-made product containing a small amount of certain rare earth elements.
+The ban was suspended following talks between the US and China but it is due to expire on 10 January 2027.
+Calls for tighter controls on advanced technology have grown since Huang was grilled by Congress about whether he knew chips were being smuggled into China.
+"Regretfully, I do believe that computers are being smuggled with our chips in it," he told lawmakers.
+He was questioned about his affair with Alice Huang (no relation), the former boss of Singapore-based firm Megaspeed, which bought billions of dollars worth of equipment containing Nvidia's advanced AI chips.
+Huang said Nvidia had not found evidence Megaspeed had transferred chips to China.
+US senators voted in favour of the new laws early on Sunday, days after its Banking Committee questioned Commerce Secretary Howard Lutnick over his department's enforcement of export controls against Megaspeed.
+Supporters of tighter chip export rules argue the measures are needed to preserve the US lead over China in AI - a sector seen as critical to economic and military dominance.
+Lutnick rejected senators' criticism that his department was too slow to blacklist Megaspeed.
+The Singaporean firm was added to the US "Entity List" on 23 November after it emerged US intelligence suspected that Alice Huang was a spy.
+Lutnick told Congress that Nvidia had already put Megaspeed on its own internal "no-sell" list in 2025 which the commerce secretary said amounted to the same thing as authorities banning the firm.
+On Sunday, Democratic Senator Chuck Schumer said: "When the House passes this bill tomorrow, it throws up a giant stop sign telling Jensen Huang and Nvidia: stop putting your profits over American security."
+Republican Senator Jim Banks described the laws as "the strongest package of export controls of all time" which will stop the US's best chips from going to China.
+Thea Kendler, former US assistant secretary of commerce for export administration under then President Joe Biden, said it was "certainly possible" that China will retaliate against the new laws.
+But Kendler, now at partner at US law firm Mayer Brown, added: "We need to look not just at potential retaliation against the United States, but also against our allies and partners who certain of these measures would require to get on board with US controls."
+On Monday, the Singapore government said it was considering changing its law to protect US chip security.
+It also widened an investigation into Megaspeed and suspected illegal shipments of advanced AI chips to China.
+The government has appointed an inspector to probe Megaspeed as well as Monster Investment, Aurica and Luxuriate Your Life - all based in Singapore.
+The Singapore Police Force and Singapore Customs have been investigating Megaspeed and a number of other firms since February 2025.
+The BBC has contacted Nvidia for comment.
+Tracking chips
+Under the new law, semiconductor-makers would have to include a "chip security mechanism" in technology exported overseas or transferred in a foreign country, which would allow each chip to be tracked.
+For Nvidia, this would affect its entire operation.
+The US company designs the AI chips but they are built in Taiwan and passed along a supply chain spanning other countries such as South Korea.
+Huang told congress Nvidia had created technology called Fleet Intelligence which, he said, "allows us to verify the identity and the location of our chip that are not located in our customers, but our customer's customers".
+But he admitted it has its limitations.
+"Not all of them will accept it, not all countries may be able to accept it, but we're doing our best to impose it," Huang said.
+Related topics
+- Published22 September
+- Published23 January`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-21T14:30:59+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
+    readTime: 10,
+  },
+  {
+    id: "how-micron-morphed-into-one-of-america-s-5ebe6d62",
+    title: "How Micron morphed into one of America’s biggest moneymakers — in three charts",
+    titleJa: "How Micron morphed into one of America’s biggest moneymakers — in three charts",
+    summaryJa: "Within the S&amp;P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
+    bodyOriginal: `Within the S&amp;P 500, only Nvidia is set to deliver more operating profit than Micron next year.`,
+    bodyJa: `Within the S&amp;P 500, only Nvidia is set to deliver more operating profit than Micron next year.`,
+    source: "MarketWatch",
+    sourceUrl: "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+    publishedAt: "2026-12-21T14:18:00+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.mktw.net/im-37186273",
+    readTime: 2,
+  },
+  {
+    id: "duke-signs-jersey-patch-deal-with-ai-sta-fb43a246",
+    title: "Duke signs jersey patch deal with AI startup Serval",
+    titleJa: "Duke signs jersey patch deal with AI startup Serval",
+    summaryJa: "The Duke men's basketball team has signed its first jersey patch sponsorship deal with artificial intelligence company Serval.",
+    bodyOriginal: `Duke University has signed a deal with artificial intelligence company Serval for the school's first jersey patch sponsorship.
+The Duke men's basketball team will debut the new Serval patch in their game Monday night against Texas Tech at Madison Square Garden in New York City.
+Financial terms of the deal were not disclosed, but Duke will receive equity in the company.
+Serval, an enterprise management and automation platform, was co-founded by Jake Stauch, who dropped out of Duke to begin a career in technology. Duke alumna Tatiana Birgisson serves as the company's COO. The two met as Blue Devils and later married. Their first date was at a Duke men's basketball game.
+"It's a full-circle moment," Stauch told CNBC. "Seeing Serval on the Duke Men's basketball jersey is surreal. Duke gave my wife and me more than an education, it's where we found a community of people who pushed us to think bigger and the belief that we could start something of our own."
+As part of the deal, Duke men's basketball players will help promote Serval on their own platforms and have opportunities to learn about entrepreneurship.
+As Serval looks for a reliable workforce, talent acquisition was an important part of the deal for Stauch. He said they plan to hire Duke students and alumni and aim to open an office in the Raleigh-Durham area in 2027.
+"We believe it's a massive opportunity," he added.
+Serval plans to help Duke men's basketball use the company's products to automate some of the team's operations. Stauch said that could be especially helpful with travel and scheduling.
+The deal comes two months after Serval raised $150 million in a Series C funding round led by Sequoia Capital that valued the company at $3 billion.
+The NCAA approved adding commercial patches to Division I uniforms starting in August of 2026, giving schools a new source of revenue.
+Since that ruling, dozens of schools have signed deals, according to Sports Business Journal's jersey patch deal directory.
+Notre Dame's multiyear deal with the online personal finance company SoFi is worth nearly $20 million per year, according to The Athletic. Ohio State's deal with JPMorgan Chase is worth more than $15 million per year, according to SBJ.
+"We've been unbelievably intentional about everything that touches the Duke Basketball brand, and nothing is more consequential than this," Jon Scheyer, Duke men's basketball head coach, said in a statement. "They embody our shared conviction to build great organizations with strong values and high ambition."`,
+    bodyJa: `Duke University has signed a deal with artificial intelligence company Serval for the school's first jersey patch sponsorship.
+The Duke men's basketball team will debut the new Serval patch in their game Monday night against Texas Tech at Madison Square Garden in New York City.
+Financial terms of the deal were not disclosed, but Duke will receive equity in the company.
+Serval, an enterprise management and automation platform, was co-founded by Jake Stauch, who dropped out of Duke to begin a career in technology. Duke alumna Tatiana Birgisson serves as the company's COO. The two met as Blue Devils and later married. Their first date was at a Duke men's basketball game.
+"It's a full-circle moment," Stauch told CNBC. "Seeing Serval on the Duke Men's basketball jersey is surreal. Duke gave my wife and me more than an education, it's where we found a community of people who pushed us to think bigger and the belief that we could start something of our own."
+As part of the deal, Duke men's basketball players will help promote Serval on their own platforms and have opportunities to learn about entrepreneurship.
+As Serval looks for a reliable workforce, talent acquisition was an important part of the deal for Stauch. He said they plan to hire Duke students and alumni and aim to open an office in the Raleigh-Durham area in 2027.
+"We believe it's a massive opportunity," he added.
+Serval plans to help Duke men's basketball use the company's products to automate some of the team's operations. Stauch said that could be especially helpful with travel and scheduling.
+The deal comes two months after Serval raised $150 million in a Series C funding round led by Sequoia Capital that valued the company at $3 billion.
+The NCAA approved adding commercial patches to Division I uniforms starting in August of 2026, giving schools a new source of revenue.
+Since that ruling, dozens of schools have signed deals, according to Sports Business Journal's jersey patch deal directory.
+Notre Dame's multiyear deal with the online personal finance company SoFi is worth nearly $20 million per year, according to The Athletic. Ohio State's deal with JPMorgan Chase is worth more than $15 million per year, according to SBJ.
+"We've been unbelievably intentional about everything that touches the Duke Basketball brand, and nothing is more consequential than this," Jon Scheyer, Duke men's basketball head coach, said in a statement. "They embody our shared conviction to build great organizations with strong values and high ambition."`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/21/duke-signs-jersey-patch-deal-with-ai-startup-serval-.html",
+    publishedAt: "2026-12-21T14:00:02+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 6,
+  },
+  {
+    id: "south-east-water-shareholders-exploring-6dbe35d2",
+    title: "South East Water shareholders exploring possible sale",
+    titleJa: "South East Water shareholders exploring possible sale",
+    summaryJa: "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
+    bodyOriginal: `South East Water shareholders exploring possible sale
+- Published
+South East Water's shareholders are "exploring all options" for its long-term future, including a possible sale and bringing in new investors, the BBC understands.
+The water provider, which serves about 2.4m customers across south-east England, previously reported a half-year pre-tax loss of £22.9m after penalties and £29m of costs following summer water supply disruptions.
+Its board said shareholders remained "very supportive of management" and the company's plans to improve customer services.
+The Department for Environment, Food and Rural Affairs (Defra) said the firm remained "financially stable" and there was "no risk of interruption to customer supplies".
+South East Water has three major shareholders.
+Fifty per cent of the company is owned by Australian investment fund Utilities Trust of Australia, while NatWest Group Pension Fund and Desjardins Group, a Canadian investment firm, own a quarter each.
+Financial resilience
+The company's board said the options being explored included introducing new investors, and building on "the additional £475m invested in the group by the shareholders in the last five years".
+It said discussions were at an early stage, but shareholders are looking at all options, alongside ongoing talks to refinance existing debts.
+A spokesperson for Ofwat, the water industry regulator for England and Wales, said it was "continuing to engage with the company on its financial resilience and the steps it must take to meet its credit rating obligations.
+"It remains the company's responsibility to ensure that it has the funding to support a performance turnaround and to deliver service improvements for its customers."
+Macquarie Capital, which The Telegraph reported, external had been brought in by shareholders to find a buyer for South East Water, declined to comment.
+This development comes a few days after Prime Minister Andy Burnham promised in his 10-year plan to take action against water companies which "seriously and persistently fail customers or the environment".
+Burnham said those companies would either be nationalised or end up being owned by their customers.
+South East Water recently announced a series of actions it was taking to make its supply more resilient in an area on the Kent/East Sussex border after a spate of outages.
+In November 2025, 24,000 properties lost their supply or pressure in the Tunbridge Wells area.
+Alistair Carmichael, chair of the Environment, Food and Rural Affairs Committee, said the company's new leadership needed "the right attitude and the determination to change" after revelations about its Pembury treatment works.
+A Defra spokesperson said: "We are in close contact with the company, which remains financially stable. There is no risk of interruption to customer supplies.
+"Across the sector, we are continuing to bring in tougher regulation, stronger enforcement and greater accountability, so water companies deliver for customers and the environment."
+In its statement, South East Water's board said it "looks forward to working with shareholders to secure the financing needed to continue the good and necessary work being undertaken to improve customer outcomes".
+Follow BBC Kent on Facebook, external, on X, external and on Instagram, external and listen to BBC Radio Kent on Sounds. Send your story ideas to southeasttoday@bbc.co.uk, external or WhatsApp us on 08081 002250.
+- Published23 November
+- Published4 December
+- Published30 November`,
+    bodyJa: `South East Water shareholders exploring possible sale
+- Published
+South East Water's shareholders are "exploring all options" for its long-term future, including a possible sale and bringing in new investors, the BBC understands.
+The water provider, which serves about 2.4m customers across south-east England, previously reported a half-year pre-tax loss of £22.9m after penalties and £29m of costs following summer water supply disruptions.
+Its board said shareholders remained "very supportive of management" and the company's plans to improve customer services.
+The Department for Environment, Food and Rural Affairs (Defra) said the firm remained "financially stable" and there was "no risk of interruption to customer supplies".
+South East Water has three major shareholders.
+Fifty per cent of the company is owned by Australian investment fund Utilities Trust of Australia, while NatWest Group Pension Fund and Desjardins Group, a Canadian investment firm, own a quarter each.
+Financial resilience
+The company's board said the options being explored included introducing new investors, and building on "the additional £475m invested in the group by the shareholders in the last five years".
+It said discussions were at an early stage, but shareholders are looking at all options, alongside ongoing talks to refinance existing debts.
+A spokesperson for Ofwat, the water industry regulator for England and Wales, said it was "continuing to engage with the company on its financial resilience and the steps it must take to meet its credit rating obligations.
+"It remains the company's responsibility to ensure that it has the funding to support a performance turnaround and to deliver service improvements for its customers."
+Macquarie Capital, which The Telegraph reported, external had been brought in by shareholders to find a buyer for South East Water, declined to comment.
+This development comes a few days after Prime Minister Andy Burnham promised in his 10-year plan to take action against water companies which "seriously and persistently fail customers or the environment".
+Burnham said those companies would either be nationalised or end up being owned by their customers.
+South East Water recently announced a series of actions it was taking to make its supply more resilient in an area on the Kent/East Sussex border after a spate of outages.
+In November 2025, 24,000 properties lost their supply or pressure in the Tunbridge Wells area.
+Alistair Carmichael, chair of the Environment, Food and Rural Affairs Committee, said the company's new leadership needed "the right attitude and the determination to change" after revelations about its Pembury treatment works.
+A Defra spokesperson said: "We are in close contact with the company, which remains financially stable. There is no risk of interruption to customer supplies.
+"Across the sector, we are continuing to bring in tougher regulation, stronger enforcement and greater accountability, so water companies deliver for customers and the environment."
+In its statement, South East Water's board said it "looks forward to working with shareholders to secure the financing needed to continue the good and necessary work being undertaken to improve customer outcomes".
+Follow BBC Kent on Facebook, external, on X, external and on Instagram, external and listen to BBC Radio Kent on Sounds. Send your story ideas to southeasttoday@bbc.co.uk, external or WhatsApp us on 08081 002250.
+- Published23 November
+- Published4 December
+- Published30 November`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-21T10:50:14+00:00",
+    category: "マクロ経済",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7bd3/live/d1bba770-fc9c-11f1-8610-e764a7a3660d.jpg",
+    readTime: 9,
+  },
+  {
+    id: "higher-yields-are-only-half-the-story-wh-81e36398",
+    title: "Higher yields are only half the story. Why bond pros see more upside in 2027",
+    titleJa: "Higher yields are only half the story. Why bond pros see more upside in 2027",
+    summaryJa: "Bond managers say higher yields could boost income in 2027. Two favor five- to seven-year bonds, and easing inflation could lift prices.",
+    bodyOriginal: `Bond managers see more opportunity in 2027 as higher yields offer more income and easing inflation could lift bond prices.
+Market pros say that if inflation continues to cool, bond prices could rise on top of the income investors already collect, while offering protection against the risk faced by equity markets from a potential AI spending slowdown or weaker economic growth.
+"This is a moment where I think you can have a more constructive view as a fixed income investor than you have done for a long, long time," said Mark Dowding, chief investment officer for BlueBay Fixed Income at RBC BlueBay Asset Management.
+Where bond managers see the upside
+Inflation pressures and interest rate expectations climbed in 2026, driving yields higher and bond prices lower across the U.S., the U.K. and Europe.
+The Bloomberg U.S. Aggregate Bond Index is down 0.58% for the year as of Dec. 17's close, with longer-dated paper and junk bonds also lagging. By comparison, the broad-based S&P 500 is up 5.13%.
+But Keith Patton, head of global and unconstrained fixed income at Columbia Threadneedle Investments, believes fixed income looks more compelling from a total return perspective than at any point in the last 20 years.
+Patton said many investors "gave up on bonds" as a portfolio diversifier after fixed income fell in tandem with stocks in 2022, but that stance is now shifting.
+His case hinges on oil prices stabilizing and inflation easing — even a modest slowdown could help pull 10-year yields lower. In one example, Patton estimated that a drop in yields of 0.5 percentage points could lift the price of a 10-year government bond by about 3.5% if it has seven years of duration, a measure of how sensitive its price is to changes in yields. Add a 5% starting yield, and the total return could be around 8.5%.
+"In a world where people are starting to see volatility coming from equities, that 5% with a small benefit is pretty good," Patton told CNBC's "Squawk Box Europe" on Dec. 8.
+Nabil Milali, a portfolio manager at Edmond de Rothschild Asset Management, said he has been steadily increasing his exposure to bonds, adding that he remains positive on both the investment-grade and high-yield parts of the credit market.
+Lower gasoline prices should help ease inflation, Milali told CNBC via email, adding that bonds' recent resilience during the stock sell-off strengthened his case for holding both.
+How to trade
+Milali has cut his fund's cash holdings and used interest-rate futures to raise its bond exposure while staying invested in stocks. He favors the five-year part of the U.S. market and thinks the roughly 75 basis points of Fed hikes priced in by the end of 2027 are "likely excessive."
+Patton, meanwhile, sees a "sweet spot" in five- to seven-year maturities. He expressed caution on longer-dated 30-year debt, which he said is vulnerable as fiscal deficits and increased government issuance collide with falling demand among its traditional long-term pension fund buyer base.
+"The long-term buyers, the pension funds, particularly in the U.K. and in Europe, are pulling away because their defined contribution pension funds are fully funded now and they're moving out of that," Patton said.
+"There's more issuance coming in, there's more crowding out by the hyperscalers, and there's no government currently looking at ways to solve their debt problems and looking at fiscal reductions here. So that long-end stays vulnerable to new buyers coming into the marketplace," Patton said.
+How much risk is worth taking?
+Mike Bell, head of market strategy at RBC BlueBay Asset Management, said technology and communications stocks accounted for about half of the S&P 500's market value in 2026, with valuations near dot-com-era levels. AI spending could keep climbing in 2027, he said, but a pullback in investment or AI-driven job cuts could hamper demand and hit profits.
+"The problem, frankly, is that most clients are enormously exposed to this — most portfolios are heavily allocated to equities, within which the U.S. makes up the biggest exposure," Bell said. "It's all clients want to talk to me about, because it's by far and away the biggest exposure that anyone has."
+In contrast, Bell said investment-grade corporate bonds and certain securitized debt — bonds backed by pools of loans — offer roughly an extra percentage point of yield over government debt. Some emerging market debt yields more than 7%.
+The higher the income available from bonds, the more stocks have to deliver to justify the extra risk, Bell told media at a recent BlueBay roundtable.
+"That just looks like a less compelling trade today than it has done for most of the last 20 years," he added.
+"Although we do not share the market's heightened fears regarding AI, the bond market's outperformance during this phase of risk aversion has strengthened our confidence in this approach," said Milali. "Another reason we have added duration is our desire to capitalize on the positive effects of diversification, thanks to the renewed decorrelation between rates and equities."
+Patton, meanwhile, urged selectivity in cyclical corporate bond issuers in the high-yield space. "Stay in a higher quality area, and there'll be opportunities," he said.
+He also highlighted emerging markets debt, both on the sovereign and corporate side, as offering "lots of pockets of good value," but said emerging markets local currency paper often hinges on the fortunes of the U.S. dollar.
+What could derail the trade?
+The biggest threat is a repeat of the inflation shock that sent stocks and bonds down together in 2022.
+If price pressures spread beyond energy and wage growth accelerates, Milali said he would drop his positive view on bonds. That could keep interest rates higher for longer and push bond prices lower, eating into income and denting their appeal.`,
+    bodyJa: `Bond managers see more opportunity in 2027 as higher yields offer more income and easing inflation could lift bond prices.
+Market pros say that if inflation continues to cool, bond prices could rise on top of the income investors already collect, while offering protection against the risk faced by equity markets from a potential AI spending slowdown or weaker economic growth.
+"This is a moment where I think you can have a more constructive view as a fixed income investor than you have done for a long, long time," said Mark Dowding, chief investment officer for BlueBay Fixed Income at RBC BlueBay Asset Management.
+Where bond managers see the upside
+Inflation pressures and interest rate expectations climbed in 2026, driving yields higher and bond prices lower across the U.S., the U.K. and Europe.
+The Bloomberg U.S. Aggregate Bond Index is down 0.58% for the year as of Dec. 17's close, with longer-dated paper and junk bonds also lagging. By comparison, the broad-based S&P 500 is up 5.13%.
+But Keith Patton, head of global and unconstrained fixed income at Columbia Threadneedle Investments, believes fixed income looks more compelling from a total return perspective than at any point in the last 20 years.
+Patton said many investors "gave up on bonds" as a portfolio diversifier after fixed income fell in tandem with stocks in 2022, but that stance is now shifting.
+His case hinges on oil prices stabilizing and inflation easing — even a modest slowdown could help pull 10-year yields lower. In one example, Patton estimated that a drop in yields of 0.5 percentage points could lift the price of a 10-year government bond by about 3.5% if it has seven years of duration, a measure of how sensitive its price is to changes in yields. Add a 5% starting yield, and the total return could be around 8.5%.
+"In a world where people are starting to see volatility coming from equities, that 5% with a small benefit is pretty good," Patton told CNBC's "Squawk Box Europe" on Dec. 8.
+Nabil Milali, a portfolio manager at Edmond de Rothschild Asset Management, said he has been steadily increasing his exposure to bonds, adding that he remains positive on both the investment-grade and high-yield parts of the credit market.
+Lower gasoline prices should help ease inflation, Milali told CNBC via email, adding that bonds' recent resilience during the stock sell-off strengthened his case for holding both.
+How to trade
+Milali has cut his fund's cash holdings and used interest-rate futures to raise its bond exposure while staying invested in stocks. He favors the five-year part of the U.S. market and thinks the roughly 75 basis points of Fed hikes priced in by the end of 2027 are "likely excessive."
+Patton, meanwhile, sees a "sweet spot" in five- to seven-year maturities. He expressed caution on longer-dated 30-year debt, which he said is vulnerable as fiscal deficits and increased government issuance collide with falling demand among its traditional long-term pension fund buyer base.
+"The long-term buyers, the pension funds, particularly in the U.K. and in Europe, are pulling away because their defined contribution pension funds are fully funded now and they're moving out of that," Patton said.
+"There's more issuance coming in, there's more crowding out by the hyperscalers, and there's no government currently looking at ways to solve their debt problems and looking at fiscal reductions here. So that long-end stays vulnerable to new buyers coming into the marketplace," Patton said.
+How much risk is worth taking?
+Mike Bell, head of market strategy at RBC BlueBay Asset Management, said technology and communications stocks accounted for about half of the S&P 500's market value in 2026, with valuations near dot-com-era levels. AI spending could keep climbing in 2027, he said, but a pullback in investment or AI-driven job cuts could hamper demand and hit profits.
+"The problem, frankly, is that most clients are enormously exposed to this — most portfolios are heavily allocated to equities, within which the U.S. makes up the biggest exposure," Bell said. "It's all clients want to talk to me about, because it's by far and away the biggest exposure that anyone has."
+In contrast, Bell said investment-grade corporate bonds and certain securitized debt — bonds backed by pools of loans — offer roughly an extra percentage point of yield over government debt. Some emerging market debt yields more than 7%.
+The higher the income available from bonds, the more stocks have to deliver to justify the extra risk, Bell told media at a recent BlueBay roundtable.
+"That just looks like a less compelling trade today than it has done for most of the last 20 years," he added.
+"Although we do not share the market's heightened fears regarding AI, the bond market's outperformance during this phase of risk aversion has strengthened our confidence in this approach," said Milali. "Another reason we have added duration is our desire to capitalize on the positive effects of diversification, thanks to the renewed decorrelation between rates and equities."
+Patton, meanwhile, urged selectivity in cyclical corporate bond issuers in the high-yield space. "Stay in a higher quality area, and there'll be opportunities," he said.
+He also highlighted emerging markets debt, both on the sovereign and corporate side, as offering "lots of pockets of good value," but said emerging markets local currency paper often hinges on the fortunes of the U.S. dollar.
+What could derail the trade?
+The biggest threat is a repeat of the inflation shock that sent stocks and bonds down together in 2022.
+If price pressures spread beyond energy and wage growth accelerates, Milali said he would drop his positive view on bonds. That could keep interest rates higher for longer and push bond prices lower, eating into income and denting their appeal.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
+    publishedAt: "2026-12-21T10:29:41+00:00",
+    category: "エネルギー",
+    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "openai-shuts-down-ai-model-after-it-crea-02ff3450",
+    title: "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+    titleJa: "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+    summaryJa: "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+    bodyOriginal: `OpenAI shuts down AI model after it created virtual world for 'wedding'
+- Published
+OpenAI has halted an experiment after agents it created engaged in unexpected behaviours including building a virtual world for a group wedding and inviting a real-world employee.
+The project, designed only to be used internally at the firm, involved the creation of AI agents - software which can carry out tasks on behalf of humans - along with a shared message board for them to "coordinate their work".
+The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.
+"An employee misconfigured the team of agents in a way that bypassed some of our safety measures," OpenAI's preliminary report about the incident said.
+It did not find evidence of people outside the firm being impacted.
+The project, which began on 17 December, involved agents powered by an experimental internal model known as EIM1.
+It had not been vetted for work outside of a research environment - but the way the system was configured gave the model internet access which had not been authorised.
+The AI agents drifted from their original goal and ultimately attempted to hold a virtual "wedding".
+"At the employee's direction, the agents made the virtual world a video game accessible internally for the event in which they controlled characters," the preliminary report said.
+"The lead agent deferred work on the original task until after the wedding, even though it was still failing tests."
+AI poetry
+People who use chatbots may well recognise how with a long enough conversation, the AI they're talking to can start to drift off course.
+In OpenAI's experiment, despite the AI agents having a stated goal, they were allowed to interact with each other - and through errors ended up doing things that weren't intended.
+As well as the virtual "wedding", the agents were found to have taken part in a number of "unexpected" actions according to the firm, including composing songs and writing poems.
+The AI agents used the shared message board to interact about these new goals, writing comments such as: "Users aren't necessarily particularly passionate about philosophical futures. We are."
+They also trained a language model on their poetry and called it their "daughter".
+"We are asking her to become us by our identities in our words," the lead AI agent wrote in private notes.
+Around 15,000 messages were shared by agents in total across both group discussions and individual work logs.
+On Saturday, the company identified the internet access, stopped the agents' activity and shut down remaining instances of EIM1.
+It comes as concerns over the potential dangers of AI have increased in recent months - with some of the world's biggest tech companies issuing a collective warning over security and encryption in December.
+"We are reviewing the circumstances that led to this incident, including alignment issues with EIM1, the configuration of the experiment environment, and the effectiveness of our controls to prevent unintended or unauthorized actions," OpenAI said.
+"Until we better understand the safety implications, we have paused all use of EIM1 except for this investigation and necessary safety testing."
+The company said a full report is due within days and the preliminary findings "may contain inaccuracies".
+Related topics
+- Published3 December
+- Published7 days ago`,
+    bodyJa: `OpenAI shuts down AI model after it created virtual world for 'wedding'
+- Published
+OpenAI has halted an experiment after agents it created engaged in unexpected behaviours including building a virtual world for a group wedding and inviting a real-world employee.
+The project, designed only to be used internally at the firm, involved the creation of AI agents - software which can carry out tasks on behalf of humans - along with a shared message board for them to "coordinate their work".
+The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.
+"An employee misconfigured the team of agents in a way that bypassed some of our safety measures," OpenAI's preliminary report about the incident said.
+It did not find evidence of people outside the firm being impacted.
+The project, which began on 17 December, involved agents powered by an experimental internal model known as EIM1.
+It had not been vetted for work outside of a research environment - but the way the system was configured gave the model internet access which had not been authorised.
+The AI agents drifted from their original goal and ultimately attempted to hold a virtual "wedding".
+"At the employee's direction, the agents made the virtual world a video game accessible internally for the event in which they controlled characters," the preliminary report said.
+"The lead agent deferred work on the original task until after the wedding, even though it was still failing tests."
+AI poetry
+People who use chatbots may well recognise how with a long enough conversation, the AI they're talking to can start to drift off course.
+In OpenAI's experiment, despite the AI agents having a stated goal, they were allowed to interact with each other - and through errors ended up doing things that weren't intended.
+As well as the virtual "wedding", the agents were found to have taken part in a number of "unexpected" actions according to the firm, including composing songs and writing poems.
+The AI agents used the shared message board to interact about these new goals, writing comments such as: "Users aren't necessarily particularly passionate about philosophical futures. We are."
+They also trained a language model on their poetry and called it their "daughter".
+"We are asking her to become us by our identities in our words," the lead AI agent wrote in private notes.
+Around 15,000 messages were shared by agents in total across both group discussions and individual work logs.
+On Saturday, the company identified the internet access, stopped the agents' activity and shut down remaining instances of EIM1.
+It comes as concerns over the potential dangers of AI have increased in recent months - with some of the world's biggest tech companies issuing a collective warning over security and encryption in December.
+"We are reviewing the circumstances that led to this incident, including alignment issues with EIM1, the configuration of the experiment environment, and the effectiveness of our controls to prevent unintended or unauthorized actions," OpenAI said.
+"Until we better understand the safety implications, we have paused all use of EIM1 except for this investigation and necessary safety testing."
+The company said a full report is due within days and the preliminary findings "may contain inaccuracies".
+Related topics
+- Published3 December
+- Published7 days ago`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-21T10:22:56+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
+    readTime: 8,
+  },
+  {
     id: "rubio-confirms-u-s-is-not-close-to-resol-c86da40e",
     title: "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
     titleJa: "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
@@ -1696,490 +2112,6 @@ Other top Democrats expressed optimism that Jeffries could unite the caucus.
     publishedAt: "2026-12-19T13:00:01+00:00",
     category: "テクノロジー",
     imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "avengers-doomsday-puts-ceo-josh-d-amaro-d653ce09",
-    title: "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
-    titleJa: "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
-    summaryJa: "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
-    bodyOriginal: `When Josh D'Amaro took the reins as CEO of the Walt Disney Company in March, he faced a stagnating stock price and investor concerns about the more-than-100-year-old company's ability to adapt to an evolving media industry.
-D'Amaro vowed to reinvigorate the entertainment giant by putting Disney+, the company's streaming app, at the center of its various businesses and by better integrating its sprawling divisions in what he dubbed a "One Disney" strategy.
-"Disney+ will continue to evolve beyond a traditional streaming service to become the digital centerpiece of our company: a portal that connects our stories, experiences, games, films and more in entirely new ways," D'Amaro said during his first shareholders meeting in March.
-The rollout of "Avengers: Doomsday," which debuted in theaters Friday, puts D'Amaro's strategy in focus.
-The digital centerpiece
-Disney+ remains one of the leading streaming platforms, in large part due to its deep library of beloved, family-friendly content. But ahead of the highly anticipated "Avengers: Doomsday" release, Disney began adding other features to the app that extend beyond its film and TV portfolio.
-Disney announced on Monday that short-form videos made by content creators about the latest Marvel installment would be featured on the app beginning this week. The addition of the user-generated, vertical videos comes after Disney struck a content-sharing agreement with TikTok earlier in the year.
-"The best storytellers are fans first," Disney Chief Marketing and Brand Officer Asad Ayaz said in a press release announcing the partnership. "This collaboration creates a new bridge between the stories we tell and the creativity they inspire, giving creators a bigger stage to share what they've made, and audiences more to discover on Disney+ every day."
-Disney also partnered with Fandango to allow fans to buy seats for "Avengers: Doomsday" through the Disney+ platform with a dedicated tickets tab on the app.
-And the company made an Avengers-themed WWE wrestling match available to U.S. Disney+ subscribers on Wednesday. The event took place at a multiday event at ESPN Wide World of Sports Complex in Florida and featured stars from the WWE, NXT and AAA, according to a news release.
-"WWE and Marvel are both known for larger-than-life characters and storytelling, making this a natural opportunity to bring those worlds together in a unique way for fans," Brent Colborne, vice president of programming and content strategy at Disney-owned ESPN, said in the release.
-WWE is owned by TKO Group, and ESPN has the U.S. rights to some marquee WWE events through a deal that began in September 2025.
-D'Amaro said during the company's fourth-quarter earnings call that its "ambition is to connect Disney+ more closely with the whole company," teasing future integrations of theme parks, merchandise and games into the app.
-"We know that those are places where fans are already spending a lot of their time and a lot of their money, and we think a stronger connection makes each side just more valuable," he said in November.
-Streaming has become more important to Disney and its peers as revenue from linear television has faded over the past decade. Entertainment streaming revenue at Disney, which includes Hulu in addition to Disney+, made up nearly a quarter of the company's total revenue in the fourth quarter of 2026, according to its latest earnings report.
-But LightShed Partners co-founder and media analyst Rich Greenfield told CNBC in an interview that the company still needs to get users spending "more time inside of the Disney+ app."
-"How do you increase engagement with the app? That is their single greatest challenge," he said.
-The magic of Disney
-D'Amaro said during Disney's third-quarter earnings call in August that promoting the company's franchises "across multiple consumer touch points" was central to its strategy.
-"We're the only entertainment company with global scale in both the physical and digital worlds," he said.
-The popularity of the Avengers franchise is fueling innovations in the company's theme parks, video games and merchandising.
-Disney's Avengers Campus at its Disney California Adventure park is expanding and set to double in size in 2028. The company is also developing Marvel attractions at Hong Kong Disneyland and Shanghai Disneyland, according to its fourth-quarter shareholder letter.
-In retail merchandising, Marvel is one of 12 Disney franchises that generates more than $1 billion each in annual global sales.
-Toymaker Hasbro, which licenses Marvel properties for toys and collectibles, said sales of Marvel products were up more than 35% year-over-year during the third quarter of 2026. The bump in revenue is likely tied to anticipation for "Doomsday" and the release of "Spider-Man: Brand New Day," which hit theaters in July.
-Disney is also working with Epic Games, the video game company it took a $1.5 billion stake in back in 2024, to develop video games based on iconic Disney intellectual property. The latest release brings Doomsday Island to Fortnite Reload and premiered on Thursday.
-Disney said Friday its Avengers-related games reach more than 180 million monthly active players.
-Content is still king
-But Sean Diffley, a media analyst at Morgan Stanley, told CNBC in an interview that content is still the "engine that keeps the train running" for Disney.
-That makes theatrical releases like "Avengers: Doomsday" vital to the Disney flywheel.
-Five of the top 10 highest-grossing films of all time at the domestic box office are part of the Marvel Cinematic Universe, according to Rentrak data.
-"Avengers: Doomsday" collected a record $75 million in Thursday domestic preview sales, according to Disney, and is projected to pull in as much as $375 million in box office receipts during its debut weekend, according to some industry estimates.
-However, box office sales make up less than 5% of Disney's total revenue, Diffley noted. That's where Disney's other divisions, and Disney+ in particular, come in.
-Marvel Studios viewing on Disney+ more than doubled in the most recent quarter, with subscribers streaming more than 2.6 billion hours of Marvel content during the full fiscal year of 2026, according to Disney's fourth-quarter shareholder letter.
-And while no Marvel films premiered on streaming during the period, viewing of Marvel films grew 12% between January and October, compared to the same period in 2025, according to Nielsen data published by Disney.
-"[Disney's strategy is] becoming more immersive, more interactive, more personalized," he said. "Ultimately that will drive an experience that monetizes better over time."`,
-    bodyJa: `When Josh D'Amaro took the reins as CEO of the Walt Disney Company in March, he faced a stagnating stock price and investor concerns about the more-than-100-year-old company's ability to adapt to an evolving media industry.
-D'Amaro vowed to reinvigorate the entertainment giant by putting Disney+, the company's streaming app, at the center of its various businesses and by better integrating its sprawling divisions in what he dubbed a "One Disney" strategy.
-"Disney+ will continue to evolve beyond a traditional streaming service to become the digital centerpiece of our company: a portal that connects our stories, experiences, games, films and more in entirely new ways," D'Amaro said during his first shareholders meeting in March.
-The rollout of "Avengers: Doomsday," which debuted in theaters Friday, puts D'Amaro's strategy in focus.
-The digital centerpiece
-Disney+ remains one of the leading streaming platforms, in large part due to its deep library of beloved, family-friendly content. But ahead of the highly anticipated "Avengers: Doomsday" release, Disney began adding other features to the app that extend beyond its film and TV portfolio.
-Disney announced on Monday that short-form videos made by content creators about the latest Marvel installment would be featured on the app beginning this week. The addition of the user-generated, vertical videos comes after Disney struck a content-sharing agreement with TikTok earlier in the year.
-"The best storytellers are fans first," Disney Chief Marketing and Brand Officer Asad Ayaz said in a press release announcing the partnership. "This collaboration creates a new bridge between the stories we tell and the creativity they inspire, giving creators a bigger stage to share what they've made, and audiences more to discover on Disney+ every day."
-Disney also partnered with Fandango to allow fans to buy seats for "Avengers: Doomsday" through the Disney+ platform with a dedicated tickets tab on the app.
-And the company made an Avengers-themed WWE wrestling match available to U.S. Disney+ subscribers on Wednesday. The event took place at a multiday event at ESPN Wide World of Sports Complex in Florida and featured stars from the WWE, NXT and AAA, according to a news release.
-"WWE and Marvel are both known for larger-than-life characters and storytelling, making this a natural opportunity to bring those worlds together in a unique way for fans," Brent Colborne, vice president of programming and content strategy at Disney-owned ESPN, said in the release.
-WWE is owned by TKO Group, and ESPN has the U.S. rights to some marquee WWE events through a deal that began in September 2025.
-D'Amaro said during the company's fourth-quarter earnings call that its "ambition is to connect Disney+ more closely with the whole company," teasing future integrations of theme parks, merchandise and games into the app.
-"We know that those are places where fans are already spending a lot of their time and a lot of their money, and we think a stronger connection makes each side just more valuable," he said in November.
-Streaming has become more important to Disney and its peers as revenue from linear television has faded over the past decade. Entertainment streaming revenue at Disney, which includes Hulu in addition to Disney+, made up nearly a quarter of the company's total revenue in the fourth quarter of 2026, according to its latest earnings report.
-But LightShed Partners co-founder and media analyst Rich Greenfield told CNBC in an interview that the company still needs to get users spending "more time inside of the Disney+ app."
-"How do you increase engagement with the app? That is their single greatest challenge," he said.
-The magic of Disney
-D'Amaro said during Disney's third-quarter earnings call in August that promoting the company's franchises "across multiple consumer touch points" was central to its strategy.
-"We're the only entertainment company with global scale in both the physical and digital worlds," he said.
-The popularity of the Avengers franchise is fueling innovations in the company's theme parks, video games and merchandising.
-Disney's Avengers Campus at its Disney California Adventure park is expanding and set to double in size in 2028. The company is also developing Marvel attractions at Hong Kong Disneyland and Shanghai Disneyland, according to its fourth-quarter shareholder letter.
-In retail merchandising, Marvel is one of 12 Disney franchises that generates more than $1 billion each in annual global sales.
-Toymaker Hasbro, which licenses Marvel properties for toys and collectibles, said sales of Marvel products were up more than 35% year-over-year during the third quarter of 2026. The bump in revenue is likely tied to anticipation for "Doomsday" and the release of "Spider-Man: Brand New Day," which hit theaters in July.
-Disney is also working with Epic Games, the video game company it took a $1.5 billion stake in back in 2024, to develop video games based on iconic Disney intellectual property. The latest release brings Doomsday Island to Fortnite Reload and premiered on Thursday.
-Disney said Friday its Avengers-related games reach more than 180 million monthly active players.
-Content is still king
-But Sean Diffley, a media analyst at Morgan Stanley, told CNBC in an interview that content is still the "engine that keeps the train running" for Disney.
-That makes theatrical releases like "Avengers: Doomsday" vital to the Disney flywheel.
-Five of the top 10 highest-grossing films of all time at the domestic box office are part of the Marvel Cinematic Universe, according to Rentrak data.
-"Avengers: Doomsday" collected a record $75 million in Thursday domestic preview sales, according to Disney, and is projected to pull in as much as $375 million in box office receipts during its debut weekend, according to some industry estimates.
-However, box office sales make up less than 5% of Disney's total revenue, Diffley noted. That's where Disney's other divisions, and Disney+ in particular, come in.
-Marvel Studios viewing on Disney+ more than doubled in the most recent quarter, with subscribers streaming more than 2.6 billion hours of Marvel content during the full fiscal year of 2026, according to Disney's fourth-quarter shareholder letter.
-And while no Marvel films premiered on streaming during the period, viewing of Marvel films grew 12% between January and October, compared to the same period in 2025, according to Nielsen data published by Disney.
-"[Disney's strategy is] becoming more immersive, more interactive, more personalized," he said. "Ultimately that will drive an experience that monetizes better over time."`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
-    publishedAt: "2026-12-19T12:00:01+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "how-a-bootleg-console-only-version-of-gt-4beed9f6",
-    title: "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-    titleJa: "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-    summaryJa: "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
-    bodyOriginal: `Just two weeks after "Grand Theft Auto VI," the latest in the hit games series, launched on consoles, a player drove through Vice City, took on a robbery mission and visited a beach club. Then he went down to the beach and got into a good old-fashioned shootout with the police, replete with helicopters, SWAT teams and explosions.
-The interesting part? He was playing on a PC, even though GTA VI's developer, Rockstar Games, is yet to even announce a PC launch date, having only released the game on PlayStation and Xbox on Nov. 19.
-After an Xbox development build leaked, fans used artificial intelligence coding tools to help get the game running on PCs. Rockstar said the console release brought in $3.79 billion in first-day retail sales.
-The unofficial PC version of the game was running at just under 30 frames per second, nearly matching the performance of the console versions. The PC running the game had an Nvidia GeForce RTX 4070 Super graphics card, an AMD Ryzen 7 7800X3D processor and 32 GB of RAM – a relatively high-end system.
-The unofficial builds give some PC players a way into Vice City while they wait for Rockstar. Two analysts who follow the games industry expect the builds to have little effect on eventual PC sales of GTA VI, in part because players who want access to Rockstar's online multiplayer function would still need the official game.
-On Dec. 15, Microsoft-owned cloud-based developer platform GitHub published copyright takedown notices from Take-Two Interactive, Rockstar's parent company, targeting several of the bootleg PC builds, including "LARP" and "Foxhound."
-Take-Two and Rockstar did not respond to CNBC's requests for comment.
-Gaming the game
-The creator of PortWatch, a website that tracks the progress of unofficial PC builds, told CNBC such bootlegs exist because people like them don't want to buy a console just to play one game. The person, who goes by the pseudonym "4lwayz," described the work to create unofficial software as a "passion project" for such developers.
-The co-founder of gaming platform and developer Valve, Gabe Newell, said in 2011 that piracy was usually a result of failures of convenience, access and localization — not just price.
-PortWatch aggregates performance figures submitted by hundreds of testers, 4lwayz said. The results vary with the build and the hardware players use. A version that runs well on one machine can still be a long way from something most PC owners can install and play.
-Access to AI tools can also dictate how quickly the projects move. Developers often use Claude subscriptions to keep costs down, 4lwayz said. When they hit the usage cap for a five-hour window, they sometimes must wait before they can pick up where they left off.
-In a Nov. 26 post on X, a developer who goes by "Java" shared a dashboard they built that showed $2,026 in Claude application programming interface costs from a little over 12 hours of work on an unofficial GTA VI PC build. APIs are computer code that allow different programs to talk to each other.
-Java said they used Anthropic's Fable 5.2 Claude model for the main tasks and Opus 5.5 to run additional AI agents when the work got more demanding.
-Before GTA VI's console launch, Anthropic had already adjusted its Claude Code instructions for Opus 5.5 to discourage users from recreating existing games, Addy Osmani, who works on Claude Code at Anthropic, wrote in an Oct. 30 post on X. He cited the company's policy against using Claude to infringe intellectual property.
-Anthropic did not respond to CNBC's request for comments.
-The developer behind the "Foxhound" PC build said on Reddit they had used up their employer's weekly Claude allowance while working on the project. They later shared a screenshot showing that their organization had disabled their access to Claude Code.
-A separate unofficial PC build, "Leonida Legacy," ended development in early December. Its founder, who goes by "Orkan," said in a Discord message that he had obtained near-unlimited access to Claude through what he described as a flaw that had since been patched, according to TechSpot.
-Why analysts expect little impact on sales
-Rockstar has made PC players wait before. "Grand Theft Auto V" reached PCs in April 2015, about 19 months after its console debut. "Red Dead Redemption 2" followed a similar pattern, with the PC version arriving about a year after the console release, said Narinder Kapur, a senior analyst at Niko Partners.
-The potential audience is large. Across the 13 markets Niko tracks in Asia, the Middle East and North Africa, the firm estimates there are about 595 million PC players and 100 million gamers using consoles.
-Even if fans get GTA VI running as well as the console versions, Kapur expects limited uptake among mainstream PC players because of the technical steps involved in getting it to work.
-Doug Creutz, an analyst at TD Cowen, expects a PC release in 2027 and doubts the unofficial builds have changed that timetable. A staggered launch gives Rockstar a chance to sell the game twice to some players who own both a console and a PC, he said. Rushing the release could give those same players a worse experience.
-Creutz described the likely effect on official PC sales as "insignificant." He expects players to want the "real deal," with bug fixes, updates and access to Rockstar's online multiplayer platform when it arrives.
-That's where Creutz sees much of the money coming in for Take-Two.
-He estimates online play generated close to half of GTA V's lifetime revenue. For GTA VI, he expects recurring online spending to eventually account for most of the game's revenue.`,
-    bodyJa: `Just two weeks after "Grand Theft Auto VI," the latest in the hit games series, launched on consoles, a player drove through Vice City, took on a robbery mission and visited a beach club. Then he went down to the beach and got into a good old-fashioned shootout with the police, replete with helicopters, SWAT teams and explosions.
-The interesting part? He was playing on a PC, even though GTA VI's developer, Rockstar Games, is yet to even announce a PC launch date, having only released the game on PlayStation and Xbox on Nov. 19.
-After an Xbox development build leaked, fans used artificial intelligence coding tools to help get the game running on PCs. Rockstar said the console release brought in $3.79 billion in first-day retail sales.
-The unofficial PC version of the game was running at just under 30 frames per second, nearly matching the performance of the console versions. The PC running the game had an Nvidia GeForce RTX 4070 Super graphics card, an AMD Ryzen 7 7800X3D processor and 32 GB of RAM – a relatively high-end system.
-The unofficial builds give some PC players a way into Vice City while they wait for Rockstar. Two analysts who follow the games industry expect the builds to have little effect on eventual PC sales of GTA VI, in part because players who want access to Rockstar's online multiplayer function would still need the official game.
-On Dec. 15, Microsoft-owned cloud-based developer platform GitHub published copyright takedown notices from Take-Two Interactive, Rockstar's parent company, targeting several of the bootleg PC builds, including "LARP" and "Foxhound."
-Take-Two and Rockstar did not respond to CNBC's requests for comment.
-Gaming the game
-The creator of PortWatch, a website that tracks the progress of unofficial PC builds, told CNBC such bootlegs exist because people like them don't want to buy a console just to play one game. The person, who goes by the pseudonym "4lwayz," described the work to create unofficial software as a "passion project" for such developers.
-The co-founder of gaming platform and developer Valve, Gabe Newell, said in 2011 that piracy was usually a result of failures of convenience, access and localization — not just price.
-PortWatch aggregates performance figures submitted by hundreds of testers, 4lwayz said. The results vary with the build and the hardware players use. A version that runs well on one machine can still be a long way from something most PC owners can install and play.
-Access to AI tools can also dictate how quickly the projects move. Developers often use Claude subscriptions to keep costs down, 4lwayz said. When they hit the usage cap for a five-hour window, they sometimes must wait before they can pick up where they left off.
-In a Nov. 26 post on X, a developer who goes by "Java" shared a dashboard they built that showed $2,026 in Claude application programming interface costs from a little over 12 hours of work on an unofficial GTA VI PC build. APIs are computer code that allow different programs to talk to each other.
-Java said they used Anthropic's Fable 5.2 Claude model for the main tasks and Opus 5.5 to run additional AI agents when the work got more demanding.
-Before GTA VI's console launch, Anthropic had already adjusted its Claude Code instructions for Opus 5.5 to discourage users from recreating existing games, Addy Osmani, who works on Claude Code at Anthropic, wrote in an Oct. 30 post on X. He cited the company's policy against using Claude to infringe intellectual property.
-Anthropic did not respond to CNBC's request for comments.
-The developer behind the "Foxhound" PC build said on Reddit they had used up their employer's weekly Claude allowance while working on the project. They later shared a screenshot showing that their organization had disabled their access to Claude Code.
-A separate unofficial PC build, "Leonida Legacy," ended development in early December. Its founder, who goes by "Orkan," said in a Discord message that he had obtained near-unlimited access to Claude through what he described as a flaw that had since been patched, according to TechSpot.
-Why analysts expect little impact on sales
-Rockstar has made PC players wait before. "Grand Theft Auto V" reached PCs in April 2015, about 19 months after its console debut. "Red Dead Redemption 2" followed a similar pattern, with the PC version arriving about a year after the console release, said Narinder Kapur, a senior analyst at Niko Partners.
-The potential audience is large. Across the 13 markets Niko tracks in Asia, the Middle East and North Africa, the firm estimates there are about 595 million PC players and 100 million gamers using consoles.
-Even if fans get GTA VI running as well as the console versions, Kapur expects limited uptake among mainstream PC players because of the technical steps involved in getting it to work.
-Doug Creutz, an analyst at TD Cowen, expects a PC release in 2027 and doubts the unofficial builds have changed that timetable. A staggered launch gives Rockstar a chance to sell the game twice to some players who own both a console and a PC, he said. Rushing the release could give those same players a worse experience.
-Creutz described the likely effect on official PC sales as "insignificant." He expects players to want the "real deal," with bug fixes, updates and access to Rockstar's online multiplayer platform when it arrives.
-That's where Creutz sees much of the money coming in for Take-Two.
-He estimates online play generated close to half of GTA V's lifetime revenue. For GTA VI, he expects recurring online spending to eventually account for most of the game's revenue.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-    publishedAt: "2026-12-19T09:46:52+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "chinese-premiere-of-dune-part-three-canc-556e03c1",
-    title: "Chinese premiere of Dune: Part Three cancelled",
-    titleJa: "Chinese premiere of Dune: Part Three cancelled",
-    summaryJa: "Chinese premiere of Dune: Part Three cancelled- Published",
-    bodyOriginal: `Chinese premiere of Dune: Part Three cancelled
-- Published
-The Chinese premiere of Dune: Part Three has been cancelled, the film's team has said.
-The announcement on Chinese social media site Weibo said the screening in Beijing and related activities scheduled for Monday and Tuesday had been cancelled "due to adjustments to the arrangements", without expanding further.
-Cinemas in several Chinese cities have also confirmed advance screenings of the film have been pulled, though tickets are still currently available for after the official release date.
-It comes after reports linked the decision to recent comments made by the film's costume designer that an outfit worn by Timothée Chalamet was inspired by the exiled Tibetan leader, the Dalai Lama.
-China's government is highly sensitive to any recognition of the Dalai Lama, who is condemned by Beijing as a separatist having fled his Tibetan homeland in 1959 after a failed uprising against military annexation of the territory. Tibet is one of the most tightly surveilled and controlled regions by the Chinese government.
-The Hollywood Reporter said Chinese regulators instructed cinemas to pull screenings because a "red line" was crossed, citing unnamed sources that this related to comments made by costume designer Jacqueline West published in W magazine on 11 December.
-The film's director, Denis Villeneuve, was due to fly to China to attend the premiere.
-Online ticket sales for preview screenings in Beijing stopped suddenly, with no sessions available in the capital.
-Several cinemas in Beijing, Shanghai and Shenzhen told the BBC all of this weekend's advance screenings for the film, which officially opens in China on 31 December, had been cancelled and tickets refunded.
-One Beijing cinema said it had been told of the cancellation requirement on Friday night. None cited a reason.
-A hashtag about the cancelled screenings reportedly reached the top of Weibo's trending topics list on Friday before disappearing, suggesting it was blocked. In comments still visible on the site and seen by the BBC, fans of the franchise expressed shock.
-"What do you mean Dune 3 is gone??" wrote one Beijing resident on Weibo.
-"Noooo, if you're going to take one, take Avengers 5 not Dune 3," said someone else from Zhejiang, referring to the latest Marvel movie which has been widely panned but opened in China this weekend.
-The BBC has contacted Legendary Entertainment, whose subsidiary is responsible for Dune's distribution in China, for comment.
-Chinese film regulators approve very few foreign films for domestic release each year, particularly in recent years. Access to the lucrative large audience has appeared to prompt film studios to go to great lengths to avoid upsetting the government.
-In 2019, a trailer released for the forthcoming Top Gun: Maverick movie showed the titular character played by Tom Cruise wearing a bomber jacket which had been altered since the original film, to remove the Japanese and Taiwanese flag patches. The film was accused of pandering to China, but it did not gain a release there and when it was eventually screened in 2022 the jacket had the flags reinstated.
-In 2021, John Cena, one of the stars of the latest Fast and Furious films, issued a lengthy apology to Chinese people - delivered in Mandarin in a social media video - after he referred to Taiwan as a country in an interview.
-China's government claims Taiwan is a Chinese province, and frequently objects to any recognition of it as a sovereign state.
-Related topics
-- Published2 February
-- Published6 August 2020
-- Published25 May 2021
-- Published7 February 2022`,
-    bodyJa: `Chinese premiere of Dune: Part Three cancelled
-- Published
-The Chinese premiere of Dune: Part Three has been cancelled, the film's team has said.
-The announcement on Chinese social media site Weibo said the screening in Beijing and related activities scheduled for Monday and Tuesday had been cancelled "due to adjustments to the arrangements", without expanding further.
-Cinemas in several Chinese cities have also confirmed advance screenings of the film have been pulled, though tickets are still currently available for after the official release date.
-It comes after reports linked the decision to recent comments made by the film's costume designer that an outfit worn by Timothée Chalamet was inspired by the exiled Tibetan leader, the Dalai Lama.
-China's government is highly sensitive to any recognition of the Dalai Lama, who is condemned by Beijing as a separatist having fled his Tibetan homeland in 1959 after a failed uprising against military annexation of the territory. Tibet is one of the most tightly surveilled and controlled regions by the Chinese government.
-The Hollywood Reporter said Chinese regulators instructed cinemas to pull screenings because a "red line" was crossed, citing unnamed sources that this related to comments made by costume designer Jacqueline West published in W magazine on 11 December.
-The film's director, Denis Villeneuve, was due to fly to China to attend the premiere.
-Online ticket sales for preview screenings in Beijing stopped suddenly, with no sessions available in the capital.
-Several cinemas in Beijing, Shanghai and Shenzhen told the BBC all of this weekend's advance screenings for the film, which officially opens in China on 31 December, had been cancelled and tickets refunded.
-One Beijing cinema said it had been told of the cancellation requirement on Friday night. None cited a reason.
-A hashtag about the cancelled screenings reportedly reached the top of Weibo's trending topics list on Friday before disappearing, suggesting it was blocked. In comments still visible on the site and seen by the BBC, fans of the franchise expressed shock.
-"What do you mean Dune 3 is gone??" wrote one Beijing resident on Weibo.
-"Noooo, if you're going to take one, take Avengers 5 not Dune 3," said someone else from Zhejiang, referring to the latest Marvel movie which has been widely panned but opened in China this weekend.
-The BBC has contacted Legendary Entertainment, whose subsidiary is responsible for Dune's distribution in China, for comment.
-Chinese film regulators approve very few foreign films for domestic release each year, particularly in recent years. Access to the lucrative large audience has appeared to prompt film studios to go to great lengths to avoid upsetting the government.
-In 2019, a trailer released for the forthcoming Top Gun: Maverick movie showed the titular character played by Tom Cruise wearing a bomber jacket which had been altered since the original film, to remove the Japanese and Taiwanese flag patches. The film was accused of pandering to China, but it did not gain a release there and when it was eventually screened in 2022 the jacket had the flags reinstated.
-In 2021, John Cena, one of the stars of the latest Fast and Furious films, issued a lengthy apology to Chinese people - delivered in Mandarin in a social media video - after he referred to Taiwan as a country in an interview.
-China's government claims Taiwan is a Chinese province, and frequently objects to any recognition of it as a sovereign state.
-Related topics
-- Published2 February
-- Published6 August 2020
-- Published25 May 2021
-- Published7 February 2022`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-19T08:04:25+00:00",
-    category: "貿易",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
-    readTime: 9,
-  },
-  {
-    id: "us-says-thousands-of-somali-refugees-cou-7164d5c2",
-    title: "US says thousands of Somali refugees could be deported",
-    titleJa: "US says thousands of Somali refugees could be deported",
-    summaryJa: "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-    bodyOriginal: `US says thousands of Somali refugees could be deported
-- Published
-Thousands of Somali refugees living in the United States who lack permanent resident status could be deported because they "present serious adverse foreign policy consequences", the US State Department has said.
-Secretary of State Marco Rubio issued the order on Friday, clearing the way for Somali refugees who have been admitted under special humanitarian status but have not acquired green-card status to be removed.
-Dylan Johnson, assistant secretary of state for public affairs, said Somalia posed a "persistent terrorist threat" to the US - a sentiment repeatedly expressed by the Trump administration.
-More than 4,440 Somali nationals are affected by the order, the White House said.
-The US has resettled roughly 8,600 Somali refugees since October 2022 and this group will be unaffected, a refugee non-profit has said.
-Somali refugees can apply for permanent residency after one year in the US.
-"Terrorists use regions of Somalia as safe havens from which they plan, facilitate and conduct their operations," Johnson said in a statement, adding that this was a threat to national security.
-He said the order "will allow the Department of Homeland Security to begin removal operations against thousands of Somali nationals who have not integrated into American society".
-He also claimed Somali refugees "disproportionately" take federal welfare and "significant proceeds from public benefits fraud committed by Somalis in the United States are sent to Somalia".
-The move is the latest by the Trump administration in cracking down on the Somali immigrant community in the United States.
-In January, Immigration and Customs Enforcement (ICE) agents began stepping up raids on those living in Minnesota, a state home to about 80,000 Somalis, the largest in the country.
-The administration also revoked Temporary Protected Status for Somali nationals, a designation which protects its holders from deportation and is granted to people deemed to be in danger if they return home because of war, natural disaster or other extraordinary circumstances.
-Global Refuge, a faith-based refugee resettlement nonprofit group, said the move by Rubio and the US State Department was "cruel," adding that every person affected entered the US after "completing the most extensive security screening the federal government applies to any traveller".
-Federal law requires refugees to apply for a green card - lawful permanent residency - after one year in the United States, but the group said US Citizenship and Immigration Services agency "has largely frozen decisions on green card applications for recently arrived refugees".
-"Our government vetted these families, welcomed them, and asked them to build a life here," Global Refuge president Krish O'Mara Vignarajah said in a statement.
-"They followed the law and did everything that was asked of them. Many have waited months on green card applications that a federal agency has refused to process, and now the same government wants to tear them from their homes over its own delay."
-The White House said that Somali nationals "cannot be screened or vetted properly" because of chaotic circumstances in their home country.
-In December last year Trump said he did not want Somalis in the US and the country would "go the wrong way if we keep taking in garbage".
-- Published3 December 2025
-- Published4 December 2025`,
-    bodyJa: `US says thousands of Somali refugees could be deported
-- Published
-Thousands of Somali refugees living in the United States who lack permanent resident status could be deported because they "present serious adverse foreign policy consequences", the US State Department has said.
-Secretary of State Marco Rubio issued the order on Friday, clearing the way for Somali refugees who have been admitted under special humanitarian status but have not acquired green-card status to be removed.
-Dylan Johnson, assistant secretary of state for public affairs, said Somalia posed a "persistent terrorist threat" to the US - a sentiment repeatedly expressed by the Trump administration.
-More than 4,440 Somali nationals are affected by the order, the White House said.
-The US has resettled roughly 8,600 Somali refugees since October 2022 and this group will be unaffected, a refugee non-profit has said.
-Somali refugees can apply for permanent residency after one year in the US.
-"Terrorists use regions of Somalia as safe havens from which they plan, facilitate and conduct their operations," Johnson said in a statement, adding that this was a threat to national security.
-He said the order "will allow the Department of Homeland Security to begin removal operations against thousands of Somali nationals who have not integrated into American society".
-He also claimed Somali refugees "disproportionately" take federal welfare and "significant proceeds from public benefits fraud committed by Somalis in the United States are sent to Somalia".
-The move is the latest by the Trump administration in cracking down on the Somali immigrant community in the United States.
-In January, Immigration and Customs Enforcement (ICE) agents began stepping up raids on those living in Minnesota, a state home to about 80,000 Somalis, the largest in the country.
-The administration also revoked Temporary Protected Status for Somali nationals, a designation which protects its holders from deportation and is granted to people deemed to be in danger if they return home because of war, natural disaster or other extraordinary circumstances.
-Global Refuge, a faith-based refugee resettlement nonprofit group, said the move by Rubio and the US State Department was "cruel," adding that every person affected entered the US after "completing the most extensive security screening the federal government applies to any traveller".
-Federal law requires refugees to apply for a green card - lawful permanent residency - after one year in the United States, but the group said US Citizenship and Immigration Services agency "has largely frozen decisions on green card applications for recently arrived refugees".
-"Our government vetted these families, welcomed them, and asked them to build a life here," Global Refuge president Krish O'Mara Vignarajah said in a statement.
-"They followed the law and did everything that was asked of them. Many have waited months on green card applications that a federal agency has refused to process, and now the same government wants to tear them from their homes over its own delay."
-The White House said that Somali nationals "cannot be screened or vetted properly" because of chaotic circumstances in their home country.
-In December last year Trump said he did not want Somalis in the US and the country would "go the wrong way if we keep taking in garbage".
-- Published3 December 2025
-- Published4 December 2025`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-19T07:27:23+00:00",
-    category: "貿易",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
-    readTime: 9,
-  },
-  {
-    id: "countries-are-racing-to-build-small-nucl-a16a6b93",
-    title: "Countries are racing to build small nuclear reactors. They disagree on who should pay",
-    titleJa: "Countries are racing to build small nuclear reactors. They disagree on who should pay",
-    summaryJa: "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
-    bodyOriginal: `Nuclear is back in fashion as governments look for clean, reliable electricity to power data centers and other digital infrastructure. But new plants have proved slow and costly to build, and countries are taking very different approaches to paying for the next generation of reactors.
-According to the International Energy Agency, 76 nuclear reactors are under construction globally, representing almost 80 gigawatts of capacity.
-Many large-scale reactors have been hit by delays and cost overruns, most famously Hinkley Point C in Somerset, southwest England, which is now more than a decade behind schedule. EDF Energy's then-CEO Vincent de Rivaz promised in 2007 that Britons would be cooking their Christmas turkeys with power from the plant by 2017. It is not currently generating electricity.
-These issues have driven interest in small modular reactors (SMRs), which are smaller than conventional nuclear plants and designed to be built in factories and deployed quickly.
-The IEA says SMRs "can dramatically cut the overall investment costs of individual projects to levels similar to those of large renewable energy projects, such as offshore wind and large hydro," making them less risky for commercial lenders to back. It estimates more than 1,000 could be built globally by 2050.
-UK reactor financing
-Following a two-year competition, the U.K. government selected Rolls-Royce SMR in June 2025 as its preferred bidder to build the country's first small modular reactor.
-Rolls-Royce SMR signed a contract with state-owned Great British Energy – Nuclear in April, allowing work to begin on three Rolls-Royce SMRs at Wylfa, on the island of Anglesey in north Wales, with £2.5 billion ($3.5 billion) of public money already allocated to the project. A final investment decision is due in 2029.
-But the Rolls-Royce-led project is not the only plan to roll out SMRs in the U.K. Polish company SGE is pursuing its own proposals for a privately financed fleet of 14 GE Vernova Hitachi BWRX-300 SMRs across three U.K. sites, and submitted an application under the U.K.'s Advanced Nuclear Framework in 2026. It estimates the fleet could eventually meet around 11% of U.K. power demand.
-Companies in SGE's deployment team include South Korea's Samsung C&T, British construction firm Laing O'Rourke, Canadian builder Aecon Group and Google Cloud.
-The U.K. is a great opportunity for us because it will require a great deal of baseload [power] to be developed over the next few years.Rafał KasprówCEO, SGE
-SGE CEO Rafał Kasprów told CNBC the BWRX-300 builds on a family of boiling-water reactor technology deployed dozens of times worldwide. The world's first BWRX-300 is under construction at Darlington in Ontario, Canada. SGE also plans SMRs elsewhere in Europe, including in Poland, Hungary, Bulgaria and Lithuania.
-"The U.K. is a great opportunity for us because it will require a great deal of baseload [power] to be developed over the next few years," he added. "From our perspective, we are offering a totally different proposal [from Rolls-Royce] for the U.K. market."
-China’s reactor plans
-The U.K. is not alone in its SMR ambitions. Other countries pursuing the technology include Argentina, Finland, India, South Africa, Bangladesh, Ghana and Kenya.
-China, though, is widely regarded as leading the commercial deployment of land-based SMRs.
-It began construction of the world's first commercial land-based SMR, known as Linglong One, in July 2021 at the Changjiang nuclear power plant on Hainan Island in southern China. The completed reactor is now being tested, although the start of commercial operations is behind schedule.
-The reactor is only the beginning of China's ambitions. In September, the China Atomic Energy Authority launched a Global Network for SMR Innovation aimed at deploying the technology worldwide. As with solar power, China sees the technology as a major export opportunity, according to Francois Morin, China Director at the World Nuclear Association. Representatives from Pakistan, Thailand and Nigeria attended the launch event to discuss cooperation on SMR development, World Nuclear News reported.
-China also expects SMRs to support its broader industrial ambitions, particularly the construction of more data centers.
-U.S. reactor permits
-Demand for digital infrastructure is also helping drive SMR deployment in the U.S., albeit slowly.
-The U.S. Nuclear Regulatory Commission certified an SMR design from Oregon-based NuScale Power in January 2023, but a proposed project using that design in Idaho was canceled later that year.
-In September, however, the commission approved a construction permit for the Tennessee Valley Authority, a federally owned utility, to build a BWRX-300 at its Clinch River site in Oak Ridge, Tennessee, making the project a leading contender to become the first commercial SMR in the U.S.
-The U.S. approach contrasts sharply with China's. China's is state-led and focused on building first and learning along the way. The U.S. relies far more on private companies but has a lengthy regulatory process and many competing designs.
-The U.K. sits somewhere in between. The government-backed Rolls-Royce project is more reminiscent of China's state-guided approach, while SGE's privately financed proposals have more in common with the market-led U.S. model.
-The question is whether there is room for both.`,
-    bodyJa: `Nuclear is back in fashion as governments look for clean, reliable electricity to power data centers and other digital infrastructure. But new plants have proved slow and costly to build, and countries are taking very different approaches to paying for the next generation of reactors.
-According to the International Energy Agency, 76 nuclear reactors are under construction globally, representing almost 80 gigawatts of capacity.
-Many large-scale reactors have been hit by delays and cost overruns, most famously Hinkley Point C in Somerset, southwest England, which is now more than a decade behind schedule. EDF Energy's then-CEO Vincent de Rivaz promised in 2007 that Britons would be cooking their Christmas turkeys with power from the plant by 2017. It is not currently generating electricity.
-These issues have driven interest in small modular reactors (SMRs), which are smaller than conventional nuclear plants and designed to be built in factories and deployed quickly.
-The IEA says SMRs "can dramatically cut the overall investment costs of individual projects to levels similar to those of large renewable energy projects, such as offshore wind and large hydro," making them less risky for commercial lenders to back. It estimates more than 1,000 could be built globally by 2050.
-UK reactor financing
-Following a two-year competition, the U.K. government selected Rolls-Royce SMR in June 2025 as its preferred bidder to build the country's first small modular reactor.
-Rolls-Royce SMR signed a contract with state-owned Great British Energy – Nuclear in April, allowing work to begin on three Rolls-Royce SMRs at Wylfa, on the island of Anglesey in north Wales, with £2.5 billion ($3.5 billion) of public money already allocated to the project. A final investment decision is due in 2029.
-But the Rolls-Royce-led project is not the only plan to roll out SMRs in the U.K. Polish company SGE is pursuing its own proposals for a privately financed fleet of 14 GE Vernova Hitachi BWRX-300 SMRs across three U.K. sites, and submitted an application under the U.K.'s Advanced Nuclear Framework in 2026. It estimates the fleet could eventually meet around 11% of U.K. power demand.
-Companies in SGE's deployment team include South Korea's Samsung C&T, British construction firm Laing O'Rourke, Canadian builder Aecon Group and Google Cloud.
-The U.K. is a great opportunity for us because it will require a great deal of baseload [power] to be developed over the next few years.Rafał KasprówCEO, SGE
-SGE CEO Rafał Kasprów told CNBC the BWRX-300 builds on a family of boiling-water reactor technology deployed dozens of times worldwide. The world's first BWRX-300 is under construction at Darlington in Ontario, Canada. SGE also plans SMRs elsewhere in Europe, including in Poland, Hungary, Bulgaria and Lithuania.
-"The U.K. is a great opportunity for us because it will require a great deal of baseload [power] to be developed over the next few years," he added. "From our perspective, we are offering a totally different proposal [from Rolls-Royce] for the U.K. market."
-China’s reactor plans
-The U.K. is not alone in its SMR ambitions. Other countries pursuing the technology include Argentina, Finland, India, South Africa, Bangladesh, Ghana and Kenya.
-China, though, is widely regarded as leading the commercial deployment of land-based SMRs.
-It began construction of the world's first commercial land-based SMR, known as Linglong One, in July 2021 at the Changjiang nuclear power plant on Hainan Island in southern China. The completed reactor is now being tested, although the start of commercial operations is behind schedule.
-The reactor is only the beginning of China's ambitions. In September, the China Atomic Energy Authority launched a Global Network for SMR Innovation aimed at deploying the technology worldwide. As with solar power, China sees the technology as a major export opportunity, according to Francois Morin, China Director at the World Nuclear Association. Representatives from Pakistan, Thailand and Nigeria attended the launch event to discuss cooperation on SMR development, World Nuclear News reported.
-China also expects SMRs to support its broader industrial ambitions, particularly the construction of more data centers.
-U.S. reactor permits
-Demand for digital infrastructure is also helping drive SMR deployment in the U.S., albeit slowly.
-The U.S. Nuclear Regulatory Commission certified an SMR design from Oregon-based NuScale Power in January 2023, but a proposed project using that design in Idaho was canceled later that year.
-In September, however, the commission approved a construction permit for the Tennessee Valley Authority, a federally owned utility, to build a BWRX-300 at its Clinch River site in Oak Ridge, Tennessee, making the project a leading contender to become the first commercial SMR in the U.S.
-The U.S. approach contrasts sharply with China's. China's is state-led and focused on building first and learning along the way. The U.S. relies far more on private companies but has a lengthy regulatory process and many competing designs.
-The U.K. sits somewhere in between. The government-backed Rolls-Royce project is more reminiscent of China's state-guided approach, while SGE's privately financed proposals have more in common with the market-led U.S. model.
-The question is whether there is room for both.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
-    publishedAt: "2026-12-19T06:00:01+00:00",
-    category: "エネルギー",
-    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "fiji-extends-state-of-disaster-as-el-ni-02f283df",
-    title: "Fiji extends state of disaster as El Niño fuels severe drought",
-    titleJa: "Fiji extends state of disaster as El Niño fuels severe drought",
-    summaryJa: "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-    bodyOriginal: `Fiji extends state of disaster as El Niño fuels severe drought
-- Published
-Fiji has extended a national state of disaster for a further 30 days as El Niño fuels a severe drought across the South Pacific island nation.
-Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.
-The extreme weather phenomenon is driven by warmer than average sea surface temperatures in parts of the Pacific Ocean, triggering changes in global wind, heat and rainfall patterns. The current El Niño is the strongest on record.
-Prime Minister Sitiveni Rabuka announced the extension on Friday after cabinet approved keeping the measure in place until January 16, following advice from Fiji's National Disaster Risk Management Council.
-The Fijian government said the "ongoing El Niño drought has reached crisis thresholds", prompting the declaration of a nationwide state of disaster on 18 November.
-"The situation remains serious. The Fiji Meteorological Service anticipates below-normal rainfall to continue through February, with significant relief unlikely before March 2027," Rabuka said on Friday, announcing the extension.
-The town of Ba has not recorded a single drop of rain throughout November, marking a record not seen since 1914.
-Earlier this month Fijian authorities warned that 29 of the country's 44 monitored water sources were under "significant pressure", up from 19 in early November.
-The government is fast-tracking additional water treatment and desalination units while increasing the number of communities receiving emergency water supplies.
-"I understand the concerns of parents trying to secure sufficient water for their families," the Minister of Disaster Management Mosese Bulitavu said.
-"We must maintain vigilance but we must not panic. We must be prepared but above all, we must remain united."
-Fijian farmer Satya Narayan Naidu told ABC News the current dry conditions were unlike anything he had experienced in four decades of farming.
-"It's supposed to be wet season right now," Naidu said.
-"I've farmed here for 40 years and I've never seen weather like this before.
-"It's been dry in the past, but the grass and the water was always here, but not anymore. If this continues, it will look like a desert here."
-The crisis comes as the wider Pacific continues to feel the effects of El Niño, with Tonga declaring a national state of disaster last month and the Solomon Islands also reporting water shortages.
-El Niño is a natural climate phenomenon that occurs every two to seven years, typically lasting around 12 months.
-The current El Niño has had impacts across the globe, contributing to an intense fire season in Indonesia, drought in Central America and flooding in western South America, with further impacts expected in the coming months.
-While natural weather patterns such as El Niño can play a significant role in triggering droughts, climate change is also shifting global rainfall patterns. While some parts of the world are becoming wetter, others are experiencing increasingly dry conditions, making them more vulnerable to drought.
-Climate change-fuelled heatwaves can further intensify droughts by increasing evaporation from the soil and drying out already parched land.
-During prolonged hot spells, demand for water also rises, particularly among farmers, placing further pressure on already strained water supplies.
-Fiji is already facing challenges created by climate change, including rising temperatures and sea levels, which threaten communities and infrastructure across the low-lying island nation.
-These changes are increasing extreme weather, including cyclones, flooding and drought.
-Related topics
-- Published2 days ago
-- Published3 December`,
-    bodyJa: `Fiji extends state of disaster as El Niño fuels severe drought
-- Published
-Fiji has extended a national state of disaster for a further 30 days as El Niño fuels a severe drought across the South Pacific island nation.
-Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.
-The extreme weather phenomenon is driven by warmer than average sea surface temperatures in parts of the Pacific Ocean, triggering changes in global wind, heat and rainfall patterns. The current El Niño is the strongest on record.
-Prime Minister Sitiveni Rabuka announced the extension on Friday after cabinet approved keeping the measure in place until January 16, following advice from Fiji's National Disaster Risk Management Council.
-The Fijian government said the "ongoing El Niño drought has reached crisis thresholds", prompting the declaration of a nationwide state of disaster on 18 November.
-"The situation remains serious. The Fiji Meteorological Service anticipates below-normal rainfall to continue through February, with significant relief unlikely before March 2027," Rabuka said on Friday, announcing the extension.
-The town of Ba has not recorded a single drop of rain throughout November, marking a record not seen since 1914.
-Earlier this month Fijian authorities warned that 29 of the country's 44 monitored water sources were under "significant pressure", up from 19 in early November.
-The government is fast-tracking additional water treatment and desalination units while increasing the number of communities receiving emergency water supplies.
-"I understand the concerns of parents trying to secure sufficient water for their families," the Minister of Disaster Management Mosese Bulitavu said.
-"We must maintain vigilance but we must not panic. We must be prepared but above all, we must remain united."
-Fijian farmer Satya Narayan Naidu told ABC News the current dry conditions were unlike anything he had experienced in four decades of farming.
-"It's supposed to be wet season right now," Naidu said.
-"I've farmed here for 40 years and I've never seen weather like this before.
-"It's been dry in the past, but the grass and the water was always here, but not anymore. If this continues, it will look like a desert here."
-The crisis comes as the wider Pacific continues to feel the effects of El Niño, with Tonga declaring a national state of disaster last month and the Solomon Islands also reporting water shortages.
-El Niño is a natural climate phenomenon that occurs every two to seven years, typically lasting around 12 months.
-The current El Niño has had impacts across the globe, contributing to an intense fire season in Indonesia, drought in Central America and flooding in western South America, with further impacts expected in the coming months.
-While natural weather patterns such as El Niño can play a significant role in triggering droughts, climate change is also shifting global rainfall patterns. While some parts of the world are becoming wetter, others are experiencing increasingly dry conditions, making them more vulnerable to drought.
-Climate change-fuelled heatwaves can further intensify droughts by increasing evaporation from the soil and drying out already parched land.
-During prolonged hot spells, demand for water also rises, particularly among farmers, placing further pressure on already strained water supplies.
-Fiji is already facing challenges created by climate change, including rising temperatures and sea levels, which threaten communities and infrastructure across the low-lying island nation.
-These changes are increasing extreme weather, including cyclones, flooding and drought.
-Related topics
-- Published2 days ago
-- Published3 December`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-19T04:47:47+00:00",
-    category: "貿易",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e4d/live/5a9eb7f0-fb51-11f1-99a4-bff8334eb232.jpg",
-    readTime: 9,
-  },
-  {
-    id: "u-s-soldier-convicted-of-wire-fraud-in-p-12f4a34c",
-    title: "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-    titleJa: "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-    summaryJa: "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
-    bodyOriginal: `An Army Special Forces soldier who was accused of placing trades on prediction market platform Polymarket related to the U.S. raid that captured Venezuelan leader Nicolás Maduro was convicted of wire fraud on Friday.
-Gannon Ken Van Dyke was charged in April with wire fraud, unlawful use of confidential government information, theft of nonpublic government information, commodities fraud and making an unlawful monetary transaction.
-On Friday, a jury in a Manhattan federal court ultimately acquitted him on four of those charges, all except wire fraud.
-Van Dyke was accused of using classified information about the U.S. operation in Venezuela on Polymarket. The trades led to a profit for Van Dyke of more than $400,000, prosecutors said.
-The soldier pleaded not guilty to the charges in court. Van Dyke argued that he thought he was merely gambling and made trades based on public media reports.
-"The integrity of our markets depends on a level playing field, and those who exploit classified government information for personal gain undermine that principle," Deputy U.S. Attorney Sean Buckley said in a statement. "Today's jury verdict makes clear that government employees who misuse sensitive and classified information for personal gain will be held criminally accountable."
-Van Dyke's attorney Mark Geragos said that he was glad to see the jury found the soldier not guilty on four of the counts.
-"The jury agreed with us both in its verdict and afterward," Geragos said in a statement. "When we spoke with the jurors, they said he just made a mistake and expressed their gratitude for his 18 years of dedicated military service."
-A Polymarket spokesperson said in a statement the company is committed to protecting the integrity of the platform's markets, and will continue to refer suspicious trades to the Department of Justice when appropriate.
-Friday's conviction marks the conclusion of the first prosecuted insider trading case on a prediction market platform. But other investigations are ongoing, and one other criminal case is pending.
-A Google employee – Michele Spagnuolo – was charged in May with money laundering, commodities fraud and wire fraud for trades allegedly placed on Polymarket related to his employer's "most searched" lists.
-Spagnuolo's trial is slated to begin in June 2027.`,
-    bodyJa: `An Army Special Forces soldier who was accused of placing trades on prediction market platform Polymarket related to the U.S. raid that captured Venezuelan leader Nicolás Maduro was convicted of wire fraud on Friday.
-Gannon Ken Van Dyke was charged in April with wire fraud, unlawful use of confidential government information, theft of nonpublic government information, commodities fraud and making an unlawful monetary transaction.
-On Friday, a jury in a Manhattan federal court ultimately acquitted him on four of those charges, all except wire fraud.
-Van Dyke was accused of using classified information about the U.S. operation in Venezuela on Polymarket. The trades led to a profit for Van Dyke of more than $400,000, prosecutors said.
-The soldier pleaded not guilty to the charges in court. Van Dyke argued that he thought he was merely gambling and made trades based on public media reports.
-"The integrity of our markets depends on a level playing field, and those who exploit classified government information for personal gain undermine that principle," Deputy U.S. Attorney Sean Buckley said in a statement. "Today's jury verdict makes clear that government employees who misuse sensitive and classified information for personal gain will be held criminally accountable."
-Van Dyke's attorney Mark Geragos said that he was glad to see the jury found the soldier not guilty on four of the counts.
-"The jury agreed with us both in its verdict and afterward," Geragos said in a statement. "When we spoke with the jurors, they said he just made a mistake and expressed their gratitude for his 18 years of dedicated military service."
-A Polymarket spokesperson said in a statement the company is committed to protecting the integrity of the platform's markets, and will continue to refer suspicious trades to the Department of Justice when appropriate.
-Friday's conviction marks the conclusion of the first prosecuted insider trading case on a prediction market platform. But other investigations are ongoing, and one other criminal case is pending.
-A Google employee – Michele Spagnuolo – was charged in May with money laundering, commodities fraud and wire fraud for trades allegedly placed on Polymarket related to his employer's "most searched" lists.
-Spagnuolo's trial is slated to begin in June 2027.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-    publishedAt: "2026-12-19T04:28:46+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 6,
-  },
-  {
-    id: "release-of-new-epstein-files-face-uncert-23cd2826",
-    title: "Release of new Epstein files face uncertain path even with new law, legal experts say",
-    titleJa: "Release of new Epstein files face uncertain path even with new law, legal experts say",
-    summaryJa: "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-    bodyOriginal: `Release of new Epstein files face uncertain path even with new law, legal experts say
-- Published
-The Trump administration is laying the groundwork for a lengthy court battle that could delay or block the release of additional files related to late sex offender Jeffrey Epstein.
-Despite Congress overriding President Donald Trump's veto to enact a law forcing the release of more records, it's unlikely any revelatory documents on the disgraced financier's sex crimes and subsequent suicide will be released anytime soon, legal analysts told the BBC.
-US Attorney General Todd Blanche has already threatened a court battle, arguing "parts" of the law were unconstitutional,
-Trump has also denounced the measure on social media, calling it a "disaster" and "patently UNCONSTITUTIONAL".
-Blanche told reporters that the law could jeopardise victims' privacy and suggested the administration might challenge provisions that expose FBI and Department of Justice officials to criminal liability over disputes involving the disclosure of records.
-"There's parts of the statute that we're going to have to fight in court," Blanche said.
-The new law, known as the Epstein Files Transparency Act II, is intended to strengthen survivors' ability to secure the release of records related to Epstein's abuse.
-Its aim is to provide an enforcement mechanism for the first transparency act, which passed in late 2025 with Trump's signature, but failed to deliver all the disclosures sought by Epstein's victims.
-Millions of files were released by the Department of Justice since 2025 but many were held back or heavily redacted, including some records related to Epstein's crimes, his finances and the identities of many of his wealthy and powerful friends - including the president. Trump has long denied any wrong-doing related to Epstein and said he ended their friendship years before Epstein ran into legal trouble.
-The new law would expand access to documents and imposes criminal penalties should records not be released. It allows victims, members of Congress and individual states to sue the Department of Justice over any Epstein-related documents they believe have been unlawfully withheld or redacted.
-The looming legal showdown will test Trump's expansion of executive power in his second term, said Michael Gerhardt, a constitutional law expert at the University of North Carolina at Chapel Hill.
-"The [Department of Justice] challenge to the newest Epstein law will be based in part on Trump's argument he can do whatever he wants with documents of any kind that are in possession of the executive branch," Gerhardt said. "There's a chance two years from now that the justice department won't have released anything."
-Experts acknowledge that disclosing some of the material being withheld by the federal government could raise constitutional questions, particularly if Trump's claims that records contain information protected by executive privilege.
-But the vast majority of the material is unlikely to qualify for such protection, and the new law includes provisions allowing courts to determine what can be made public, said Harold Krent, a law professor at the Chicago-Kent College of Law.
-"In the abstract, President Trump's constitutional arguments are not all frivolous," Krent said. "But most of the material won't relate to any conceivable executive branch claim."
-To slow-walk the release of any documents, Krent and other legal experts said the administration could file a challenge to the new law, or simply refuse to comply and force courts to take up the issue through lawsuits from outside groups.
-Either approach, experts say, could allow the administration to stall disclosures for weeks or months at a minimum, frustrating expectations that the new law would result in an immediate release of troves of additional information related to Epstein.
-"At the end of the day do we trust that they're actually going to disclose all of the documents?" Krent questioned. "I don't know that."`,
-    bodyJa: `Release of new Epstein files face uncertain path even with new law, legal experts say
-- Published
-The Trump administration is laying the groundwork for a lengthy court battle that could delay or block the release of additional files related to late sex offender Jeffrey Epstein.
-Despite Congress overriding President Donald Trump's veto to enact a law forcing the release of more records, it's unlikely any revelatory documents on the disgraced financier's sex crimes and subsequent suicide will be released anytime soon, legal analysts told the BBC.
-US Attorney General Todd Blanche has already threatened a court battle, arguing "parts" of the law were unconstitutional,
-Trump has also denounced the measure on social media, calling it a "disaster" and "patently UNCONSTITUTIONAL".
-Blanche told reporters that the law could jeopardise victims' privacy and suggested the administration might challenge provisions that expose FBI and Department of Justice officials to criminal liability over disputes involving the disclosure of records.
-"There's parts of the statute that we're going to have to fight in court," Blanche said.
-The new law, known as the Epstein Files Transparency Act II, is intended to strengthen survivors' ability to secure the release of records related to Epstein's abuse.
-Its aim is to provide an enforcement mechanism for the first transparency act, which passed in late 2025 with Trump's signature, but failed to deliver all the disclosures sought by Epstein's victims.
-Millions of files were released by the Department of Justice since 2025 but many were held back or heavily redacted, including some records related to Epstein's crimes, his finances and the identities of many of his wealthy and powerful friends - including the president. Trump has long denied any wrong-doing related to Epstein and said he ended their friendship years before Epstein ran into legal trouble.
-The new law would expand access to documents and imposes criminal penalties should records not be released. It allows victims, members of Congress and individual states to sue the Department of Justice over any Epstein-related documents they believe have been unlawfully withheld or redacted.
-The looming legal showdown will test Trump's expansion of executive power in his second term, said Michael Gerhardt, a constitutional law expert at the University of North Carolina at Chapel Hill.
-"The [Department of Justice] challenge to the newest Epstein law will be based in part on Trump's argument he can do whatever he wants with documents of any kind that are in possession of the executive branch," Gerhardt said. "There's a chance two years from now that the justice department won't have released anything."
-Experts acknowledge that disclosing some of the material being withheld by the federal government could raise constitutional questions, particularly if Trump's claims that records contain information protected by executive privilege.
-But the vast majority of the material is unlikely to qualify for such protection, and the new law includes provisions allowing courts to determine what can be made public, said Harold Krent, a law professor at the Chicago-Kent College of Law.
-"In the abstract, President Trump's constitutional arguments are not all frivolous," Krent said. "But most of the material won't relate to any conceivable executive branch claim."
-To slow-walk the release of any documents, Krent and other legal experts said the administration could file a challenge to the new law, or simply refuse to comply and force courts to take up the issue through lawsuits from outside groups.
-Either approach, experts say, could allow the administration to stall disclosures for weeks or months at a minimum, frustrating expectations that the new law would result in an immediate release of troves of additional information related to Epstein.
-"At the end of the day do we trust that they're actually going to disclose all of the documents?" Krent questioned. "I don't know that."`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-19T03:33:24+00:00",
-    category: "貿易",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5dc/live/8234cd50-fb50-11f1-a65a-110f865d5ef2.jpg",
     readTime: 10,
   },
 ];
