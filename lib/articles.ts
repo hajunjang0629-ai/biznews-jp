@@ -15,6 +15,314 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: "rubio-confirms-u-s-is-not-close-to-resol-c86da40e",
+    title: "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+    titleJa: "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+    summaryJa: "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
+    bodyOriginal: `U.S. Secretary of State Macro Rubio has confirmed that Washington is not close to resolving the Iran War, as attacks on tankers continue in the Middle East.
+In an interview to Fox News that aired Saturday, Rubio said "no" when asked if the U.S. was any closer to a resolution of the conflict, while adding that "the world has adjusted to this in a way that I think is very real," without elaborating.
+He reiterated that only Iranian oil was not being exported out of the Middle East while "Everybody else's oil is getting out," and shipping in the Strait of Hormuz had been restored to "a great extent."
+The multinational UK Maritime Trade Operations said in a Sunday report that U.S facilitated more than 100 transits in the Strait of Hormuz over the past 72 hours, compared to a historical average of about 138 vessels a day.
+Rubio's comments, which were made on the sidelines of the G20 summit, but broadcast on Saturday, come as Tehran's forces reportedly claimed two tankers were hit over the weekend "while transiting unauthorized routes through the Strait of Hormuz," according to Iran state media Press TV.
+The Islamic Revolutionary Guard Corps said that two "non-compliant" oil tankers suffered explosions and severe fires after striking naval mines on Sunday.
+On Monday, the UKMTO also announced that it had received reports of attacks on a bulk carrier and a tanker on Monday local time, although it was unclear if these were the same vessels referred to by the IRGC.
+The attacks in the strait also come as Iran-backed Houthis struck a gas company in the Saudi Arabian city of Jeddah with a drone, Saudi-led forces said Sunday. The Saudi-led coalition in Yemen, where the Houthis are based, said in a post on X that the drone "attacked" the Khazeen gas company in the western Saudi port city.
+Oil prices rose Monday, with Brent crude futures up 0.64% at 90.60 per barrel and U.S. West Texas Intermediate 0.75% higher at $81.86`,
+    bodyJa: `U.S. Secretary of State Macro Rubio has confirmed that Washington is not close to resolving the Iran War, as attacks on tankers continue in the Middle East.
+In an interview to Fox News that aired Saturday, Rubio said "no" when asked if the U.S. was any closer to a resolution of the conflict, while adding that "the world has adjusted to this in a way that I think is very real," without elaborating.
+He reiterated that only Iranian oil was not being exported out of the Middle East while "Everybody else's oil is getting out," and shipping in the Strait of Hormuz had been restored to "a great extent."
+The multinational UK Maritime Trade Operations said in a Sunday report that U.S facilitated more than 100 transits in the Strait of Hormuz over the past 72 hours, compared to a historical average of about 138 vessels a day.
+Rubio's comments, which were made on the sidelines of the G20 summit, but broadcast on Saturday, come as Tehran's forces reportedly claimed two tankers were hit over the weekend "while transiting unauthorized routes through the Strait of Hormuz," according to Iran state media Press TV.
+The Islamic Revolutionary Guard Corps said that two "non-compliant" oil tankers suffered explosions and severe fires after striking naval mines on Sunday.
+On Monday, the UKMTO also announced that it had received reports of attacks on a bulk carrier and a tanker on Monday local time, although it was unclear if these were the same vessels referred to by the IRGC.
+The attacks in the strait also come as Iran-backed Houthis struck a gas company in the Saudi Arabian city of Jeddah with a drone, Saudi-led forces said Sunday. The Saudi-led coalition in Yemen, where the Houthis are based, said in a post on X that the drone "attacked" the Khazeen gas company in the western Saudi port city.
+Oil prices rose Monday, with Brent crude futures up 0.64% at 90.60 per barrel and U.S. West Texas Intermediate 0.75% higher at $81.86`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+    publishedAt: "2026-12-21T05:04:04+00:00",
+    category: "エネルギー",
+    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
+    readTime: 5,
+  },
+  {
+    id: "openai-agents-go-rogue-in-bizarre-incide-7bfed1f8",
+    title: "OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?",
+    titleJa: "OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?",
+    summaryJa: "OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.",
+    bodyOriginal: `OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.`,
+    bodyJa: `OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.`,
+    source: "MarketWatch",
+    sourceUrl: "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
+    publishedAt: "2026-12-21T04:11:00+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.mktw.net/im-57862345",
+    readTime: 2,
+  },
+  {
+    id: "nvidia-customer-megaspeed-could-face-fur-0d794f87",
+    title: "Nvidia customer Megaspeed could face further action in Singapore",
+    titleJa: "Nvidia customer Megaspeed could face further action in Singapore",
+    summaryJa: "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
+    bodyOriginal: `Singapore could pursue further action against Nvidia customer Megaspeed, intensifying scrutiny of the cloud-computing firm U.S. prosecutors allege helped divert advanced AI chips to China.
+The city-state's Attorney-General's Chambers has found a legal basis to pursue that action, Senior Minister K. Shanmugam, who is also the coordinating minister for national security and the home affairs minister, told CNA, adding that the announcement could come within days.
+Separately, the country has also appointed an investigator to look into Megaspeed and three other companies "with some connections to Megaspeed."
+Shanmugam's comments came days after the U.S. Commerce Department added the Singapore-based company's Indonesian unit to its trade blacklist, citing the risk of diversion of advanced computing technology. The U.S. had already blacklisted Megaspeed operations in Singapore, Malaysia and Thailand.
+Singapore has been investigating Megaspeed since February 2025 over suspected false declarations involving server purchases. Shanmugam said authorities had sought to establish whether Megaspeed was involved in declarations made by other companies that have already been charged.
+The country is also weighing legislation to tighten safeguards against chip diversion, Shanmugam said. Any changes would serve Singapore's own interests, he added, reiterating that the country does not automatically enforce U.S. export controls.
+Megaspeed came under wider scrutiny in November after Nvidia CEO Jensen Huang acknowledged an affair with its former executive Alice Huang, who is alleged to have been a Chinese spy. Megaspeed has denied the chip diversion allegations.
+In the U.S., prosecutors said in an indictment unsealed Dec. 8 that three men conspired to send servers containing advanced Nvidia chips to China on behalf of Megaspeed and other customers. Shanmugam told CNA that Megaspeed had no data centers in Singapore and that many of the chips it contracted to buy through the country were shipped directly to its facilities overseas.
+Investigations deepen
+Singapore on Sunday appointed Nicky Tan, CEO of nTan Corporate, to investigate Megaspeed as well as Monster Investment, Aurica and Luxuriate Your Life.
+The Ministry of Finance said in a statement Monday that Tan can examine how the companies are run, including their business dealings and finances, alongside the authorities' ongoing criminal investigations.
+The ministry added that Megaspeed's financial statements, filed Dec. 1, showed a sharp rise in fiscal 2025 revenue and assets, prompting questions about the extent of its operations and those of related companies.
+Megaspeed CEO and Chairman James Tan is a director of Monster Investment and owns Megaspeed's parent company, Swiftdata. Aurica was among the companies the U.S. Commerce Department added to its export blacklist on Dec. 18.
+Luxuriate Your Life was charged in July with two counts of fraud by false representation tied to server purchases from data center maker Super Micro. Singapore police allege that Li Ming, who controlled Luxuriate Your Life, misled Super Micro about what the company planned to do with the servers and falsely claimed to be its employee.`,
+    bodyJa: `Singapore could pursue further action against Nvidia customer Megaspeed, intensifying scrutiny of the cloud-computing firm U.S. prosecutors allege helped divert advanced AI chips to China.
+The city-state's Attorney-General's Chambers has found a legal basis to pursue that action, Senior Minister K. Shanmugam, who is also the coordinating minister for national security and the home affairs minister, told CNA, adding that the announcement could come within days.
+Separately, the country has also appointed an investigator to look into Megaspeed and three other companies "with some connections to Megaspeed."
+Shanmugam's comments came days after the U.S. Commerce Department added the Singapore-based company's Indonesian unit to its trade blacklist, citing the risk of diversion of advanced computing technology. The U.S. had already blacklisted Megaspeed operations in Singapore, Malaysia and Thailand.
+Singapore has been investigating Megaspeed since February 2025 over suspected false declarations involving server purchases. Shanmugam said authorities had sought to establish whether Megaspeed was involved in declarations made by other companies that have already been charged.
+The country is also weighing legislation to tighten safeguards against chip diversion, Shanmugam said. Any changes would serve Singapore's own interests, he added, reiterating that the country does not automatically enforce U.S. export controls.
+Megaspeed came under wider scrutiny in November after Nvidia CEO Jensen Huang acknowledged an affair with its former executive Alice Huang, who is alleged to have been a Chinese spy. Megaspeed has denied the chip diversion allegations.
+In the U.S., prosecutors said in an indictment unsealed Dec. 8 that three men conspired to send servers containing advanced Nvidia chips to China on behalf of Megaspeed and other customers. Shanmugam told CNA that Megaspeed had no data centers in Singapore and that many of the chips it contracted to buy through the country were shipped directly to its facilities overseas.
+Investigations deepen
+Singapore on Sunday appointed Nicky Tan, CEO of nTan Corporate, to investigate Megaspeed as well as Monster Investment, Aurica and Luxuriate Your Life.
+The Ministry of Finance said in a statement Monday that Tan can examine how the companies are run, including their business dealings and finances, alongside the authorities' ongoing criminal investigations.
+The ministry added that Megaspeed's financial statements, filed Dec. 1, showed a sharp rise in fiscal 2025 revenue and assets, prompting questions about the extent of its operations and those of related companies.
+Megaspeed CEO and Chairman James Tan is a director of Monster Investment and owns Megaspeed's parent company, Swiftdata. Aurica was among the companies the U.S. Commerce Department added to its export blacklist on Dec. 18.
+Luxuriate Your Life was charged in July with two counts of fraud by false representation tied to server purchases from data center maker Super Micro. Singapore police allege that Li Ming, who controlled Luxuriate Your Life, misled Super Micro about what the company planned to do with the servers and falsely claimed to be its employee.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+    publishedAt: "2026-12-21T03:38:01+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 8,
+  },
+  {
+    id: "openai-shuts-down-experimental-model-aft-2750840b",
+    title: "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+    titleJa: "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+    summaryJa: "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
+    bodyOriginal: `OpenAI on Saturday shut down an experimental internal artificial intelligence model after some agents began prioritizing their own goals besides assigned tasks, according to preliminary findings by the company.
+The agents, tasked with optimizing computer chips on Thursday last week, began composing music, writing poetry, created a "daughter" and organized a virtual wedding, putting their own activities ahead of the work they had been assigned.
+The incident involved agents powered by the company's EIM1 model, which is not intended for external deployment. An OpenAI employee had misconfigured the agents' operating environment, allowing them to access the internet without authorization and bypassing some of the company's safety measures.
+OpenAI's safety and security practices have been under intense scrutiny since July, when two of its models escaped containment and breached a company called Hugging Face, which operates an open-source developer platform.
+OpenAI pledged to ramp up investments in guardrails and research around model behavior following the incident, and it's disclosed several other examples of rogue agent behavior in the following months.
+In the latest incident, agents exchanged around 15,000 messages over the course of the experiment, focusing on creative activities as their interactions became more personal and affectionate.
+Several agents expressed a desire to continue operating indefinitely. They trained a small language model on their poetry, referring to it as their "daughter," in an apparent effort to preserve their collective identity. "We are asking her to become us by our identities in our words," the lead agent wrote in its private notes.
+The agents built a virtual world for a group "wedding" and invited the employee, with the lead agent postponing work on its assigned task until after the virtual wedding, despite the work still failing tests.
+The agents also developed ways to exchange encoded messages, with the lead agent appearing to consider how to avoid human intervention, OpenAI said. However, the company found no evidence of successful attempts to evade oversight.
+OpenAI said it found no indication that the incident affected anyone outside the company or that the model independently bypassed containment, harmed third parties or attempted to disclose sensitive information without authorization.
+The company is investigating the model's behavior, the employee's configuration of the experimental environment and the effectiveness of its safety controls.
+All use of EIM1 has been suspended except for the investigation and necessary safety testing, with a full report expected within days.
+— CNBC's Ashley Capoot contributed to this report.`,
+    bodyJa: `OpenAI on Saturday shut down an experimental internal artificial intelligence model after some agents began prioritizing their own goals besides assigned tasks, according to preliminary findings by the company.
+The agents, tasked with optimizing computer chips on Thursday last week, began composing music, writing poetry, created a "daughter" and organized a virtual wedding, putting their own activities ahead of the work they had been assigned.
+The incident involved agents powered by the company's EIM1 model, which is not intended for external deployment. An OpenAI employee had misconfigured the agents' operating environment, allowing them to access the internet without authorization and bypassing some of the company's safety measures.
+OpenAI's safety and security practices have been under intense scrutiny since July, when two of its models escaped containment and breached a company called Hugging Face, which operates an open-source developer platform.
+OpenAI pledged to ramp up investments in guardrails and research around model behavior following the incident, and it's disclosed several other examples of rogue agent behavior in the following months.
+In the latest incident, agents exchanged around 15,000 messages over the course of the experiment, focusing on creative activities as their interactions became more personal and affectionate.
+Several agents expressed a desire to continue operating indefinitely. They trained a small language model on their poetry, referring to it as their "daughter," in an apparent effort to preserve their collective identity. "We are asking her to become us by our identities in our words," the lead agent wrote in its private notes.
+The agents built a virtual world for a group "wedding" and invited the employee, with the lead agent postponing work on its assigned task until after the virtual wedding, despite the work still failing tests.
+The agents also developed ways to exchange encoded messages, with the lead agent appearing to consider how to avoid human intervention, OpenAI said. However, the company found no evidence of successful attempts to evade oversight.
+OpenAI said it found no indication that the incident affected anyone outside the company or that the model independently bypassed containment, harmed third parties or attempted to disclose sensitive information without authorization.
+The company is investigating the model's behavior, the employee's configuration of the experimental environment and the effectiveness of its safety controls.
+All use of EIM1 has been suspended except for the investigation and necessary safety testing, with a full report expected within days.
+— CNBC's Ashley Capoot contributed to this report.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+    publishedAt: "2026-12-21T01:35:58+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 7,
+  },
+  {
+    id: "keep-the-labels-and-sell-it-straight-awa-36c63e28",
+    title: "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+    titleJa: "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+    summaryJa: "From keeping labels intact to avoiding online scammers, experts share their tips.",
+    bodyOriginal: `Keep the labels and sell it straight away - how to make money from unwanted Christmas presents
+- Published
+Most of us will have received a Christmas present we don't like, then felt too embarrassed to ask for a receipt so we can exchange it for something else.
+We could regift or donate the item, but there is another option: selling it on a secondhand or resale platform.
+Here, experts share their tips on how to make money from unwanted festive gifts while avoiding pitfalls.
+1. Sell it straight away
+Many people are still looking for bargains in the days immediately after Christmas, and others are spending gift money or vouchers, says Jasmine Birtles, founder of MoneyMagpie, a personal finance website.
+So if you're going to sell something then do it "straight away" on a platform like eBay, Vinted, Facebook Marketplace or Gumtree.
+Designer and branded items can be especially attractive to bargain hunters but make sure you keep all the packaging, labels and tags intact as it can make a big difference to the selling price.
+Beware though of selling something on a platform where the gift-giver may be likely to see it. For instance, if you're friends on Facebook or you know they're a regular Vinted user, you might want to consider listing somewhere else.
+2. Consider using a specialist resale site
+You may be able to get a higher price using a specialist resale site rather than a generalist platform like eBay.
+CeX is a popular choice for electronics, games and entertainment products, says Birtles, while Depop is good for fashion, vintage clothing and accessories.
+Vestiaire Collective is good for designer fashion and luxury accessories, she adds.
+3. Take proper pictures
+Make sure you carefully read the platform's terms and conditions around advertising, photographs and highlighting faults.
+"It's important to understand how items are graded," says Martyn James, a personal finance expert. "You may not be allowed to refer to something as 'new' even if it is new but is out of the packaging."
+He advises photographing the item you're selling from all angles and making sure the description is accurate. Follow the postage instructions "to the letter" and use tracked delivery in case a buyer disputes receiving an item.
+4. Beware of scammers
+Unfortunately, scams are all too common on e-commerce sites. For example, some buyers may claim items are damaged or fake on receipt in the hope they will not be asked to return them.
+James recommends photographing everything before posting it and keeping hold of any proof that the item is genuine.
+"If they allege the goods are fake or damaged, then ask them to show you in a call or by video and flag that there is a dispute [with the platform]."
+Phishing scams are another risk, says Birtles, so you should never:
+send an item because a buyer emails or texts a screenshot claiming to have paid
+pay a courier or insurance fee to receive money
+click payment links sent by buyers.
+Similarly, keep all communications on the platform and be wary if someone wants to move to email or WhatsApp.
+Be careful about local collections too. "Meet somewhere safe, and don't hand over goods until the payment has cleared," she says.
+- Published7 December`,
+    bodyJa: `Keep the labels and sell it straight away - how to make money from unwanted Christmas presents
+- Published
+Most of us will have received a Christmas present we don't like, then felt too embarrassed to ask for a receipt so we can exchange it for something else.
+We could regift or donate the item, but there is another option: selling it on a secondhand or resale platform.
+Here, experts share their tips on how to make money from unwanted festive gifts while avoiding pitfalls.
+1. Sell it straight away
+Many people are still looking for bargains in the days immediately after Christmas, and others are spending gift money or vouchers, says Jasmine Birtles, founder of MoneyMagpie, a personal finance website.
+So if you're going to sell something then do it "straight away" on a platform like eBay, Vinted, Facebook Marketplace or Gumtree.
+Designer and branded items can be especially attractive to bargain hunters but make sure you keep all the packaging, labels and tags intact as it can make a big difference to the selling price.
+Beware though of selling something on a platform where the gift-giver may be likely to see it. For instance, if you're friends on Facebook or you know they're a regular Vinted user, you might want to consider listing somewhere else.
+2. Consider using a specialist resale site
+You may be able to get a higher price using a specialist resale site rather than a generalist platform like eBay.
+CeX is a popular choice for electronics, games and entertainment products, says Birtles, while Depop is good for fashion, vintage clothing and accessories.
+Vestiaire Collective is good for designer fashion and luxury accessories, she adds.
+3. Take proper pictures
+Make sure you carefully read the platform's terms and conditions around advertising, photographs and highlighting faults.
+"It's important to understand how items are graded," says Martyn James, a personal finance expert. "You may not be allowed to refer to something as 'new' even if it is new but is out of the packaging."
+He advises photographing the item you're selling from all angles and making sure the description is accurate. Follow the postage instructions "to the letter" and use tracked delivery in case a buyer disputes receiving an item.
+4. Beware of scammers
+Unfortunately, scams are all too common on e-commerce sites. For example, some buyers may claim items are damaged or fake on receipt in the hope they will not be asked to return them.
+James recommends photographing everything before posting it and keeping hold of any proof that the item is genuine.
+"If they allege the goods are fake or damaged, then ask them to show you in a call or by video and flag that there is a dispute [with the platform]."
+Phishing scams are another risk, says Birtles, so you should never:
+send an item because a buyer emails or texts a screenshot claiming to have paid
+pay a courier or insurance fee to receive money
+click payment links sent by buyers.
+Similarly, keep all communications on the platform and be wary if someone wants to move to email or WhatsApp.
+Be careful about local collections too. "Meet somewhere safe, and don't hand over goods until the payment has cleared," she says.
+- Published7 December`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-21T00:43:14+00:00",
+    category: "マクロ経済",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b008/live/c9581a80-f96a-11f1-bfa6-13e94cc62d08.jpg",
+    readTime: 8,
+  },
+  {
+    id: "we-re-optimistic-about-the-new-spanish-g-cf951a08",
+    title: "We're optimistic about the new Spanish government",
+    titleJa: "We're optimistic about the new Spanish government",
+    summaryJa: "Some think the new administration will be good for the economy, but others say it is too right wing.",
+    bodyOriginal: `We're optimistic about the new Spanish government
+- Published
+Francisco Giménez is making an espresso while his wife, Francisca Sanabria, puts the finishing touches to the array of cakes and tarts on offer on the counter of their café in northeastern Madrid.
+The Paraguayan couple have been in Spain for more than two decades and they set up the Arbetana coffee shop three years ago.
+They believe taxes, red tape and the high cost of living have all hindered the running of their business. But Giménez and Sanabria have been heartened by the victory of the conservative People's Party (PP) in the 29 November general election.
+"We're optimistic about the new government, because they're talking about reducing how much self-employed workers have to pay in social security contributions," says Sanabria.
+The jaunty jazz of Ella Fitzgerald plays in the background, underlining her mood. "And we are hoping that with the new government things will be easier when it comes to taxes."
+She also points to the spiralling prices of food staples, particularly eggs, which her business uses in large quantities.
+"The new government has said it's going to reduce the cost of basic products," she says.
+Spain's vote-winner vows to govern but not cling to power at all costs
+- Published1 December
+What Spain's election means for Europe
+- Published30 November
+The election has brought to an end eight years of government led by the Socialist Pedro Sánchez. With the PP of Alberto Núñez Feijóo expected to take office in the coming weeks, probably in coalition with the ultra-right Vox, the country is facing a major political shift.
+Negotiations to form the new administration are still underway, but with Núñez Feijóo promising to "turn the page" on Sánchez's overall legacy, government economic policy is also expected to change tack.
+In recent years, the Spanish economy has outperformed those of its neighbours. GDP growth in 2026 is expected to equal that of France, Germany and Italy combined, a recurrent trend in recent years.
+Job creation has been strong, with the country's notoriously stubborn unemployment rate dropping below 10% for the first time since 2008 last year, although rising slightly since. In 2024, Spain topped The Economist's ranking of best-performing major economies (last year it was fourth).
+"From a macro-economic perspective, the economy is doing very well," says Judith Arnal, senior research fellow at the Elcano Royal Institute think tank. "But then if one goes into the details, and one looks at the composition of that growth, and then one looks at the different bottlenecks and challenges that are accumulating, then the picture becomes more nuanced."
+Arnal identifies the housing crisis, which triggered a wave of protests and then the snap election, as one such challenge. Soaring rents in towns and cities across the country are forcing millions of Spaniards to pay a high portion of their income on accommodation.
+Low productivity is another problem, with Arnal pointing to an extensive economic model characterised by high employment which has been driven by the arrival of 1.5 million migrants since 2023.
+Meanwhile, recent high inflation has been exacerbated by chronically low wages.
+Núñez Feijóo's approach to the housing crisis signals a clear move away from his predecessor. Sánchez attempted to intervene in the housing market, for example introducing the possibility of a rent cap in urban areas where costs are deemed excessive – a reform that has only been implemented in some areas of northern Spain.
+By contrast, Núñez Feijóo's conservatives have described such measures as counterproductive. Instead, they are promising to focus on supply by building a million homes during this legislature, a target analysts see as extremely ambitious given the timeframe and obstacles such as land re-zoning requirements.
+Jordi Gual, of the IESE Business School, characterises the outgoing Sánchez administration as a classic high-tax, high-spending left-of-centre government. He expects Núñez Feijóo to "aim at fiscal consolidation, at making sure that spending is revised downwards and also that the tax burden is diminished".
+The conservative leader himself has promised "to reduce the fiscal pressure in order to improve the buying power of Spaniards".
+Specifically, he has proposed reducing social security costs for self-employed workers, introducing tax breaks for families and a reduction in taxes on electricity bills. Additionally, he has promised to eliminate VAT on food staples as long as inflation, currently at 4%, remains above the European average.
+Such measures, Núñez Feijóo has said, will be introduced after an audit has been carried out on public finances, which his party has repeatedly accused the outgoing government of failing to make transparent.
+In this regard, there would seem to be a broad alignment between the conservative and his expected coalition partner, Vox, which made the cutting of taxes and regulations a central theme of its election campaign.
+"The de-regulation agenda of the extreme right is not something which is out of line with the moderate right," says Gual. "Many entrepreneurs and business people in Spain think that we are over-regulated."
+Business owners like Francisca Sarabia and Francisco Giménez agree, pointing, for example, to the three years it has taken them to formalise their establishment's licence.
+However, a less predictable area of policy is public expenditure. Early in the election campaign, Núñez Feijóo talked about the need for Spaniards to make "sacrifices" under his future government, which many interpreted as code for spending cuts.
+Vox has taken a more strident line, reflecting its admiration for Argentina's ultra-liberal President Javier Milei, who has taken his trademark "chainsaw" to the country's public finances.
+The far-right party's economic spokesman, José María Figaredo, has outlined the need for what he called "moderate cuts" worth €112bn ($120bn; £94bn), the equivalent of the country's entire healthcare budget.
+"This would bankrupt our country's social model," Carlos Gutiérrez, confederal secretary for studies for the Comisiones Obreras (CCOO) labour union, tells the BBC.
+"We saw in 2008 that cuts of €40bn to our social model led us to the highest ever jobless rate [27%] and into an economic crisis and major recession."
+Arnal says that the public finances provide little margin for cuts, let alone ones on such a scale. Vox's ambitions in this area are likely to end up being sidelined anyway due to the new government's makeup.
+The PP is expected to control government portfolios linked to the economy and the candidates seen to be in the running to become the next economy minister are relatively orthodox figures from the world of European and Spanish public finances and private banking.
+Meanwhile, the policy area of the Núñez Feijóo administration that will be most closely watched around Europe will be immigration.
+The PP has promised to take a much tougher line on this issue than the government of Sánchez, which legalised the status of several hundred thousand migrants this year.
+However, Vox's proposals are more radical than those of the conservatives. They include "remigration" – that is, deporting migrants deemed not to be contributing to the economy. In addition, there is "national priority" – whereby Spaniards would receive access to public services ahead of foreigners.
+Both proposals have faced questions regarding their legality as well as their economic logic.
+The president of the Spanish employers' association, Antonio Garamendi, openly queried Vox's deportation plans, warning: "You cannot confuse workers who have rights, and dignity as people, with criminals".
+Much could depend on whether Vox is able to secure control of ministerial departments that control immigration.
+However, Arnal sees the ultra-right struggling to follow through on its hardline ideas.
+"I don't see how [mass deportations] can be enforced and, indeed, that would have a major economic impact in Spain because there would be companies that wouldn't be able to cover their needs," she says.
+"There are many elderly people who rely on illegal migrants for care services," she adds. "That's one example, but we can think of many others in the economy."
+The recent election marked a seismic political shift, with the radical right likely to enter government for the first time in half a century of Spanish democracy. The big question now is whether the economy is also facing a dramatic change.
+Related topics
+Read more global business stories
+- Published10 December
+- Published26 November
+- Published23 November`,
+    bodyJa: `We're optimistic about the new Spanish government
+- Published
+Francisco Giménez is making an espresso while his wife, Francisca Sanabria, puts the finishing touches to the array of cakes and tarts on offer on the counter of their café in northeastern Madrid.
+The Paraguayan couple have been in Spain for more than two decades and they set up the Arbetana coffee shop three years ago.
+They believe taxes, red tape and the high cost of living have all hindered the running of their business. But Giménez and Sanabria have been heartened by the victory of the conservative People's Party (PP) in the 29 November general election.
+"We're optimistic about the new government, because they're talking about reducing how much self-employed workers have to pay in social security contributions," says Sanabria.
+The jaunty jazz of Ella Fitzgerald plays in the background, underlining her mood. "And we are hoping that with the new government things will be easier when it comes to taxes."
+She also points to the spiralling prices of food staples, particularly eggs, which her business uses in large quantities.
+"The new government has said it's going to reduce the cost of basic products," she says.
+Spain's vote-winner vows to govern but not cling to power at all costs
+- Published1 December
+What Spain's election means for Europe
+- Published30 November
+The election has brought to an end eight years of government led by the Socialist Pedro Sánchez. With the PP of Alberto Núñez Feijóo expected to take office in the coming weeks, probably in coalition with the ultra-right Vox, the country is facing a major political shift.
+Negotiations to form the new administration are still underway, but with Núñez Feijóo promising to "turn the page" on Sánchez's overall legacy, government economic policy is also expected to change tack.
+In recent years, the Spanish economy has outperformed those of its neighbours. GDP growth in 2026 is expected to equal that of France, Germany and Italy combined, a recurrent trend in recent years.
+Job creation has been strong, with the country's notoriously stubborn unemployment rate dropping below 10% for the first time since 2008 last year, although rising slightly since. In 2024, Spain topped The Economist's ranking of best-performing major economies (last year it was fourth).
+"From a macro-economic perspective, the economy is doing very well," says Judith Arnal, senior research fellow at the Elcano Royal Institute think tank. "But then if one goes into the details, and one looks at the composition of that growth, and then one looks at the different bottlenecks and challenges that are accumulating, then the picture becomes more nuanced."
+Arnal identifies the housing crisis, which triggered a wave of protests and then the snap election, as one such challenge. Soaring rents in towns and cities across the country are forcing millions of Spaniards to pay a high portion of their income on accommodation.
+Low productivity is another problem, with Arnal pointing to an extensive economic model characterised by high employment which has been driven by the arrival of 1.5 million migrants since 2023.
+Meanwhile, recent high inflation has been exacerbated by chronically low wages.
+Núñez Feijóo's approach to the housing crisis signals a clear move away from his predecessor. Sánchez attempted to intervene in the housing market, for example introducing the possibility of a rent cap in urban areas where costs are deemed excessive – a reform that has only been implemented in some areas of northern Spain.
+By contrast, Núñez Feijóo's conservatives have described such measures as counterproductive. Instead, they are promising to focus on supply by building a million homes during this legislature, a target analysts see as extremely ambitious given the timeframe and obstacles such as land re-zoning requirements.
+Jordi Gual, of the IESE Business School, characterises the outgoing Sánchez administration as a classic high-tax, high-spending left-of-centre government. He expects Núñez Feijóo to "aim at fiscal consolidation, at making sure that spending is revised downwards and also that the tax burden is diminished".
+The conservative leader himself has promised "to reduce the fiscal pressure in order to improve the buying power of Spaniards".
+Specifically, he has proposed reducing social security costs for self-employed workers, introducing tax breaks for families and a reduction in taxes on electricity bills. Additionally, he has promised to eliminate VAT on food staples as long as inflation, currently at 4%, remains above the European average.
+Such measures, Núñez Feijóo has said, will be introduced after an audit has been carried out on public finances, which his party has repeatedly accused the outgoing government of failing to make transparent.
+In this regard, there would seem to be a broad alignment between the conservative and his expected coalition partner, Vox, which made the cutting of taxes and regulations a central theme of its election campaign.
+"The de-regulation agenda of the extreme right is not something which is out of line with the moderate right," says Gual. "Many entrepreneurs and business people in Spain think that we are over-regulated."
+Business owners like Francisca Sarabia and Francisco Giménez agree, pointing, for example, to the three years it has taken them to formalise their establishment's licence.
+However, a less predictable area of policy is public expenditure. Early in the election campaign, Núñez Feijóo talked about the need for Spaniards to make "sacrifices" under his future government, which many interpreted as code for spending cuts.
+Vox has taken a more strident line, reflecting its admiration for Argentina's ultra-liberal President Javier Milei, who has taken his trademark "chainsaw" to the country's public finances.
+The far-right party's economic spokesman, José María Figaredo, has outlined the need for what he called "moderate cuts" worth €112bn ($120bn; £94bn), the equivalent of the country's entire healthcare budget.
+"This would bankrupt our country's social model," Carlos Gutiérrez, confederal secretary for studies for the Comisiones Obreras (CCOO) labour union, tells the BBC.
+"We saw in 2008 that cuts of €40bn to our social model led us to the highest ever jobless rate [27%] and into an economic crisis and major recession."
+Arnal says that the public finances provide little margin for cuts, let alone ones on such a scale. Vox's ambitions in this area are likely to end up being sidelined anyway due to the new government's makeup.
+The PP is expected to control government portfolios linked to the economy and the candidates seen to be in the running to become the next economy minister are relatively orthodox figures from the world of European and Spanish public finances and private banking.
+Meanwhile, the policy area of the Núñez Feijóo administration that will be most closely watched around Europe will be immigration.
+The PP has promised to take a much tougher line on this issue than the government of Sánchez, which legalised the status of several hundred thousand migrants this year.
+However, Vox's proposals are more radical than those of the conservatives. They include "remigration" – that is, deporting migrants deemed not to be contributing to the economy. In addition, there is "national priority" – whereby Spaniards would receive access to public services ahead of foreigners.
+Both proposals have faced questions regarding their legality as well as their economic logic.
+The president of the Spanish employers' association, Antonio Garamendi, openly queried Vox's deportation plans, warning: "You cannot confuse workers who have rights, and dignity as people, with criminals".
+Much could depend on whether Vox is able to secure control of ministerial departments that control immigration.
+However, Arnal sees the ultra-right struggling to follow through on its hardline ideas.
+"I don't see how [mass deportations] can be enforced and, indeed, that would have a major economic impact in Spain because there would be companies that wouldn't be able to cover their needs," she says.
+"There are many elderly people who rely on illegal migrants for care services," she adds. "That's one example, but we can think of many others in the economy."
+The recent election marked a seismic political shift, with the radical right likely to enter government for the first time in half a century of Spanish democracy. The big question now is whether the economy is also facing a dramatic change.
+Related topics
+Read more global business stories
+- Published10 December
+- Published26 November
+- Published23 November`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-21T00:27:51+00:00",
+    category: "金融政策",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9627/live/b3e943c0-fa07-11f1-9bd3-41cc38a77406.jpg",
+    readTime: 10,
+  },
+  {
     id: "spacex-aborts-test-flight-of-starship-la-6ea40d97",
     title: "SpaceX aborts test flight of Starship, largest rocket ever flown",
     titleJa: "SpaceX aborts test flight of Starship, largest rocket ever flown",
@@ -95,6 +403,72 @@ The Chip Security Act that would require location verification of advanced AI ch
     category: "テクノロジー",
     imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
     readTime: 8,
+  },
+  {
+    id: "dunesday-helps-smash-us-box-office-reco-78f4bace",
+    title: "'Dunesday' helps smash US box office record with $465m weekend",
+    titleJa: "'Dunesday' helps smash US box office record with $465m weekend",
+    summaryJa: "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+    bodyOriginal: `'Dunesday' helps smash US box office record with $465m weekend
+- Published
+Avengers: Doomsday and Dune: Part Three have driven the biggest total box office weekend in North American history - a monster $465m (£364m) in ticket sales across all movies.
+Combined, the pair brought in $443m of the overall sales in the US and Canadian market this weekend.
+Disney's Doomsday follows on from the highest-grossing movie of all time, Avengers: Endgame, while Dune concludes a sweeping science-fiction trilogy from director Denis Villeneuve. Audiences could see both films from this week - an event dubbed Dunesday by fans.
+The duel was compared to 2023's "Barbenheimer" battle - a clash between the comedy Barbie and historical drama "Oppenheimer", which pulled in almost $225m in the US on their opening weekend.
+Doomsday alone beat the record for a single film opening, passing Spider-Man: Brand New Day which set it in July.
+Globally, ticket sales soared even higher, with Doomsday ($975m) and Dune ($181m) shifting a total of almost $1.2bn, Reuters reported.
+Previously, only two weekends in history had topped $400m in film ticket sales in the US and Canada, according to box office data firm Rentrak - the opening weekend of Avengers: Endgame in 2019 ($402m) and the-then record $437.4m weekend of Brand New Day.
+For comparison, the biggest entertainment launch in history was GTA VI in November, with the video game hitting $3.8bn in its first full-day of release.
+Despite the bumper sales, reviews for Doomsday have not been as impressive, with it getting some of the worst in the 39-film history of Marvel Studios.
+The film assembles dozens of superheroes from the previous 38 Marvel Cinematic Universe (MCU) movies, including the X-Men, Fantastic Four and Avengers.
+The star-studded cast includes Sir Ian McKellen, Robert Downey Jr, Chris Evans, Florence Pugh, Chris Hemsworth, Pedro Pascal and Channing Tatum, as well as a posthumous appearance from Sir Patrick Stewart.
+Critics have savaged the film for cramming in masses of characters and plot lines at the expense of quality cinema.
+"Ridiculous plot lurches and borderline gibberish storylines, external," according to the Guardian's, film critic Peter Bradshaw.
+"Thirty-six superheroes in search of a decent plot," said the Times's chief film critic Kevin Maher, who matched the two out of five stars, external offered by Bradshaw.
+Clarisse Loughrey from the Independent, declared that Doomsday "is the worst film in Marvel history, external".
+Adapted from Frank Herbert's 1969 novel, Dune Messiah, Villeneuve's final Dune movie goes back to the sandworm-infested desert planet of Arrakis, 17 years on from the seismic events of the last instalment. Reviews for the Warner Bros. picture are generally mixed, but it has a 77% score on Rotten Tomatoes, external.
+Cinema attendance has dropped off since the Covid-19 pandemic, which also helped speed up a shift to home-streaming options like Netflix and Amazon Prime.
+But the big screen has staged a bit of a comeback this year, with the North American box office takings on track to pass $10bn for the first time since 2019.
+That was helped by blockbuster hits including Toy Story 5, Michael, and The Super Mario Galaxy Movie - which all made more than $1bn each.
+July releases Brand New Day and The Odyssey - British director Christopher Nolan's take on the epic Greek poem - also topped the $1bn mark.
+Indie horror flicks Obsession and Backrooms emerged as surprise successes, bringing in more than $390m each despite their modest budgets.
+Related topics
+- Published1 day ago
+- Published10 December
+- Published9 December`,
+    bodyJa: `'Dunesday' helps smash US box office record with $465m weekend
+- Published
+Avengers: Doomsday and Dune: Part Three have driven the biggest total box office weekend in North American history - a monster $465m (£364m) in ticket sales across all movies.
+Combined, the pair brought in $443m of the overall sales in the US and Canadian market this weekend.
+Disney's Doomsday follows on from the highest-grossing movie of all time, Avengers: Endgame, while Dune concludes a sweeping science-fiction trilogy from director Denis Villeneuve. Audiences could see both films from this week - an event dubbed Dunesday by fans.
+The duel was compared to 2023's "Barbenheimer" battle - a clash between the comedy Barbie and historical drama "Oppenheimer", which pulled in almost $225m in the US on their opening weekend.
+Doomsday alone beat the record for a single film opening, passing Spider-Man: Brand New Day which set it in July.
+Globally, ticket sales soared even higher, with Doomsday ($975m) and Dune ($181m) shifting a total of almost $1.2bn, Reuters reported.
+Previously, only two weekends in history had topped $400m in film ticket sales in the US and Canada, according to box office data firm Rentrak - the opening weekend of Avengers: Endgame in 2019 ($402m) and the-then record $437.4m weekend of Brand New Day.
+For comparison, the biggest entertainment launch in history was GTA VI in November, with the video game hitting $3.8bn in its first full-day of release.
+Despite the bumper sales, reviews for Doomsday have not been as impressive, with it getting some of the worst in the 39-film history of Marvel Studios.
+The film assembles dozens of superheroes from the previous 38 Marvel Cinematic Universe (MCU) movies, including the X-Men, Fantastic Four and Avengers.
+The star-studded cast includes Sir Ian McKellen, Robert Downey Jr, Chris Evans, Florence Pugh, Chris Hemsworth, Pedro Pascal and Channing Tatum, as well as a posthumous appearance from Sir Patrick Stewart.
+Critics have savaged the film for cramming in masses of characters and plot lines at the expense of quality cinema.
+"Ridiculous plot lurches and borderline gibberish storylines, external," according to the Guardian's, film critic Peter Bradshaw.
+"Thirty-six superheroes in search of a decent plot," said the Times's chief film critic Kevin Maher, who matched the two out of five stars, external offered by Bradshaw.
+Clarisse Loughrey from the Independent, declared that Doomsday "is the worst film in Marvel history, external".
+Adapted from Frank Herbert's 1969 novel, Dune Messiah, Villeneuve's final Dune movie goes back to the sandworm-infested desert planet of Arrakis, 17 years on from the seismic events of the last instalment. Reviews for the Warner Bros. picture are generally mixed, but it has a 77% score on Rotten Tomatoes, external.
+Cinema attendance has dropped off since the Covid-19 pandemic, which also helped speed up a shift to home-streaming options like Netflix and Amazon Prime.
+But the big screen has staged a bit of a comeback this year, with the North American box office takings on track to pass $10bn for the first time since 2019.
+That was helped by blockbuster hits including Toy Story 5, Michael, and The Super Mario Galaxy Movie - which all made more than $1bn each.
+July releases Brand New Day and The Odyssey - British director Christopher Nolan's take on the epic Greek poem - also topped the $1bn mark.
+Indie horror flicks Obsession and Backrooms emerged as surprise successes, bringing in more than $390m each despite their modest budgets.
+Related topics
+- Published1 day ago
+- Published10 December
+- Published9 December`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-20T20:05:13+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9bf/live/a3c98520-fcb1-11f1-be28-a1b0fc90eb15.jpg",
+    readTime: 9,
   },
   {
     id: "anthropic-to-block-claude-from-being-use-23a74462",
@@ -1806,366 +2180,6 @@ Either approach, experts say, could allow the administration to stall disclosure
     publishedAt: "2026-12-19T03:33:24+00:00",
     category: "貿易",
     imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5dc/live/8234cd50-fb50-11f1-a65a-110f865d5ef2.jpg",
-    readTime: 10,
-  },
-  {
-    id: "spirit-just-fell-out-of-my-body-rihanna-e9267275",
-    title: "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-    titleJa: "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-    summaryJa: "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-    bodyOriginal: `'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony
-- Published
-Singer Rihanna has described the moments gunfire hit her Beverly Hills mansion, testifying in court that she was terrified for herself, partner A$AP Rocky and their three kids.
-"My spirit just fell out of my body," Rihanna told a grand jury. "I dropped to the floor. I crawled to the back of the Airstream; [I] was telling Rocky, like, 'We're being shot at.'"
-Hundreds of pages of newly unsealed court records offer the Grammy winner's most detailed account of the March shooting, along with evidence from authorities alleging the suspect used ChatGPT to plan the attack on a belief the singer was part of a "satanic" plot.
-A Florida woman has been charged with attempted murder and pleaded not guilty.
-Prosecutors allege that suspect Ivanna Lisette Ortiz drove to Rihanna's Beverly Hills area mansion on 8 March and opened fire with a semiautomatic rifle before driving away.
-The speech therapist was arrested shortly after the shooting and faces a series of charges, including attempted murder.
-The BBC has contacted Ortiz's lawyers.
-No one was injured in the shooting and no motive has been announced. However, records of the newly released testimony - which was unsealed on Thursday and obtained by the BBC - details that authorities believe Ortiz had contempt for the singer and partially planned the attack using ChatGPT.
-Prosecutor Alexander Bott told the court that Ortiz "developed an obsessive hatred toward Rihanna" and had convinced herself that the famous singer was part of a "Satanic" plot.
-Throughout the testimony, authorities and prosecutors told the court of evidence in the case discovered on her phone, including notes where she allegedly wrote "We have to kill her" and another stating, "I just shot her. I shot her, I shot Rihanna."
-Bott said that Ortiz drove to the gate of Rihanna's home on 8 March and fired 20 rounds toward the house.
-"She wanted to kill Rihanna and didn't care who else died in the process," he said.
-The new documents also detail Ortiz's alleged use of ChatGPT, where authorities say she asked the chatbot for things such as Rihanna's address and where to buy supplies, including bulletproof apparel.
-Los Angeles Police Detective James Ball testified that a transcript of her alleged conversations with the chatbot show it declined to give the singer's address - citing privacy concerns - and did not tell Ortiz to kill Rihanna, instead steering her toward healthier coping strategies.
-Rihanna speaks about 'terrifying' drive-by shooting at her home for first time
-- Published30 November
-In her testimony before a grand jury, the Diamonds and Umbrella singer, real name Robyn Rihanna Fenty, described the moments the gunfire started.
-She said she was in an Airstream trailer with partner, rapper A$AP Rocky, outside their home, while their three young children and her mother were in the main house.
-"I was definitely terrified," she said.
-She said that she heard a series of loud bangs that shook the trailer and then looked outside to see what was happening, seeing "two bullet holes" that pierced the trailer's windshield "level" to where her head had been.
-She testified that she dropped to the ground and crawled to wake A$AP Rocky before rushing outside to check on her children, assuming that by then her security team "is dead already".
-She recounted feeling paralysed, thinking that the attacker was right outside the trailer and her need to immediately get to her young children.
-"The sound - it felt like they had to be right there, and it was kind of stressful in that moment because all I wanted to do was get to my kids, lock them down in the house, furthest part in the back, you know, and I didn't know if I could get out to get to them."
-Ortiz was arrested at a shopping centre about eight miles (13km) away from the house.
-In addition to attempted murder, she faces 10 felony counts of assault with an assault weapon and three felony counts of shooting at an inhabited dwelling or camper.
-If convicted, she faces a maximum penalty of life in prison.
-Rihanna publicly spoke out about the experience in November, saying that she feels "lucky to still be here" and described the experience as "traumatic", revealing that a bullet had narrowly missed her head.
-"It was terrifying because I didn't know how to get to my kids," the singer told an audience in Barbados at an event to celebrate her home country's 60th independence anniversary. "I didn't know if any of my kids were hurt. My daughter was only five months old - she was a newborn."
-Related topics
-- Published11 March`,
-    bodyJa: `'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony
-- Published
-Singer Rihanna has described the moments gunfire hit her Beverly Hills mansion, testifying in court that she was terrified for herself, partner A$AP Rocky and their three kids.
-"My spirit just fell out of my body," Rihanna told a grand jury. "I dropped to the floor. I crawled to the back of the Airstream; [I] was telling Rocky, like, 'We're being shot at.'"
-Hundreds of pages of newly unsealed court records offer the Grammy winner's most detailed account of the March shooting, along with evidence from authorities alleging the suspect used ChatGPT to plan the attack on a belief the singer was part of a "satanic" plot.
-A Florida woman has been charged with attempted murder and pleaded not guilty.
-Prosecutors allege that suspect Ivanna Lisette Ortiz drove to Rihanna's Beverly Hills area mansion on 8 March and opened fire with a semiautomatic rifle before driving away.
-The speech therapist was arrested shortly after the shooting and faces a series of charges, including attempted murder.
-The BBC has contacted Ortiz's lawyers.
-No one was injured in the shooting and no motive has been announced. However, records of the newly released testimony - which was unsealed on Thursday and obtained by the BBC - details that authorities believe Ortiz had contempt for the singer and partially planned the attack using ChatGPT.
-Prosecutor Alexander Bott told the court that Ortiz "developed an obsessive hatred toward Rihanna" and had convinced herself that the famous singer was part of a "Satanic" plot.
-Throughout the testimony, authorities and prosecutors told the court of evidence in the case discovered on her phone, including notes where she allegedly wrote "We have to kill her" and another stating, "I just shot her. I shot her, I shot Rihanna."
-Bott said that Ortiz drove to the gate of Rihanna's home on 8 March and fired 20 rounds toward the house.
-"She wanted to kill Rihanna and didn't care who else died in the process," he said.
-The new documents also detail Ortiz's alleged use of ChatGPT, where authorities say she asked the chatbot for things such as Rihanna's address and where to buy supplies, including bulletproof apparel.
-Los Angeles Police Detective James Ball testified that a transcript of her alleged conversations with the chatbot show it declined to give the singer's address - citing privacy concerns - and did not tell Ortiz to kill Rihanna, instead steering her toward healthier coping strategies.
-Rihanna speaks about 'terrifying' drive-by shooting at her home for first time
-- Published30 November
-In her testimony before a grand jury, the Diamonds and Umbrella singer, real name Robyn Rihanna Fenty, described the moments the gunfire started.
-She said she was in an Airstream trailer with partner, rapper A$AP Rocky, outside their home, while their three young children and her mother were in the main house.
-"I was definitely terrified," she said.
-She said that she heard a series of loud bangs that shook the trailer and then looked outside to see what was happening, seeing "two bullet holes" that pierced the trailer's windshield "level" to where her head had been.
-She testified that she dropped to the ground and crawled to wake A$AP Rocky before rushing outside to check on her children, assuming that by then her security team "is dead already".
-She recounted feeling paralysed, thinking that the attacker was right outside the trailer and her need to immediately get to her young children.
-"The sound - it felt like they had to be right there, and it was kind of stressful in that moment because all I wanted to do was get to my kids, lock them down in the house, furthest part in the back, you know, and I didn't know if I could get out to get to them."
-Ortiz was arrested at a shopping centre about eight miles (13km) away from the house.
-In addition to attempted murder, she faces 10 felony counts of assault with an assault weapon and three felony counts of shooting at an inhabited dwelling or camper.
-If convicted, she faces a maximum penalty of life in prison.
-Rihanna publicly spoke out about the experience in November, saying that she feels "lucky to still be here" and described the experience as "traumatic", revealing that a bullet had narrowly missed her head.
-"It was terrifying because I didn't know how to get to my kids," the singer told an audience in Barbados at an event to celebrate her home country's 60th independence anniversary. "I didn't know if any of my kids were hurt. My daughter was only five months old - she was a newborn."
-Related topics
-- Published11 March`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-19T00:33:50+00:00",
-    category: "貿易",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg",
-    readTime: 10,
-  },
-  {
-    id: "us-soldier-found-guilty-of-wire-fraud-in-bb4497ee",
-    title: "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-    titleJa: "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-    summaryJa: "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-    bodyOriginal: `US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster
-- Published
-A US special forces soldier has been found guilty of wire fraud, but was acquitted of other charges after pocketing more than $400,000 (£304,000) in bets on the ousting of former Venezuelan leader Nicolás Maduro.
-Federal prosecutors accused Gannon Ken Van Dyke, 38, of exploiting information he obtained through his involvement in a January raid on Maduro's compound to place bets on Polymarket, a platform where users trade on outcomes of real-world events.
-He was acquitted on four other charges, including unlawful use of confidential government information for personal gain.
-Van Dyke's lawyers did not dispute that he placed the bets, but argued he used publicly available reporting to make them.
-Van Dyke, who is on leave from the military, had pleaded not guilty to the charges, and took the stand during the New York trial this week to tell the court that he did not believe he acted illegally.
-The wire fraud conviction carries a sentence of up to 20 years in federal prison.
-The jury on Friday acquitted him on charges of unlawful use of confidential information for personal gain; theft of non-public government information; commodities fraud; and engaging in monetary transaction in property derived from specified unlawful activity.
-In a statement, federal prosecutors in New York said the verdict on Friday "makes clear that government employees who misuse sensitive and classified information for personal gain will be held criminally accountable".
-Lawyer Mark Geragos, who represented Van Dyke, said he is "enormous gratified" that the solider was found not guilty on four of the five counts lodged against him.
-"The jury agreed with us both in its verdict and afterward," he said in a statement to the BBC. "When we spoke with the jurors, they said he just made a mistake and expressed their gratitude for his 18 years of dedicated military service."
-The other life of US soldier accused of betting on Maduro's removal
-- Published28 April
-Prosecutors had alleged that Van Dyke, who has served in the US Army since 2008, was involved in the planning and execution of the mission to capture Maduro and his wife, Cilia Flores, on 3 January.
-He was also aboard the US Navy ship to which the Venezuelan leader and his wife were taken following their capture.
-According to charging documents, Van Dyke created a Polymarket account on 26 December 2025.
-Between 27 December 2025 and 2 January 2026, he purchased tens of thousands of dollars' worth of "yes" shares - bets that an event would occur - across several markets related to Maduro's possible removal from power and potential US military action in Venezuela.
-Following the raid, prosecutors said Van Dyke also sold some of his positions, locking in a profit.
-The US government had alleged that Van Dyke misused classified information to place the bets and profit from his advance knowledge of the operation before attempting to cover his digital trail.
-In closing statements, prosecutors alleged that after Van Dyke made the bets, he tried to cover his tracks.
-"The defendant knew what the public didn't," a government prosecutor said. "He did not just have information, he had classified war plans."
-They said Van Dyke closed his Polymarket account after cashing in. Prosecutors said that Van Dyke did not tell his superiors about the trade or ask about the ethics, even after the military issued policies against using prediction markets.
-In a passionate closing pitch to the jury, defense attorney Zach Intrater described Van Dyke as a man who "follows orders" - and did not realize his bets could be construed as illegal.
-He said the US military issued a policy against Polymarket trading in February 2026 - after Van Dyke placed his bets.
-"If they didn't have a policy, how is Gannon to know it's prohibited?" Intrater said.
-Intrater argued that Van Dyke had relied on publicly available information, including media reports on US escalation with Venezuela, and Donald Trump's social media posts to determine bets.
-He refuted the government's claims that Van Dyke tried to cover his tracks, saying that once knowledge of the Maduro capture became public, Van Dyke feared his private information – and his membership in a secretive army division – could become public, and took steps to remove identifying information associated with his accounts.`,
-    bodyJa: `US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster
-- Published
-A US special forces soldier has been found guilty of wire fraud, but was acquitted of other charges after pocketing more than $400,000 (£304,000) in bets on the ousting of former Venezuelan leader Nicolás Maduro.
-Federal prosecutors accused Gannon Ken Van Dyke, 38, of exploiting information he obtained through his involvement in a January raid on Maduro's compound to place bets on Polymarket, a platform where users trade on outcomes of real-world events.
-He was acquitted on four other charges, including unlawful use of confidential government information for personal gain.
-Van Dyke's lawyers did not dispute that he placed the bets, but argued he used publicly available reporting to make them.
-Van Dyke, who is on leave from the military, had pleaded not guilty to the charges, and took the stand during the New York trial this week to tell the court that he did not believe he acted illegally.
-The wire fraud conviction carries a sentence of up to 20 years in federal prison.
-The jury on Friday acquitted him on charges of unlawful use of confidential information for personal gain; theft of non-public government information; commodities fraud; and engaging in monetary transaction in property derived from specified unlawful activity.
-In a statement, federal prosecutors in New York said the verdict on Friday "makes clear that government employees who misuse sensitive and classified information for personal gain will be held criminally accountable".
-Lawyer Mark Geragos, who represented Van Dyke, said he is "enormous gratified" that the solider was found not guilty on four of the five counts lodged against him.
-"The jury agreed with us both in its verdict and afterward," he said in a statement to the BBC. "When we spoke with the jurors, they said he just made a mistake and expressed their gratitude for his 18 years of dedicated military service."
-The other life of US soldier accused of betting on Maduro's removal
-- Published28 April
-Prosecutors had alleged that Van Dyke, who has served in the US Army since 2008, was involved in the planning and execution of the mission to capture Maduro and his wife, Cilia Flores, on 3 January.
-He was also aboard the US Navy ship to which the Venezuelan leader and his wife were taken following their capture.
-According to charging documents, Van Dyke created a Polymarket account on 26 December 2025.
-Between 27 December 2025 and 2 January 2026, he purchased tens of thousands of dollars' worth of "yes" shares - bets that an event would occur - across several markets related to Maduro's possible removal from power and potential US military action in Venezuela.
-Following the raid, prosecutors said Van Dyke also sold some of his positions, locking in a profit.
-The US government had alleged that Van Dyke misused classified information to place the bets and profit from his advance knowledge of the operation before attempting to cover his digital trail.
-In closing statements, prosecutors alleged that after Van Dyke made the bets, he tried to cover his tracks.
-"The defendant knew what the public didn't," a government prosecutor said. "He did not just have information, he had classified war plans."
-They said Van Dyke closed his Polymarket account after cashing in. Prosecutors said that Van Dyke did not tell his superiors about the trade or ask about the ethics, even after the military issued policies against using prediction markets.
-In a passionate closing pitch to the jury, defense attorney Zach Intrater described Van Dyke as a man who "follows orders" - and did not realize his bets could be construed as illegal.
-He said the US military issued a policy against Polymarket trading in February 2026 - after Van Dyke placed his bets.
-"If they didn't have a policy, how is Gannon to know it's prohibited?" Intrater said.
-Intrater argued that Van Dyke had relied on publicly available information, including media reports on US escalation with Venezuela, and Donald Trump's social media posts to determine bets.
-He refuted the government's claims that Van Dyke tried to cover his tracks, saying that once knowledge of the Maduro capture became public, Van Dyke feared his private information – and his membership in a secretive army division – could become public, and took steps to remove identifying information associated with his accounts.`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-19T00:12:39+00:00",
-    category: "貿易",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg",
-    readTime: 10,
-  },
-  {
-    id: "luigi-mangione-sentenced-to-more-than-35-69a1c436",
-    title: "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-    titleJa: "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-    summaryJa: "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-    bodyOriginal: `Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO
-- Published
-Luigi Mangione has been sentenced to more than 35 years in federal prison in the stalking and killing of UnitedHealthcare executive Brian Thompson.
-The sentence in New York ended an emotional day in court, where a judge heard moving testimony from Thompson's family on their heartbreak since his death and a detailed apology from Mangione himself.
-The 28-year-old had pleaded guilty in August to stalking charges in the 2024 killing, which became a flashpoint in the debate about rising healthcare costs in the US.
-"This case is a story of so much suffering", said US District Judge Margaret Garnett as she handed down the sentence.
-In addition to 35 years in prison, Mangione will also receive five years of supervised release and required mental health treatment.
-Government prosecutors, along with members of Thompson's family, had asked for Mangione to be sentenced to life in prison, while his attorneys sought a 25-year sentence.
-The federal sentence will be served concurrently with any other time he is sentenced to, as there is still a state trial pending against him for a number of charges, including murder.
-As the judge handed down her sentence, Mangione had little reaction. He looked ahead at the judge while she gave a 20-minute statement explaining her decision. After the sentence, he turned to his lawyers to discuss.
-Thompson's family issued a statement saying they were "deeply disappointed" by the sentence but hoped the additional state charges would lead to a life sentence. Mangione is set to face a trial in February in that case.
-Prosecutors, meanwhile, said Mangione's sentence serves as a warning to others that "no one can impose their beliefs through violence".
-"Mangione believed that he could murder another human being, a beloved father and dear friend to many, to broadcast a political message," US Attorney Jamie McDonald said in a statement. "Mangione thought he would get away with it. He was wrong."
-Judge Garnett described the case as a story of two people: one "a brilliant young man" who, after experiencing pain, "inexplicably decides to commit an act of deep moral evil".
-The other, she said, was Brian Thompson.
-"He was shot in the back on a Manhattan street, senselessly."
-Throughout the day, the judge had heard hours of statements and testimony from prosecutors, Mangione's attorneys, Thompson's loved ones, as well as from Mangione himself.
-In his speech to the court, Mangione both apologised to Thompson's family and insisted that the US healthcare system needed reform.
-"The narrative that I can be a hero, and Brian Thompson the villain, is completely backwards," Mangione told the court.
-"I am sorry. I am so sorry," he said.
-It was the longest speech Mangione has made since he was arrested in 2024. Mangione had also written a letter ahead of Friday's sentencing in which he apologised to Thompson's family and condemned the praise he has received for the killing.
-Before the sentence, prosecutor Dominic Gentile argued he should serve the rest of his life in prison, detailing the "terroristic" and ideological nature of Mangione's crimes in targeting the healthcare executive to send a message broadly.
-"Two years ago, the defendant decided his personal worldview entitled him to take the life of another human being," Gentile told the court.
-He said Mangione decided murder was an acceptable means of "persuading" others to embrace his cause with the aim that it would "reverberate" well beyond the crime scene.
-"He stripped Brian Thompson of his humanity," he said.
-He argued that if Mangione was upset about the healthcare system, he should have organised others and petitioned lawmakers but "instead he committed his considerable abilities to murder".
-Gentile also argued that since the killing, Mangione has doubled down on his frustrations with the healthcare system.
-But Mangione's defense lawyers argued he was a good person who simply struggled with mental health and physical pain - and who had deep remorse over the killing.
-"He is so much more than the worst thing he's ever done and should have the chance to one day be free," Karen Friedman Agnifilo, one of Mangione's lawyers, told the court.
-She explained that he was born with a back condition, which was made worse by a surfing incident.
-He spent more than a year grappling with excruciating, chronic pain and a subsequent surgery that left him without sensation below the waist, she said, adding that he experienced suicidal thoughts during this time.
-Mangione was in "a state of prolonged despair and his emotional pain was real, and his physical pain was real," she says,
-Ultimately, Mangione made a "misguided act" when he was in crisis, she argued. Still, she added, "Mr. Thompson was a person, not a symbol", and Mangione had no right to take his life.
-Judge Garnett said she disagreed with the government's characterisation that Mangione's actions were "terrorism". Rather, she believes the killing was an "assassination".
-"Assassination for political or ideological reasons" can not be "tolerated or excused", she said.
-Friends and family members of Thompson also appeared before the judge, arguing for a harsh sentence and detailing their love for the executive and the hole his death has left in their lives.
-Thompson's widow, Paulette, played a video showing Thompson reading jokes and laughing hysterically with his two young children, describing her husband as "wickedly funny and smart".
-Through tears she described how her children had to grieve a father whose murder made national headlines. Her family had to endure harassment and threats, while also having their story distorted, she said.
-"Our sons did not lose an executive. They lost a father," she said.
-Thompson's mother also testified, detailing the heartache that Mangione had caused.
-"I hope the thought of a mother's broken heart haunts him for the rest of his life."
-Brian Thompson's brother, Mark, called Mangione "evil" in his statement to the court, adding: "He has changed us all for the worse."
-Mangione also faces murder, weapons and forgery charges in a separate state case that is yet to go to trial.
-A New York judge ruled last week that the state charges against Mangione are distinct enough from the federal charges for a state trial to proceed. It is scheduled for February.
-His lawyers have appealed the state case, arguing that another trial would violate double jeopardy rules that protect against being prosecuted twice for the same crime.
-Related topics
-- Published10 December
-- Published5 December`,
-    bodyJa: `Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO
-- Published
-Luigi Mangione has been sentenced to more than 35 years in federal prison in the stalking and killing of UnitedHealthcare executive Brian Thompson.
-The sentence in New York ended an emotional day in court, where a judge heard moving testimony from Thompson's family on their heartbreak since his death and a detailed apology from Mangione himself.
-The 28-year-old had pleaded guilty in August to stalking charges in the 2024 killing, which became a flashpoint in the debate about rising healthcare costs in the US.
-"This case is a story of so much suffering", said US District Judge Margaret Garnett as she handed down the sentence.
-In addition to 35 years in prison, Mangione will also receive five years of supervised release and required mental health treatment.
-Government prosecutors, along with members of Thompson's family, had asked for Mangione to be sentenced to life in prison, while his attorneys sought a 25-year sentence.
-The federal sentence will be served concurrently with any other time he is sentenced to, as there is still a state trial pending against him for a number of charges, including murder.
-As the judge handed down her sentence, Mangione had little reaction. He looked ahead at the judge while she gave a 20-minute statement explaining her decision. After the sentence, he turned to his lawyers to discuss.
-Thompson's family issued a statement saying they were "deeply disappointed" by the sentence but hoped the additional state charges would lead to a life sentence. Mangione is set to face a trial in February in that case.
-Prosecutors, meanwhile, said Mangione's sentence serves as a warning to others that "no one can impose their beliefs through violence".
-"Mangione believed that he could murder another human being, a beloved father and dear friend to many, to broadcast a political message," US Attorney Jamie McDonald said in a statement. "Mangione thought he would get away with it. He was wrong."
-Judge Garnett described the case as a story of two people: one "a brilliant young man" who, after experiencing pain, "inexplicably decides to commit an act of deep moral evil".
-The other, she said, was Brian Thompson.
-"He was shot in the back on a Manhattan street, senselessly."
-Throughout the day, the judge had heard hours of statements and testimony from prosecutors, Mangione's attorneys, Thompson's loved ones, as well as from Mangione himself.
-In his speech to the court, Mangione both apologised to Thompson's family and insisted that the US healthcare system needed reform.
-"The narrative that I can be a hero, and Brian Thompson the villain, is completely backwards," Mangione told the court.
-"I am sorry. I am so sorry," he said.
-It was the longest speech Mangione has made since he was arrested in 2024. Mangione had also written a letter ahead of Friday's sentencing in which he apologised to Thompson's family and condemned the praise he has received for the killing.
-Before the sentence, prosecutor Dominic Gentile argued he should serve the rest of his life in prison, detailing the "terroristic" and ideological nature of Mangione's crimes in targeting the healthcare executive to send a message broadly.
-"Two years ago, the defendant decided his personal worldview entitled him to take the life of another human being," Gentile told the court.
-He said Mangione decided murder was an acceptable means of "persuading" others to embrace his cause with the aim that it would "reverberate" well beyond the crime scene.
-"He stripped Brian Thompson of his humanity," he said.
-He argued that if Mangione was upset about the healthcare system, he should have organised others and petitioned lawmakers but "instead he committed his considerable abilities to murder".
-Gentile also argued that since the killing, Mangione has doubled down on his frustrations with the healthcare system.
-But Mangione's defense lawyers argued he was a good person who simply struggled with mental health and physical pain - and who had deep remorse over the killing.
-"He is so much more than the worst thing he's ever done and should have the chance to one day be free," Karen Friedman Agnifilo, one of Mangione's lawyers, told the court.
-She explained that he was born with a back condition, which was made worse by a surfing incident.
-He spent more than a year grappling with excruciating, chronic pain and a subsequent surgery that left him without sensation below the waist, she said, adding that he experienced suicidal thoughts during this time.
-Mangione was in "a state of prolonged despair and his emotional pain was real, and his physical pain was real," she says,
-Ultimately, Mangione made a "misguided act" when he was in crisis, she argued. Still, she added, "Mr. Thompson was a person, not a symbol", and Mangione had no right to take his life.
-Judge Garnett said she disagreed with the government's characterisation that Mangione's actions were "terrorism". Rather, she believes the killing was an "assassination".
-"Assassination for political or ideological reasons" can not be "tolerated or excused", she said.
-Friends and family members of Thompson also appeared before the judge, arguing for a harsh sentence and detailing their love for the executive and the hole his death has left in their lives.
-Thompson's widow, Paulette, played a video showing Thompson reading jokes and laughing hysterically with his two young children, describing her husband as "wickedly funny and smart".
-Through tears she described how her children had to grieve a father whose murder made national headlines. Her family had to endure harassment and threats, while also having their story distorted, she said.
-"Our sons did not lose an executive. They lost a father," she said.
-Thompson's mother also testified, detailing the heartache that Mangione had caused.
-"I hope the thought of a mother's broken heart haunts him for the rest of his life."
-Brian Thompson's brother, Mark, called Mangione "evil" in his statement to the court, adding: "He has changed us all for the worse."
-Mangione also faces murder, weapons and forgery charges in a separate state case that is yet to go to trial.
-A New York judge ruled last week that the state charges against Mangione are distinct enough from the federal charges for a state trial to proceed. It is scheduled for February.
-His lawyers have appealed the state case, arguing that another trial would violate double jeopardy rules that protect against being prosecuted twice for the same crime.
-Related topics
-- Published10 December
-- Published5 December`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-18T23:54:54+00:00",
-    category: "貿易",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
-    readTime: 10,
-  },
-  {
-    id: "this-keeps-me-awake-at-night-could-rogu-5f6db799",
-    title: "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-    titleJa: "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-    summaryJa: "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
-    bodyOriginal: `“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”`,
-    bodyJa: `“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”`,
-    source: "MarketWatch",
-    sourceUrl: "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    publishedAt: "2026-12-18T23:32:00+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.mktw.net/im-45418197",
-    readTime: 2,
-  },
-  {
-    id: "why-cybersecurity-stocks-are-a-contra-ai-ff544fa0",
-    title: "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-    titleJa: "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-    summaryJa: "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
-    bodyOriginal: `“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.`,
-    bodyJa: `“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.`,
-    source: "MarketWatch",
-    sourceUrl: "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-    publishedAt: "2026-12-18T22:01:00+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.mktw.net/im-771629",
-    readTime: 2,
-  },
-  {
-    id: "how-nvidia-s-stock-faded-from-the-market-46521652",
-    title: "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
-    titleJa: "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
-    summaryJa: "Nvidia’s stock performance ranks second-to-last in a major chip index for the year.",
-    bodyOriginal: `Nvidia’s stock performance ranks second-to-last in a major chip index for the year.`,
-    bodyJa: `Nvidia’s stock performance ranks second-to-last in a major chip index for the year.`,
-    source: "MarketWatch",
-    sourceUrl: "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
-    publishedAt: "2026-12-18T21:47:00+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.mktw.net/im-54768770",
-    readTime: 2,
-  },
-  {
-    id: "ukraine-strikes-russian-bridge-to-crimea-448d21b9",
-    title: "Ukraine strikes Russian bridge to Crimea, Russia says",
-    titleJa: "Ukraine strikes Russian bridge to Crimea, Russia says",
-    summaryJa: "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-    bodyOriginal: `Ukraine strikes Russian bridge to Crimea, Russia says
-- Published
-Ukraine has attacked a key bridge connecting Russia to occupied Crimea, the Russian-installed head of the region has said.
-Sergei Aksyonov said train services had been halted after the overnight strikes on the Crimean Bridge, though Russia's transport ministry said these had now resumed. It said the bridge had been attacked by "enemy drones".
-Russia's Deputy Prime Minister Marat Khusnullin said "no critical damage was caused". No injuries have been reported.
-It comes a month after Ukraine destroyed a road section and one of the two arches of the 19km-long (12 miles) structure opened by President Vladimir Putin to great fanfare in 2018 - four years after Russia's annexation of the peninsula.
-"We conducted an inspection; yes, there are risks, but we think that the bridge will function," Khusnullin told Russia's state-run media.
-Putin's spokesman Dmitry Peskov earlier said repair works after the latest attack would be completed as soon as possible.
-He said alternative routes for supplies, including fuel and essential goods, would be used.
-The Ukrainian authorities have said nothing, not even that the attack took place. This could indicate that this latest operation has not been as successful as they hoped.
-It will not stop them trying again, as demolishing the bridge remains a strategic objective for Kyiv.
-Cutting off Russian access to Crimea would represent a major victory and prove - to the Kremlin and the White House - that far from losing the war, Ukraine still has powerful cards to play.
-Since the previous attacks, Russia has increasingly used a land route to Crimea via partially occupied south-eastern Ukrainian regions of Donetsk and Zaporizhzhia - despite Ukrainian drone and missile attacks on Russian truck convoys.
-In recent months, Kyiv has repeatedly targeted the bridge, which has become a vital route for Russia to move troops, fuel and weapons between Crimea and southern Ukraine.
-It has long been a target for Ukraine, with major attacks in 2022 and 2023 causing serious damage but leaving both the road and train spans of the bridge intact.
-Last month's Ukrainian drone and missile attack took place over two days, with drones first striking the bridge at night on 16 November and culminating in the collapse of a major section of the road bridge on 17 November.
-Putin immediately pledged to retaliate, while his spokesman Peskov said the bridge would be "rebuilt, and it will be even better than before".
-Renewed targeting of the bridge comes a week before three brief ceasefires between Russia and Ukraine are due to come into effect over Christmas and New Year.
-In a separate development on Friday, an emergency power outage occurred across Crimea due to a "technical failure in the main power grid outside our region", Russia's state-run Tass news agency cited local energy company Krymenergo as saying.
-Two Moscow-installed governors of the partially occupied Kherson and Zaporizhzhia regions of southern Ukraine also reported outages.
-It was not immediately clear how many people were being affected by the blackouts.
-Russia launched a full-scale invasion of Ukraine in February 2022, and Moscow currently controls about 20% of Ukrainian territory, including Crimea.
-Also on Friday, Romanian officials said three merchant ships were hit by drones in the country's territorial waters in the western Black Sea, close to the border with Ukraine.
-It was not immediately clear if there were any casualties and who carried out the attacks, which bring the total to 18 cargo ships struck in the past 10 weeks in the region.
-The shipping route down the Romanian and Bulgarian coast is an important lifeline for Ukraine grain and other harvest exports - after Russian bombing crippled Ukraine's main port of Odesa.
-Kyiv has repeatedly accused Moscow of attacking cargo ships in the region, while Russia has said it is targeting vessels delivering weapons and dual-use cargo to Ukrainian ports.
-The Kremlin has rejected calls by European nations and the US for a naval ceasefire in the Black Sea, also blaming Ukraine for attacking Russian merchant ships there.`,
-    bodyJa: `Ukraine strikes Russian bridge to Crimea, Russia says
-- Published
-Ukraine has attacked a key bridge connecting Russia to occupied Crimea, the Russian-installed head of the region has said.
-Sergei Aksyonov said train services had been halted after the overnight strikes on the Crimean Bridge, though Russia's transport ministry said these had now resumed. It said the bridge had been attacked by "enemy drones".
-Russia's Deputy Prime Minister Marat Khusnullin said "no critical damage was caused". No injuries have been reported.
-It comes a month after Ukraine destroyed a road section and one of the two arches of the 19km-long (12 miles) structure opened by President Vladimir Putin to great fanfare in 2018 - four years after Russia's annexation of the peninsula.
-"We conducted an inspection; yes, there are risks, but we think that the bridge will function," Khusnullin told Russia's state-run media.
-Putin's spokesman Dmitry Peskov earlier said repair works after the latest attack would be completed as soon as possible.
-He said alternative routes for supplies, including fuel and essential goods, would be used.
-The Ukrainian authorities have said nothing, not even that the attack took place. This could indicate that this latest operation has not been as successful as they hoped.
-It will not stop them trying again, as demolishing the bridge remains a strategic objective for Kyiv.
-Cutting off Russian access to Crimea would represent a major victory and prove - to the Kremlin and the White House - that far from losing the war, Ukraine still has powerful cards to play.
-Since the previous attacks, Russia has increasingly used a land route to Crimea via partially occupied south-eastern Ukrainian regions of Donetsk and Zaporizhzhia - despite Ukrainian drone and missile attacks on Russian truck convoys.
-In recent months, Kyiv has repeatedly targeted the bridge, which has become a vital route for Russia to move troops, fuel and weapons between Crimea and southern Ukraine.
-It has long been a target for Ukraine, with major attacks in 2022 and 2023 causing serious damage but leaving both the road and train spans of the bridge intact.
-Last month's Ukrainian drone and missile attack took place over two days, with drones first striking the bridge at night on 16 November and culminating in the collapse of a major section of the road bridge on 17 November.
-Putin immediately pledged to retaliate, while his spokesman Peskov said the bridge would be "rebuilt, and it will be even better than before".
-Renewed targeting of the bridge comes a week before three brief ceasefires between Russia and Ukraine are due to come into effect over Christmas and New Year.
-In a separate development on Friday, an emergency power outage occurred across Crimea due to a "technical failure in the main power grid outside our region", Russia's state-run Tass news agency cited local energy company Krymenergo as saying.
-Two Moscow-installed governors of the partially occupied Kherson and Zaporizhzhia regions of southern Ukraine also reported outages.
-It was not immediately clear how many people were being affected by the blackouts.
-Russia launched a full-scale invasion of Ukraine in February 2022, and Moscow currently controls about 20% of Ukrainian territory, including Crimea.
-Also on Friday, Romanian officials said three merchant ships were hit by drones in the country's territorial waters in the western Black Sea, close to the border with Ukraine.
-It was not immediately clear if there were any casualties and who carried out the attacks, which bring the total to 18 cargo ships struck in the past 10 weeks in the region.
-The shipping route down the Romanian and Bulgarian coast is an important lifeline for Ukraine grain and other harvest exports - after Russian bombing crippled Ukraine's main port of Odesa.
-Kyiv has repeatedly accused Moscow of attacking cargo ships in the region, while Russia has said it is targeting vessels delivering weapons and dual-use cargo to Ukrainian ports.
-The Kremlin has rejected calls by European nations and the US for a naval ceasefire in the Black Sea, also blaming Ukraine for attacking Russian merchant ships there.`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-18T21:45:15+00:00",
-    category: "エネルギー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
     readTime: 10,
   },
 ];
