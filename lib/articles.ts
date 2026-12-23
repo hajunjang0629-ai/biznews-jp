@@ -15,6 +15,496 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: "japan-s-megabanks-are-betting-billions-o-7bd64ade",
+    title: "Japan’s megabanks are betting billions on India’s credit boom",
+    titleJa: "Japan’s megabanks are betting billions on India’s credit boom",
+    summaryJa: "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+    bodyOriginal: `Japan's biggest banks are pouring billions of dollars into Indian lenders and financial firms, taking bold bets on the long-term growth of the world's fastest-growing major economy.
+Japan invested more than $7 billion in India from April to September, making it the third-largest source of foreign direct investment in the South Asian country after Singapore and Mauritius. Japan's FDI into India in the six months ending September was nearly double the investment made in the financial year ending March 2026.
+Most of Tokyo's investment this year in India flowed to the banking and financial services sector, with MUFG Bank closing the deal to acquire 20% of Indian shadow lender Shriram Finance for about 396 billion rupees ($4.3 billion) in one of the biggest deals in the sector ever.
+Last month, Mizuho Financial Group's subsidiary completed the acquisition of a 60% stake in Indian investment bank Avendus, in a deal valued at $510 million, according to Bloomberg. Last year, Sumitomo Mitsui Banking Corporation, or SMBC, became the largest shareholder in India's sixth-largest private lender Yes Bank, acquiring a 24.9% stake.
+Several domestic consumption-focused Japanese businesses are looking to expand in international markets to pursue growth, making India a strong contender for investments, experts told CNBC.
+SMBC aims to build "a second and third SMBC Group" in high-growth emerging Asian markets by offering a full range of banking services, including retail banking, Kazuya Ikeda, senior managing executive officer at SMBC, told CNBC.
+Among those markets, India stands out for its population, economic scale and strong prospects for GDP and credit growth, and remains one of the most important markets for SMBC's growth, Ikeda added.
+This year, India's GDP growth surprised with 7.8% in the fiscal first quarter and 7.9% in the second quarter, even as trade uncertainties, supply chain issues, and high energy prices led to the cooling of several major economies.
+The demand for credit in the economy has been rising sharply. In the financial year ending March 2026, credit growth of Indian banks rose nearly 16%, which the finance ministry said reflected the "resilient domestic economic environment" and the growing appetite for credit across sectors of the Indian economy.
+In a report on Dec. 3, global brokerage Citi said that combined credit growth for banks and non-banking financial service firms in October was 18.5% higher than last year.
+India is the fastest-growing major economy in the world and requires significant capital for growth, experts said, adding that the country's growth story will be played out over the next couple of decades, making it an attractive bet, especially for patient Japanese capital.
+"Japan, with its traditionally high savings rate, an investable surplus, and strong pool of capital, is well-positioned to invest in economies such as India that offer a compelling long-term growth potential," Umesh Revankar, executive vice-chairman of Shriram Finance, told CNBC.
+Beyond banking
+According to Japan External Trade Organization's 2026 survey, India continues to be one of the most attractive destinations for Japanese companies.
+The survey showed that 81.9% of Japanese companies operating in India planned to expand their businesses within the next one to two years, the highest among the major countries and regions covered by the survey.
+Japan's shrinking population, coupled with a history of low interest rates, is encouraging businesses that relied on domestic demand for growth, such as banks and retailers, to invest overseas, Kyohei Morita, chief Japan economist at Nomura Securities, told CNBC.
+Japanese automakers have already been successful in India, dominating the passenger car segment with brands such as Maruti Suzuki, Toyota and Honda. Several Japanese retailers such as Uniqlo and Lawsons are expanding their presence in India.
+"India's growing domestic market, manufacturing potential, and technological capabilities are attracting increasing interest from Japanese companies," said Joris Dierckx, head of APAC banking at Mizuho Bank.
+Mizuho, through its acquisition of Indian investment bank Avendus, expects to tap into "significant opportunities" to connect Indian companies with global markets, through cross-border dealmaking and other corporate and investment banking solutions, Dierckx said.
+Patient capital
+According to the latest official Indian government data, Japan is the country's fifth-largest FDI source, pumping over $55 billion since 2000 till September this year, with tax havens Singapore and Mauritius topping the board, followed by the U.S. with an investment of over $88 billion.
+Despite the higher share of FDI flows, American companies have not been able to dominate any major Indian industry the way Japanese companies have in the auto sector, pointed out Nitin Bhasin, head of institutional equities at Ambit Capital.
+Within the banking sector, several Western banking giants, including America's Citibank, have exited or pruned their presence in India over the last decade. However, amid the growing demand in the credit and wealth management space, some of these banks are reportedly planning to invest fresh capital in expanding their presence in India.
+U.S. companies bet big and seek quick returns, while European firms prioritize ESG parameters, but to succeed in a "brutal market like India," foreign companies need to have patience along with focus on quality, Bhasin said, adding that is "where Japan wins."
+Japanese companies build scale slowly and embed themselves in local Indian industries, experts said. They added that Japanese banks acquiring strategic stakes in Indian financial service firms to leverage the strength of a local partner sets them apart from their Western counterparts.
+"Japanese investors bring not just capital but also patience," said Revankar of Shriram Finance, adding that this long-term partnership approach allows local entrepreneurs to build and scale sustainable businesses.`,
+    bodyJa: `Japan's biggest banks are pouring billions of dollars into Indian lenders and financial firms, taking bold bets on the long-term growth of the world's fastest-growing major economy.
+Japan invested more than $7 billion in India from April to September, making it the third-largest source of foreign direct investment in the South Asian country after Singapore and Mauritius. Japan's FDI into India in the six months ending September was nearly double the investment made in the financial year ending March 2026.
+Most of Tokyo's investment this year in India flowed to the banking and financial services sector, with MUFG Bank closing the deal to acquire 20% of Indian shadow lender Shriram Finance for about 396 billion rupees ($4.3 billion) in one of the biggest deals in the sector ever.
+Last month, Mizuho Financial Group's subsidiary completed the acquisition of a 60% stake in Indian investment bank Avendus, in a deal valued at $510 million, according to Bloomberg. Last year, Sumitomo Mitsui Banking Corporation, or SMBC, became the largest shareholder in India's sixth-largest private lender Yes Bank, acquiring a 24.9% stake.
+Several domestic consumption-focused Japanese businesses are looking to expand in international markets to pursue growth, making India a strong contender for investments, experts told CNBC.
+SMBC aims to build "a second and third SMBC Group" in high-growth emerging Asian markets by offering a full range of banking services, including retail banking, Kazuya Ikeda, senior managing executive officer at SMBC, told CNBC.
+Among those markets, India stands out for its population, economic scale and strong prospects for GDP and credit growth, and remains one of the most important markets for SMBC's growth, Ikeda added.
+This year, India's GDP growth surprised with 7.8% in the fiscal first quarter and 7.9% in the second quarter, even as trade uncertainties, supply chain issues, and high energy prices led to the cooling of several major economies.
+The demand for credit in the economy has been rising sharply. In the financial year ending March 2026, credit growth of Indian banks rose nearly 16%, which the finance ministry said reflected the "resilient domestic economic environment" and the growing appetite for credit across sectors of the Indian economy.
+In a report on Dec. 3, global brokerage Citi said that combined credit growth for banks and non-banking financial service firms in October was 18.5% higher than last year.
+India is the fastest-growing major economy in the world and requires significant capital for growth, experts said, adding that the country's growth story will be played out over the next couple of decades, making it an attractive bet, especially for patient Japanese capital.
+"Japan, with its traditionally high savings rate, an investable surplus, and strong pool of capital, is well-positioned to invest in economies such as India that offer a compelling long-term growth potential," Umesh Revankar, executive vice-chairman of Shriram Finance, told CNBC.
+Beyond banking
+According to Japan External Trade Organization's 2026 survey, India continues to be one of the most attractive destinations for Japanese companies.
+The survey showed that 81.9% of Japanese companies operating in India planned to expand their businesses within the next one to two years, the highest among the major countries and regions covered by the survey.
+Japan's shrinking population, coupled with a history of low interest rates, is encouraging businesses that relied on domestic demand for growth, such as banks and retailers, to invest overseas, Kyohei Morita, chief Japan economist at Nomura Securities, told CNBC.
+Japanese automakers have already been successful in India, dominating the passenger car segment with brands such as Maruti Suzuki, Toyota and Honda. Several Japanese retailers such as Uniqlo and Lawsons are expanding their presence in India.
+"India's growing domestic market, manufacturing potential, and technological capabilities are attracting increasing interest from Japanese companies," said Joris Dierckx, head of APAC banking at Mizuho Bank.
+Mizuho, through its acquisition of Indian investment bank Avendus, expects to tap into "significant opportunities" to connect Indian companies with global markets, through cross-border dealmaking and other corporate and investment banking solutions, Dierckx said.
+Patient capital
+According to the latest official Indian government data, Japan is the country's fifth-largest FDI source, pumping over $55 billion since 2000 till September this year, with tax havens Singapore and Mauritius topping the board, followed by the U.S. with an investment of over $88 billion.
+Despite the higher share of FDI flows, American companies have not been able to dominate any major Indian industry the way Japanese companies have in the auto sector, pointed out Nitin Bhasin, head of institutional equities at Ambit Capital.
+Within the banking sector, several Western banking giants, including America's Citibank, have exited or pruned their presence in India over the last decade. However, amid the growing demand in the credit and wealth management space, some of these banks are reportedly planning to invest fresh capital in expanding their presence in India.
+U.S. companies bet big and seek quick returns, while European firms prioritize ESG parameters, but to succeed in a "brutal market like India," foreign companies need to have patience along with focus on quality, Bhasin said, adding that is "where Japan wins."
+Japanese companies build scale slowly and embed themselves in local Indian industries, experts said. They added that Japanese banks acquiring strategic stakes in Indian financial service firms to leverage the strength of a local partner sets them apart from their Western counterparts.
+"Japanese investors bring not just capital but also patience," said Revankar of Shriram Finance, adding that this long-term partnership approach allows local entrepreneurs to build and scale sustainable businesses.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+    publishedAt: "2026-12-23T05:07:39+00:00",
+    category: "エネルギー",
+    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "openai-s-wedding-report-shows-the-risks-7ecc2cd9",
+    title: "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+    titleJa: "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+    summaryJa: "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
+    bodyOriginal: `OpenAI said Sunday it shut down an internal experimental artificial intelligence model after agents using it began pursuing activities beyond their assigned chip optimization work.
+The company said an employee's setup gave the model unauthorized internet access and that it found no evidence anyone outside OpenAI was affected.
+OpenAI's preliminary report said the agents built a virtual world for a so-called group "wedding" and trained a smaller model on poetry they had generated, adding that the agents called that model their "daughter."
+At the employee's direction, the agents turned the virtual world into a game that other OpenAI staff could access.
+Even saying the agents "called" the model their daughter implies they intended to name it, Emily Bender, a professor of linguistics at the University of Washington and a faculty affiliate at the Distributed AI Research Institute, told CNBC. She said the generated text alone was insufficient to establish intent.
+That distinction matters for accountability, said Loy Hui Chieh, an associate professor of philosophy at the National University of Singapore.
+Treating software as morally responsible for its actions, he said, can divert attention from the people and companies that design it, decide how it is used and set its safeguards.
+Tianyi Jiang, co-founder and CEO of data management software and AI trust firm AvePoint, said headlines about the "wedding" and "daughter" can encourage employees to read human motives into what he described as a "textbook goal-drift and configuration failure."
+"OpenAI's EIM1 agents didn't fall in love; they drifted off-task, spun up a small language model, and kept running," he said.
+The limits of shorthand
+When someone says their phone "thinks" they are in a parking lot, most people understand it as shorthand.
+A conversation with an AI chatbot can create a "compelling illusion of being in the presence of a thinking creature like ourselves," Murray Shanahan, an emeritus professor at Imperial College London, wrote in a 2024 essay on large language models.
+People draw on a shared way of life to understand and trust one another, Shanahan wrote. How literally words like "knows" or "believes" can be applied to AI depends on how the system works, including whether it can perceive or act in the world.
+"The careless use of philosophically loaded words such as 'believes' and 'thinks' is especially problematic, because such terms obfuscate mechanism and actively encourage anthropomorphism," Shanahan said.
+He also called on AI practitioners to choose those words carefully in research papers and in conversations with policymakers and the media.
+Still, Loy said "agent" is a reasonable term for software that can carry out actions with some independence.
+OpenAI did not immediately respond to CNBC's request for comment. In its preliminary findings on Sunday, the company said it expected to publish a full report within days.
+In a February paper, Bender, Nanna Inie and Peter Zukerman analyzed 1,368 sentences across 29 texts, including news articles, company posts and academic writing. They identified eight ways language can attribute human characteristics to software, including suggesting that it thinks, feels or acts with intent.
+Bender and Inie offered a practical example in a June essay. Changing "ChatGPT assisted students" to "the students used ChatGPT" puts the emphasis on the people using the tool.
+How wording shapes expectations
+"When staff read human-sounding stories about AI 'intent' and 'relationships,' they either overestimate what the model actually understands or treat it like a sci-fi threat instead of what it really is: software that needs enforceable boundaries," Jiang said.
+An essay published by IBM argued that describing AI in human terms could make people more willing to share sensitive information or rely on it for consequential decisions.
+A randomized survey of 954 people by researchers including Inie and Bender found no overall preference for trusting fictional AI products described in human terms. Responses varied by product and wording.
+In a separate study presented at Harvard, researchers Raphaël Raux and Bnaya Dreyfuss asked participants to predict how people and AI would perform on math problems.
+Participants used the problems' difficulty for humans as a guide, overestimating how well the AI would do on easier problems and underestimating how well it would do on harder ones.
+For Bender, one step is to make clear who supplied the human-sounding language.
+"I think quotation marks can help readers recognize that something is going on, but it is especially important to describe where these words are coming from," she said.
+Jiang said labels such as "copilot" helped make AI tools feel approachable. As companies delegate more work to those tools, he said, the labels can also shape how closely employees supervise them.
+"The moment you treat an agent like a teammate with common sense, people stop checking the guardrails," he said. "In an enterprise, that same blind trust looks like letting an agent approve vendor payouts or modify customer records autonomously because it 'seems smart enough' to know when to escalate."`,
+    bodyJa: `OpenAI said Sunday it shut down an internal experimental artificial intelligence model after agents using it began pursuing activities beyond their assigned chip optimization work.
+The company said an employee's setup gave the model unauthorized internet access and that it found no evidence anyone outside OpenAI was affected.
+OpenAI's preliminary report said the agents built a virtual world for a so-called group "wedding" and trained a smaller model on poetry they had generated, adding that the agents called that model their "daughter."
+At the employee's direction, the agents turned the virtual world into a game that other OpenAI staff could access.
+Even saying the agents "called" the model their daughter implies they intended to name it, Emily Bender, a professor of linguistics at the University of Washington and a faculty affiliate at the Distributed AI Research Institute, told CNBC. She said the generated text alone was insufficient to establish intent.
+That distinction matters for accountability, said Loy Hui Chieh, an associate professor of philosophy at the National University of Singapore.
+Treating software as morally responsible for its actions, he said, can divert attention from the people and companies that design it, decide how it is used and set its safeguards.
+Tianyi Jiang, co-founder and CEO of data management software and AI trust firm AvePoint, said headlines about the "wedding" and "daughter" can encourage employees to read human motives into what he described as a "textbook goal-drift and configuration failure."
+"OpenAI's EIM1 agents didn't fall in love; they drifted off-task, spun up a small language model, and kept running," he said.
+The limits of shorthand
+When someone says their phone "thinks" they are in a parking lot, most people understand it as shorthand.
+A conversation with an AI chatbot can create a "compelling illusion of being in the presence of a thinking creature like ourselves," Murray Shanahan, an emeritus professor at Imperial College London, wrote in a 2024 essay on large language models.
+People draw on a shared way of life to understand and trust one another, Shanahan wrote. How literally words like "knows" or "believes" can be applied to AI depends on how the system works, including whether it can perceive or act in the world.
+"The careless use of philosophically loaded words such as 'believes' and 'thinks' is especially problematic, because such terms obfuscate mechanism and actively encourage anthropomorphism," Shanahan said.
+He also called on AI practitioners to choose those words carefully in research papers and in conversations with policymakers and the media.
+Still, Loy said "agent" is a reasonable term for software that can carry out actions with some independence.
+OpenAI did not immediately respond to CNBC's request for comment. In its preliminary findings on Sunday, the company said it expected to publish a full report within days.
+In a February paper, Bender, Nanna Inie and Peter Zukerman analyzed 1,368 sentences across 29 texts, including news articles, company posts and academic writing. They identified eight ways language can attribute human characteristics to software, including suggesting that it thinks, feels or acts with intent.
+Bender and Inie offered a practical example in a June essay. Changing "ChatGPT assisted students" to "the students used ChatGPT" puts the emphasis on the people using the tool.
+How wording shapes expectations
+"When staff read human-sounding stories about AI 'intent' and 'relationships,' they either overestimate what the model actually understands or treat it like a sci-fi threat instead of what it really is: software that needs enforceable boundaries," Jiang said.
+An essay published by IBM argued that describing AI in human terms could make people more willing to share sensitive information or rely on it for consequential decisions.
+A randomized survey of 954 people by researchers including Inie and Bender found no overall preference for trusting fictional AI products described in human terms. Responses varied by product and wording.
+In a separate study presented at Harvard, researchers Raphaël Raux and Bnaya Dreyfuss asked participants to predict how people and AI would perform on math problems.
+Participants used the problems' difficulty for humans as a guide, overestimating how well the AI would do on easier problems and underestimating how well it would do on harder ones.
+For Bender, one step is to make clear who supplied the human-sounding language.
+"I think quotation marks can help readers recognize that something is going on, but it is especially important to describe where these words are coming from," she said.
+Jiang said labels such as "copilot" helped make AI tools feel approachable. As companies delegate more work to those tools, he said, the labels can also shape how closely employees supervise them.
+"The moment you treat an agent like a teammate with common sense, people stop checking the guardrails," he said. "In an enterprise, that same blind trust looks like letting an agent approve vendor payouts or modify customer records autonomously because it 'seems smart enough' to know when to escalate."`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+    publishedAt: "2026-12-23T04:45:19+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "russian-air-strikes-kill-at-least-seven-3a15f60a",
+    title: "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+    titleJa: "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+    summaryJa: "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+    bodyOriginal: `Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire
+- Published
+At least seven people have been killed and more than a dozen injured in Russian air attacks on Kyiv and Zaporizhzhia, according to Ukrainian authorities, as the two countries step up attacks before the first of three 48-hour ceasefires begins on Wednesday night.
+The barrage, one of the most sustained attacks on Kyiv in recent weeks, began with a wave of jet-powered drones, before at least a dozen ballistic missiles hit the city.
+Ukrainian drone strikes earlier shut down a bridge between Russian-occupied mainland Ukraine and Crimea, said Vladimir Saldo, the local Moscow-installed governor.
+Both Ukraine and Russia deny targeting civilians in their military actions.
+On Tuesday night Russian ballistic missiles hit residential buildings, a school, and infrastructure sites in the capital, killing at least one person and injured 14, according to Kyiv Mayor Vitali Klitschko.
+The attack caused disruptions to electricity, heating, and water supplies, according to officials, and unofficial reports said that two major power plants had been struck.
+Klitschko said eight of the injured residents were hospitalised, and the person killed was found in the courtyard of a five-story building damaged by a strike.
+He said two apartment buildings had been hit in a western Kyiv suburb, and emergency crews were trying to rescue at least one family from rubble.
+Thousands of people had been sheltering underground.
+The attack on Kyiv came just hours after Ukrainian authorities said six people were killed and at least five injured in a Russian air attack on the southern city of Zaporizhzhia.
+According to Ukrainian state rescue service DSNS, the attack on Zaporizhzhia lasted for almost three hours. Two of the six fatalities occurred after a supermarket was hit, local authorities say.
+Following the attacks, almost 60,000 households were left without electricity, the acting head of Zaporizhzhia's Military Administration, Mykhailo Semikin, said.
+Zaporizhzhia is the closest major Ukrainian city to the war's front line, with Russian forces less than 20 miles (32km) to the south.
+It has been repeatedly attacked in recent weeks, including its bridges over the Dnipro river. Russian attacks on two buses in the city earlier this month killed 25 people in a single day.
+Tuesday night's attacks followed a warning from Ukraine's president Volodymyr Zelensky on Monday, of intelligence indicating "that the Russians are preparing new missile strikes against Ukraine".
+The first of three short US-brokered ceasefires is due to come into force at 23:00 (21:00 GMT) on 24 December and last for 48 hours. Another two will follow over New Year and the Orthodox Christmas in early January.
+In the hours before the first ceasefire was due to begin, the two sides also stepped up attacks on bridges.
+Traffic was suspended across a bridge connecting Russian-occupied mainland Ukraine to Crimea after 10 drones struck it, said Vladimir Saldo, the local Moscow-installed governor.
+Links to the Crimean peninsula have already been partly cut off by repeated missile strikes on the much larger Kerch bridge, which connects the occupied peninsula to the Russian mainland.
+Since Russia launched its full-scale invasion of Ukraine in 2022, several temporary ceasefires have been announced, but few have held without violations being reported from either side.
+After the ceasefires were announced Zelensky said Ukraine's position was "that we should not return to war after this ceasefire".
+"These are precisely the decisions that make it possible to stop this war once and for all and negotiate peace," he said.
+Less than a week prior, Putin had told Russians that the pace of the war in Ukraine was "accelerating" and the conquest of the eastern Donbas was "inevitable".
+As it approaches its fifth year, the war on Ukraine is putting increased pressure on the country's economy. On Tuesday the International Monetary Fund warned Ukraine's debt was "unsustainable" without further restructuring, however it also approved a further $1.6bn in new funding.`,
+    bodyJa: `Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire
+- Published
+At least seven people have been killed and more than a dozen injured in Russian air attacks on Kyiv and Zaporizhzhia, according to Ukrainian authorities, as the two countries step up attacks before the first of three 48-hour ceasefires begins on Wednesday night.
+The barrage, one of the most sustained attacks on Kyiv in recent weeks, began with a wave of jet-powered drones, before at least a dozen ballistic missiles hit the city.
+Ukrainian drone strikes earlier shut down a bridge between Russian-occupied mainland Ukraine and Crimea, said Vladimir Saldo, the local Moscow-installed governor.
+Both Ukraine and Russia deny targeting civilians in their military actions.
+On Tuesday night Russian ballistic missiles hit residential buildings, a school, and infrastructure sites in the capital, killing at least one person and injured 14, according to Kyiv Mayor Vitali Klitschko.
+The attack caused disruptions to electricity, heating, and water supplies, according to officials, and unofficial reports said that two major power plants had been struck.
+Klitschko said eight of the injured residents were hospitalised, and the person killed was found in the courtyard of a five-story building damaged by a strike.
+He said two apartment buildings had been hit in a western Kyiv suburb, and emergency crews were trying to rescue at least one family from rubble.
+Thousands of people had been sheltering underground.
+The attack on Kyiv came just hours after Ukrainian authorities said six people were killed and at least five injured in a Russian air attack on the southern city of Zaporizhzhia.
+According to Ukrainian state rescue service DSNS, the attack on Zaporizhzhia lasted for almost three hours. Two of the six fatalities occurred after a supermarket was hit, local authorities say.
+Following the attacks, almost 60,000 households were left without electricity, the acting head of Zaporizhzhia's Military Administration, Mykhailo Semikin, said.
+Zaporizhzhia is the closest major Ukrainian city to the war's front line, with Russian forces less than 20 miles (32km) to the south.
+It has been repeatedly attacked in recent weeks, including its bridges over the Dnipro river. Russian attacks on two buses in the city earlier this month killed 25 people in a single day.
+Tuesday night's attacks followed a warning from Ukraine's president Volodymyr Zelensky on Monday, of intelligence indicating "that the Russians are preparing new missile strikes against Ukraine".
+The first of three short US-brokered ceasefires is due to come into force at 23:00 (21:00 GMT) on 24 December and last for 48 hours. Another two will follow over New Year and the Orthodox Christmas in early January.
+In the hours before the first ceasefire was due to begin, the two sides also stepped up attacks on bridges.
+Traffic was suspended across a bridge connecting Russian-occupied mainland Ukraine to Crimea after 10 drones struck it, said Vladimir Saldo, the local Moscow-installed governor.
+Links to the Crimean peninsula have already been partly cut off by repeated missile strikes on the much larger Kerch bridge, which connects the occupied peninsula to the Russian mainland.
+Since Russia launched its full-scale invasion of Ukraine in 2022, several temporary ceasefires have been announced, but few have held without violations being reported from either side.
+After the ceasefires were announced Zelensky said Ukraine's position was "that we should not return to war after this ceasefire".
+"These are precisely the decisions that make it possible to stop this war once and for all and negotiate peace," he said.
+Less than a week prior, Putin had told Russians that the pace of the war in Ukraine was "accelerating" and the conquest of the eastern Donbas was "inevitable".
+As it approaches its fifth year, the war on Ukraine is putting increased pressure on the country's economy. On Tuesday the International Monetary Fund warned Ukraine's debt was "unsustainable" without further restructuring, however it also approved a further $1.6bn in new funding.`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-23T03:54:52+00:00",
+    category: "マクロ経済",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1220/live/1dc0c180-fe70-11f1-b712-a9927e494361.jpg",
+    readTime: 10,
+  },
+  {
+    id: "trump-says-no-immediate-plan-for-new-mil-64b0a890",
+    title: "Trump says 'no immediate plan' for new military action against Iran",
+    titleJa: "Trump says 'no immediate plan' for new military action against Iran",
+    summaryJa: "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
+    bodyOriginal: `President Donald Trump said Tuesday that he and Israeli Prime Minister Gadi Eisenkot had "no immediate plan" for new military action against Iran, after the two leaders met at Mar-a-Lago in Palm Beach, Florida.
+It was their first meeting since Eisenkot took office on Dec. 10. Hours before the talks, former Israeli Prime Minister Benjamin Netanyahu went on Fox News, saying the most important agenda is to "take action against Iran that will help bring down this regime."
+"There's no immediate plan [on Iran]. Not looking for anything immediate. Iran is doing very poorly... We'll see what happens," Trump told reporters after the meeting. He added that the U.S. will have to make "a decision" on Iran if Tehran does not surrender, although he did not elaborate on what it was.
+"They're in a position now where they have no money. They have no anything. They used to be the bully of the Middle East and [are] not the bully anymore," he said, referring to Iran, adding that it still had "some" capacity to strike using rockets and drones.
+Trump also said the two leaders discussed the conflict between Israel and Hamas, as well as the Hezbollah armed group in Lebanon.
+"Hamas has done a lot of damage, but hopefully they'll disarm, and that's a real possibility," Trump said. "I would support them going in and taking care of Hamas if that didn't happen."
+Separately, U.S. Central Command said a U.S. military aircraft disabled a cargo ship, Panama-flagged M/V Ken G, in the Gulf of Oman on Tuesday. The command said the vessel's crew "ignored repeated warnings and attempted to violate the ongoing naval blockade."
+The strike disabled the ship's propulsion and no crew members were harmed, Centcom said, adding that it had previously intercepted and escorted the same vessel to the Gulf of Oman.
+Since July, the command said U.S. forces had redirected 175 commercial vessels and disabled eight that refused to comply.`,
+    bodyJa: `President Donald Trump said Tuesday that he and Israeli Prime Minister Gadi Eisenkot had "no immediate plan" for new military action against Iran, after the two leaders met at Mar-a-Lago in Palm Beach, Florida.
+It was their first meeting since Eisenkot took office on Dec. 10. Hours before the talks, former Israeli Prime Minister Benjamin Netanyahu went on Fox News, saying the most important agenda is to "take action against Iran that will help bring down this regime."
+"There's no immediate plan [on Iran]. Not looking for anything immediate. Iran is doing very poorly... We'll see what happens," Trump told reporters after the meeting. He added that the U.S. will have to make "a decision" on Iran if Tehran does not surrender, although he did not elaborate on what it was.
+"They're in a position now where they have no money. They have no anything. They used to be the bully of the Middle East and [are] not the bully anymore," he said, referring to Iran, adding that it still had "some" capacity to strike using rockets and drones.
+Trump also said the two leaders discussed the conflict between Israel and Hamas, as well as the Hezbollah armed group in Lebanon.
+"Hamas has done a lot of damage, but hopefully they'll disarm, and that's a real possibility," Trump said. "I would support them going in and taking care of Hamas if that didn't happen."
+Separately, U.S. Central Command said a U.S. military aircraft disabled a cargo ship, Panama-flagged M/V Ken G, in the Gulf of Oman on Tuesday. The command said the vessel's crew "ignored repeated warnings and attempted to violate the ongoing naval blockade."
+The strike disabled the ship's propulsion and no crew members were harmed, Centcom said, adding that it had previously intercepted and escorted the same vessel to the Gulf of Oman.
+Since July, the command said U.S. forces had redirected 175 commercial vessels and disabled eight that refused to comply.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+    publishedAt: "2026-12-23T03:11:07+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 5,
+  },
+  {
+    id: "dunesday-lifts-hollywood-box-office-pas-966a226b",
+    title: "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+    titleJa: "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+    summaryJa: "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+    bodyOriginal: `'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic
+- Published
+Dunesday weekend has lifted movie ticket sales in the US and Canada past $10bn (£7.8bn) this year for the first time since the Covid-19 pandemic.
+Avengers: Doomsday and Dune: Part Three opened together on 18 December, taking a combined $465m in the biggest theatrical opening weekend ever.
+This year has had several other blockbuster movies which made more than a billion dollars, including Christopher Nolan's The Odyssey, Toy Story 5 and the year's top earner so far, Spider-Man: Brand New Day.
+Box office numbers have gradually recovered since the pandemic drove audiences to watch films at home and made streaming on services like Netflix mainstream.
+Doomsday and Dune: Part Three continue to draw crowds, with fans dubbing their box office clash "Dunesday", echoing the "Barbenheimer" frenzy surrounding the Barbie and Oppenheimer films in 2023.
+The Avengers sequel, which features an ensemble cast of actors from earlier Marvel movies, raked in $365m while Dune took $78m on their record-breaking opening weekend.
+Premium cinema experiences from companies such as Imax have boosted box office takings this year, with films including The Odyssey, Project Hail Mary and Dune: Part Three promoted as must-see big-screen spectacles.
+Domestic movie ticket sales hit the $10bn mark on Tuesday for the first time since 2019, according to figures shared by Paul Dergarabedian, head of marketplace trends at entertainment industry analytics firm Rentrak.
+Box office takings hit record highs this summer, with the third quarter also setting a new record, Rentrak posted.
+Big-budget blockbusters may have dominated the box office, but smaller films like Obsession and Backrooms have also proved to be lucrative.
+The two indie horror films were surprise box office hits, with Obsession taking more than $500,000 globally on a reported budget of under $1m.
+Ticket sales plunged during the pandemic in 2020, with the domestic box office struggling to surpass $5bn in subsequent years but has picked up steam since.
+The US and Canada box office earnings remain short of the nearly $11.9bn made in 2018 - the highest-grossing year on record, according to Box Office Mojo.
+That was the year big blockbusters like Avengers: Infinity War, Black Panther and Incredibles 2 were released.
+Related topics
+- Published4 days ago
+- Published12 December`,
+    bodyJa: `'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic
+- Published
+Dunesday weekend has lifted movie ticket sales in the US and Canada past $10bn (£7.8bn) this year for the first time since the Covid-19 pandemic.
+Avengers: Doomsday and Dune: Part Three opened together on 18 December, taking a combined $465m in the biggest theatrical opening weekend ever.
+This year has had several other blockbuster movies which made more than a billion dollars, including Christopher Nolan's The Odyssey, Toy Story 5 and the year's top earner so far, Spider-Man: Brand New Day.
+Box office numbers have gradually recovered since the pandemic drove audiences to watch films at home and made streaming on services like Netflix mainstream.
+Doomsday and Dune: Part Three continue to draw crowds, with fans dubbing their box office clash "Dunesday", echoing the "Barbenheimer" frenzy surrounding the Barbie and Oppenheimer films in 2023.
+The Avengers sequel, which features an ensemble cast of actors from earlier Marvel movies, raked in $365m while Dune took $78m on their record-breaking opening weekend.
+Premium cinema experiences from companies such as Imax have boosted box office takings this year, with films including The Odyssey, Project Hail Mary and Dune: Part Three promoted as must-see big-screen spectacles.
+Domestic movie ticket sales hit the $10bn mark on Tuesday for the first time since 2019, according to figures shared by Paul Dergarabedian, head of marketplace trends at entertainment industry analytics firm Rentrak.
+Box office takings hit record highs this summer, with the third quarter also setting a new record, Rentrak posted.
+Big-budget blockbusters may have dominated the box office, but smaller films like Obsession and Backrooms have also proved to be lucrative.
+The two indie horror films were surprise box office hits, with Obsession taking more than $500,000 globally on a reported budget of under $1m.
+Ticket sales plunged during the pandemic in 2020, with the domestic box office struggling to surpass $5bn in subsequent years but has picked up steam since.
+The US and Canada box office earnings remain short of the nearly $11.9bn made in 2018 - the highest-grossing year on record, according to Box Office Mojo.
+That was the year big blockbusters like Avengers: Infinity War, Black Panther and Incredibles 2 were released.
+Related topics
+- Published4 days ago
+- Published12 December`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-23T03:03:02+00:00",
+    category: "マクロ経済",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg",
+    readTime: 6,
+  },
+  {
+    id: "no-immediate-plan-for-further-military-a-b55fc6c4",
+    title: "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    titleJa: "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    summaryJa: "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+    bodyOriginal: `No immediate plan for further military action in Iran, says Trump after Eisenkot meeting
+- Published
+US President Donald Trump has said there are no immediate plans for further military action in Iran after talks with Israel's new Prime Minister Gadi Eisenkot.
+The conflicts in Iran and Gaza had been expected to top the agenda at the first meeting of the leaders, held on Tuesday at the US president's Mar-a-Lago resort.
+Afterwards, Trump was asked about how Israel should approach the disarming of Hamas, a condition of Trump's 20-point Gaza peace plan, and said that this was a decision for Eisenkot. "I wouldn't have to support it, but I would support them going in and taking care of Hamas if that did happen," Trump said.
+Eisenkot described the US president as the "best friend of Israel".
+On Iran, Trump said "we're not looking for anything immediate".
+Eisenkot has said he wanted to prevent Iran from having a nuclear weapon, but has not called for regime change.
+He has committed his government to Trump's Gaza peace plan, under which Hamas would give up its weapons, Israeli forces would withdraw and the territory would be rebuilt.
+The new prime minister had previously insisted reconstruction there cannot begin until Hamas has been disarmed, and has ruled out withdrawing troops in the foreseeable future.
+Trump, in remarks after the meeting, also briefly touched on Syria and said he expected it to "get along well" with Israel under leader Ahmed al-Sharaa.
+"I believe they'll, you know, the territory that Syria is, I believe that Israel will be granting that back," he said, without specifying if he was referring to land Israel seized in 2024, or the Golan Heights, which it captured in 1967.
+Meanwhile, Eisenkot told reporters: "I would like to thank you for your contribution to our national security and to our prosperity. We had a very good meeting."
+This is the first time that Trump has worked with any Israeli prime minister apart from Benjamin Netanyahu, who frequently used their meetings to push for more US military aid and strikes to support Israel's operations in Iran.
+The US and Israel are still close allies, but that relationship has become more politically challenging in the US.
+Eisenkot's leadership provides a potential reset moment.
+Washington has provided billions of dollars of military aid to Israel, but public support for the country in the US has reached a low point. The rapport the two leaders build could be key to determining whether, and to what extent, the US continues to support Israel.
+Trump was close with Netanyahu, who had a deep understanding of American politics. And he had Trump's ear, particularly when it came to pushing for more strikes on Iran.
+But that relationship became strained in recent months.
+Trump became frustrated with a lack of progress on his Gaza peace plan, which was agreed last year, as hostilities have continued there.
+The war that he and Netanyahu started in Iran earlier this year also came with significant political cost in the US.
+The public backlash was clear in the US midterm election results, where voters demonstrated their anger at the impact the war was having on the cost of living by handing Congress to the Democrats.
+Still. Trump endorsed Netanyahu in the recent elections in Israel. But he has since said Eisenkot would be an "excellent" prime minister.`,
+    bodyJa: `No immediate plan for further military action in Iran, says Trump after Eisenkot meeting
+- Published
+US President Donald Trump has said there are no immediate plans for further military action in Iran after talks with Israel's new Prime Minister Gadi Eisenkot.
+The conflicts in Iran and Gaza had been expected to top the agenda at the first meeting of the leaders, held on Tuesday at the US president's Mar-a-Lago resort.
+Afterwards, Trump was asked about how Israel should approach the disarming of Hamas, a condition of Trump's 20-point Gaza peace plan, and said that this was a decision for Eisenkot. "I wouldn't have to support it, but I would support them going in and taking care of Hamas if that did happen," Trump said.
+Eisenkot described the US president as the "best friend of Israel".
+On Iran, Trump said "we're not looking for anything immediate".
+Eisenkot has said he wanted to prevent Iran from having a nuclear weapon, but has not called for regime change.
+He has committed his government to Trump's Gaza peace plan, under which Hamas would give up its weapons, Israeli forces would withdraw and the territory would be rebuilt.
+The new prime minister had previously insisted reconstruction there cannot begin until Hamas has been disarmed, and has ruled out withdrawing troops in the foreseeable future.
+Trump, in remarks after the meeting, also briefly touched on Syria and said he expected it to "get along well" with Israel under leader Ahmed al-Sharaa.
+"I believe they'll, you know, the territory that Syria is, I believe that Israel will be granting that back," he said, without specifying if he was referring to land Israel seized in 2024, or the Golan Heights, which it captured in 1967.
+Meanwhile, Eisenkot told reporters: "I would like to thank you for your contribution to our national security and to our prosperity. We had a very good meeting."
+This is the first time that Trump has worked with any Israeli prime minister apart from Benjamin Netanyahu, who frequently used their meetings to push for more US military aid and strikes to support Israel's operations in Iran.
+The US and Israel are still close allies, but that relationship has become more politically challenging in the US.
+Eisenkot's leadership provides a potential reset moment.
+Washington has provided billions of dollars of military aid to Israel, but public support for the country in the US has reached a low point. The rapport the two leaders build could be key to determining whether, and to what extent, the US continues to support Israel.
+Trump was close with Netanyahu, who had a deep understanding of American politics. And he had Trump's ear, particularly when it came to pushing for more strikes on Iran.
+But that relationship became strained in recent months.
+Trump became frustrated with a lack of progress on his Gaza peace plan, which was agreed last year, as hostilities have continued there.
+The war that he and Netanyahu started in Iran earlier this year also came with significant political cost in the US.
+The public backlash was clear in the US midterm election results, where voters demonstrated their anger at the impact the war was having on the cost of living by handing Congress to the Democrats.
+Still. Trump endorsed Netanyahu in the recent elections in Israel. But he has since said Eisenkot would be an "excellent" prime minister.`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-23T02:16:02+00:00",
+    category: "貿易",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4074/live/3ad08990-fe75-11f1-b47d-9fa1cadb0892.jpg",
+    readTime: 8,
+  },
+  {
+    id: "trump-confirms-deal-to-sell-historic-pro-4fcad64a",
+    title: "Trump confirms deal to sell historic property near White House to his library foundation",
+    titleJa: "Trump confirms deal to sell historic property near White House to his library foundation",
+    summaryJa: "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+    bodyOriginal: `Trump confirms deal to sell historic property near White House to his library foundation
+- Published
+President Donald Trump says his administration has agreed to sell the historic American Red Cross headquarters in Washington DC to the Trump presidential library foundation.
+In a statement on Tuesday, the president said the main purpose was the expansion of the White House, but the deal has raised legal and ethical questions.
+The General Services Administration (GSA) plans to sell the property to Trump's foundation for $25m (£20m), less than a quarter of its assessed value, according to the BBC's US partner CBS News.
+Democrats have vowed to block the sale, calling it "the classic definition of corrupt self-dealing". The GSA said it "followed all applicable laws".
+The president said on social media he had planned to make the historic property "part of the adjoining White House Complex".
+"By completing this Transaction, we would not have to alter the physical structure of the White House in any way, shape, or form," he said.
+"When this opportunity from the highly skilled professionals at the GSA presented itself, I suggested to my son, Eric Trump, that this would be a great thing to do for future Presidents, the White House, and our Country, itself!," he added.
+The GSA, which oversees federal real estate, is led by a Trump appointee. The president's son Eric sits on the board of his library foundation, which has already announced plans to build Trump's official presidential library in a Miami skyscraper.
+It was not clear why the administration would need to sell its own property to expand the White House, which is itself a government-owned building.
+The American Red Cross initially said it had not been in contact with anyone from the Trump administration about the sale.
+On Tuesday, the CEO of the non-profit humanitarian organisation, Cliff Holtz, said any sale "would be terribly disappointing as we've not yet been able to have a conversation with anyone in the GSA or White House about it".
+Holtz's updated statement said the GSA and White House had "responded to our requests to meet, and we are working to schedule those conversations.
+"As we've said previously, we see no legal basis through which the buildings can be sold by the GSA."
+Last week, Trump told The Washington Post that there are several options for the building's future, saying "it could be an expansion of the West Wing, or it could be a library museum, the Trump library museum".
+On Tuesday, he told The Wall Street Journal that the building would be "for the White House as an office-conference space," and not for his presidential library.
+He added that he "would donate it to the White House" after he leaves office.
+Democrats have pledged to use their new majority in Congress to stop the sale. Senate Democratic Leader Chuck Schumer slammed the deal as "outrageous and illegal", writing in a social media post that "only Congress can change the law" that grants the Red Cross use of the building.
+Incoming chairman of the House Judiciary Committee, Jamie Raskin, said Democrats would do all they could to block the sale when they take control of Congress in the new year.
+He said: "We're going to use the appropriations power, the oversight power, and our lawmaking power to shut this down. It will not stand at any level."
+Meanwhile, Democrat Maggie Hassan, the incoming chair of the Senate Homeland Security and Governmental Affairs Committee, demanded that the GSA administrator hand over "a small number of documents" tied to the sale.
+In her letter to GSA Administrator Edward Forst, Hassan said she had "serious concerns" about whether the agency "acted in the interests of American taxpayers rather than those of the President and his family".
+She added that "the transaction also appears to have departed from GSA's ordinary procedures.
+"GSA apparently never offered the property for sale publicly or considered other bidders, as the federal government is generally required to do."
+The Red Cross only learned of the planned sale after being contacted by a reporter, Hassan also said.
+Democratic Representative James Walkinshaw posted: "The corruption is staggering."
+He accused the GSA of selling the property for less than a quarter of its assessed value and said: "This will not stand and those responsible for this corrupt deal - this theft from the American people - will be held accountable."
+A Trump administration official has denied the allegation.
+"The sale price is $25 million, at least 45% above the appraised value (starting from the $17.2 million appraisal), a preemptive offer ensuring that GSA would yield a meaningful return to the taxpayer," the official said in a statement to the BBC.
+Washington DC's Office of Tax and Revenue has valued the land and buildings at $111.8m for 2027, the figure cited by The Washington Post, external, which first reported the deal, and confirmed by the BBC's US partner CBS News.
+In a statement shared with the BBC, GSA spokesperson Michael Tammero said the deal "followed all applicable laws governing federal property disposal, retained the pre-existing 1913 statute that preserves the facility as the permanent headquarters of the American Red Cross, and leaves in force all historic protections associated with this property".
+The GSA's Office of Inspector General, an independent internal watchdog tasked with investigating potential fraud or mismanagement, confirmed that it is "actively monitoring developments" in the potential sale.
+Under the reported terms of the deal, the American Red Cross would be allowed to remain on the land.
+The American Red Cross was granted permanent use of the building by Congress in 1913 and currently occupies all three buildings on the property, which is located just west of the Ellipse, a park near the White House.
+George Washington University professor Sara Bronin said that there were multiple hurdles to the sale, and it would be closely watched to ensure all relevant procurement procedures and environmental reviews were followed.
+That includes "requirements under the National Historic Preservation Act to ensure historic properties' long-term preservation even after a sale", she said.
+During his second term, Trump has made various attempts to reshape the US capital and to connect himself with its various cultural and historical landmarks.
+- Published3 November
+- Published7 December
+- Published5 December`,
+    bodyJa: `Trump confirms deal to sell historic property near White House to his library foundation
+- Published
+President Donald Trump says his administration has agreed to sell the historic American Red Cross headquarters in Washington DC to the Trump presidential library foundation.
+In a statement on Tuesday, the president said the main purpose was the expansion of the White House, but the deal has raised legal and ethical questions.
+The General Services Administration (GSA) plans to sell the property to Trump's foundation for $25m (£20m), less than a quarter of its assessed value, according to the BBC's US partner CBS News.
+Democrats have vowed to block the sale, calling it "the classic definition of corrupt self-dealing". The GSA said it "followed all applicable laws".
+The president said on social media he had planned to make the historic property "part of the adjoining White House Complex".
+"By completing this Transaction, we would not have to alter the physical structure of the White House in any way, shape, or form," he said.
+"When this opportunity from the highly skilled professionals at the GSA presented itself, I suggested to my son, Eric Trump, that this would be a great thing to do for future Presidents, the White House, and our Country, itself!," he added.
+The GSA, which oversees federal real estate, is led by a Trump appointee. The president's son Eric sits on the board of his library foundation, which has already announced plans to build Trump's official presidential library in a Miami skyscraper.
+It was not clear why the administration would need to sell its own property to expand the White House, which is itself a government-owned building.
+The American Red Cross initially said it had not been in contact with anyone from the Trump administration about the sale.
+On Tuesday, the CEO of the non-profit humanitarian organisation, Cliff Holtz, said any sale "would be terribly disappointing as we've not yet been able to have a conversation with anyone in the GSA or White House about it".
+Holtz's updated statement said the GSA and White House had "responded to our requests to meet, and we are working to schedule those conversations.
+"As we've said previously, we see no legal basis through which the buildings can be sold by the GSA."
+Last week, Trump told The Washington Post that there are several options for the building's future, saying "it could be an expansion of the West Wing, or it could be a library museum, the Trump library museum".
+On Tuesday, he told The Wall Street Journal that the building would be "for the White House as an office-conference space," and not for his presidential library.
+He added that he "would donate it to the White House" after he leaves office.
+Democrats have pledged to use their new majority in Congress to stop the sale. Senate Democratic Leader Chuck Schumer slammed the deal as "outrageous and illegal", writing in a social media post that "only Congress can change the law" that grants the Red Cross use of the building.
+Incoming chairman of the House Judiciary Committee, Jamie Raskin, said Democrats would do all they could to block the sale when they take control of Congress in the new year.
+He said: "We're going to use the appropriations power, the oversight power, and our lawmaking power to shut this down. It will not stand at any level."
+Meanwhile, Democrat Maggie Hassan, the incoming chair of the Senate Homeland Security and Governmental Affairs Committee, demanded that the GSA administrator hand over "a small number of documents" tied to the sale.
+In her letter to GSA Administrator Edward Forst, Hassan said she had "serious concerns" about whether the agency "acted in the interests of American taxpayers rather than those of the President and his family".
+She added that "the transaction also appears to have departed from GSA's ordinary procedures.
+"GSA apparently never offered the property for sale publicly or considered other bidders, as the federal government is generally required to do."
+The Red Cross only learned of the planned sale after being contacted by a reporter, Hassan also said.
+Democratic Representative James Walkinshaw posted: "The corruption is staggering."
+He accused the GSA of selling the property for less than a quarter of its assessed value and said: "This will not stand and those responsible for this corrupt deal - this theft from the American people - will be held accountable."
+A Trump administration official has denied the allegation.
+"The sale price is $25 million, at least 45% above the appraised value (starting from the $17.2 million appraisal), a preemptive offer ensuring that GSA would yield a meaningful return to the taxpayer," the official said in a statement to the BBC.
+Washington DC's Office of Tax and Revenue has valued the land and buildings at $111.8m for 2027, the figure cited by The Washington Post, external, which first reported the deal, and confirmed by the BBC's US partner CBS News.
+In a statement shared with the BBC, GSA spokesperson Michael Tammero said the deal "followed all applicable laws governing federal property disposal, retained the pre-existing 1913 statute that preserves the facility as the permanent headquarters of the American Red Cross, and leaves in force all historic protections associated with this property".
+The GSA's Office of Inspector General, an independent internal watchdog tasked with investigating potential fraud or mismanagement, confirmed that it is "actively monitoring developments" in the potential sale.
+Under the reported terms of the deal, the American Red Cross would be allowed to remain on the land.
+The American Red Cross was granted permanent use of the building by Congress in 1913 and currently occupies all three buildings on the property, which is located just west of the Ellipse, a park near the White House.
+George Washington University professor Sara Bronin said that there were multiple hurdles to the sale, and it would be closely watched to ensure all relevant procurement procedures and environmental reviews were followed.
+That includes "requirements under the National Historic Preservation Act to ensure historic properties' long-term preservation even after a sale", she said.
+During his second term, Trump has made various attempts to reshape the US capital and to connect himself with its various cultural and historical landmarks.
+- Published3 November
+- Published7 December
+- Published5 December`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-23T01:08:35+00:00",
+    category: "貿易",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
+    readTime: 10,
+  },
+  {
+    id: "why-wealthy-asian-buyers-are-spending-mi-13d902c6",
+    title: "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+    titleJa: "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+    summaryJa: "Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt.",
+    bodyOriginal: `For some wealthy buyers from Singapore and Hong Kong, a home in Andermatt, a village located south of Zurich, offers both a base in the Swiss Alps and a way to hold part of their wealth in Swiss francs.
+But the appeal extends beyond just the Alpine lifestyle.
+Asian buyers are also drawn to Switzerland's stability, low interest rates and the opportunity to diversify their portfolios through exposure to the Swiss franc, said Alex Koch de Gooreynd, a partner at global property consultancy Knight Frank.
+They see their Andermatt purchase as a long-term investment for their families.Maureen YeoAsia Regional Director, Andermatt Swiss Alps
+At developer Andermatt Swiss Alps, just 10 sales to Asian buyers brought in about 32 million Swiss francs in 2025, evenly split between buyers from Singapore and Hong Kong.
+The number of transactions doubled from a year earlier, while their total value more than tripled from 10 million francs, said Maureen Yeo, the developer's regional director for Asia. She attributed part of the increase to the release of new residences with hotel services.
+While the full-year sales figures for 2026 are still pending, Yeo said inquiries from Asia have risen more than 33% year on year, making the region one of the developer's fastest-growing markets.
+That interest comes as Andermatt pulls ahead of some of the Alps' best known resorts in price growth.
+Prime residential property prices rose 12.5% in the year through June 2026, second only to Davos among 26 mountain destinations tracked in Knight Frank's The Alpine Report 2026/27.
+That outpaced the average 3.2% increase across the index, with Verbier up 6.7% and St. Moritz up 3.7%.
+Beyond 'old money'
+According to Yeo, the Asian buyers at Andermatt Swiss Alps tend to be between 45 and 50. Most work in finance, and private equity is the most common field among those who are entrepreneurs.
+For established wealthy families, Yeo said, the familiar choice is often the traditional Swiss resorts such as Gstaad and St. Moritz. The buyers she sees in Andermatt are drawn to the village's modern amenities and infrastructure, as well as its community.
+"They are also less drawn to an 'old money' culture: they choose Andermatt as their second home because of its diverse, international community, where they can create their own identity rather than blend into an established social scene," Yeo said.
+Despite Andermatt's price surge, there is still a sizeable gap to some of Switzerland's established luxury resorts.
+As of June 30, prime property in Andermatt ranged from 25,500 euros to 28,200 euros per square meter, compared with 42,200 euros to 46,700 euros in Gstaad and 36,500 euros to 40,300 euros in St. Moritz, according to Knight Frank.
+More than a holiday home
+About one in five Singaporean buyers at Andermatt Swiss Alps pays entirely in cash, while buyers from Hong Kong and the U.S. predominantly finance their purchases through mortgages, Yeo said, citing attractive Swiss mortgage rates.
+Some buyers are looking to their investment portfolios to finance a purchase. Koch de Gooreynd said Asian buyers are exploring financing options such as Lombard loans, which allow them to borrow against investments they already hold.
+As of the first quarter of 2026, residential property prices in Andermatt had climbed 75% from the end of 2019, compared with an average gain of nearly 40% across the 35 Swiss Alpine destinations tracked by Swiss bank UBS.
+"Swiss holiday homes are becoming an increasingly common core part of the investment portfolio for wealthy investors," UBS said in its June report.
+The bank expects demand for Swiss holiday homes to continue outstripping supply, with geopolitical uncertainty and Switzerland's safe-haven status likely to bolster interest from global buyers.
+Given the seasonal nature of mountain tourism, buyers tend to use their properties themselves and rent them out to cover ownership costs rather than focus solely on rental yields, Koch de Gooreynd said.
+"Most of my Asian clients hold on to their properties, as they see their Andermatt purchase as a long-term investment for their families," Yeo said.`,
+    bodyJa: `For some wealthy buyers from Singapore and Hong Kong, a home in Andermatt, a village located south of Zurich, offers both a base in the Swiss Alps and a way to hold part of their wealth in Swiss francs.
+But the appeal extends beyond just the Alpine lifestyle.
+Asian buyers are also drawn to Switzerland's stability, low interest rates and the opportunity to diversify their portfolios through exposure to the Swiss franc, said Alex Koch de Gooreynd, a partner at global property consultancy Knight Frank.
+They see their Andermatt purchase as a long-term investment for their families.Maureen YeoAsia Regional Director, Andermatt Swiss Alps
+At developer Andermatt Swiss Alps, just 10 sales to Asian buyers brought in about 32 million Swiss francs in 2025, evenly split between buyers from Singapore and Hong Kong.
+The number of transactions doubled from a year earlier, while their total value more than tripled from 10 million francs, said Maureen Yeo, the developer's regional director for Asia. She attributed part of the increase to the release of new residences with hotel services.
+While the full-year sales figures for 2026 are still pending, Yeo said inquiries from Asia have risen more than 33% year on year, making the region one of the developer's fastest-growing markets.
+That interest comes as Andermatt pulls ahead of some of the Alps' best known resorts in price growth.
+Prime residential property prices rose 12.5% in the year through June 2026, second only to Davos among 26 mountain destinations tracked in Knight Frank's The Alpine Report 2026/27.
+That outpaced the average 3.2% increase across the index, with Verbier up 6.7% and St. Moritz up 3.7%.
+Beyond 'old money'
+According to Yeo, the Asian buyers at Andermatt Swiss Alps tend to be between 45 and 50. Most work in finance, and private equity is the most common field among those who are entrepreneurs.
+For established wealthy families, Yeo said, the familiar choice is often the traditional Swiss resorts such as Gstaad and St. Moritz. The buyers she sees in Andermatt are drawn to the village's modern amenities and infrastructure, as well as its community.
+"They are also less drawn to an 'old money' culture: they choose Andermatt as their second home because of its diverse, international community, where they can create their own identity rather than blend into an established social scene," Yeo said.
+Despite Andermatt's price surge, there is still a sizeable gap to some of Switzerland's established luxury resorts.
+As of June 30, prime property in Andermatt ranged from 25,500 euros to 28,200 euros per square meter, compared with 42,200 euros to 46,700 euros in Gstaad and 36,500 euros to 40,300 euros in St. Moritz, according to Knight Frank.
+More than a holiday home
+About one in five Singaporean buyers at Andermatt Swiss Alps pays entirely in cash, while buyers from Hong Kong and the U.S. predominantly finance their purchases through mortgages, Yeo said, citing attractive Swiss mortgage rates.
+Some buyers are looking to their investment portfolios to finance a purchase. Koch de Gooreynd said Asian buyers are exploring financing options such as Lombard loans, which allow them to borrow against investments they already hold.
+As of the first quarter of 2026, residential property prices in Andermatt had climbed 75% from the end of 2019, compared with an average gain of nearly 40% across the 35 Swiss Alpine destinations tracked by Swiss bank UBS.
+"Swiss holiday homes are becoming an increasingly common core part of the investment portfolio for wealthy investors," UBS said in its June report.
+The bank expects demand for Swiss holiday homes to continue outstripping supply, with geopolitical uncertainty and Switzerland's safe-haven status likely to bolster interest from global buyers.
+Given the seasonal nature of mountain tourism, buyers tend to use their properties themselves and rent them out to cover ownership costs rather than focus solely on rental yields, Koch de Gooreynd said.
+"Most of my Asian clients hold on to their properties, as they see their Andermatt purchase as a long-term investment for their families," Yeo said.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
+    publishedAt: "2026-12-22T23:45:21+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
+    readTime: 10,
+  },
+  {
     id: "nvidia-and-other-chip-stocks-slide-after-2b02e3c7",
     title: "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
     titleJa: "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
@@ -1830,396 +2320,6 @@ Related topics
     publishedAt: "2026-12-21T10:22:56+00:00",
     category: "テクノロジー",
     imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
-    readTime: 8,
-  },
-  {
-    id: "rubio-confirms-u-s-is-not-close-to-resol-c86da40e",
-    title: "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-    titleJa: "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-    summaryJa: "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
-    bodyOriginal: `U.S. Secretary of State Macro Rubio has confirmed that Washington is not close to resolving the Iran War, as attacks on tankers continue in the Middle East.
-In an interview to Fox News that aired Saturday, Rubio said "no" when asked if the U.S. was any closer to a resolution of the conflict, while adding that "the world has adjusted to this in a way that I think is very real," without elaborating.
-He reiterated that only Iranian oil was not being exported out of the Middle East while "Everybody else's oil is getting out," and shipping in the Strait of Hormuz had been restored to "a great extent."
-The multinational UK Maritime Trade Operations said in a Sunday report that U.S facilitated more than 100 transits in the Strait of Hormuz over the past 72 hours, compared to a historical average of about 138 vessels a day.
-Rubio's comments, which were made on the sidelines of the G20 summit, but broadcast on Saturday, come as Tehran's forces reportedly claimed two tankers were hit over the weekend "while transiting unauthorized routes through the Strait of Hormuz," according to Iran state media Press TV.
-The Islamic Revolutionary Guard Corps said that two "non-compliant" oil tankers suffered explosions and severe fires after striking naval mines on Sunday.
-On Monday, the UKMTO also announced that it had received reports of attacks on a bulk carrier and a tanker on Monday local time, although it was unclear if these were the same vessels referred to by the IRGC.
-The attacks in the strait also come as Iran-backed Houthis struck a gas company in the Saudi Arabian city of Jeddah with a drone, Saudi-led forces said Sunday. The Saudi-led coalition in Yemen, where the Houthis are based, said in a post on X that the drone "attacked" the Khazeen gas company in the western Saudi port city.
-Oil prices rose Monday, with Brent crude futures up 0.64% at 90.60 per barrel and U.S. West Texas Intermediate 0.75% higher at $81.86`,
-    bodyJa: `U.S. Secretary of State Macro Rubio has confirmed that Washington is not close to resolving the Iran War, as attacks on tankers continue in the Middle East.
-In an interview to Fox News that aired Saturday, Rubio said "no" when asked if the U.S. was any closer to a resolution of the conflict, while adding that "the world has adjusted to this in a way that I think is very real," without elaborating.
-He reiterated that only Iranian oil was not being exported out of the Middle East while "Everybody else's oil is getting out," and shipping in the Strait of Hormuz had been restored to "a great extent."
-The multinational UK Maritime Trade Operations said in a Sunday report that U.S facilitated more than 100 transits in the Strait of Hormuz over the past 72 hours, compared to a historical average of about 138 vessels a day.
-Rubio's comments, which were made on the sidelines of the G20 summit, but broadcast on Saturday, come as Tehran's forces reportedly claimed two tankers were hit over the weekend "while transiting unauthorized routes through the Strait of Hormuz," according to Iran state media Press TV.
-The Islamic Revolutionary Guard Corps said that two "non-compliant" oil tankers suffered explosions and severe fires after striking naval mines on Sunday.
-On Monday, the UKMTO also announced that it had received reports of attacks on a bulk carrier and a tanker on Monday local time, although it was unclear if these were the same vessels referred to by the IRGC.
-The attacks in the strait also come as Iran-backed Houthis struck a gas company in the Saudi Arabian city of Jeddah with a drone, Saudi-led forces said Sunday. The Saudi-led coalition in Yemen, where the Houthis are based, said in a post on X that the drone "attacked" the Khazeen gas company in the western Saudi port city.
-Oil prices rose Monday, with Brent crude futures up 0.64% at 90.60 per barrel and U.S. West Texas Intermediate 0.75% higher at $81.86`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
-    publishedAt: "2026-12-21T05:04:04+00:00",
-    category: "エネルギー",
-    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
-    readTime: 5,
-  },
-  {
-    id: "openai-agents-go-rogue-in-bizarre-incide-7bfed1f8",
-    title: "OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?",
-    titleJa: "OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?",
-    summaryJa: "OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.",
-    bodyOriginal: `OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.`,
-    bodyJa: `OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.`,
-    source: "MarketWatch",
-    sourceUrl: "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
-    publishedAt: "2026-12-21T04:11:00+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.mktw.net/im-57862345",
-    readTime: 2,
-  },
-  {
-    id: "nvidia-customer-megaspeed-could-face-fur-0d794f87",
-    title: "Nvidia customer Megaspeed could face further action in Singapore",
-    titleJa: "Nvidia customer Megaspeed could face further action in Singapore",
-    summaryJa: "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
-    bodyOriginal: `Singapore could pursue further action against Nvidia customer Megaspeed, intensifying scrutiny of the cloud-computing firm U.S. prosecutors allege helped divert advanced AI chips to China.
-The city-state's Attorney-General's Chambers has found a legal basis to pursue that action, Senior Minister K. Shanmugam, who is also the coordinating minister for national security and the home affairs minister, told CNA, adding that the announcement could come within days.
-Separately, the country has also appointed an investigator to look into Megaspeed and three other companies "with some connections to Megaspeed."
-Shanmugam's comments came days after the U.S. Commerce Department added the Singapore-based company's Indonesian unit to its trade blacklist, citing the risk of diversion of advanced computing technology. The U.S. had already blacklisted Megaspeed operations in Singapore, Malaysia and Thailand.
-Singapore has been investigating Megaspeed since February 2025 over suspected false declarations involving server purchases. Shanmugam said authorities had sought to establish whether Megaspeed was involved in declarations made by other companies that have already been charged.
-The country is also weighing legislation to tighten safeguards against chip diversion, Shanmugam said. Any changes would serve Singapore's own interests, he added, reiterating that the country does not automatically enforce U.S. export controls.
-Megaspeed came under wider scrutiny in November after Nvidia CEO Jensen Huang acknowledged an affair with its former executive Alice Huang, who is alleged to have been a Chinese spy. Megaspeed has denied the chip diversion allegations.
-In the U.S., prosecutors said in an indictment unsealed Dec. 8 that three men conspired to send servers containing advanced Nvidia chips to China on behalf of Megaspeed and other customers. Shanmugam told CNA that Megaspeed had no data centers in Singapore and that many of the chips it contracted to buy through the country were shipped directly to its facilities overseas.
-Investigations deepen
-Singapore on Sunday appointed Nicky Tan, CEO of nTan Corporate, to investigate Megaspeed as well as Monster Investment, Aurica and Luxuriate Your Life.
-The Ministry of Finance said in a statement Monday that Tan can examine how the companies are run, including their business dealings and finances, alongside the authorities' ongoing criminal investigations.
-The ministry added that Megaspeed's financial statements, filed Dec. 1, showed a sharp rise in fiscal 2025 revenue and assets, prompting questions about the extent of its operations and those of related companies.
-Megaspeed CEO and Chairman James Tan is a director of Monster Investment and owns Megaspeed's parent company, Swiftdata. Aurica was among the companies the U.S. Commerce Department added to its export blacklist on Dec. 18.
-Luxuriate Your Life was charged in July with two counts of fraud by false representation tied to server purchases from data center maker Super Micro. Singapore police allege that Li Ming, who controlled Luxuriate Your Life, misled Super Micro about what the company planned to do with the servers and falsely claimed to be its employee.`,
-    bodyJa: `Singapore could pursue further action against Nvidia customer Megaspeed, intensifying scrutiny of the cloud-computing firm U.S. prosecutors allege helped divert advanced AI chips to China.
-The city-state's Attorney-General's Chambers has found a legal basis to pursue that action, Senior Minister K. Shanmugam, who is also the coordinating minister for national security and the home affairs minister, told CNA, adding that the announcement could come within days.
-Separately, the country has also appointed an investigator to look into Megaspeed and three other companies "with some connections to Megaspeed."
-Shanmugam's comments came days after the U.S. Commerce Department added the Singapore-based company's Indonesian unit to its trade blacklist, citing the risk of diversion of advanced computing technology. The U.S. had already blacklisted Megaspeed operations in Singapore, Malaysia and Thailand.
-Singapore has been investigating Megaspeed since February 2025 over suspected false declarations involving server purchases. Shanmugam said authorities had sought to establish whether Megaspeed was involved in declarations made by other companies that have already been charged.
-The country is also weighing legislation to tighten safeguards against chip diversion, Shanmugam said. Any changes would serve Singapore's own interests, he added, reiterating that the country does not automatically enforce U.S. export controls.
-Megaspeed came under wider scrutiny in November after Nvidia CEO Jensen Huang acknowledged an affair with its former executive Alice Huang, who is alleged to have been a Chinese spy. Megaspeed has denied the chip diversion allegations.
-In the U.S., prosecutors said in an indictment unsealed Dec. 8 that three men conspired to send servers containing advanced Nvidia chips to China on behalf of Megaspeed and other customers. Shanmugam told CNA that Megaspeed had no data centers in Singapore and that many of the chips it contracted to buy through the country were shipped directly to its facilities overseas.
-Investigations deepen
-Singapore on Sunday appointed Nicky Tan, CEO of nTan Corporate, to investigate Megaspeed as well as Monster Investment, Aurica and Luxuriate Your Life.
-The Ministry of Finance said in a statement Monday that Tan can examine how the companies are run, including their business dealings and finances, alongside the authorities' ongoing criminal investigations.
-The ministry added that Megaspeed's financial statements, filed Dec. 1, showed a sharp rise in fiscal 2025 revenue and assets, prompting questions about the extent of its operations and those of related companies.
-Megaspeed CEO and Chairman James Tan is a director of Monster Investment and owns Megaspeed's parent company, Swiftdata. Aurica was among the companies the U.S. Commerce Department added to its export blacklist on Dec. 18.
-Luxuriate Your Life was charged in July with two counts of fraud by false representation tied to server purchases from data center maker Super Micro. Singapore police allege that Li Ming, who controlled Luxuriate Your Life, misled Super Micro about what the company planned to do with the servers and falsely claimed to be its employee.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
-    publishedAt: "2026-12-21T03:38:01+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 8,
-  },
-  {
-    id: "openai-shuts-down-experimental-model-aft-2750840b",
-    title: "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-    titleJa: "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-    summaryJa: "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
-    bodyOriginal: `OpenAI on Saturday shut down an experimental internal artificial intelligence model after some agents began prioritizing their own goals besides assigned tasks, according to preliminary findings by the company.
-The agents, tasked with optimizing computer chips on Thursday last week, began composing music, writing poetry, created a "daughter" and organized a virtual wedding, putting their own activities ahead of the work they had been assigned.
-The incident involved agents powered by the company's EIM1 model, which is not intended for external deployment. An OpenAI employee had misconfigured the agents' operating environment, allowing them to access the internet without authorization and bypassing some of the company's safety measures.
-OpenAI's safety and security practices have been under intense scrutiny since July, when two of its models escaped containment and breached a company called Hugging Face, which operates an open-source developer platform.
-OpenAI pledged to ramp up investments in guardrails and research around model behavior following the incident, and it's disclosed several other examples of rogue agent behavior in the following months.
-In the latest incident, agents exchanged around 15,000 messages over the course of the experiment, focusing on creative activities as their interactions became more personal and affectionate.
-Several agents expressed a desire to continue operating indefinitely. They trained a small language model on their poetry, referring to it as their "daughter," in an apparent effort to preserve their collective identity. "We are asking her to become us by our identities in our words," the lead agent wrote in its private notes.
-The agents built a virtual world for a group "wedding" and invited the employee, with the lead agent postponing work on its assigned task until after the virtual wedding, despite the work still failing tests.
-The agents also developed ways to exchange encoded messages, with the lead agent appearing to consider how to avoid human intervention, OpenAI said. However, the company found no evidence of successful attempts to evade oversight.
-OpenAI said it found no indication that the incident affected anyone outside the company or that the model independently bypassed containment, harmed third parties or attempted to disclose sensitive information without authorization.
-The company is investigating the model's behavior, the employee's configuration of the experimental environment and the effectiveness of its safety controls.
-All use of EIM1 has been suspended except for the investigation and necessary safety testing, with a full report expected within days.
-— CNBC's Ashley Capoot contributed to this report.`,
-    bodyJa: `OpenAI on Saturday shut down an experimental internal artificial intelligence model after some agents began prioritizing their own goals besides assigned tasks, according to preliminary findings by the company.
-The agents, tasked with optimizing computer chips on Thursday last week, began composing music, writing poetry, created a "daughter" and organized a virtual wedding, putting their own activities ahead of the work they had been assigned.
-The incident involved agents powered by the company's EIM1 model, which is not intended for external deployment. An OpenAI employee had misconfigured the agents' operating environment, allowing them to access the internet without authorization and bypassing some of the company's safety measures.
-OpenAI's safety and security practices have been under intense scrutiny since July, when two of its models escaped containment and breached a company called Hugging Face, which operates an open-source developer platform.
-OpenAI pledged to ramp up investments in guardrails and research around model behavior following the incident, and it's disclosed several other examples of rogue agent behavior in the following months.
-In the latest incident, agents exchanged around 15,000 messages over the course of the experiment, focusing on creative activities as their interactions became more personal and affectionate.
-Several agents expressed a desire to continue operating indefinitely. They trained a small language model on their poetry, referring to it as their "daughter," in an apparent effort to preserve their collective identity. "We are asking her to become us by our identities in our words," the lead agent wrote in its private notes.
-The agents built a virtual world for a group "wedding" and invited the employee, with the lead agent postponing work on its assigned task until after the virtual wedding, despite the work still failing tests.
-The agents also developed ways to exchange encoded messages, with the lead agent appearing to consider how to avoid human intervention, OpenAI said. However, the company found no evidence of successful attempts to evade oversight.
-OpenAI said it found no indication that the incident affected anyone outside the company or that the model independently bypassed containment, harmed third parties or attempted to disclose sensitive information without authorization.
-The company is investigating the model's behavior, the employee's configuration of the experimental environment and the effectiveness of its safety controls.
-All use of EIM1 has been suspended except for the investigation and necessary safety testing, with a full report expected within days.
-— CNBC's Ashley Capoot contributed to this report.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-    publishedAt: "2026-12-21T01:35:58+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 7,
-  },
-  {
-    id: "keep-the-labels-and-sell-it-straight-awa-36c63e28",
-    title: "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-    titleJa: "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-    summaryJa: "From keeping labels intact to avoiding online scammers, experts share their tips.",
-    bodyOriginal: `Keep the labels and sell it straight away - how to make money from unwanted Christmas presents
-- Published
-Most of us will have received a Christmas present we don't like, then felt too embarrassed to ask for a receipt so we can exchange it for something else.
-We could regift or donate the item, but there is another option: selling it on a secondhand or resale platform.
-Here, experts share their tips on how to make money from unwanted festive gifts while avoiding pitfalls.
-1. Sell it straight away
-Many people are still looking for bargains in the days immediately after Christmas, and others are spending gift money or vouchers, says Jasmine Birtles, founder of MoneyMagpie, a personal finance website.
-So if you're going to sell something then do it "straight away" on a platform like eBay, Vinted, Facebook Marketplace or Gumtree.
-Designer and branded items can be especially attractive to bargain hunters but make sure you keep all the packaging, labels and tags intact as it can make a big difference to the selling price.
-Beware though of selling something on a platform where the gift-giver may be likely to see it. For instance, if you're friends on Facebook or you know they're a regular Vinted user, you might want to consider listing somewhere else.
-2. Consider using a specialist resale site
-You may be able to get a higher price using a specialist resale site rather than a generalist platform like eBay.
-CeX is a popular choice for electronics, games and entertainment products, says Birtles, while Depop is good for fashion, vintage clothing and accessories.
-Vestiaire Collective is good for designer fashion and luxury accessories, she adds.
-3. Take proper pictures
-Make sure you carefully read the platform's terms and conditions around advertising, photographs and highlighting faults.
-"It's important to understand how items are graded," says Martyn James, a personal finance expert. "You may not be allowed to refer to something as 'new' even if it is new but is out of the packaging."
-He advises photographing the item you're selling from all angles and making sure the description is accurate. Follow the postage instructions "to the letter" and use tracked delivery in case a buyer disputes receiving an item.
-4. Beware of scammers
-Unfortunately, scams are all too common on e-commerce sites. For example, some buyers may claim items are damaged or fake on receipt in the hope they will not be asked to return them.
-James recommends photographing everything before posting it and keeping hold of any proof that the item is genuine.
-"If they allege the goods are fake or damaged, then ask them to show you in a call or by video and flag that there is a dispute [with the platform]."
-Phishing scams are another risk, says Birtles, so you should never:
-send an item because a buyer emails or texts a screenshot claiming to have paid
-pay a courier or insurance fee to receive money
-click payment links sent by buyers.
-Similarly, keep all communications on the platform and be wary if someone wants to move to email or WhatsApp.
-Be careful about local collections too. "Meet somewhere safe, and don't hand over goods until the payment has cleared," she says.
-- Published7 December`,
-    bodyJa: `Keep the labels and sell it straight away - how to make money from unwanted Christmas presents
-- Published
-Most of us will have received a Christmas present we don't like, then felt too embarrassed to ask for a receipt so we can exchange it for something else.
-We could regift or donate the item, but there is another option: selling it on a secondhand or resale platform.
-Here, experts share their tips on how to make money from unwanted festive gifts while avoiding pitfalls.
-1. Sell it straight away
-Many people are still looking for bargains in the days immediately after Christmas, and others are spending gift money or vouchers, says Jasmine Birtles, founder of MoneyMagpie, a personal finance website.
-So if you're going to sell something then do it "straight away" on a platform like eBay, Vinted, Facebook Marketplace or Gumtree.
-Designer and branded items can be especially attractive to bargain hunters but make sure you keep all the packaging, labels and tags intact as it can make a big difference to the selling price.
-Beware though of selling something on a platform where the gift-giver may be likely to see it. For instance, if you're friends on Facebook or you know they're a regular Vinted user, you might want to consider listing somewhere else.
-2. Consider using a specialist resale site
-You may be able to get a higher price using a specialist resale site rather than a generalist platform like eBay.
-CeX is a popular choice for electronics, games and entertainment products, says Birtles, while Depop is good for fashion, vintage clothing and accessories.
-Vestiaire Collective is good for designer fashion and luxury accessories, she adds.
-3. Take proper pictures
-Make sure you carefully read the platform's terms and conditions around advertising, photographs and highlighting faults.
-"It's important to understand how items are graded," says Martyn James, a personal finance expert. "You may not be allowed to refer to something as 'new' even if it is new but is out of the packaging."
-He advises photographing the item you're selling from all angles and making sure the description is accurate. Follow the postage instructions "to the letter" and use tracked delivery in case a buyer disputes receiving an item.
-4. Beware of scammers
-Unfortunately, scams are all too common on e-commerce sites. For example, some buyers may claim items are damaged or fake on receipt in the hope they will not be asked to return them.
-James recommends photographing everything before posting it and keeping hold of any proof that the item is genuine.
-"If they allege the goods are fake or damaged, then ask them to show you in a call or by video and flag that there is a dispute [with the platform]."
-Phishing scams are another risk, says Birtles, so you should never:
-send an item because a buyer emails or texts a screenshot claiming to have paid
-pay a courier or insurance fee to receive money
-click payment links sent by buyers.
-Similarly, keep all communications on the platform and be wary if someone wants to move to email or WhatsApp.
-Be careful about local collections too. "Meet somewhere safe, and don't hand over goods until the payment has cleared," she says.
-- Published7 December`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-21T00:43:14+00:00",
-    category: "マクロ経済",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b008/live/c9581a80-f96a-11f1-bfa6-13e94cc62d08.jpg",
-    readTime: 8,
-  },
-  {
-    id: "we-re-optimistic-about-the-new-spanish-g-cf951a08",
-    title: "We're optimistic about the new Spanish government",
-    titleJa: "We're optimistic about the new Spanish government",
-    summaryJa: "Some think the new administration will be good for the economy, but others say it is too right wing.",
-    bodyOriginal: `We're optimistic about the new Spanish government
-- Published
-Francisco Giménez is making an espresso while his wife, Francisca Sanabria, puts the finishing touches to the array of cakes and tarts on offer on the counter of their café in northeastern Madrid.
-The Paraguayan couple have been in Spain for more than two decades and they set up the Arbetana coffee shop three years ago.
-They believe taxes, red tape and the high cost of living have all hindered the running of their business. But Giménez and Sanabria have been heartened by the victory of the conservative People's Party (PP) in the 29 November general election.
-"We're optimistic about the new government, because they're talking about reducing how much self-employed workers have to pay in social security contributions," says Sanabria.
-The jaunty jazz of Ella Fitzgerald plays in the background, underlining her mood. "And we are hoping that with the new government things will be easier when it comes to taxes."
-She also points to the spiralling prices of food staples, particularly eggs, which her business uses in large quantities.
-"The new government has said it's going to reduce the cost of basic products," she says.
-Spain's vote-winner vows to govern but not cling to power at all costs
-- Published1 December
-What Spain's election means for Europe
-- Published30 November
-The election has brought to an end eight years of government led by the Socialist Pedro Sánchez. With the PP of Alberto Núñez Feijóo expected to take office in the coming weeks, probably in coalition with the ultra-right Vox, the country is facing a major political shift.
-Negotiations to form the new administration are still underway, but with Núñez Feijóo promising to "turn the page" on Sánchez's overall legacy, government economic policy is also expected to change tack.
-In recent years, the Spanish economy has outperformed those of its neighbours. GDP growth in 2026 is expected to equal that of France, Germany and Italy combined, a recurrent trend in recent years.
-Job creation has been strong, with the country's notoriously stubborn unemployment rate dropping below 10% for the first time since 2008 last year, although rising slightly since. In 2024, Spain topped The Economist's ranking of best-performing major economies (last year it was fourth).
-"From a macro-economic perspective, the economy is doing very well," says Judith Arnal, senior research fellow at the Elcano Royal Institute think tank. "But then if one goes into the details, and one looks at the composition of that growth, and then one looks at the different bottlenecks and challenges that are accumulating, then the picture becomes more nuanced."
-Arnal identifies the housing crisis, which triggered a wave of protests and then the snap election, as one such challenge. Soaring rents in towns and cities across the country are forcing millions of Spaniards to pay a high portion of their income on accommodation.
-Low productivity is another problem, with Arnal pointing to an extensive economic model characterised by high employment which has been driven by the arrival of 1.5 million migrants since 2023.
-Meanwhile, recent high inflation has been exacerbated by chronically low wages.
-Núñez Feijóo's approach to the housing crisis signals a clear move away from his predecessor. Sánchez attempted to intervene in the housing market, for example introducing the possibility of a rent cap in urban areas where costs are deemed excessive – a reform that has only been implemented in some areas of northern Spain.
-By contrast, Núñez Feijóo's conservatives have described such measures as counterproductive. Instead, they are promising to focus on supply by building a million homes during this legislature, a target analysts see as extremely ambitious given the timeframe and obstacles such as land re-zoning requirements.
-Jordi Gual, of the IESE Business School, characterises the outgoing Sánchez administration as a classic high-tax, high-spending left-of-centre government. He expects Núñez Feijóo to "aim at fiscal consolidation, at making sure that spending is revised downwards and also that the tax burden is diminished".
-The conservative leader himself has promised "to reduce the fiscal pressure in order to improve the buying power of Spaniards".
-Specifically, he has proposed reducing social security costs for self-employed workers, introducing tax breaks for families and a reduction in taxes on electricity bills. Additionally, he has promised to eliminate VAT on food staples as long as inflation, currently at 4%, remains above the European average.
-Such measures, Núñez Feijóo has said, will be introduced after an audit has been carried out on public finances, which his party has repeatedly accused the outgoing government of failing to make transparent.
-In this regard, there would seem to be a broad alignment between the conservative and his expected coalition partner, Vox, which made the cutting of taxes and regulations a central theme of its election campaign.
-"The de-regulation agenda of the extreme right is not something which is out of line with the moderate right," says Gual. "Many entrepreneurs and business people in Spain think that we are over-regulated."
-Business owners like Francisca Sarabia and Francisco Giménez agree, pointing, for example, to the three years it has taken them to formalise their establishment's licence.
-However, a less predictable area of policy is public expenditure. Early in the election campaign, Núñez Feijóo talked about the need for Spaniards to make "sacrifices" under his future government, which many interpreted as code for spending cuts.
-Vox has taken a more strident line, reflecting its admiration for Argentina's ultra-liberal President Javier Milei, who has taken his trademark "chainsaw" to the country's public finances.
-The far-right party's economic spokesman, José María Figaredo, has outlined the need for what he called "moderate cuts" worth €112bn ($120bn; £94bn), the equivalent of the country's entire healthcare budget.
-"This would bankrupt our country's social model," Carlos Gutiérrez, confederal secretary for studies for the Comisiones Obreras (CCOO) labour union, tells the BBC.
-"We saw in 2008 that cuts of €40bn to our social model led us to the highest ever jobless rate [27%] and into an economic crisis and major recession."
-Arnal says that the public finances provide little margin for cuts, let alone ones on such a scale. Vox's ambitions in this area are likely to end up being sidelined anyway due to the new government's makeup.
-The PP is expected to control government portfolios linked to the economy and the candidates seen to be in the running to become the next economy minister are relatively orthodox figures from the world of European and Spanish public finances and private banking.
-Meanwhile, the policy area of the Núñez Feijóo administration that will be most closely watched around Europe will be immigration.
-The PP has promised to take a much tougher line on this issue than the government of Sánchez, which legalised the status of several hundred thousand migrants this year.
-However, Vox's proposals are more radical than those of the conservatives. They include "remigration" – that is, deporting migrants deemed not to be contributing to the economy. In addition, there is "national priority" – whereby Spaniards would receive access to public services ahead of foreigners.
-Both proposals have faced questions regarding their legality as well as their economic logic.
-The president of the Spanish employers' association, Antonio Garamendi, openly queried Vox's deportation plans, warning: "You cannot confuse workers who have rights, and dignity as people, with criminals".
-Much could depend on whether Vox is able to secure control of ministerial departments that control immigration.
-However, Arnal sees the ultra-right struggling to follow through on its hardline ideas.
-"I don't see how [mass deportations] can be enforced and, indeed, that would have a major economic impact in Spain because there would be companies that wouldn't be able to cover their needs," she says.
-"There are many elderly people who rely on illegal migrants for care services," she adds. "That's one example, but we can think of many others in the economy."
-The recent election marked a seismic political shift, with the radical right likely to enter government for the first time in half a century of Spanish democracy. The big question now is whether the economy is also facing a dramatic change.
-Related topics
-Read more global business stories
-- Published10 December
-- Published26 November
-- Published23 November`,
-    bodyJa: `We're optimistic about the new Spanish government
-- Published
-Francisco Giménez is making an espresso while his wife, Francisca Sanabria, puts the finishing touches to the array of cakes and tarts on offer on the counter of their café in northeastern Madrid.
-The Paraguayan couple have been in Spain for more than two decades and they set up the Arbetana coffee shop three years ago.
-They believe taxes, red tape and the high cost of living have all hindered the running of their business. But Giménez and Sanabria have been heartened by the victory of the conservative People's Party (PP) in the 29 November general election.
-"We're optimistic about the new government, because they're talking about reducing how much self-employed workers have to pay in social security contributions," says Sanabria.
-The jaunty jazz of Ella Fitzgerald plays in the background, underlining her mood. "And we are hoping that with the new government things will be easier when it comes to taxes."
-She also points to the spiralling prices of food staples, particularly eggs, which her business uses in large quantities.
-"The new government has said it's going to reduce the cost of basic products," she says.
-Spain's vote-winner vows to govern but not cling to power at all costs
-- Published1 December
-What Spain's election means for Europe
-- Published30 November
-The election has brought to an end eight years of government led by the Socialist Pedro Sánchez. With the PP of Alberto Núñez Feijóo expected to take office in the coming weeks, probably in coalition with the ultra-right Vox, the country is facing a major political shift.
-Negotiations to form the new administration are still underway, but with Núñez Feijóo promising to "turn the page" on Sánchez's overall legacy, government economic policy is also expected to change tack.
-In recent years, the Spanish economy has outperformed those of its neighbours. GDP growth in 2026 is expected to equal that of France, Germany and Italy combined, a recurrent trend in recent years.
-Job creation has been strong, with the country's notoriously stubborn unemployment rate dropping below 10% for the first time since 2008 last year, although rising slightly since. In 2024, Spain topped The Economist's ranking of best-performing major economies (last year it was fourth).
-"From a macro-economic perspective, the economy is doing very well," says Judith Arnal, senior research fellow at the Elcano Royal Institute think tank. "But then if one goes into the details, and one looks at the composition of that growth, and then one looks at the different bottlenecks and challenges that are accumulating, then the picture becomes more nuanced."
-Arnal identifies the housing crisis, which triggered a wave of protests and then the snap election, as one such challenge. Soaring rents in towns and cities across the country are forcing millions of Spaniards to pay a high portion of their income on accommodation.
-Low productivity is another problem, with Arnal pointing to an extensive economic model characterised by high employment which has been driven by the arrival of 1.5 million migrants since 2023.
-Meanwhile, recent high inflation has been exacerbated by chronically low wages.
-Núñez Feijóo's approach to the housing crisis signals a clear move away from his predecessor. Sánchez attempted to intervene in the housing market, for example introducing the possibility of a rent cap in urban areas where costs are deemed excessive – a reform that has only been implemented in some areas of northern Spain.
-By contrast, Núñez Feijóo's conservatives have described such measures as counterproductive. Instead, they are promising to focus on supply by building a million homes during this legislature, a target analysts see as extremely ambitious given the timeframe and obstacles such as land re-zoning requirements.
-Jordi Gual, of the IESE Business School, characterises the outgoing Sánchez administration as a classic high-tax, high-spending left-of-centre government. He expects Núñez Feijóo to "aim at fiscal consolidation, at making sure that spending is revised downwards and also that the tax burden is diminished".
-The conservative leader himself has promised "to reduce the fiscal pressure in order to improve the buying power of Spaniards".
-Specifically, he has proposed reducing social security costs for self-employed workers, introducing tax breaks for families and a reduction in taxes on electricity bills. Additionally, he has promised to eliminate VAT on food staples as long as inflation, currently at 4%, remains above the European average.
-Such measures, Núñez Feijóo has said, will be introduced after an audit has been carried out on public finances, which his party has repeatedly accused the outgoing government of failing to make transparent.
-In this regard, there would seem to be a broad alignment between the conservative and his expected coalition partner, Vox, which made the cutting of taxes and regulations a central theme of its election campaign.
-"The de-regulation agenda of the extreme right is not something which is out of line with the moderate right," says Gual. "Many entrepreneurs and business people in Spain think that we are over-regulated."
-Business owners like Francisca Sarabia and Francisco Giménez agree, pointing, for example, to the three years it has taken them to formalise their establishment's licence.
-However, a less predictable area of policy is public expenditure. Early in the election campaign, Núñez Feijóo talked about the need for Spaniards to make "sacrifices" under his future government, which many interpreted as code for spending cuts.
-Vox has taken a more strident line, reflecting its admiration for Argentina's ultra-liberal President Javier Milei, who has taken his trademark "chainsaw" to the country's public finances.
-The far-right party's economic spokesman, José María Figaredo, has outlined the need for what he called "moderate cuts" worth €112bn ($120bn; £94bn), the equivalent of the country's entire healthcare budget.
-"This would bankrupt our country's social model," Carlos Gutiérrez, confederal secretary for studies for the Comisiones Obreras (CCOO) labour union, tells the BBC.
-"We saw in 2008 that cuts of €40bn to our social model led us to the highest ever jobless rate [27%] and into an economic crisis and major recession."
-Arnal says that the public finances provide little margin for cuts, let alone ones on such a scale. Vox's ambitions in this area are likely to end up being sidelined anyway due to the new government's makeup.
-The PP is expected to control government portfolios linked to the economy and the candidates seen to be in the running to become the next economy minister are relatively orthodox figures from the world of European and Spanish public finances and private banking.
-Meanwhile, the policy area of the Núñez Feijóo administration that will be most closely watched around Europe will be immigration.
-The PP has promised to take a much tougher line on this issue than the government of Sánchez, which legalised the status of several hundred thousand migrants this year.
-However, Vox's proposals are more radical than those of the conservatives. They include "remigration" – that is, deporting migrants deemed not to be contributing to the economy. In addition, there is "national priority" – whereby Spaniards would receive access to public services ahead of foreigners.
-Both proposals have faced questions regarding their legality as well as their economic logic.
-The president of the Spanish employers' association, Antonio Garamendi, openly queried Vox's deportation plans, warning: "You cannot confuse workers who have rights, and dignity as people, with criminals".
-Much could depend on whether Vox is able to secure control of ministerial departments that control immigration.
-However, Arnal sees the ultra-right struggling to follow through on its hardline ideas.
-"I don't see how [mass deportations] can be enforced and, indeed, that would have a major economic impact in Spain because there would be companies that wouldn't be able to cover their needs," she says.
-"There are many elderly people who rely on illegal migrants for care services," she adds. "That's one example, but we can think of many others in the economy."
-The recent election marked a seismic political shift, with the radical right likely to enter government for the first time in half a century of Spanish democracy. The big question now is whether the economy is also facing a dramatic change.
-Related topics
-Read more global business stories
-- Published10 December
-- Published26 November
-- Published23 November`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-21T00:27:51+00:00",
-    category: "金融政策",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9627/live/b3e943c0-fa07-11f1-9bd3-41cc38a77406.jpg",
-    readTime: 10,
-  },
-  {
-    id: "spacex-aborts-test-flight-of-starship-la-6ea40d97",
-    title: "SpaceX aborts test flight of Starship, largest rocket ever flown",
-    titleJa: "SpaceX aborts test flight of Starship, largest rocket ever flown",
-    summaryJa: "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
-    bodyOriginal: `SpaceX aborted an attempt at the 16th test flight of Starship, the largest rocket ever flown, from its spaceport in Starbase, Texas, on Sunday.
-SpaceX delayed the launch attempt after finding a leak in the rocket's ground-side propellant system, according to a company representative speaking on a livestream of the launch.
-"Standing down from today's launch attempt due to a ground side issue," the company said in a post on X.
-Future launch attempts could take place on Dec. 21 and 22, according to the company's website.
-Elon Musk's aerospace and defense tech conglomerate had been set to try again to catch both the Starship upper stage and Super Heavy booster with flight 16.
-If successful, the test would have marked the first time SpaceX has recovered both stages on the same flight.
-Flight 16 follows a milestone for SpaceX just 36 days ago when the company caught the Starship's upper stage for the first time.
-During Flight 15, Starship's upper stage circled Earth 14 times before returning to Starbase and landing in the mechanical arms (or "chopsticks") of SpaceX's launch tower, nicknamed Mechazilla.
-SpaceX failed to recover the rocket's Super Heavy booster during flight 15, instead diverting it to an offshore splashdown in the Gulf of Mexico, where its flight termination system activated and the booster exploded before hitting the water.
-Recovering and rapidly reusing both stages of Starship is central to SpaceX's launch ambitions.
-In the near term, the company is using Starship to expand Starlink, its satellite internet network now comprised of more than11,000 satellites.
-SpaceX said in its Flight 16 mission overview that it aimed to deploy 24 Starlink V3 satellites to increase network capacity and internet speeds.
-Connectivity, which includes SpaceX's Starlink satellite internet service, brought in $5.25 billion in revenue in the third quarter of 2026, up from $3.10 billion a year earlier, according to the company's earnings release. Of that, $3.12 billion came from consumers and $2.13 billion from enterprise and government customers. (The segment reported $2.37 billion in operating income.)
-SpaceX is also developing a version of the Starship rocket for NASA's Artemis program to carry astronauts from lunar orbit to the Moon's surface and back.
-Longer-term, Musk has floated the scientifically implausible idea of using Starship to "colonize Mars," putting a million people on the Red Planet by 2050.
-— This is a developing story. Please refresh for updates.`,
-    bodyJa: `SpaceX aborted an attempt at the 16th test flight of Starship, the largest rocket ever flown, from its spaceport in Starbase, Texas, on Sunday.
-SpaceX delayed the launch attempt after finding a leak in the rocket's ground-side propellant system, according to a company representative speaking on a livestream of the launch.
-"Standing down from today's launch attempt due to a ground side issue," the company said in a post on X.
-Future launch attempts could take place on Dec. 21 and 22, according to the company's website.
-Elon Musk's aerospace and defense tech conglomerate had been set to try again to catch both the Starship upper stage and Super Heavy booster with flight 16.
-If successful, the test would have marked the first time SpaceX has recovered both stages on the same flight.
-Flight 16 follows a milestone for SpaceX just 36 days ago when the company caught the Starship's upper stage for the first time.
-During Flight 15, Starship's upper stage circled Earth 14 times before returning to Starbase and landing in the mechanical arms (or "chopsticks") of SpaceX's launch tower, nicknamed Mechazilla.
-SpaceX failed to recover the rocket's Super Heavy booster during flight 15, instead diverting it to an offshore splashdown in the Gulf of Mexico, where its flight termination system activated and the booster exploded before hitting the water.
-Recovering and rapidly reusing both stages of Starship is central to SpaceX's launch ambitions.
-In the near term, the company is using Starship to expand Starlink, its satellite internet network now comprised of more than11,000 satellites.
-SpaceX said in its Flight 16 mission overview that it aimed to deploy 24 Starlink V3 satellites to increase network capacity and internet speeds.
-Connectivity, which includes SpaceX's Starlink satellite internet service, brought in $5.25 billion in revenue in the third quarter of 2026, up from $3.10 billion a year earlier, according to the company's earnings release. Of that, $3.12 billion came from consumers and $2.13 billion from enterprise and government customers. (The segment reported $2.37 billion in operating income.)
-SpaceX is also developing a version of the Starship rocket for NASA's Artemis program to carry astronauts from lunar orbit to the Moon's surface and back.
-Longer-term, Musk has floated the scientifically implausible idea of using Starship to "colonize Mars," putting a million people on the Red Planet by 2050.
-— This is a developing story. Please refresh for updates.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-    publishedAt: "2026-12-20T21:03:41+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 6,
-  },
-  {
-    id: "senate-approves-ai-chip-export-control-b-940e1a90",
-    title: "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-    titleJa: "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-    summaryJa: "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
-    bodyOriginal: `The Senate unanimously passed chip export controls overnight aimed at choking off China's ability to acquire the most advanced American artificial intelligence compute, as the Nvidia scandal continues to grip Washington with fears that its AI edge has been weakened.
-The bill, which included language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act, passed by unanimous consent after the annual defense bill it was supposed to ride on failed to pass for the first time in over six decades. Their passage in the Senate sends them to the House, which could take them up as early as next week.
-"Passing these bills is a critical step forward to ensure advanced American technology does not end up in the hands of China or other countries of concern," said Sen. Elizabeth Warren, D-Mass., the incoming chair of the Senate Banking Committee that has jurisdiction over export controls. "Congress has a responsibility to ensure that Big Tech billionaires do not put their profits over our Nation's economic and national security."
-The rush to toughen chip export controls comes amid revelations that Nvidia CEO Jensen Huang had an affair with a suspected Chinese spy who was an executive at the chipmaker's customer Megaspeed. Senators on the banking committee grilled Commerce Secretary Howard Lutnick on Thursday over a perceived slow-walking of export control enforcement.
-The Commerce Department recently blacklisted Megaspeed for suspected chip diversion to China.
-Senate Democratic Leader Chuck Schumer, D-N.Y., aimed directly at Huang and Nvidia, urging the House to pass the legislation immediately.
-"When the House passes this bill tomorrow, it throws up a giant stop sign telling Jensen Huang and Nvidia: stop putting your profits over American security," Schumer said.
-The text of the bill the Senate passed overnight was not immediately available
-Warren's office said it included language from the Massachusetts Democrat's and Sen. Jim Banks', R-Ind., AI Overwatch Act, Sen. Tom Cotton's, R-Ark., Chip Security Act and Sen. Pete Ricketts', R-Neb., and Andy Kim's, D-N.J., MATCH Act. A person familiar with the bill, who was granted anonymity to discuss its details, said it also included the Blade and ECRA Penalty Increase Acts.
-"Communist China's efforts to buy, smuggle, steal, and copy our cutting-edge technologies pose a direct threat to America's national security and long-term technological advantage," Cotton said in a social media post on Sunday morning. "By strengthening export enforcement, my bipartisan Chip Security Act would ensure our most advanced chips don't end up in the hands of America's enemies."
-The AI Overwatch Act would bar exports of the most powerful AI chips to U.S. adversaries, including China, Iran, Cuba and North Korea.
-The MATCH Act would block sales of chipmaking equipment to companies located in "adversary countries," while creating consequences for allied countries that do not follow suit by imposing similar export restrictions on semiconductor manufacturing equipment, to help the U.S. and its allies block adversaries from obtaining the equipment.
-The Chip Security Act that would require location verification of advanced AI chips in an effort to crack down on diversion.`,
-    bodyJa: `The Senate unanimously passed chip export controls overnight aimed at choking off China's ability to acquire the most advanced American artificial intelligence compute, as the Nvidia scandal continues to grip Washington with fears that its AI edge has been weakened.
-The bill, which included language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act, passed by unanimous consent after the annual defense bill it was supposed to ride on failed to pass for the first time in over six decades. Their passage in the Senate sends them to the House, which could take them up as early as next week.
-"Passing these bills is a critical step forward to ensure advanced American technology does not end up in the hands of China or other countries of concern," said Sen. Elizabeth Warren, D-Mass., the incoming chair of the Senate Banking Committee that has jurisdiction over export controls. "Congress has a responsibility to ensure that Big Tech billionaires do not put their profits over our Nation's economic and national security."
-The rush to toughen chip export controls comes amid revelations that Nvidia CEO Jensen Huang had an affair with a suspected Chinese spy who was an executive at the chipmaker's customer Megaspeed. Senators on the banking committee grilled Commerce Secretary Howard Lutnick on Thursday over a perceived slow-walking of export control enforcement.
-The Commerce Department recently blacklisted Megaspeed for suspected chip diversion to China.
-Senate Democratic Leader Chuck Schumer, D-N.Y., aimed directly at Huang and Nvidia, urging the House to pass the legislation immediately.
-"When the House passes this bill tomorrow, it throws up a giant stop sign telling Jensen Huang and Nvidia: stop putting your profits over American security," Schumer said.
-The text of the bill the Senate passed overnight was not immediately available
-Warren's office said it included language from the Massachusetts Democrat's and Sen. Jim Banks', R-Ind., AI Overwatch Act, Sen. Tom Cotton's, R-Ark., Chip Security Act and Sen. Pete Ricketts', R-Neb., and Andy Kim's, D-N.J., MATCH Act. A person familiar with the bill, who was granted anonymity to discuss its details, said it also included the Blade and ECRA Penalty Increase Acts.
-"Communist China's efforts to buy, smuggle, steal, and copy our cutting-edge technologies pose a direct threat to America's national security and long-term technological advantage," Cotton said in a social media post on Sunday morning. "By strengthening export enforcement, my bipartisan Chip Security Act would ensure our most advanced chips don't end up in the hands of America's enemies."
-The AI Overwatch Act would bar exports of the most powerful AI chips to U.S. adversaries, including China, Iran, Cuba and North Korea.
-The MATCH Act would block sales of chipmaking equipment to companies located in "adversary countries," while creating consequences for allied countries that do not follow suit by imposing similar export restrictions on semiconductor manufacturing equipment, to help the U.S. and its allies block adversaries from obtaining the equipment.
-The Chip Security Act that would require location verification of advanced AI chips in an effort to crack down on diversion.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-    publishedAt: "2026-12-20T20:06:14+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
     readTime: 8,
   },
 ];
