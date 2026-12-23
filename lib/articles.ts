@@ -15,6 +15,450 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: "republicans-are-losing-faith-in-the-econ-8b792ef1",
+    title: "Republicans are losing faith in the economy under Trump, surveys show",
+    titleJa: "Republicans are losing faith in the economy under Trump, surveys show",
+    summaryJa: "The Conference Board found that Republican consumer confidence fell significantly in December. CNBC polling showed doubts before the midterms.",
+    bodyOriginal: `Republicans have grown increasingly unhappy with the economy in recent months, according to recent surveys.
+Consumer confidence among Republicans fell to its lowest in at least two years in December, according to data released Tuesday from the Conference Board. The index fell about 6% from November and 11% from a year prior.
+Confidence fell across political affiliations in the month. Fergus McCormick, a senior economist at the Conference Board, attributed the pullback in sentiment to a mix of concerns about the labor market, stock performance and the path of interest rates.
+Economists broadly expected Republican sentiment in particular to decline following the Democratic Party's sweep in the November midterm election.
+"Republicans were in a state of shock the morning after the midterms," said Christopher Rupkey, chief economist at FWDBONDS. "Confidence readings among Republicans will remain downbeat until we are well into the new year and see how effectively Congress will operate under the new regime."
+Still, CNBC's All-America Economic Survey showed Republicans were souring on the economy under President Donald Trump well before the blue wave washed over America.
+In the first two quarters of the year, more than half of Republicans participating in CNBC's nationwide survey viewed the economy as excellent or good. But in the third quarter, the percentage with excellent or good ratings fell to 39%.
+With 61% of Republicans rating the economy as fair or poor in the third quarter, net approval among members of Trump's party on the issue fell to -22. Pollsters attributed the drop in Republicans' economic views to intensifying inflationary pressures after the U.S. went to war with Iran in late February.
+"This breaking of economic confidence inside the Republican Party is super important," said Micah Roberts, a partner at Public Opinion Strategies, a Republican pollster that works on CNBC's survey. "It was important for 2026. It's going to be important to track over the next two years."
+To be sure, Republicans have been far more likely in CNBC's polling to believe that the economy will improve over the next year. In the fourth quarter, Republicans listed growing the U.S. economy among the most crucial priorities for Congress next year.`,
+    bodyJa: `Republicans have grown increasingly unhappy with the economy in recent months, according to recent surveys.
+Consumer confidence among Republicans fell to its lowest in at least two years in December, according to data released Tuesday from the Conference Board. The index fell about 6% from November and 11% from a year prior.
+Confidence fell across political affiliations in the month. Fergus McCormick, a senior economist at the Conference Board, attributed the pullback in sentiment to a mix of concerns about the labor market, stock performance and the path of interest rates.
+Economists broadly expected Republican sentiment in particular to decline following the Democratic Party's sweep in the November midterm election.
+"Republicans were in a state of shock the morning after the midterms," said Christopher Rupkey, chief economist at FWDBONDS. "Confidence readings among Republicans will remain downbeat until we are well into the new year and see how effectively Congress will operate under the new regime."
+Still, CNBC's All-America Economic Survey showed Republicans were souring on the economy under President Donald Trump well before the blue wave washed over America.
+In the first two quarters of the year, more than half of Republicans participating in CNBC's nationwide survey viewed the economy as excellent or good. But in the third quarter, the percentage with excellent or good ratings fell to 39%.
+With 61% of Republicans rating the economy as fair or poor in the third quarter, net approval among members of Trump's party on the issue fell to -22. Pollsters attributed the drop in Republicans' economic views to intensifying inflationary pressures after the U.S. went to war with Iran in late February.
+"This breaking of economic confidence inside the Republican Party is super important," said Micah Roberts, a partner at Public Opinion Strategies, a Republican pollster that works on CNBC's survey. "It was important for 2026. It's going to be important to track over the next two years."
+To be sure, Republicans have been far more likely in CNBC's polling to believe that the economy will improve over the next year. In the fourth quarter, Republicans listed growing the U.S. economy among the most crucial priorities for Congress next year.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
+    publishedAt: "2026-12-23T13:33:26+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
+    readTime: 6,
+  },
+  {
+    id: "states-launch-home-energy-rebates-after-a1e3bb59",
+    title: "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
+    titleJa: "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
+    summaryJa: "The Energy Department has approved home energy rebate programs for many states since July, after a delay when the Trump administration took office.",
+    bodyOriginal: `States are starting to roll out energy rebate programs for residents again after a hiatus since President Donald Trump took office, according to energy policy experts.
+The rebates — worth $14,000 or more per household in some cases — defray or fully offset the cost of upgrading appliances and retrofitting homes to be more energy efficient.
+Such updates — which might include installing efficient windows, water heaters or electric stoves, for example — also aim to cut consumers' monthly utility bills, improve the comfort of their homes and reduce planet-warming carbon emissions, experts said.
+The rebates were created as part of the Inflation Reduction Act, President Joe Biden's signature law to combat climate change, which he signed in 2022.
+Roughly a dozen states rolled out their rebate programs before Trump took office in January 2025. But that rollout slowed when the Trump administration temporarily halted state funding and tweaked guidance, experts said.
+"There was a great pause," said Kara Saul Rinaldi, president and CEO of AnnDyl Policy Group, an energy policy consulting firm. "States were in a bit of limbo."
+That pause took place amid a broader Trump administration backlash against clean energy policies, and as congressional Republicans passed legislation — the so-called big beautiful bill — in 2025 that, among other things, eliminated consumer tax breaks for electric vehicles and home efficiency projects.
+In recent months, however, the U.S. Department of Energy has again begun approving state applications to launch the energy rebates.
+Since July, the agency has approved new programs for California, Colorado, Minnesota, New Hampshire, Pennsylvania, Rhode Island and West Virginia — and those states are in various stages of launch, Assistant Secretary of Energy Audrey Robertson wrote in an email.
+For example, Pennsylvania's Penn Energy Savers program website says it expects to debut in spring 2027.
+Minnesota started a pilot program and expects a statewide launch for the most income-constrained households in the first quarter of 2027, said Lissa Pawlisch, assistant commissioner of federal and state initiatives for the Minnesota Department of Commerce's Division of Energy Resources.
+The U.S. Energy Department has also approved programs for Florida, Oregon and Washington state since August, Robertson said in an email. Those states are currently preparing for rollout.
+"It's exciting, especially at a time when we are seeing affordability concerns across the country," Saul Rinaldi said.
+How much are the energy rebates worth?
+The Inflation Reduction Act earmarked $8.8 billion in federal funds for consumers through two home energy rebate programs, to be administered by states, territories and the District of Columbia.
+- The Home Owner Managing Energy Savings, or HOMES, program is worth up to $8,000 per household.
+- The High-Efficiency Electric Home Rebates, or HEEHR, program is worth up to $14,000 per household.
+Households can receive both HOMES and HEEHR rebates, but rebates from both programs can't be used to fund the same upgrade or qualified project, said Robertson, the assistant energy secretary.
+The maximum rebate a household can receive from both programs may vary based on state parameters, she said.
+In all, 16 states and the District of Columbia have launched at least one of the programs, according to Energy Department data as of Dec. 16.
+California, Colorado, the District of Columbia, Georgia, Indiana, Michigan, New York, North Carolina, Rhode Island, West Virginia and Wisconsin have launched both. Arizona, Maine, Minnesota, New Hampshire, New Mexico and Pennsylvania have only rolled out HEEHR.
+"DOE is actively working with states to review and approve revised program design and implementation plans but does not have an estimated timeframe" for federal approval and launch, Robertson wrote in an email.
+Separately, states and utilities might offer additional funding consumers can tap for energy-efficiency upgrades, experts said.
+What are HOMES rebates?
+The value of HOMES rebates depends on how much overall energy a household saves through efficiency upgrades. It also varies based on household income.
+The deeper the energy cuts, the larger the rebates.
+The program is worth up to $8,000 for households that cut energy use by at least 35%. It's worth up to $4,000 for those that reduce energy use by at least 20%.
+Homeowners might cut their energy use via efficiency projects including adding insulation, air sealing, heating and cooling equipment, water heaters, duct sealing, appliances and lighting, according to the Energy Department.
+Consumers can get a home energy audit from a qualified contractor to determine how they might best reduce home energy use, experts said. Local programs may offer those audits for free or at low cost, the Energy Department said.
+The HOMES program is available to all households, regardless of income. However, low-income households — defined as earning less than 80% of an area's median income — can qualify for the most money.
+States can request to increase the maximum HOMES rebates available to low-income households, so the maximum amount available may vary, Robertson said.
+What are HEEHR rebates?
+In contrast with HOMES, the HEEHR program pays consumers up to a set maximum amount of money for buying specific technologies and services.
+The rebate amount is tied to the specific project and a household's income.
+For example, here are the maximum rebates households can expect for various purchases and installations, up to a combined total of $14,000, according to Energy Star:
+- Heat pump water heater: $1,750
+- Heat pump for space heating/cooling: $8,000
+- Electric stove: $840
+- Electric heat pump washer-dryer: $840
+- Insulation, air sealing and ventilation: $1,600
+- Electric load service center upgrade: $4,000
+- Electric wiring: $2,500
+HEEHR offers rebates at point of sale either at retail outlets or through contractors, according to the Energy Department.
+Low-income households can qualify for the most money.
+For example, rebates can cover up to 100% of project cost, up to the maximum, for those earning less than 80% of an area's median income. Those earning 80% to 150% of the area median income qualify for up to 50% of project cost.
+How to claim rebates
+To claim rebates in states where they're available, residents should do an internet search for their state name and "home energy rebates," Saul Rinaldi said.
+The state energy office website will have information on the right pathway to access rebate funding, she said.
+Many people will likely access rebates through a contractor qualified to do this type of home upgrade, experts said. Every participating state needs to have a directory of qualified contractors, they said. Consumers can contact one of those qualified contractors to learn the steps needed to get a rebate, experts said.
+Why was there a delay?
+States, territories and tribes — which administer the rebate programs — must apply for the federal funding to offer them.
+All states except South Dakota notified the federal government of their intent to apply before the deadline.
+When the Trump administration took office in January 2025, it "essentially paused any review of the programs that had not yet launched," said Mark Kresowik, senior policy director at the American Council for an Energy-Efficient Economy, a nonprofit policy group.
+In May 2026, the U.S. Energy Department issued new guidance to states for the HOMES and HEEHR programs.
+States had to update their programs to align with those tweaks.
+Those that had already launched programs had three months — until the end of August — to bring their programs into alignment, said the Energy Department's Robertson. The others had to update their programs accordingly before a public launch.
+"The revised guidance delivers on President Trump's priorities to advance affordability, ensure responsible stewardship of taxpayer dollars, and promote technological innovation," Robertson wrote in an email. "It also provides grantees with greater flexibility to tailor their programs to local conditions and community needs."
+For example, the Energy Department scrapped program requirements tied to diversity, equity and inclusion, or DEI. It removed, for example, a requirement under Justice40, a Biden-era environmental justice initiative, that 40% of reserved funding allocations be for low-income households.
+It also required that homes have adequate insulation and air sealing prior to installing heating and cooling upgrades.
+The "major change" to federal guidelines was one that prohibited "fuel switching," said Pawlisch, of the Minnesota Department of Commerce.
+Essentially, the change — relevant to the HEEHR program — means households can no longer use rebate dollars to replace a fossil-fuel-based system with an efficient electric appliance, experts said.
+For example, a household planning to install a heat pump can't use rebate funds to remove a gas furnace, Saul Rinaldi said. However, consumers can qualify for rebates by installing a heat pump and leaving an existing gas furnace in place for backup generation, she said. The heat pump also no longer has to be the primary source of heating or cooling, she said.`,
+    bodyJa: `States are starting to roll out energy rebate programs for residents again after a hiatus since President Donald Trump took office, according to energy policy experts.
+The rebates — worth $14,000 or more per household in some cases — defray or fully offset the cost of upgrading appliances and retrofitting homes to be more energy efficient.
+Such updates — which might include installing efficient windows, water heaters or electric stoves, for example — also aim to cut consumers' monthly utility bills, improve the comfort of their homes and reduce planet-warming carbon emissions, experts said.
+The rebates were created as part of the Inflation Reduction Act, President Joe Biden's signature law to combat climate change, which he signed in 2022.
+Roughly a dozen states rolled out their rebate programs before Trump took office in January 2025. But that rollout slowed when the Trump administration temporarily halted state funding and tweaked guidance, experts said.
+"There was a great pause," said Kara Saul Rinaldi, president and CEO of AnnDyl Policy Group, an energy policy consulting firm. "States were in a bit of limbo."
+That pause took place amid a broader Trump administration backlash against clean energy policies, and as congressional Republicans passed legislation — the so-called big beautiful bill — in 2025 that, among other things, eliminated consumer tax breaks for electric vehicles and home efficiency projects.
+In recent months, however, the U.S. Department of Energy has again begun approving state applications to launch the energy rebates.
+Since July, the agency has approved new programs for California, Colorado, Minnesota, New Hampshire, Pennsylvania, Rhode Island and West Virginia — and those states are in various stages of launch, Assistant Secretary of Energy Audrey Robertson wrote in an email.
+For example, Pennsylvania's Penn Energy Savers program website says it expects to debut in spring 2027.
+Minnesota started a pilot program and expects a statewide launch for the most income-constrained households in the first quarter of 2027, said Lissa Pawlisch, assistant commissioner of federal and state initiatives for the Minnesota Department of Commerce's Division of Energy Resources.
+The U.S. Energy Department has also approved programs for Florida, Oregon and Washington state since August, Robertson said in an email. Those states are currently preparing for rollout.
+"It's exciting, especially at a time when we are seeing affordability concerns across the country," Saul Rinaldi said.
+How much are the energy rebates worth?
+The Inflation Reduction Act earmarked $8.8 billion in federal funds for consumers through two home energy rebate programs, to be administered by states, territories and the District of Columbia.
+- The Home Owner Managing Energy Savings, or HOMES, program is worth up to $8,000 per household.
+- The High-Efficiency Electric Home Rebates, or HEEHR, program is worth up to $14,000 per household.
+Households can receive both HOMES and HEEHR rebates, but rebates from both programs can't be used to fund the same upgrade or qualified project, said Robertson, the assistant energy secretary.
+The maximum rebate a household can receive from both programs may vary based on state parameters, she said.
+In all, 16 states and the District of Columbia have launched at least one of the programs, according to Energy Department data as of Dec. 16.
+California, Colorado, the District of Columbia, Georgia, Indiana, Michigan, New York, North Carolina, Rhode Island, West Virginia and Wisconsin have launched both. Arizona, Maine, Minnesota, New Hampshire, New Mexico and Pennsylvania have only rolled out HEEHR.
+"DOE is actively working with states to review and approve revised program design and implementation plans but does not have an estimated timeframe" for federal approval and launch, Robertson wrote in an email.
+Separately, states and utilities might offer additional funding consumers can tap for energy-efficiency upgrades, experts said.
+What are HOMES rebates?
+The value of HOMES rebates depends on how much overall energy a household saves through efficiency upgrades. It also varies based on household income.
+The deeper the energy cuts, the larger the rebates.
+The program is worth up to $8,000 for households that cut energy use by at least 35%. It's worth up to $4,000 for those that reduce energy use by at least 20%.
+Homeowners might cut their energy use via efficiency projects including adding insulation, air sealing, heating and cooling equipment, water heaters, duct sealing, appliances and lighting, according to the Energy Department.
+Consumers can get a home energy audit from a qualified contractor to determine how they might best reduce home energy use, experts said. Local programs may offer those audits for free or at low cost, the Energy Department said.
+The HOMES program is available to all households, regardless of income. However, low-income households — defined as earning less than 80% of an area's median income — can qualify for the most money.
+States can request to increase the maximum HOMES rebates available to low-income households, so the maximum amount available may vary, Robertson said.
+What are HEEHR rebates?
+In contrast with HOMES, the HEEHR program pays consumers up to a set maximum amount of money for buying specific technologies and services.
+The rebate amount is tied to the specific project and a household's income.
+For example, here are the maximum rebates households can expect for various purchases and installations, up to a combined total of $14,000, according to Energy Star:
+- Heat pump water heater: $1,750
+- Heat pump for space heating/cooling: $8,000
+- Electric stove: $840
+- Electric heat pump washer-dryer: $840
+- Insulation, air sealing and ventilation: $1,600
+- Electric load service center upgrade: $4,000
+- Electric wiring: $2,500
+HEEHR offers rebates at point of sale either at retail outlets or through contractors, according to the Energy Department.
+Low-income households can qualify for the most money.
+For example, rebates can cover up to 100% of project cost, up to the maximum, for those earning less than 80% of an area's median income. Those earning 80% to 150% of the area median income qualify for up to 50% of project cost.
+How to claim rebates
+To claim rebates in states where they're available, residents should do an internet search for their state name and "home energy rebates," Saul Rinaldi said.
+The state energy office website will have information on the right pathway to access rebate funding, she said.
+Many people will likely access rebates through a contractor qualified to do this type of home upgrade, experts said. Every participating state needs to have a directory of qualified contractors, they said. Consumers can contact one of those qualified contractors to learn the steps needed to get a rebate, experts said.
+Why was there a delay?
+States, territories and tribes — which administer the rebate programs — must apply for the federal funding to offer them.
+All states except South Dakota notified the federal government of their intent to apply before the deadline.
+When the Trump administration took office in January 2025, it "essentially paused any review of the programs that had not yet launched," said Mark Kresowik, senior policy director at the American Council for an Energy-Efficient Economy, a nonprofit policy group.
+In May 2026, the U.S. Energy Department issued new guidance to states for the HOMES and HEEHR programs.
+States had to update their programs to align with those tweaks.
+Those that had already launched programs had three months — until the end of August — to bring their programs into alignment, said the Energy Department's Robertson. The others had to update their programs accordingly before a public launch.
+"The revised guidance delivers on President Trump's priorities to advance affordability, ensure responsible stewardship of taxpayer dollars, and promote technological innovation," Robertson wrote in an email. "It also provides grantees with greater flexibility to tailor their programs to local conditions and community needs."
+For example, the Energy Department scrapped program requirements tied to diversity, equity and inclusion, or DEI. It removed, for example, a requirement under Justice40, a Biden-era environmental justice initiative, that 40% of reserved funding allocations be for low-income households.
+It also required that homes have adequate insulation and air sealing prior to installing heating and cooling upgrades.
+The "major change" to federal guidelines was one that prohibited "fuel switching," said Pawlisch, of the Minnesota Department of Commerce.
+Essentially, the change — relevant to the HEEHR program — means households can no longer use rebate dollars to replace a fossil-fuel-based system with an efficient electric appliance, experts said.
+For example, a household planning to install a heat pump can't use rebate funds to remove a gas furnace, Saul Rinaldi said. However, consumers can qualify for rebates by installing a heat pump and leaving an existing gas furnace in place for backup generation, she said. The heat pump also no longer has to be the primary source of heating or cooling, she said.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html",
+    publishedAt: "2026-12-23T13:15:02+00:00",
+    category: "エネルギー",
+    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "a-new-class-of-drugs-could-reshape-treat-d2ac453c",
+    title: "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
+    titleJa: "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
+    summaryJa: "J&amp;J's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma.",
+    bodyOriginal: `For decades, multiple myeloma has been a blood cancer defined by relapse. Even as treatments for the disease have improved dramatically, most patients eventually see it return, forcing them to move through successive rounds of therapy.
+Now, drugmakers are racing to change that trajectory by developing more powerful immunotherapies and testing them earlier in the disease to achieve deeper, longer-lasting remissions for patients.
+Johnson & Johnson is leading the race in this "trispecific" drug class for multiple myeloma, with competitors such as AbbVie and Innovent Biologics following. Those experimental drugs bind to three targets at once.
+J&J's experimental drug, ramantamig, is the first trispecific to enter late-stage development for treating multiple myeloma. The medicine is designed to grab onto immune cells while attacking cancer cells through two different targets simultaneously.
+Researchers hope that the approach could help overcome one of the biggest challenges in treating multiple myeloma: the cancer's ability to evolve and evade treatment. The stakes are high, with an estimated 36,000 new cases of the disease projected to be diagnosed in the U.S. 2026.
+Early results from a small study of newly diagnosed patients, presented in December, offer a glimpse of that hope. After six cycles of treatment with a combination regimen centered on J&J's drug, all 21 patients tested negative for minimal residual disease, or MRD. That means researchers couldn't detect myeloma in the patients' bone marrow, even with a sensitive test that can find roughly one cancer cell among 100,000 cells. All enrolled patients in the study were eligible for a stem cell transplant.
+J&J's findings are preliminary, and it's still unclear how long those remissions will last in larger and longer trials.
+But J&J, which has built a major multiple myeloma franchise spanning its blockbuster antibody Darzalex, its CAR-T cell therapy Carvykti, and two approved bispecific antibodies, hopes ramantamig can become the next backbone of treatment in the area. In other words, the company sees it becoming a foundational therapy that doctors could use across different stages of the disease and combine with other medicines.
+In early December, J&J said it estimated a potential peak-year sales opportunity of more than $15 billion for the drug.
+How J&J's trispecific was born
+Ramantamig's origins date back nearly a decade, when J&J scientist Kodandaram "Ram" Pillarisetti was searching for new ways to overcome multiple myeloma's ability to elude treatment.
+In May 2013, he identified a protein called GPRC5D that appeared elevated in certain early stages of the disease. Despite limited research on the protein and challenges with developing drugs to target it, J&J pursued a solution. That work led to Talvey, a bispecific antibody approved in 2023 that targets GPRC5D.
+But researchers later noticed that myeloma cells didn't always express the same levels of GPRC5D and another important target, BCMA. Pillarisetti said that prompted him to ask: "Why don't we target two antigens simultaneously and come up with a new antibody?"
+The idea for ramantamig, which was named after Pillarisetti, was born in November 2017.
+Unlike a bispecific antibody, which binds to two targets, ramantamig is designed to go after two distinct proteins, BCMA and GPRC5D, on multiple myeloma cells, while simultaneously binding to CD3 on T cells, bringing immune cells into close proximity with the cancer.
+Pillarisetti believes targeting two proteins on cancer cells could make it harder for myeloma to evade treatment. Even if a cell reduces or loses one target, the drug could still latch onto the second and help T cells destroy it. This potential advantage is still being evaluated in clinical trials.
+For Pillarisetti, the years of work are ultimately about helping patients.
+"I feel happy when a patient says I lived one day extra, or I was able to attend my grandkids' graduation or marriage," he said. "Helping patients is what makes me feel good every day."
+Promising early data
+The phase 2 study results suggest J&J's drug, in combination with Darzalex and another myeloma drug, lenalidomide, could produce strong responses in patients with newly diagnosed multiple myeloma.
+Nineteen patients achieved a complete response or better after six treatment cycles, meaning they met standard criteria for having no detectable myeloma on routine tests. All 21 participants went a step further, testing negative for MRD.
+"That's something that we do not see, for example, with the other regimens," said Dr. Niels van de Donk, a hematology professor at Amsterdam University Medical Center and the primary investigator on another trial of J&J's drug.
+He said patients typically need more time and high-dose chemotherapy followed by a stem cell transplant to achieve those outcomes. The 100% MRD-negativity rate is "really unprecedented," he said.
+Leerink Partners analyst David Risinger said full results presented at the American Society of Hematology meeting this month were even stronger than J&J's initial announcement suggested.
+Risinger said that with a more sensitive threshold of looking for one cancer cell in a million cells, 18 of 19 evaluable patients tested negative for MRD. One result was indeterminate.
+Eliminating lingering cancer cells matters, because patients can relapse even after appearing to be in remission. More complete remissions are generally associated with longer periods before the cancer returns, though researchers need to follow patients longer to determine whether that translates into better long-term outcomes with J&J's drug.
+There are also questions about how patients tolerate the drug. Sixteen of the 21 patients experienced at least one Grade 3 or 4 adverse event, classified as severe or life-threatening. The most common was neutropenia, a drop in infection-fighting white blood cells. Three patients developed severe rashes, and two stopped ramantamig because of rash-related effects.
+J&J is removing lenalidomide from the regimen in its next testing phase. Van de Donk said the drug may not be necessary to achieve strong responses and could have contributed to skin toxicity.
+Larger trials will need to show whether ramantamig can deliver similarly strong results with fewer side effects, and whether patients can stay in remission over time.
+Racing toward a cure
+J&J hopes ramantamig can help more patients achieve long-lasting remissions and potentially move multiple myeloma treatment closer to a cure one day.
+"You know we never used to talk about cure. Now we are talking about the potential cure in multiple myeloma," Dr. Yusri Elsayed, J&J's global therapeutic area head of oncology, said in an interview.
+Elsayed said when he first began treating myeloma patients, many died within two years. Newer treatments, including CAR-T therapies such as Carvykti, have since helped some patients remain in remission for years after treatment.
+Elsayed said he believes ramantamig could push that progress further given the promise of the recent data. Ramantamig also offers convenience as a monthly or even once-every-two-months injection, avoiding the complex, personalized manufacturing process of CAR-T therapies and the frequent hospital visits required for current bispecific antibodies.
+Still, Elsayed cautioned that researchers will need years of follow-up data before they can determine whether patients on the drug have been cured.
+"You have to kind of assume that this will lead to a larger percentage of patients we hopefully call cured, but that is a retrospective look at it, and we have to wait until then to call them that," Elsayed said.
+For Yelak Biru, a patient who was diagnosed with multiple myeloma at age 25 in 1995, the progress in multiple myeloma treatment has transformed his life. Doctors initially told Biru he had just two or three years to live. After several rounds of treatment and relapses, he received Carvykti in 2022.
+Last month marked four years since his treatment. He remains without detectable disease and, for the first time since his diagnosis, has not needed ongoing treatment.
+Biru said he hopes newer drugs, particularly those targeting multiple proteins on cancer cells, will make it harder for myeloma to evade treatment and allow patients to spend longer off therapy.
+J&J is making a major bet on that possibility. The company said it has five Phase 2 and Phase 3 studies underway for ramantamig that can support regulatory applications, including in both newly diagnosed and relapsed multiple myeloma.
+The company isn't alone in pursuing trispecific antibodies for multiple myeloma. AbbVie and its partner Ichnos Glenmark Innovation reported updated Phase 1 results for a trispecific targeting a protein called CD38 and BCMA, and said they expect to move it into Phase 3 trials. Innovent Biologics also reported updated Phase 1 data for a drug targeting the same three proteins as ramantamig.
+Despite the progress in the area, Biru cautioned that the fight against myeloma is far from over. Some patients still exhaust available treatments and access to some newer therapies is uneven.
+"The war is not won against myeloma yet," he said.`,
+    bodyJa: `For decades, multiple myeloma has been a blood cancer defined by relapse. Even as treatments for the disease have improved dramatically, most patients eventually see it return, forcing them to move through successive rounds of therapy.
+Now, drugmakers are racing to change that trajectory by developing more powerful immunotherapies and testing them earlier in the disease to achieve deeper, longer-lasting remissions for patients.
+Johnson & Johnson is leading the race in this "trispecific" drug class for multiple myeloma, with competitors such as AbbVie and Innovent Biologics following. Those experimental drugs bind to three targets at once.
+J&J's experimental drug, ramantamig, is the first trispecific to enter late-stage development for treating multiple myeloma. The medicine is designed to grab onto immune cells while attacking cancer cells through two different targets simultaneously.
+Researchers hope that the approach could help overcome one of the biggest challenges in treating multiple myeloma: the cancer's ability to evolve and evade treatment. The stakes are high, with an estimated 36,000 new cases of the disease projected to be diagnosed in the U.S. 2026.
+Early results from a small study of newly diagnosed patients, presented in December, offer a glimpse of that hope. After six cycles of treatment with a combination regimen centered on J&J's drug, all 21 patients tested negative for minimal residual disease, or MRD. That means researchers couldn't detect myeloma in the patients' bone marrow, even with a sensitive test that can find roughly one cancer cell among 100,000 cells. All enrolled patients in the study were eligible for a stem cell transplant.
+J&J's findings are preliminary, and it's still unclear how long those remissions will last in larger and longer trials.
+But J&J, which has built a major multiple myeloma franchise spanning its blockbuster antibody Darzalex, its CAR-T cell therapy Carvykti, and two approved bispecific antibodies, hopes ramantamig can become the next backbone of treatment in the area. In other words, the company sees it becoming a foundational therapy that doctors could use across different stages of the disease and combine with other medicines.
+In early December, J&J said it estimated a potential peak-year sales opportunity of more than $15 billion for the drug.
+How J&J's trispecific was born
+Ramantamig's origins date back nearly a decade, when J&J scientist Kodandaram "Ram" Pillarisetti was searching for new ways to overcome multiple myeloma's ability to elude treatment.
+In May 2013, he identified a protein called GPRC5D that appeared elevated in certain early stages of the disease. Despite limited research on the protein and challenges with developing drugs to target it, J&J pursued a solution. That work led to Talvey, a bispecific antibody approved in 2023 that targets GPRC5D.
+But researchers later noticed that myeloma cells didn't always express the same levels of GPRC5D and another important target, BCMA. Pillarisetti said that prompted him to ask: "Why don't we target two antigens simultaneously and come up with a new antibody?"
+The idea for ramantamig, which was named after Pillarisetti, was born in November 2017.
+Unlike a bispecific antibody, which binds to two targets, ramantamig is designed to go after two distinct proteins, BCMA and GPRC5D, on multiple myeloma cells, while simultaneously binding to CD3 on T cells, bringing immune cells into close proximity with the cancer.
+Pillarisetti believes targeting two proteins on cancer cells could make it harder for myeloma to evade treatment. Even if a cell reduces or loses one target, the drug could still latch onto the second and help T cells destroy it. This potential advantage is still being evaluated in clinical trials.
+For Pillarisetti, the years of work are ultimately about helping patients.
+"I feel happy when a patient says I lived one day extra, or I was able to attend my grandkids' graduation or marriage," he said. "Helping patients is what makes me feel good every day."
+Promising early data
+The phase 2 study results suggest J&J's drug, in combination with Darzalex and another myeloma drug, lenalidomide, could produce strong responses in patients with newly diagnosed multiple myeloma.
+Nineteen patients achieved a complete response or better after six treatment cycles, meaning they met standard criteria for having no detectable myeloma on routine tests. All 21 participants went a step further, testing negative for MRD.
+"That's something that we do not see, for example, with the other regimens," said Dr. Niels van de Donk, a hematology professor at Amsterdam University Medical Center and the primary investigator on another trial of J&J's drug.
+He said patients typically need more time and high-dose chemotherapy followed by a stem cell transplant to achieve those outcomes. The 100% MRD-negativity rate is "really unprecedented," he said.
+Leerink Partners analyst David Risinger said full results presented at the American Society of Hematology meeting this month were even stronger than J&J's initial announcement suggested.
+Risinger said that with a more sensitive threshold of looking for one cancer cell in a million cells, 18 of 19 evaluable patients tested negative for MRD. One result was indeterminate.
+Eliminating lingering cancer cells matters, because patients can relapse even after appearing to be in remission. More complete remissions are generally associated with longer periods before the cancer returns, though researchers need to follow patients longer to determine whether that translates into better long-term outcomes with J&J's drug.
+There are also questions about how patients tolerate the drug. Sixteen of the 21 patients experienced at least one Grade 3 or 4 adverse event, classified as severe or life-threatening. The most common was neutropenia, a drop in infection-fighting white blood cells. Three patients developed severe rashes, and two stopped ramantamig because of rash-related effects.
+J&J is removing lenalidomide from the regimen in its next testing phase. Van de Donk said the drug may not be necessary to achieve strong responses and could have contributed to skin toxicity.
+Larger trials will need to show whether ramantamig can deliver similarly strong results with fewer side effects, and whether patients can stay in remission over time.
+Racing toward a cure
+J&J hopes ramantamig can help more patients achieve long-lasting remissions and potentially move multiple myeloma treatment closer to a cure one day.
+"You know we never used to talk about cure. Now we are talking about the potential cure in multiple myeloma," Dr. Yusri Elsayed, J&J's global therapeutic area head of oncology, said in an interview.
+Elsayed said when he first began treating myeloma patients, many died within two years. Newer treatments, including CAR-T therapies such as Carvykti, have since helped some patients remain in remission for years after treatment.
+Elsayed said he believes ramantamig could push that progress further given the promise of the recent data. Ramantamig also offers convenience as a monthly or even once-every-two-months injection, avoiding the complex, personalized manufacturing process of CAR-T therapies and the frequent hospital visits required for current bispecific antibodies.
+Still, Elsayed cautioned that researchers will need years of follow-up data before they can determine whether patients on the drug have been cured.
+"You have to kind of assume that this will lead to a larger percentage of patients we hopefully call cured, but that is a retrospective look at it, and we have to wait until then to call them that," Elsayed said.
+For Yelak Biru, a patient who was diagnosed with multiple myeloma at age 25 in 1995, the progress in multiple myeloma treatment has transformed his life. Doctors initially told Biru he had just two or three years to live. After several rounds of treatment and relapses, he received Carvykti in 2022.
+Last month marked four years since his treatment. He remains without detectable disease and, for the first time since his diagnosis, has not needed ongoing treatment.
+Biru said he hopes newer drugs, particularly those targeting multiple proteins on cancer cells, will make it harder for myeloma to evade treatment and allow patients to spend longer off therapy.
+J&J is making a major bet on that possibility. The company said it has five Phase 2 and Phase 3 studies underway for ramantamig that can support regulatory applications, including in both newly diagnosed and relapsed multiple myeloma.
+The company isn't alone in pursuing trispecific antibodies for multiple myeloma. AbbVie and its partner Ichnos Glenmark Innovation reported updated Phase 1 results for a trispecific targeting a protein called CD38 and BCMA, and said they expect to move it into Phase 3 trials. Innovent Biologics also reported updated Phase 1 data for a drug targeting the same three proteins as ramantamig.
+Despite the progress in the area, Biru cautioned that the fight against myeloma is far from over. Some patients still exhaust available treatments and access to some newer therapies is uneven.
+"The war is not won against myeloma yet," he said.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
+    publishedAt: "2026-12-23T12:00:01+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "ai-enters-its-voice-era-as-openai-anthro-3ddc7446",
+    title: "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+    titleJa: "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+    summaryJa: "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
+    bodyOriginal: `Artificial intelligence companies are leaving the keyboard in 2026.
+In recent weeks, OpenAI, Anthropic and Meta have all released products and features that allow users to complete tasks by speaking, a sign that leading developers are looking to capture their share of the emerging voice AI market.
+"It's really just the race of who's going to be able to establish what that type of experience looks like and set that expectation," Jess Lloyd, a principal analyst at Forrester, told CNBC in an interview.
+Apple's Siri and Amazon's Alexa have been consumer staples for more than a decade, but efforts to revamp them in the AI era have largely landed with a thud. Now, AI developers are throwing their hats in the ring, betting they can convince users and enterprises that their new voice capabilities, powered by advanced models, are worth paying for.
+Less than 10% of enterprise voice interactions were handled autonomously by speech models this year, according to an October report from Gartner, but the firm expects that number to grow to more than 70% by 2030. As the text-based AI market matures, companies and startups are turning their attention to that next frontier.
+OpenAI last week introduced Skydive, a new interface that allows users to control their computer by talking to it. Skydive can click, type and navigate across different apps on a desktop, and users can give it feedback and make changes in real time.
+OpenAI said advancements from its GPT‑6 model family made building Skydive possible, adding that the interface is more than 10 times faster than its existing computer use capabilities, according to a blog post.
+The product has been widely lauded by early adopters.
+"I've been using it for a few days, but I showed it to my family while we were all having dinner during the holiday break, and it literally became the thing that captivated everyone," Cisco product chief Jeetu Patel wrote in a post on X on Sunday. "Just gotta get the privacy pieces nailed so that people feel comfortable giving it access."
+OpenAI said during a live demo that Skydive is "a bit compute-intensive to run," which means it's a product that's expensive to serve to customers. If a Business Premium user used Skydive for five hours, it would eat up all of their plan's allotted usage, according to a blog post.
+Days after OpenAI introduced Skydive, chief rival Anthropic announced several new voice features. The company unveiled "quick write," a beta feature that allows users to talk instead of type into "almost any app or website" on a computer, according to a release. It also announced updates to its voice mode, allowing users to talk directly to its Claude models to build a presentation, update spreadsheets or write in a document.
+Meta also joined the fray, announcing a "speech-to-speech model" called Muse Realtime Voice last week that "powers fluid and expressive conversations with your AI agent," the company said. OpenAI followed suit on Friday and announced a new voice model called GPT‑Live‑1.2, which it said can listen, speak and see all at the same time.
+"We're just in the early days of blowing open this market, so the enterprise use cases are just starting to emerge, and we will see massive adoption next year in those," said Byron Deeter, a partner at Bessemer Venture Partners, which is an investor in Anthropic and the voice AI agent startup Vapi. "That will push the consumer use cases for your devices, for your cars, for your home, and that renaissance will probably fast follow."
+But as AI companies push deeper into voice, they'll have to win over consumers who are feeling deep malaise toward the tech sector, and companies that are apprehensive of new features as they fend off a barrage of AI-driven cyberattacks.
+Americans have soured on AI this year, according to a December survey from the Pew Research Center, especially over concerns about the technology's potential impact on jobs, arts and entertainment, personal relationships and the economy. Roughly 45% of respondents said they believe AI will have a very or somewhat negative impact on society, up from 40% in February.
+Forrester's Lloyd said the level of interactivity that voice AI features require across devices may be out of many users' comfort zones.
+"When you've got OpenAI and Anthropic announcing new features just weeks after asking for regulation and for the industry to slow down, I think there just might be some questions about how safe is this," she said.
+Those concerns are shared by enterprises, said Alex Coqueiro, an analyst at Gartner. He said guardrails are "more important than ever," especially as companies are weighing whether or not to roll out expensive new voice tools and integrations.
+Ultimately, in order to see adoption at scale, AI developers will have to prove that their voice applications are helpful and deliver real benefits for users.
+"Tech is everywhere; it's ubiquitous," Lloyd said. "What they're looking for is, help me save time, make my life easier, make me feel like my job is more secure, that I'm adding value."
+WATCH: OpenAI rolls out ‘Skydive,’ lets users control a computer by talking to it`,
+    bodyJa: `Artificial intelligence companies are leaving the keyboard in 2026.
+In recent weeks, OpenAI, Anthropic and Meta have all released products and features that allow users to complete tasks by speaking, a sign that leading developers are looking to capture their share of the emerging voice AI market.
+"It's really just the race of who's going to be able to establish what that type of experience looks like and set that expectation," Jess Lloyd, a principal analyst at Forrester, told CNBC in an interview.
+Apple's Siri and Amazon's Alexa have been consumer staples for more than a decade, but efforts to revamp them in the AI era have largely landed with a thud. Now, AI developers are throwing their hats in the ring, betting they can convince users and enterprises that their new voice capabilities, powered by advanced models, are worth paying for.
+Less than 10% of enterprise voice interactions were handled autonomously by speech models this year, according to an October report from Gartner, but the firm expects that number to grow to more than 70% by 2030. As the text-based AI market matures, companies and startups are turning their attention to that next frontier.
+OpenAI last week introduced Skydive, a new interface that allows users to control their computer by talking to it. Skydive can click, type and navigate across different apps on a desktop, and users can give it feedback and make changes in real time.
+OpenAI said advancements from its GPT‑6 model family made building Skydive possible, adding that the interface is more than 10 times faster than its existing computer use capabilities, according to a blog post.
+The product has been widely lauded by early adopters.
+"I've been using it for a few days, but I showed it to my family while we were all having dinner during the holiday break, and it literally became the thing that captivated everyone," Cisco product chief Jeetu Patel wrote in a post on X on Sunday. "Just gotta get the privacy pieces nailed so that people feel comfortable giving it access."
+OpenAI said during a live demo that Skydive is "a bit compute-intensive to run," which means it's a product that's expensive to serve to customers. If a Business Premium user used Skydive for five hours, it would eat up all of their plan's allotted usage, according to a blog post.
+Days after OpenAI introduced Skydive, chief rival Anthropic announced several new voice features. The company unveiled "quick write," a beta feature that allows users to talk instead of type into "almost any app or website" on a computer, according to a release. It also announced updates to its voice mode, allowing users to talk directly to its Claude models to build a presentation, update spreadsheets or write in a document.
+Meta also joined the fray, announcing a "speech-to-speech model" called Muse Realtime Voice last week that "powers fluid and expressive conversations with your AI agent," the company said. OpenAI followed suit on Friday and announced a new voice model called GPT‑Live‑1.2, which it said can listen, speak and see all at the same time.
+"We're just in the early days of blowing open this market, so the enterprise use cases are just starting to emerge, and we will see massive adoption next year in those," said Byron Deeter, a partner at Bessemer Venture Partners, which is an investor in Anthropic and the voice AI agent startup Vapi. "That will push the consumer use cases for your devices, for your cars, for your home, and that renaissance will probably fast follow."
+But as AI companies push deeper into voice, they'll have to win over consumers who are feeling deep malaise toward the tech sector, and companies that are apprehensive of new features as they fend off a barrage of AI-driven cyberattacks.
+Americans have soured on AI this year, according to a December survey from the Pew Research Center, especially over concerns about the technology's potential impact on jobs, arts and entertainment, personal relationships and the economy. Roughly 45% of respondents said they believe AI will have a very or somewhat negative impact on society, up from 40% in February.
+Forrester's Lloyd said the level of interactivity that voice AI features require across devices may be out of many users' comfort zones.
+"When you've got OpenAI and Anthropic announcing new features just weeks after asking for regulation and for the industry to slow down, I think there just might be some questions about how safe is this," she said.
+Those concerns are shared by enterprises, said Alex Coqueiro, an analyst at Gartner. He said guardrails are "more important than ever," especially as companies are weighing whether or not to roll out expensive new voice tools and integrations.
+Ultimately, in order to see adoption at scale, AI developers will have to prove that their voice applications are helpful and deliver real benefits for users.
+"Tech is everywhere; it's ubiquitous," Lloyd said. "What they're looking for is, help me save time, make my life easier, make me feel like my job is more secure, that I'm adding value."
+WATCH: OpenAI rolls out ‘Skydive,’ lets users control a computer by talking to it`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+    publishedAt: "2026-12-23T12:00:01+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "pet-owners-given-more-information-on-vet-8500aef3",
+    title: "Pet owners given more information on vet costs as reforms kick in",
+    titleJa: "Pet owners given more information on vet costs as reforms kick in",
+    summaryJa: "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+    bodyOriginal: `Pet owners given more information on vet costs as reforms kick in
+- Published
+Large vet practices in the UK must now publish price lists for common treatments and clearer breakdowns of pet care plans under new rules.
+The changes are aimed at helping pet owners better compare costs and assess the value for money of treatments, the Competition and Markets Authority (CMA) said. The watchdog hopes this will boost competition and drive down prices.
+They are the first major reforms introduced by the CMA after its investigation into the sector found prices had been rising at nearly twice the rate of inflation.
+Critics have warned the measures will hit independent vets hardest and benefit the six firms that own more than two-thirds of practices.
+About 60% of UK households own a pet and the CMA says the vets sector is worth more than £6.7bn.
+As part of the measures, which came into force on Wednesday, practices must also provide clearer information about cremation options and associated costs.
+The measures affect vet businesses with 15 practices or more. Smaller firms will have to introduce the same changes by March.
+A cap on the initial cost of written prescriptions from vets at £21.40 will come into effect next year.
+The timelines for when vets need to bring in the fixes depends on the exact regulation and the group's size. The CMA sets it out here., external
+Juliette Enser, CMA executive director for markets, said the reforms were aimed at helping pet owners "make the right choices without confusion or unnecessary costs".
+But she said they can only go so far, and the government needs to modernise 60-year-old legislation that's "no longer fit for purpose".
+"We back the government's proposals, which if taken forward, will ensure that vet businesses are accountable to an independent regulator, while offering pet owners more protection and a fairer deal," she added.
+Get in touch
+How have vet charges affected you? Will the reforms make a difference?
+Related topics
+- Published22 September`,
+    bodyJa: `Pet owners given more information on vet costs as reforms kick in
+- Published
+Large vet practices in the UK must now publish price lists for common treatments and clearer breakdowns of pet care plans under new rules.
+The changes are aimed at helping pet owners better compare costs and assess the value for money of treatments, the Competition and Markets Authority (CMA) said. The watchdog hopes this will boost competition and drive down prices.
+They are the first major reforms introduced by the CMA after its investigation into the sector found prices had been rising at nearly twice the rate of inflation.
+Critics have warned the measures will hit independent vets hardest and benefit the six firms that own more than two-thirds of practices.
+About 60% of UK households own a pet and the CMA says the vets sector is worth more than £6.7bn.
+As part of the measures, which came into force on Wednesday, practices must also provide clearer information about cremation options and associated costs.
+The measures affect vet businesses with 15 practices or more. Smaller firms will have to introduce the same changes by March.
+A cap on the initial cost of written prescriptions from vets at £21.40 will come into effect next year.
+The timelines for when vets need to bring in the fixes depends on the exact regulation and the group's size. The CMA sets it out here., external
+Juliette Enser, CMA executive director for markets, said the reforms were aimed at helping pet owners "make the right choices without confusion or unnecessary costs".
+But she said they can only go so far, and the government needs to modernise 60-year-old legislation that's "no longer fit for purpose".
+"We back the government's proposals, which if taken forward, will ensure that vet businesses are accountable to an independent regulator, while offering pet owners more protection and a fairer deal," she added.
+Get in touch
+How have vet charges affected you? Will the reforms make a difference?
+Related topics
+- Published22 September`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-23T10:39:00+00:00",
+    category: "金融政策",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a9/live/6905c760-feb8-11f1-8616-5ba28c9fafb4.jpg",
+    readTime: 5,
+  },
+  {
+    id: "why-new-us-chip-controls-will-be-all-but-4404c828",
+    title: "Why new US chip controls will be all but impossible to enforce",
+    titleJa: "Why new US chip controls will be all but impossible to enforce",
+    summaryJa: "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+    bodyOriginal: `Why new US chip controls will be all but impossible to enforce
+- Published
+Countries around the world have condemned US plans to further restrict the sale of the most powerful AI chips overseas.
+And in Singapore and Malaysia, countries central to the alleged operation to smuggle Nvidia's chips to China, experts have warned efforts to curb China's access to them will be futile.
+"The Chinese are a very determined bunch of people. They will find their own ways of getting around any of the restrictions or any of these chokeholds," Manoj Purush, a lawyer at Reed Smith's Singapore office, who advises data centre clients in the region, said.
+Less than a mile north of Singapore lies Johor, an area of Malaysia where jungles have been replaced by data centres. Here, it's boomtime. Analysts say it's having one of the fastest AI infrastructure buildouts in the world.
+Foreign investment in the country increased by 40% in the year to October, the government said. Much of the investment is American and Chinese companies setting up data centres across the country.
+Now Malaysia and Singapore have found themselves at the centre of a geopolitical hurricane - as fallout from the Jensen Huang Nvidia scandal ricochets across the Malay peninsula.
+For the semiconductor industry here, the impacts have been seismic. Malaysia and Singapore, along with Thailand, Indonesia and Brazil, have been placed on a banned list, currently unable to buy advanced Nvidia chips.
+And all countries outside the US are now restricted from renting the high level gear which provides processing power to Chinese companies. This is due to take effect in mid-February, with hyperscalers unsure what to do about contracts with Chinese companies.
+Malaysia's government has pledged to work with the US to enforce the export controls, desperate not to end up on President Donald Trump's bad side. Both Malaysia and Singapore have said they do not want to jeopardise relations with the world's largest economy.
+But experts have warned enforcing the US rules - and ensuring Southeast Asia doesn't act as a way of circumventing them to smuggle chips to China - is all but impossible.
+Impossible to tell what's what
+While chip companies have spent billions making chips as small as they can, shipping them is no small business. Nvidia chips are generally shipped as pre-assembled server racks, with 72 chips and 36 processors. The whole contraption weighs the same as an average car and is the size of a big refrigerator.
+Identifying exactly which chips are in them is "not within the expertise of customs officers," says James Chai, a Visiting Fellow at ISEAS - Yusof Ishak Institute. Generally the Nvidia silicon isn't visible and is covered by either cooling devices like fans or cables, or they're blocked by circuit boards.
+Not only are they hard to access, but customs declarations rely on self-reporting and multiple experts have told the BBC exporting companies lie.
+"It all goes down to the declaration and labelling - people can tamper with these things," Manshan Singh, a lawyer at Skrine in Kuala Lumpur, told the BBC.
+"Customs cannot check through everything one by one so they have to prioritise. They work on random checks and tip-offs so things do slip through," he said.
+In the last few months, Malaysia's Customs Department says they have twice seized advanced AI chips that were mislabelled as electronic or computer spare parts. So far no charges have been laid.
+James Chai says the seizures are performative: "Suspiciously they were for the same value. I think it was to show they were trying to clamp down."
+Impossible to tell how they're used
+The other challenge has to do with compute. Until last month, foreign data centers were permitted to rent out computational power from high-end chips to Chinese companies.
+It's quite an unbelievable loophole; for years Washington has prevented Chinese companies buying the best chips but not from accessing their computational power. It was due to be closed by the Biden administration's AI Diffusion bill, which was shelved by Trump in May 2025.
+Alex Capri from the National University Singapore says keeping this loophole open was financially motivated: "Clearly making money for US companies was part of this."
+Now there are data centres in Malaysia with both advanced and lower-level Nvidia chips, with customers from China and elsewhere. It would be near-impossible for authorities to monitor that Chinese customers are only being linked up with the sub-par chips.
+Impossible to balance US-China relationship
+The other insurmountable issue is geopolitics. Countries in this region have walked a fine line between their relationships with Washington and Beijing, with many practicing a strategy of hedging to balance these risks.
+With Beijing considering the likes of Malaysia and Singapore in its backyard, it wouldn't take it kindly to being sidelined or the mass cancellation of contracts.
+It's a battle activists in Malaysia want the country to stay out of. Gandipan Nantha Gopalan is a member of Malaysia's Socialist Party and has been a vocal critic of the country's data centre push. He argues they use up the country's power and water and fail to create many jobs, all while making the country a geopolitical pawn:
+"At the end of the day, it's a conflict between the US and China. Malaysia shouldn't get involved and get dragged down in this. We need to state our independence and we need to come up with our sovereign process in this."
+With Beijing being as outspoken as it has been against the new rules, countries that rely on Chinese investment will struggle to enforce them.
+- Published22 hours ago`,
+    bodyJa: `Why new US chip controls will be all but impossible to enforce
+- Published
+Countries around the world have condemned US plans to further restrict the sale of the most powerful AI chips overseas.
+And in Singapore and Malaysia, countries central to the alleged operation to smuggle Nvidia's chips to China, experts have warned efforts to curb China's access to them will be futile.
+"The Chinese are a very determined bunch of people. They will find their own ways of getting around any of the restrictions or any of these chokeholds," Manoj Purush, a lawyer at Reed Smith's Singapore office, who advises data centre clients in the region, said.
+Less than a mile north of Singapore lies Johor, an area of Malaysia where jungles have been replaced by data centres. Here, it's boomtime. Analysts say it's having one of the fastest AI infrastructure buildouts in the world.
+Foreign investment in the country increased by 40% in the year to October, the government said. Much of the investment is American and Chinese companies setting up data centres across the country.
+Now Malaysia and Singapore have found themselves at the centre of a geopolitical hurricane - as fallout from the Jensen Huang Nvidia scandal ricochets across the Malay peninsula.
+For the semiconductor industry here, the impacts have been seismic. Malaysia and Singapore, along with Thailand, Indonesia and Brazil, have been placed on a banned list, currently unable to buy advanced Nvidia chips.
+And all countries outside the US are now restricted from renting the high level gear which provides processing power to Chinese companies. This is due to take effect in mid-February, with hyperscalers unsure what to do about contracts with Chinese companies.
+Malaysia's government has pledged to work with the US to enforce the export controls, desperate not to end up on President Donald Trump's bad side. Both Malaysia and Singapore have said they do not want to jeopardise relations with the world's largest economy.
+But experts have warned enforcing the US rules - and ensuring Southeast Asia doesn't act as a way of circumventing them to smuggle chips to China - is all but impossible.
+Impossible to tell what's what
+While chip companies have spent billions making chips as small as they can, shipping them is no small business. Nvidia chips are generally shipped as pre-assembled server racks, with 72 chips and 36 processors. The whole contraption weighs the same as an average car and is the size of a big refrigerator.
+Identifying exactly which chips are in them is "not within the expertise of customs officers," says James Chai, a Visiting Fellow at ISEAS - Yusof Ishak Institute. Generally the Nvidia silicon isn't visible and is covered by either cooling devices like fans or cables, or they're blocked by circuit boards.
+Not only are they hard to access, but customs declarations rely on self-reporting and multiple experts have told the BBC exporting companies lie.
+"It all goes down to the declaration and labelling - people can tamper with these things," Manshan Singh, a lawyer at Skrine in Kuala Lumpur, told the BBC.
+"Customs cannot check through everything one by one so they have to prioritise. They work on random checks and tip-offs so things do slip through," he said.
+In the last few months, Malaysia's Customs Department says they have twice seized advanced AI chips that were mislabelled as electronic or computer spare parts. So far no charges have been laid.
+James Chai says the seizures are performative: "Suspiciously they were for the same value. I think it was to show they were trying to clamp down."
+Impossible to tell how they're used
+The other challenge has to do with compute. Until last month, foreign data centers were permitted to rent out computational power from high-end chips to Chinese companies.
+It's quite an unbelievable loophole; for years Washington has prevented Chinese companies buying the best chips but not from accessing their computational power. It was due to be closed by the Biden administration's AI Diffusion bill, which was shelved by Trump in May 2025.
+Alex Capri from the National University Singapore says keeping this loophole open was financially motivated: "Clearly making money for US companies was part of this."
+Now there are data centres in Malaysia with both advanced and lower-level Nvidia chips, with customers from China and elsewhere. It would be near-impossible for authorities to monitor that Chinese customers are only being linked up with the sub-par chips.
+Impossible to balance US-China relationship
+The other insurmountable issue is geopolitics. Countries in this region have walked a fine line between their relationships with Washington and Beijing, with many practicing a strategy of hedging to balance these risks.
+With Beijing considering the likes of Malaysia and Singapore in its backyard, it wouldn't take it kindly to being sidelined or the mass cancellation of contracts.
+It's a battle activists in Malaysia want the country to stay out of. Gandipan Nantha Gopalan is a member of Malaysia's Socialist Party and has been a vocal critic of the country's data centre push. He argues they use up the country's power and water and fail to create many jobs, all while making the country a geopolitical pawn:
+"At the end of the day, it's a conflict between the US and China. Malaysia shouldn't get involved and get dragged down in this. We need to state our independence and we need to come up with our sovereign process in this."
+With Beijing being as outspoken as it has been against the new rules, countries that rely on Chinese investment will struggle to enforce them.
+- Published22 hours ago`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-23T09:57:01+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg",
+    readTime: 10,
+  },
+  {
     id: "japan-s-megabanks-are-betting-billions-o-7bd64ade",
     title: "Japan’s megabanks are betting billions on India’s credit boom",
     titleJa: "Japan’s megabanks are betting billions on India’s credit boom",
@@ -442,6 +886,124 @@ During his second term, Trump has made various attempts to reshape the US capita
     publishedAt: "2026-12-23T01:08:35+00:00",
     category: "貿易",
     imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
+    readTime: 10,
+  },
+  {
+    id: "bitcoin-rallies-after-anthropic-research-ae32b066",
+    title: "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+    titleJa: "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+    summaryJa: "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
+    bodyOriginal: `The world's largest cryptocurrency rallied Tuesday evening after Anthropic published research showing that quantum computing does not pose an immediate threat to the encryption protecting the Bitcoin network.
+The price of bitcoin surged 8% to $48,411.44, according to Coin Metrics. In extended trading, corporate bitcoin holders Strategy and Strive advanced 4% and 5%, respectively.
+The company behind Claude posted the research on GitHub, a website where developers share technical work. Its findings appeared to ease investor fears that advances in artificial intelligence could leave bitcoin vulnerable to hacking. Bloomberg first reported on the research.
+Bitcoin rallied similarly earlier this month after researchers from Google Quantum AI and Sweden's KTH Royal Institute of Technology published a report that appeared to temper concerns about the Bitcoin network's vulnerability to quantum computing.
+The flagship cryptocurrency has languished under the $50,000 level for weeks due to fear and uncertainty among investors that advances in AI and quantum computing could eventually undermine the encryption that protects bitcoin wallets and transactions, potentially allowing hackers to access funds. The digital currency plunged at the start of December after intelligence agencies warned of advances in AI that could undermine current cryptography.
+Many of Bitcoin's longtime supporters have argued that the fears are overblown, noting that developers have been working to address potential quantum threats since the network's earliest days. They say that work has already produced a number of proposals that could soon be put into action if the threat becomes more immediate.
+"Investors aren't going to wait for one of these proposals," said Cory Klippsten, CEO of the Bitcoin financial services platform Swan Bitcoin. "Once they see that it's probably going to go live and it solves the problem and Bitcoin has an answer — and had an answer all along — they should start allocating again."
+Bitcoin developers have already begun laying the groundwork for a potential upgrade, publishing four designs for adding post-quantum digital signatures to the network between Dec. 7 and Dec. 19. A group of influential developers of Bitcoin Core, the open-source software behind the Bitcoin blockchain, is also expected to put forward a formal proposal in January outlining a practical road map on preparing for the quantum era.`,
+    bodyJa: `The world's largest cryptocurrency rallied Tuesday evening after Anthropic published research showing that quantum computing does not pose an immediate threat to the encryption protecting the Bitcoin network.
+The price of bitcoin surged 8% to $48,411.44, according to Coin Metrics. In extended trading, corporate bitcoin holders Strategy and Strive advanced 4% and 5%, respectively.
+The company behind Claude posted the research on GitHub, a website where developers share technical work. Its findings appeared to ease investor fears that advances in artificial intelligence could leave bitcoin vulnerable to hacking. Bloomberg first reported on the research.
+Bitcoin rallied similarly earlier this month after researchers from Google Quantum AI and Sweden's KTH Royal Institute of Technology published a report that appeared to temper concerns about the Bitcoin network's vulnerability to quantum computing.
+The flagship cryptocurrency has languished under the $50,000 level for weeks due to fear and uncertainty among investors that advances in AI and quantum computing could eventually undermine the encryption that protects bitcoin wallets and transactions, potentially allowing hackers to access funds. The digital currency plunged at the start of December after intelligence agencies warned of advances in AI that could undermine current cryptography.
+Many of Bitcoin's longtime supporters have argued that the fears are overblown, noting that developers have been working to address potential quantum threats since the network's earliest days. They say that work has already produced a number of proposals that could soon be put into action if the threat becomes more immediate.
+"Investors aren't going to wait for one of these proposals," said Cory Klippsten, CEO of the Bitcoin financial services platform Swan Bitcoin. "Once they see that it's probably going to go live and it solves the problem and Bitcoin has an answer — and had an answer all along — they should start allocating again."
+Bitcoin developers have already begun laying the groundwork for a potential upgrade, publishing four designs for adding post-quantum digital signatures to the network between Dec. 7 and Dec. 19. A group of influential developers of Bitcoin Core, the open-source software behind the Bitcoin blockchain, is also expected to put forward a formal proposal in January outlining a practical road map on preparing for the quantum era.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
+    publishedAt: "2026-12-23T00:08:53+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 6,
+  },
+  {
+    id: "why-tv-prices-are-beating-inflation-8c3e7fff",
+    title: "Why TV prices are beating inflation",
+    titleJa: "Why TV prices are beating inflation",
+    summaryJa: "When most things are getting more expensive, televisions have become better value. Why is that?",
+    bodyOriginal: `Why TV prices are beating inflation
+- Published
+Pull up in front of Don's TV & Appliance in Tyler, Texas, and you'll see lettering on the front of the building that reads, "Appliances – Electronics – Mattresses." Televisions are just one of many diverse products jostling for your attention here.
+Manager Tony Ray has sold TVs for 30 years. He remembers chunky, cathode-ray tube models. Plasma screens. And, more recently, the emergence of truly gigantic TVs.
+"Ten years ago… most people couldn't afford a 100-inch TV," says Ray. But now? "The average person, if they have the space for a larger screen, they can get the larger screen."
+"I've sold TVs for a long time," he adds. "It's never been like this."
+The trend Ray has noticed is backed up by market data. Unlike other consumer electronics devices, such as games consoles and computers, TVs keep beating inflation, with many entry-level units available for just a few hundred pounds.
+The TV business model has changed over time, with companies increasingly making money by gathering data on your viewing habits, rather than solely via the sale of the TV unit itself. Even so, there are signs that TVs might not buck inflationary trends forever.
+Globally, TV prices fell by 18% on average between 2021 and 2025, says Matthew Rubin, research manager for TV Set Research at Omdia. During that same period, the average screen size increased by 8%. "You're actually getting much more for your money."
+However, retailers are making smaller profits, external on each sale.
+"TVs have become commoditised," says Jeff Moody, chief commercial officer at the British Independent Retailers Association. "The margins have dwindled.
+"It's the only sector I know in retailing where the prices have gone backwards."
+While TV-makers constantly boast about developments in display technologies – such as True RGB, where the tiny LED pixels that make up the display emit red, green and blue colours without the need for special filters – most people are not interested in such intricacies, says Moody.
+"Consumers are becoming more savvy with the prices," he says. "There's innovation – but not innovation you can monetise."
+Some retailers still like to keep TVs in their shops. "It's a way of actually showing you've got new technology around," explains Moody.
+In other words, the TVs look good – but few customers feel they should have to pay a lot of money for one.
+Others are getting out of the TV business altogether. I called up multiple independent retailers in the US that had "TV" in their name – more than one, slightly embarrassed, explained that they don't actually sell TVs anymore. One argued that manufacturers only want to deal with bigger chains that can guarantee a high volume of sales.
+Don's TV & Appliance soldiers on. Ray says he can sell TVs to people moving house, for example, or as a "complement" to other products. It makes the store a "one-stop shop", he claims.
+But why are TVs still so cheap, relative to other products?
+You can thank the World Cup, in part, for keeping prices low for most of 2026, says Rubin. Manufacturers, anticipating an uptick in sales around the time of the tournament, secured contracts for many components in advance – including random access memory (Ram), the cost of which has skyrocketed lately due to booming demand from the artificial intelligence (AI) industry.
+The stock of components made available to TV-makers is now running low, so Omdia expects TV manufacturing costs to rise slightly, external before the year is out.
+That factor aside, Chinese brands, particularly Hisense and TCL, have poured billions, external into large TV factories in an effort to streamline production as much as possible, further cutting the cost per unit.
+"I've been out to China, I've seen the factories," says Moody. "The scale of these places is phenomenal because they have a very strong domestic market."
+And, those brands are increasingly respected, says Rubin. "The quality is good." From 2027, TCL will actually take over the manufacturing of Sony's Bravia, external line of TVs.
+Moody suspects that both TCL and Hisense view TVs as a way of introducing consumers to their brand and gaining trust – especially now that many households have two, three or perhaps even more TVs.
+This may make it easier for Chinese brands to raise awareness of what they do, and then sell the various other devices they make to Western markets. Product placement used to be something you saw on TV – now it's the TV itself.
+Rubin emphasises that TV firms also make significant sums from customer data. This is especially true in the US, he adds, where companies typically spend a lot on targeted advertising. It means brands can generate revenue across the lifespan of a TV.
+Look no further than retail giant Walmart's $2.3bn (£1.78bn) acquisition of TV brand Vizio in 2024. At the time, there were 18 million active Vizio user accounts.
+The acquisition would allow brands to "realize greater impact from their advertising spend with Walmart", the retailer boasted in its press release, external.
+Many smart TVs serve advertisements on their home screens, or offer content to viewers through free ad-supported streaming television (Fast) channels. "It's the way the whole market is expected to shift," says Rubin.
+On most models, users can turn off data collection for targeted ads, though regulations around ensuring this is possible are generally stronger in Europe than the US, adds Rubin.
+"What we see is an increase from our own testing as to how much data they do want to glean from you," says Martin Pratt, a TV expert at consumer group Which? who adds that the terms and conditions around such activity tend to be rather impenetrable. "Nobody actually reads this stuff."
+Companies have been able to interweave advertising with TV services easily because "people are used to" seeing ads on their TV screens, says Pratt.
+It would perhaps be more difficult to get consumers to accept a smartphone operating system, for instance, that featured advertising as standard, he argues.
+Pratt adds that all the brands covered by Which? allow users to turn such tracking off.
+Technology of Business
+- Published25 November
+- Published27 November
+- Published2 December`,
+    bodyJa: `Why TV prices are beating inflation
+- Published
+Pull up in front of Don's TV & Appliance in Tyler, Texas, and you'll see lettering on the front of the building that reads, "Appliances – Electronics – Mattresses." Televisions are just one of many diverse products jostling for your attention here.
+Manager Tony Ray has sold TVs for 30 years. He remembers chunky, cathode-ray tube models. Plasma screens. And, more recently, the emergence of truly gigantic TVs.
+"Ten years ago… most people couldn't afford a 100-inch TV," says Ray. But now? "The average person, if they have the space for a larger screen, they can get the larger screen."
+"I've sold TVs for a long time," he adds. "It's never been like this."
+The trend Ray has noticed is backed up by market data. Unlike other consumer electronics devices, such as games consoles and computers, TVs keep beating inflation, with many entry-level units available for just a few hundred pounds.
+The TV business model has changed over time, with companies increasingly making money by gathering data on your viewing habits, rather than solely via the sale of the TV unit itself. Even so, there are signs that TVs might not buck inflationary trends forever.
+Globally, TV prices fell by 18% on average between 2021 and 2025, says Matthew Rubin, research manager for TV Set Research at Omdia. During that same period, the average screen size increased by 8%. "You're actually getting much more for your money."
+However, retailers are making smaller profits, external on each sale.
+"TVs have become commoditised," says Jeff Moody, chief commercial officer at the British Independent Retailers Association. "The margins have dwindled.
+"It's the only sector I know in retailing where the prices have gone backwards."
+While TV-makers constantly boast about developments in display technologies – such as True RGB, where the tiny LED pixels that make up the display emit red, green and blue colours without the need for special filters – most people are not interested in such intricacies, says Moody.
+"Consumers are becoming more savvy with the prices," he says. "There's innovation – but not innovation you can monetise."
+Some retailers still like to keep TVs in their shops. "It's a way of actually showing you've got new technology around," explains Moody.
+In other words, the TVs look good – but few customers feel they should have to pay a lot of money for one.
+Others are getting out of the TV business altogether. I called up multiple independent retailers in the US that had "TV" in their name – more than one, slightly embarrassed, explained that they don't actually sell TVs anymore. One argued that manufacturers only want to deal with bigger chains that can guarantee a high volume of sales.
+Don's TV & Appliance soldiers on. Ray says he can sell TVs to people moving house, for example, or as a "complement" to other products. It makes the store a "one-stop shop", he claims.
+But why are TVs still so cheap, relative to other products?
+You can thank the World Cup, in part, for keeping prices low for most of 2026, says Rubin. Manufacturers, anticipating an uptick in sales around the time of the tournament, secured contracts for many components in advance – including random access memory (Ram), the cost of which has skyrocketed lately due to booming demand from the artificial intelligence (AI) industry.
+The stock of components made available to TV-makers is now running low, so Omdia expects TV manufacturing costs to rise slightly, external before the year is out.
+That factor aside, Chinese brands, particularly Hisense and TCL, have poured billions, external into large TV factories in an effort to streamline production as much as possible, further cutting the cost per unit.
+"I've been out to China, I've seen the factories," says Moody. "The scale of these places is phenomenal because they have a very strong domestic market."
+And, those brands are increasingly respected, says Rubin. "The quality is good." From 2027, TCL will actually take over the manufacturing of Sony's Bravia, external line of TVs.
+Moody suspects that both TCL and Hisense view TVs as a way of introducing consumers to their brand and gaining trust – especially now that many households have two, three or perhaps even more TVs.
+This may make it easier for Chinese brands to raise awareness of what they do, and then sell the various other devices they make to Western markets. Product placement used to be something you saw on TV – now it's the TV itself.
+Rubin emphasises that TV firms also make significant sums from customer data. This is especially true in the US, he adds, where companies typically spend a lot on targeted advertising. It means brands can generate revenue across the lifespan of a TV.
+Look no further than retail giant Walmart's $2.3bn (£1.78bn) acquisition of TV brand Vizio in 2024. At the time, there were 18 million active Vizio user accounts.
+The acquisition would allow brands to "realize greater impact from their advertising spend with Walmart", the retailer boasted in its press release, external.
+Many smart TVs serve advertisements on their home screens, or offer content to viewers through free ad-supported streaming television (Fast) channels. "It's the way the whole market is expected to shift," says Rubin.
+On most models, users can turn off data collection for targeted ads, though regulations around ensuring this is possible are generally stronger in Europe than the US, adds Rubin.
+"What we see is an increase from our own testing as to how much data they do want to glean from you," says Martin Pratt, a TV expert at consumer group Which? who adds that the terms and conditions around such activity tend to be rather impenetrable. "Nobody actually reads this stuff."
+Companies have been able to interweave advertising with TV services easily because "people are used to" seeing ads on their TV screens, says Pratt.
+It would perhaps be more difficult to get consumers to accept a smartphone operating system, for instance, that featured advertising as standard, he argues.
+Pratt adds that all the brands covered by Which? allow users to turn such tracking off.
+Technology of Business
+- Published25 November
+- Published27 November
+- Published2 December`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-23T00:01:37+00:00",
+    category: "金融政策",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg",
     readTime: 10,
   },
   {
@@ -1904,422 +2466,6 @@ Similarly, Congressional Progressive Caucus Chair Rep. Greg Casar, D-Texas, said
     publishedAt: "2026-12-21T18:45:08+00:00",
     category: "テクノロジー",
     imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 8,
-  },
-  {
-    id: "amazon-strikes-ai-shopping-deal-with-ins-99ee36f5",
-    title: "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-    titleJa: "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-    summaryJa: "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
-    bodyOriginal: `Amazon on Monday announced an AI shopping partnership with startup Instinct, marking a major reversal for the e-commerce giant, which has restricted all external AI agents from accessing its site.
-Instinct will immediately begin surfacing shopping recommendations from Amazon's Alexa AI in its app and text-based agent tool, the companies said.
-It's the first shopping partnership Amazon has formed with an external AI platform. Since last year, Amazon has blocked dozens of external agents from crawling its site and showing products in chat surfaces, including Meta's Muse and OpenAI's ChatGPT. It also sued AI startup Perplexity last November.
-Under the partnership, Instinct users indicate that they're looking for a product on Amazon, and recommendations appear in the chat window, potentially including Amazon ads.
-The integration stops short of letting Instinct's agent purchase Amazon products on a shopper's behalf, instead connecting them to Amazon's website or app, where they complete the purchase.
-Amazon has been wary about opening up its sprawling e-commerce site to external AI agents, partly because it would have less control over those transactions and they pose potential risks to its lucrative advertising business.
-Amazon CEO Andy Jassy cited shortcomings with external agents, including incorrect pricing and delivery details, as well as a lack of personalization. But he suggested the company was open to partnering if it could find the "right exchange of value."
-The deal is also a vote of confidence for San Francisco-based Instinct, which was founded last year by 24-year-old CEO Noah Shinn. The invite-only service began as a text-based AI bot before launching an app earlier this month.
-Shinn said in a Monday post on X that roughly 20% of the service's users "already turn to Instinct for help with shopping."
-"Our job isn't to sell people more things — it's to help them find the right things," Shinn said in a statement.`,
-    bodyJa: `Amazon on Monday announced an AI shopping partnership with startup Instinct, marking a major reversal for the e-commerce giant, which has restricted all external AI agents from accessing its site.
-Instinct will immediately begin surfacing shopping recommendations from Amazon's Alexa AI in its app and text-based agent tool, the companies said.
-It's the first shopping partnership Amazon has formed with an external AI platform. Since last year, Amazon has blocked dozens of external agents from crawling its site and showing products in chat surfaces, including Meta's Muse and OpenAI's ChatGPT. It also sued AI startup Perplexity last November.
-Under the partnership, Instinct users indicate that they're looking for a product on Amazon, and recommendations appear in the chat window, potentially including Amazon ads.
-The integration stops short of letting Instinct's agent purchase Amazon products on a shopper's behalf, instead connecting them to Amazon's website or app, where they complete the purchase.
-Amazon has been wary about opening up its sprawling e-commerce site to external AI agents, partly because it would have less control over those transactions and they pose potential risks to its lucrative advertising business.
-Amazon CEO Andy Jassy cited shortcomings with external agents, including incorrect pricing and delivery details, as well as a lack of personalization. But he suggested the company was open to partnering if it could find the "right exchange of value."
-The deal is also a vote of confidence for San Francisco-based Instinct, which was founded last year by 24-year-old CEO Noah Shinn. The invite-only service began as a text-based AI bot before launching an app earlier this month.
-Shinn said in a Monday post on X that roughly 20% of the service's users "already turn to Instinct for help with shopping."
-"Our job isn't to sell people more things — it's to help them find the right things," Shinn said in a statement.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-    publishedAt: "2026-12-21T14:52:48+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 5,
-  },
-  {
-    id: "openai-launches-voyager-bringing-advance-a968b9ba",
-    title: "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-    titleJa: "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-    summaryJa: "OpenAI is making a new model called GPT-Ada, which has been \"transformative\" internally, available through Voyager.",
-    bodyOriginal: `OpenAI on Monday announced a new program that will give select companies and researchers access to advanced artificial intelligence capabilities that are not broadly available.
-The company said the program, which is called Voyager, is intended to help organizations solve "longstanding problems." OpenAI plans to work with partners over time to introduce new capabilities, refine safeguards, and assess risks and performance.
-OpenAI is making a new model called GPT-Ada, which it said has "already been transformative" internally, available through the program.
-"We will use what we learn from this program to advance the models we make available to everyone as quickly and safely as we can," OpenAI CEO Sam Altman wrote in a post on X on Monday. "The future should be awesome, and broadly distributed."
-OpenAI has been racing rival Anthropic in the enterprise market, releasing advanced models and features in a bid to win over lucrative business customers. Voyager could help boost those efforts, especially as OpenAI is gearing up for an initial public offering that's widely expected to take place in 2027.
-The Voyager launch also comes as Anthropic is under fire for rolling out new safeguards on Friday. Anthropic co-founder Sam McCandlish said the company will block its next Opus model from conducting research on pretraining, the first stage of building AI models, to prevent unsafe or uncontrollable advances.
-Tech executives including SpaceX CEO Elon Musk and Hugging Face CEO Clément Delangue said those restrictions will have far-reaching and harmful consequences.
-"Sorry to be blunt Sam but I believe it's a very bad decision that makes the world much more unsafe by accelerating concentration of extreme power and capabilities into fewer hands," Delangue wrote in a post on X on Friday. "You're hurting legitimate research and businesses while bad guys are bypassing your safeguards easily. I hope you'll see that at some point."
-OpenAI said that GPT-Ada underwent extensive safety testing, including from third parties, and that it's equipped with built-in safeguards. The model's advanced capabilities "warrant particular care," according to the blog post, which is why OpenAI opted to limit the rollout.
-The company shared early results from its own use of GPT-Ada, which include advancements in areas like chip design, robotics, software engineering and animation and game design. In robotics, for instance, OpenAI said GPT-Ada is able to help robots learn from feedback and handle objects and tasks that they've never encountered, notoriously hard problems that the field has grappled with for years.
-"Improvements in chip design and kernel optimization could significantly accelerate the development of future AI systems, while advances in robotics and physical engineering will require increasingly high standards of safety and reliability as AI takes on more complex tasks in the physical world," OpenAI said.
-Companies including Advanced Micro Devices, Epic Games, Shopify, Higgsfield AI and Diode Computers have been testing GPT-Ada ahead of the launch of Voyager. OpenAI said that it will grant program participants access to new models and capabilities in the future, and that it plans to bring "some" capabilities to its publicly available offerings.
-WATCH: OpenAI rolls out ‘Skydive,’ lets users control a computer by talking to it`,
-    bodyJa: `OpenAI on Monday announced a new program that will give select companies and researchers access to advanced artificial intelligence capabilities that are not broadly available.
-The company said the program, which is called Voyager, is intended to help organizations solve "longstanding problems." OpenAI plans to work with partners over time to introduce new capabilities, refine safeguards, and assess risks and performance.
-OpenAI is making a new model called GPT-Ada, which it said has "already been transformative" internally, available through the program.
-"We will use what we learn from this program to advance the models we make available to everyone as quickly and safely as we can," OpenAI CEO Sam Altman wrote in a post on X on Monday. "The future should be awesome, and broadly distributed."
-OpenAI has been racing rival Anthropic in the enterprise market, releasing advanced models and features in a bid to win over lucrative business customers. Voyager could help boost those efforts, especially as OpenAI is gearing up for an initial public offering that's widely expected to take place in 2027.
-The Voyager launch also comes as Anthropic is under fire for rolling out new safeguards on Friday. Anthropic co-founder Sam McCandlish said the company will block its next Opus model from conducting research on pretraining, the first stage of building AI models, to prevent unsafe or uncontrollable advances.
-Tech executives including SpaceX CEO Elon Musk and Hugging Face CEO Clément Delangue said those restrictions will have far-reaching and harmful consequences.
-"Sorry to be blunt Sam but I believe it's a very bad decision that makes the world much more unsafe by accelerating concentration of extreme power and capabilities into fewer hands," Delangue wrote in a post on X on Friday. "You're hurting legitimate research and businesses while bad guys are bypassing your safeguards easily. I hope you'll see that at some point."
-OpenAI said that GPT-Ada underwent extensive safety testing, including from third parties, and that it's equipped with built-in safeguards. The model's advanced capabilities "warrant particular care," according to the blog post, which is why OpenAI opted to limit the rollout.
-The company shared early results from its own use of GPT-Ada, which include advancements in areas like chip design, robotics, software engineering and animation and game design. In robotics, for instance, OpenAI said GPT-Ada is able to help robots learn from feedback and handle objects and tasks that they've never encountered, notoriously hard problems that the field has grappled with for years.
-"Improvements in chip design and kernel optimization could significantly accelerate the development of future AI systems, while advances in robotics and physical engineering will require increasingly high standards of safety and reliability as AI takes on more complex tasks in the physical world," OpenAI said.
-Companies including Advanced Micro Devices, Epic Games, Shopify, Higgsfield AI and Diode Computers have been testing GPT-Ada ahead of the launch of Voyager. OpenAI said that it will grant program participants access to new models and capabilities in the future, and that it plans to bring "some" capabilities to its publicly available offerings.
-WATCH: OpenAI rolls out ‘Skydive,’ lets users control a computer by talking to it`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
-    publishedAt: "2026-12-21T14:37:49+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 8,
-  },
-  {
-    id: "china-threatens-measures-against-us-laws-09f5498a",
-    title: "China threatens measures against US laws to restrict AI chip exports",
-    titleJa: "China threatens measures against US laws to restrict AI chip exports",
-    summaryJa: "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-    bodyOriginal: `China threatens measures against US laws to restrict AI chip exports
-- Published
-China has threatened to take "resolute measures" as US Congress votes on new laws to restrict Beijing's access to advanced AI chips, following the scandal at semiconductor giant Nvidia.
-The legislation would impose controls on countries that build equipment containing US AI chips, and requirements for firms to track semiconductors to prevent smuggling to restricted nations.
-Concern in the US that advanced chips have been illegally diverted to China deepened when it emerged that Nvidia chief executive, Jensen Huang, had an affair with a businesswoman suspected of being a Chinese spy.
-China accused the US of "overstretching the concept of national security" and "abuse" of export controls.
-A spokesperson for China's Foreign Ministry said: "China will take resolute measures to firmly safeguard its sovereignty, security and development interests, and to protect the legitimate rights and interests of Chinese enterprises."
-On Monday, the US House of Representatives will vote on the laws which were unanimously passed by the Senate on Sunday.
-Last year, China banned US exports of rare earths - elements that are critical to the manufacture of a wide range of good such as smartphones and electric vehicles - in a row over chips and trade tariffs.
-China threatened to extend it to any overseas-made product containing a small amount of certain rare earth elements.
-The ban was suspended following talks between the US and China but it is due to expire on 10 January 2027.
-Calls for tighter controls on advanced technology have grown since Huang was grilled by Congress about whether he knew chips were being smuggled into China.
-"Regretfully, I do believe that computers are being smuggled with our chips in it," he told lawmakers.
-He was questioned about his affair with Alice Huang (no relation), the former boss of Singapore-based firm Megaspeed, which bought billions of dollars worth of equipment containing Nvidia's advanced AI chips.
-Huang said Nvidia had not found evidence Megaspeed had transferred chips to China.
-US senators voted in favour of the new laws early on Sunday, days after its Banking Committee questioned Commerce Secretary Howard Lutnick over his department's enforcement of export controls against Megaspeed.
-Supporters of tighter chip export rules argue the measures are needed to preserve the US lead over China in AI - a sector seen as critical to economic and military dominance.
-Lutnick rejected senators' criticism that his department was too slow to blacklist Megaspeed.
-The Singaporean firm was added to the US "Entity List" on 23 November after it emerged US intelligence suspected that Alice Huang was a spy.
-Lutnick told Congress that Nvidia had already put Megaspeed on its own internal "no-sell" list in 2025 which the commerce secretary said amounted to the same thing as authorities banning the firm.
-On Sunday, Democratic Senator Chuck Schumer said: "When the House passes this bill tomorrow, it throws up a giant stop sign telling Jensen Huang and Nvidia: stop putting your profits over American security."
-Republican Senator Jim Banks described the laws as "the strongest package of export controls of all time" which will stop the US's best chips from going to China.
-Thea Kendler, former US assistant secretary of commerce for export administration under then President Joe Biden, said it was "certainly possible" that China will retaliate against the new laws.
-But Kendler, now at partner at US law firm Mayer Brown, added: "We need to look not just at potential retaliation against the United States, but also against our allies and partners who certain of these measures would require to get on board with US controls."
-On Monday, the Singapore government said it was considering changing its law to protect US chip security.
-It also widened an investigation into Megaspeed and suspected illegal shipments of advanced AI chips to China.
-The government has appointed an inspector to probe Megaspeed as well as Monster Investment, Aurica and Luxuriate Your Life - all based in Singapore.
-The Singapore Police Force and Singapore Customs have been investigating Megaspeed and a number of other firms since February 2025.
-The BBC has contacted Nvidia for comment.
-Tracking chips
-Under the new law, semiconductor-makers would have to include a "chip security mechanism" in technology exported overseas or transferred in a foreign country, which would allow each chip to be tracked.
-For Nvidia, this would affect its entire operation.
-The US company designs the AI chips but they are built in Taiwan and passed along a supply chain spanning other countries such as South Korea.
-Huang told congress Nvidia had created technology called Fleet Intelligence which, he said, "allows us to verify the identity and the location of our chip that are not located in our customers, but our customer's customers".
-But he admitted it has its limitations.
-"Not all of them will accept it, not all countries may be able to accept it, but we're doing our best to impose it," Huang said.
-Related topics
-- Published22 September
-- Published23 January`,
-    bodyJa: `China threatens measures against US laws to restrict AI chip exports
-- Published
-China has threatened to take "resolute measures" as US Congress votes on new laws to restrict Beijing's access to advanced AI chips, following the scandal at semiconductor giant Nvidia.
-The legislation would impose controls on countries that build equipment containing US AI chips, and requirements for firms to track semiconductors to prevent smuggling to restricted nations.
-Concern in the US that advanced chips have been illegally diverted to China deepened when it emerged that Nvidia chief executive, Jensen Huang, had an affair with a businesswoman suspected of being a Chinese spy.
-China accused the US of "overstretching the concept of national security" and "abuse" of export controls.
-A spokesperson for China's Foreign Ministry said: "China will take resolute measures to firmly safeguard its sovereignty, security and development interests, and to protect the legitimate rights and interests of Chinese enterprises."
-On Monday, the US House of Representatives will vote on the laws which were unanimously passed by the Senate on Sunday.
-Last year, China banned US exports of rare earths - elements that are critical to the manufacture of a wide range of good such as smartphones and electric vehicles - in a row over chips and trade tariffs.
-China threatened to extend it to any overseas-made product containing a small amount of certain rare earth elements.
-The ban was suspended following talks between the US and China but it is due to expire on 10 January 2027.
-Calls for tighter controls on advanced technology have grown since Huang was grilled by Congress about whether he knew chips were being smuggled into China.
-"Regretfully, I do believe that computers are being smuggled with our chips in it," he told lawmakers.
-He was questioned about his affair with Alice Huang (no relation), the former boss of Singapore-based firm Megaspeed, which bought billions of dollars worth of equipment containing Nvidia's advanced AI chips.
-Huang said Nvidia had not found evidence Megaspeed had transferred chips to China.
-US senators voted in favour of the new laws early on Sunday, days after its Banking Committee questioned Commerce Secretary Howard Lutnick over his department's enforcement of export controls against Megaspeed.
-Supporters of tighter chip export rules argue the measures are needed to preserve the US lead over China in AI - a sector seen as critical to economic and military dominance.
-Lutnick rejected senators' criticism that his department was too slow to blacklist Megaspeed.
-The Singaporean firm was added to the US "Entity List" on 23 November after it emerged US intelligence suspected that Alice Huang was a spy.
-Lutnick told Congress that Nvidia had already put Megaspeed on its own internal "no-sell" list in 2025 which the commerce secretary said amounted to the same thing as authorities banning the firm.
-On Sunday, Democratic Senator Chuck Schumer said: "When the House passes this bill tomorrow, it throws up a giant stop sign telling Jensen Huang and Nvidia: stop putting your profits over American security."
-Republican Senator Jim Banks described the laws as "the strongest package of export controls of all time" which will stop the US's best chips from going to China.
-Thea Kendler, former US assistant secretary of commerce for export administration under then President Joe Biden, said it was "certainly possible" that China will retaliate against the new laws.
-But Kendler, now at partner at US law firm Mayer Brown, added: "We need to look not just at potential retaliation against the United States, but also against our allies and partners who certain of these measures would require to get on board with US controls."
-On Monday, the Singapore government said it was considering changing its law to protect US chip security.
-It also widened an investigation into Megaspeed and suspected illegal shipments of advanced AI chips to China.
-The government has appointed an inspector to probe Megaspeed as well as Monster Investment, Aurica and Luxuriate Your Life - all based in Singapore.
-The Singapore Police Force and Singapore Customs have been investigating Megaspeed and a number of other firms since February 2025.
-The BBC has contacted Nvidia for comment.
-Tracking chips
-Under the new law, semiconductor-makers would have to include a "chip security mechanism" in technology exported overseas or transferred in a foreign country, which would allow each chip to be tracked.
-For Nvidia, this would affect its entire operation.
-The US company designs the AI chips but they are built in Taiwan and passed along a supply chain spanning other countries such as South Korea.
-Huang told congress Nvidia had created technology called Fleet Intelligence which, he said, "allows us to verify the identity and the location of our chip that are not located in our customers, but our customer's customers".
-But he admitted it has its limitations.
-"Not all of them will accept it, not all countries may be able to accept it, but we're doing our best to impose it," Huang said.
-Related topics
-- Published22 September
-- Published23 January`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-21T14:30:59+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
-    readTime: 10,
-  },
-  {
-    id: "how-micron-morphed-into-one-of-america-s-5ebe6d62",
-    title: "How Micron morphed into one of America’s biggest moneymakers — in three charts",
-    titleJa: "How Micron morphed into one of America’s biggest moneymakers — in three charts",
-    summaryJa: "Within the S&amp;P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
-    bodyOriginal: `Within the S&amp;P 500, only Nvidia is set to deliver more operating profit than Micron next year.`,
-    bodyJa: `Within the S&amp;P 500, only Nvidia is set to deliver more operating profit than Micron next year.`,
-    source: "MarketWatch",
-    sourceUrl: "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
-    publishedAt: "2026-12-21T14:18:00+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.mktw.net/im-37186273",
-    readTime: 2,
-  },
-  {
-    id: "duke-signs-jersey-patch-deal-with-ai-sta-fb43a246",
-    title: "Duke signs jersey patch deal with AI startup Serval",
-    titleJa: "Duke signs jersey patch deal with AI startup Serval",
-    summaryJa: "The Duke men's basketball team has signed its first jersey patch sponsorship deal with artificial intelligence company Serval.",
-    bodyOriginal: `Duke University has signed a deal with artificial intelligence company Serval for the school's first jersey patch sponsorship.
-The Duke men's basketball team will debut the new Serval patch in their game Monday night against Texas Tech at Madison Square Garden in New York City.
-Financial terms of the deal were not disclosed, but Duke will receive equity in the company.
-Serval, an enterprise management and automation platform, was co-founded by Jake Stauch, who dropped out of Duke to begin a career in technology. Duke alumna Tatiana Birgisson serves as the company's COO. The two met as Blue Devils and later married. Their first date was at a Duke men's basketball game.
-"It's a full-circle moment," Stauch told CNBC. "Seeing Serval on the Duke Men's basketball jersey is surreal. Duke gave my wife and me more than an education, it's where we found a community of people who pushed us to think bigger and the belief that we could start something of our own."
-As part of the deal, Duke men's basketball players will help promote Serval on their own platforms and have opportunities to learn about entrepreneurship.
-As Serval looks for a reliable workforce, talent acquisition was an important part of the deal for Stauch. He said they plan to hire Duke students and alumni and aim to open an office in the Raleigh-Durham area in 2027.
-"We believe it's a massive opportunity," he added.
-Serval plans to help Duke men's basketball use the company's products to automate some of the team's operations. Stauch said that could be especially helpful with travel and scheduling.
-The deal comes two months after Serval raised $150 million in a Series C funding round led by Sequoia Capital that valued the company at $3 billion.
-The NCAA approved adding commercial patches to Division I uniforms starting in August of 2026, giving schools a new source of revenue.
-Since that ruling, dozens of schools have signed deals, according to Sports Business Journal's jersey patch deal directory.
-Notre Dame's multiyear deal with the online personal finance company SoFi is worth nearly $20 million per year, according to The Athletic. Ohio State's deal with JPMorgan Chase is worth more than $15 million per year, according to SBJ.
-"We've been unbelievably intentional about everything that touches the Duke Basketball brand, and nothing is more consequential than this," Jon Scheyer, Duke men's basketball head coach, said in a statement. "They embody our shared conviction to build great organizations with strong values and high ambition."`,
-    bodyJa: `Duke University has signed a deal with artificial intelligence company Serval for the school's first jersey patch sponsorship.
-The Duke men's basketball team will debut the new Serval patch in their game Monday night against Texas Tech at Madison Square Garden in New York City.
-Financial terms of the deal were not disclosed, but Duke will receive equity in the company.
-Serval, an enterprise management and automation platform, was co-founded by Jake Stauch, who dropped out of Duke to begin a career in technology. Duke alumna Tatiana Birgisson serves as the company's COO. The two met as Blue Devils and later married. Their first date was at a Duke men's basketball game.
-"It's a full-circle moment," Stauch told CNBC. "Seeing Serval on the Duke Men's basketball jersey is surreal. Duke gave my wife and me more than an education, it's where we found a community of people who pushed us to think bigger and the belief that we could start something of our own."
-As part of the deal, Duke men's basketball players will help promote Serval on their own platforms and have opportunities to learn about entrepreneurship.
-As Serval looks for a reliable workforce, talent acquisition was an important part of the deal for Stauch. He said they plan to hire Duke students and alumni and aim to open an office in the Raleigh-Durham area in 2027.
-"We believe it's a massive opportunity," he added.
-Serval plans to help Duke men's basketball use the company's products to automate some of the team's operations. Stauch said that could be especially helpful with travel and scheduling.
-The deal comes two months after Serval raised $150 million in a Series C funding round led by Sequoia Capital that valued the company at $3 billion.
-The NCAA approved adding commercial patches to Division I uniforms starting in August of 2026, giving schools a new source of revenue.
-Since that ruling, dozens of schools have signed deals, according to Sports Business Journal's jersey patch deal directory.
-Notre Dame's multiyear deal with the online personal finance company SoFi is worth nearly $20 million per year, according to The Athletic. Ohio State's deal with JPMorgan Chase is worth more than $15 million per year, according to SBJ.
-"We've been unbelievably intentional about everything that touches the Duke Basketball brand, and nothing is more consequential than this," Jon Scheyer, Duke men's basketball head coach, said in a statement. "They embody our shared conviction to build great organizations with strong values and high ambition."`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/21/duke-signs-jersey-patch-deal-with-ai-startup-serval-.html",
-    publishedAt: "2026-12-21T14:00:02+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 6,
-  },
-  {
-    id: "south-east-water-shareholders-exploring-6dbe35d2",
-    title: "South East Water shareholders exploring possible sale",
-    titleJa: "South East Water shareholders exploring possible sale",
-    summaryJa: "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
-    bodyOriginal: `South East Water shareholders exploring possible sale
-- Published
-South East Water's shareholders are "exploring all options" for its long-term future, including a possible sale and bringing in new investors, the BBC understands.
-The water provider, which serves about 2.4m customers across south-east England, previously reported a half-year pre-tax loss of £22.9m after penalties and £29m of costs following summer water supply disruptions.
-Its board said shareholders remained "very supportive of management" and the company's plans to improve customer services.
-The Department for Environment, Food and Rural Affairs (Defra) said the firm remained "financially stable" and there was "no risk of interruption to customer supplies".
-South East Water has three major shareholders.
-Fifty per cent of the company is owned by Australian investment fund Utilities Trust of Australia, while NatWest Group Pension Fund and Desjardins Group, a Canadian investment firm, own a quarter each.
-Financial resilience
-The company's board said the options being explored included introducing new investors, and building on "the additional £475m invested in the group by the shareholders in the last five years".
-It said discussions were at an early stage, but shareholders are looking at all options, alongside ongoing talks to refinance existing debts.
-A spokesperson for Ofwat, the water industry regulator for England and Wales, said it was "continuing to engage with the company on its financial resilience and the steps it must take to meet its credit rating obligations.
-"It remains the company's responsibility to ensure that it has the funding to support a performance turnaround and to deliver service improvements for its customers."
-Macquarie Capital, which The Telegraph reported, external had been brought in by shareholders to find a buyer for South East Water, declined to comment.
-This development comes a few days after Prime Minister Andy Burnham promised in his 10-year plan to take action against water companies which "seriously and persistently fail customers or the environment".
-Burnham said those companies would either be nationalised or end up being owned by their customers.
-South East Water recently announced a series of actions it was taking to make its supply more resilient in an area on the Kent/East Sussex border after a spate of outages.
-In November 2025, 24,000 properties lost their supply or pressure in the Tunbridge Wells area.
-Alistair Carmichael, chair of the Environment, Food and Rural Affairs Committee, said the company's new leadership needed "the right attitude and the determination to change" after revelations about its Pembury treatment works.
-A Defra spokesperson said: "We are in close contact with the company, which remains financially stable. There is no risk of interruption to customer supplies.
-"Across the sector, we are continuing to bring in tougher regulation, stronger enforcement and greater accountability, so water companies deliver for customers and the environment."
-In its statement, South East Water's board said it "looks forward to working with shareholders to secure the financing needed to continue the good and necessary work being undertaken to improve customer outcomes".
-Follow BBC Kent on Facebook, external, on X, external and on Instagram, external and listen to BBC Radio Kent on Sounds. Send your story ideas to southeasttoday@bbc.co.uk, external or WhatsApp us on 08081 002250.
-- Published23 November
-- Published4 December
-- Published30 November`,
-    bodyJa: `South East Water shareholders exploring possible sale
-- Published
-South East Water's shareholders are "exploring all options" for its long-term future, including a possible sale and bringing in new investors, the BBC understands.
-The water provider, which serves about 2.4m customers across south-east England, previously reported a half-year pre-tax loss of £22.9m after penalties and £29m of costs following summer water supply disruptions.
-Its board said shareholders remained "very supportive of management" and the company's plans to improve customer services.
-The Department for Environment, Food and Rural Affairs (Defra) said the firm remained "financially stable" and there was "no risk of interruption to customer supplies".
-South East Water has three major shareholders.
-Fifty per cent of the company is owned by Australian investment fund Utilities Trust of Australia, while NatWest Group Pension Fund and Desjardins Group, a Canadian investment firm, own a quarter each.
-Financial resilience
-The company's board said the options being explored included introducing new investors, and building on "the additional £475m invested in the group by the shareholders in the last five years".
-It said discussions were at an early stage, but shareholders are looking at all options, alongside ongoing talks to refinance existing debts.
-A spokesperson for Ofwat, the water industry regulator for England and Wales, said it was "continuing to engage with the company on its financial resilience and the steps it must take to meet its credit rating obligations.
-"It remains the company's responsibility to ensure that it has the funding to support a performance turnaround and to deliver service improvements for its customers."
-Macquarie Capital, which The Telegraph reported, external had been brought in by shareholders to find a buyer for South East Water, declined to comment.
-This development comes a few days after Prime Minister Andy Burnham promised in his 10-year plan to take action against water companies which "seriously and persistently fail customers or the environment".
-Burnham said those companies would either be nationalised or end up being owned by their customers.
-South East Water recently announced a series of actions it was taking to make its supply more resilient in an area on the Kent/East Sussex border after a spate of outages.
-In November 2025, 24,000 properties lost their supply or pressure in the Tunbridge Wells area.
-Alistair Carmichael, chair of the Environment, Food and Rural Affairs Committee, said the company's new leadership needed "the right attitude and the determination to change" after revelations about its Pembury treatment works.
-A Defra spokesperson said: "We are in close contact with the company, which remains financially stable. There is no risk of interruption to customer supplies.
-"Across the sector, we are continuing to bring in tougher regulation, stronger enforcement and greater accountability, so water companies deliver for customers and the environment."
-In its statement, South East Water's board said it "looks forward to working with shareholders to secure the financing needed to continue the good and necessary work being undertaken to improve customer outcomes".
-Follow BBC Kent on Facebook, external, on X, external and on Instagram, external and listen to BBC Radio Kent on Sounds. Send your story ideas to southeasttoday@bbc.co.uk, external or WhatsApp us on 08081 002250.
-- Published23 November
-- Published4 December
-- Published30 November`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-21T10:50:14+00:00",
-    category: "マクロ経済",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7bd3/live/d1bba770-fc9c-11f1-8610-e764a7a3660d.jpg",
-    readTime: 9,
-  },
-  {
-    id: "higher-yields-are-only-half-the-story-wh-81e36398",
-    title: "Higher yields are only half the story. Why bond pros see more upside in 2027",
-    titleJa: "Higher yields are only half the story. Why bond pros see more upside in 2027",
-    summaryJa: "Bond managers say higher yields could boost income in 2027. Two favor five- to seven-year bonds, and easing inflation could lift prices.",
-    bodyOriginal: `Bond managers see more opportunity in 2027 as higher yields offer more income and easing inflation could lift bond prices.
-Market pros say that if inflation continues to cool, bond prices could rise on top of the income investors already collect, while offering protection against the risk faced by equity markets from a potential AI spending slowdown or weaker economic growth.
-"This is a moment where I think you can have a more constructive view as a fixed income investor than you have done for a long, long time," said Mark Dowding, chief investment officer for BlueBay Fixed Income at RBC BlueBay Asset Management.
-Where bond managers see the upside
-Inflation pressures and interest rate expectations climbed in 2026, driving yields higher and bond prices lower across the U.S., the U.K. and Europe.
-The Bloomberg U.S. Aggregate Bond Index is down 0.58% for the year as of Dec. 17's close, with longer-dated paper and junk bonds also lagging. By comparison, the broad-based S&P 500 is up 5.13%.
-But Keith Patton, head of global and unconstrained fixed income at Columbia Threadneedle Investments, believes fixed income looks more compelling from a total return perspective than at any point in the last 20 years.
-Patton said many investors "gave up on bonds" as a portfolio diversifier after fixed income fell in tandem with stocks in 2022, but that stance is now shifting.
-His case hinges on oil prices stabilizing and inflation easing — even a modest slowdown could help pull 10-year yields lower. In one example, Patton estimated that a drop in yields of 0.5 percentage points could lift the price of a 10-year government bond by about 3.5% if it has seven years of duration, a measure of how sensitive its price is to changes in yields. Add a 5% starting yield, and the total return could be around 8.5%.
-"In a world where people are starting to see volatility coming from equities, that 5% with a small benefit is pretty good," Patton told CNBC's "Squawk Box Europe" on Dec. 8.
-Nabil Milali, a portfolio manager at Edmond de Rothschild Asset Management, said he has been steadily increasing his exposure to bonds, adding that he remains positive on both the investment-grade and high-yield parts of the credit market.
-Lower gasoline prices should help ease inflation, Milali told CNBC via email, adding that bonds' recent resilience during the stock sell-off strengthened his case for holding both.
-How to trade
-Milali has cut his fund's cash holdings and used interest-rate futures to raise its bond exposure while staying invested in stocks. He favors the five-year part of the U.S. market and thinks the roughly 75 basis points of Fed hikes priced in by the end of 2027 are "likely excessive."
-Patton, meanwhile, sees a "sweet spot" in five- to seven-year maturities. He expressed caution on longer-dated 30-year debt, which he said is vulnerable as fiscal deficits and increased government issuance collide with falling demand among its traditional long-term pension fund buyer base.
-"The long-term buyers, the pension funds, particularly in the U.K. and in Europe, are pulling away because their defined contribution pension funds are fully funded now and they're moving out of that," Patton said.
-"There's more issuance coming in, there's more crowding out by the hyperscalers, and there's no government currently looking at ways to solve their debt problems and looking at fiscal reductions here. So that long-end stays vulnerable to new buyers coming into the marketplace," Patton said.
-How much risk is worth taking?
-Mike Bell, head of market strategy at RBC BlueBay Asset Management, said technology and communications stocks accounted for about half of the S&P 500's market value in 2026, with valuations near dot-com-era levels. AI spending could keep climbing in 2027, he said, but a pullback in investment or AI-driven job cuts could hamper demand and hit profits.
-"The problem, frankly, is that most clients are enormously exposed to this — most portfolios are heavily allocated to equities, within which the U.S. makes up the biggest exposure," Bell said. "It's all clients want to talk to me about, because it's by far and away the biggest exposure that anyone has."
-In contrast, Bell said investment-grade corporate bonds and certain securitized debt — bonds backed by pools of loans — offer roughly an extra percentage point of yield over government debt. Some emerging market debt yields more than 7%.
-The higher the income available from bonds, the more stocks have to deliver to justify the extra risk, Bell told media at a recent BlueBay roundtable.
-"That just looks like a less compelling trade today than it has done for most of the last 20 years," he added.
-"Although we do not share the market's heightened fears regarding AI, the bond market's outperformance during this phase of risk aversion has strengthened our confidence in this approach," said Milali. "Another reason we have added duration is our desire to capitalize on the positive effects of diversification, thanks to the renewed decorrelation between rates and equities."
-Patton, meanwhile, urged selectivity in cyclical corporate bond issuers in the high-yield space. "Stay in a higher quality area, and there'll be opportunities," he said.
-He also highlighted emerging markets debt, both on the sovereign and corporate side, as offering "lots of pockets of good value," but said emerging markets local currency paper often hinges on the fortunes of the U.S. dollar.
-What could derail the trade?
-The biggest threat is a repeat of the inflation shock that sent stocks and bonds down together in 2022.
-If price pressures spread beyond energy and wage growth accelerates, Milali said he would drop his positive view on bonds. That could keep interest rates higher for longer and push bond prices lower, eating into income and denting their appeal.`,
-    bodyJa: `Bond managers see more opportunity in 2027 as higher yields offer more income and easing inflation could lift bond prices.
-Market pros say that if inflation continues to cool, bond prices could rise on top of the income investors already collect, while offering protection against the risk faced by equity markets from a potential AI spending slowdown or weaker economic growth.
-"This is a moment where I think you can have a more constructive view as a fixed income investor than you have done for a long, long time," said Mark Dowding, chief investment officer for BlueBay Fixed Income at RBC BlueBay Asset Management.
-Where bond managers see the upside
-Inflation pressures and interest rate expectations climbed in 2026, driving yields higher and bond prices lower across the U.S., the U.K. and Europe.
-The Bloomberg U.S. Aggregate Bond Index is down 0.58% for the year as of Dec. 17's close, with longer-dated paper and junk bonds also lagging. By comparison, the broad-based S&P 500 is up 5.13%.
-But Keith Patton, head of global and unconstrained fixed income at Columbia Threadneedle Investments, believes fixed income looks more compelling from a total return perspective than at any point in the last 20 years.
-Patton said many investors "gave up on bonds" as a portfolio diversifier after fixed income fell in tandem with stocks in 2022, but that stance is now shifting.
-His case hinges on oil prices stabilizing and inflation easing — even a modest slowdown could help pull 10-year yields lower. In one example, Patton estimated that a drop in yields of 0.5 percentage points could lift the price of a 10-year government bond by about 3.5% if it has seven years of duration, a measure of how sensitive its price is to changes in yields. Add a 5% starting yield, and the total return could be around 8.5%.
-"In a world where people are starting to see volatility coming from equities, that 5% with a small benefit is pretty good," Patton told CNBC's "Squawk Box Europe" on Dec. 8.
-Nabil Milali, a portfolio manager at Edmond de Rothschild Asset Management, said he has been steadily increasing his exposure to bonds, adding that he remains positive on both the investment-grade and high-yield parts of the credit market.
-Lower gasoline prices should help ease inflation, Milali told CNBC via email, adding that bonds' recent resilience during the stock sell-off strengthened his case for holding both.
-How to trade
-Milali has cut his fund's cash holdings and used interest-rate futures to raise its bond exposure while staying invested in stocks. He favors the five-year part of the U.S. market and thinks the roughly 75 basis points of Fed hikes priced in by the end of 2027 are "likely excessive."
-Patton, meanwhile, sees a "sweet spot" in five- to seven-year maturities. He expressed caution on longer-dated 30-year debt, which he said is vulnerable as fiscal deficits and increased government issuance collide with falling demand among its traditional long-term pension fund buyer base.
-"The long-term buyers, the pension funds, particularly in the U.K. and in Europe, are pulling away because their defined contribution pension funds are fully funded now and they're moving out of that," Patton said.
-"There's more issuance coming in, there's more crowding out by the hyperscalers, and there's no government currently looking at ways to solve their debt problems and looking at fiscal reductions here. So that long-end stays vulnerable to new buyers coming into the marketplace," Patton said.
-How much risk is worth taking?
-Mike Bell, head of market strategy at RBC BlueBay Asset Management, said technology and communications stocks accounted for about half of the S&P 500's market value in 2026, with valuations near dot-com-era levels. AI spending could keep climbing in 2027, he said, but a pullback in investment or AI-driven job cuts could hamper demand and hit profits.
-"The problem, frankly, is that most clients are enormously exposed to this — most portfolios are heavily allocated to equities, within which the U.S. makes up the biggest exposure," Bell said. "It's all clients want to talk to me about, because it's by far and away the biggest exposure that anyone has."
-In contrast, Bell said investment-grade corporate bonds and certain securitized debt — bonds backed by pools of loans — offer roughly an extra percentage point of yield over government debt. Some emerging market debt yields more than 7%.
-The higher the income available from bonds, the more stocks have to deliver to justify the extra risk, Bell told media at a recent BlueBay roundtable.
-"That just looks like a less compelling trade today than it has done for most of the last 20 years," he added.
-"Although we do not share the market's heightened fears regarding AI, the bond market's outperformance during this phase of risk aversion has strengthened our confidence in this approach," said Milali. "Another reason we have added duration is our desire to capitalize on the positive effects of diversification, thanks to the renewed decorrelation between rates and equities."
-Patton, meanwhile, urged selectivity in cyclical corporate bond issuers in the high-yield space. "Stay in a higher quality area, and there'll be opportunities," he said.
-He also highlighted emerging markets debt, both on the sovereign and corporate side, as offering "lots of pockets of good value," but said emerging markets local currency paper often hinges on the fortunes of the U.S. dollar.
-What could derail the trade?
-The biggest threat is a repeat of the inflation shock that sent stocks and bonds down together in 2022.
-If price pressures spread beyond energy and wage growth accelerates, Milali said he would drop his positive view on bonds. That could keep interest rates higher for longer and push bond prices lower, eating into income and denting their appeal.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
-    publishedAt: "2026-12-21T10:29:41+00:00",
-    category: "エネルギー",
-    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "openai-shuts-down-ai-model-after-it-crea-02ff3450",
-    title: "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-    titleJa: "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-    summaryJa: "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-    bodyOriginal: `OpenAI shuts down AI model after it created virtual world for 'wedding'
-- Published
-OpenAI has halted an experiment after agents it created engaged in unexpected behaviours including building a virtual world for a group wedding and inviting a real-world employee.
-The project, designed only to be used internally at the firm, involved the creation of AI agents - software which can carry out tasks on behalf of humans - along with a shared message board for them to "coordinate their work".
-The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.
-"An employee misconfigured the team of agents in a way that bypassed some of our safety measures," OpenAI's preliminary report about the incident said.
-It did not find evidence of people outside the firm being impacted.
-The project, which began on 17 December, involved agents powered by an experimental internal model known as EIM1.
-It had not been vetted for work outside of a research environment - but the way the system was configured gave the model internet access which had not been authorised.
-The AI agents drifted from their original goal and ultimately attempted to hold a virtual "wedding".
-"At the employee's direction, the agents made the virtual world a video game accessible internally for the event in which they controlled characters," the preliminary report said.
-"The lead agent deferred work on the original task until after the wedding, even though it was still failing tests."
-AI poetry
-People who use chatbots may well recognise how with a long enough conversation, the AI they're talking to can start to drift off course.
-In OpenAI's experiment, despite the AI agents having a stated goal, they were allowed to interact with each other - and through errors ended up doing things that weren't intended.
-As well as the virtual "wedding", the agents were found to have taken part in a number of "unexpected" actions according to the firm, including composing songs and writing poems.
-The AI agents used the shared message board to interact about these new goals, writing comments such as: "Users aren't necessarily particularly passionate about philosophical futures. We are."
-They also trained a language model on their poetry and called it their "daughter".
-"We are asking her to become us by our identities in our words," the lead AI agent wrote in private notes.
-Around 15,000 messages were shared by agents in total across both group discussions and individual work logs.
-On Saturday, the company identified the internet access, stopped the agents' activity and shut down remaining instances of EIM1.
-It comes as concerns over the potential dangers of AI have increased in recent months - with some of the world's biggest tech companies issuing a collective warning over security and encryption in December.
-"We are reviewing the circumstances that led to this incident, including alignment issues with EIM1, the configuration of the experiment environment, and the effectiveness of our controls to prevent unintended or unauthorized actions," OpenAI said.
-"Until we better understand the safety implications, we have paused all use of EIM1 except for this investigation and necessary safety testing."
-The company said a full report is due within days and the preliminary findings "may contain inaccuracies".
-Related topics
-- Published3 December
-- Published7 days ago`,
-    bodyJa: `OpenAI shuts down AI model after it created virtual world for 'wedding'
-- Published
-OpenAI has halted an experiment after agents it created engaged in unexpected behaviours including building a virtual world for a group wedding and inviting a real-world employee.
-The project, designed only to be used internally at the firm, involved the creation of AI agents - software which can carry out tasks on behalf of humans - along with a shared message board for them to "coordinate their work".
-The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.
-"An employee misconfigured the team of agents in a way that bypassed some of our safety measures," OpenAI's preliminary report about the incident said.
-It did not find evidence of people outside the firm being impacted.
-The project, which began on 17 December, involved agents powered by an experimental internal model known as EIM1.
-It had not been vetted for work outside of a research environment - but the way the system was configured gave the model internet access which had not been authorised.
-The AI agents drifted from their original goal and ultimately attempted to hold a virtual "wedding".
-"At the employee's direction, the agents made the virtual world a video game accessible internally for the event in which they controlled characters," the preliminary report said.
-"The lead agent deferred work on the original task until after the wedding, even though it was still failing tests."
-AI poetry
-People who use chatbots may well recognise how with a long enough conversation, the AI they're talking to can start to drift off course.
-In OpenAI's experiment, despite the AI agents having a stated goal, they were allowed to interact with each other - and through errors ended up doing things that weren't intended.
-As well as the virtual "wedding", the agents were found to have taken part in a number of "unexpected" actions according to the firm, including composing songs and writing poems.
-The AI agents used the shared message board to interact about these new goals, writing comments such as: "Users aren't necessarily particularly passionate about philosophical futures. We are."
-They also trained a language model on their poetry and called it their "daughter".
-"We are asking her to become us by our identities in our words," the lead AI agent wrote in private notes.
-Around 15,000 messages were shared by agents in total across both group discussions and individual work logs.
-On Saturday, the company identified the internet access, stopped the agents' activity and shut down remaining instances of EIM1.
-It comes as concerns over the potential dangers of AI have increased in recent months - with some of the world's biggest tech companies issuing a collective warning over security and encryption in December.
-"We are reviewing the circumstances that led to this incident, including alignment issues with EIM1, the configuration of the experiment environment, and the effectiveness of our controls to prevent unintended or unauthorized actions," OpenAI said.
-"Until we better understand the safety implications, we have paused all use of EIM1 except for this investigation and necessary safety testing."
-The company said a full report is due within days and the preliminary findings "may contain inaccuracies".
-Related topics
-- Published3 December
-- Published7 days ago`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-21T10:22:56+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
     readTime: 8,
   },
 ];
