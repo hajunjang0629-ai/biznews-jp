@@ -15,6 +15,294 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: "uae-spy-sheikh-gives-up-49-stake-in-trum-7c4afa0a",
+    title: "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+    titleJa: "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+    summaryJa: "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
+    bodyOriginal: `Emirati investors backed by the United Arab Emirates' powerful official known as the "Spy Sheikh" have also relinquished their 49% stake in the holding company for the Trump family's proposed cryptocurrency bank, a person familiar with the matter told CNBC on Thursday.
+The previously unreported disclosure reveals the broader scope of the Emirati investors' withdrawal from President Donald Trump's crypto venture, World Liberty Financial, less than two weeks before Democrats gain subpoena power in Congress.
+The revelation follows news Wednesday that an entity backed by Sheikh Tahnoon bin Zayed Al Nahyan, the UAE's national security advisor, had donated its 49% stake in World Liberty to a U.S. charitable trust overseen by former Democratic Sen. Tom Harkin of Iowa. The Wall Street Journal first reported the news.
+But it remained unclear whether the divestment extended to the investors' separate stake in World Liberty's banking venture, which received conditional U.S. regulatory approval in August.
+“The UAE investors are fully exited, bank included,” the person familiar with the transaction said. The person asked not to be named because the divestment hasn't been announced.
+World Liberty Financial, the White House and the UAE embassy did not immediately respond to CNBC's requests for comment.
+CNBC reported in August that the Emirati investors held a 49% stake in the holding company for the proposed bank, which had received preliminary conditional approval from the Office of the Comptroller of the Currency.
+The person said the UAE government encouraged the divestment to protect its relationship with the U.S.
+The charitable trust run by Harkin, who visited the UAE in 2019 to learn about its disability inclusion efforts, was selected in part because he had no business dealings with the country, the person said.
+“We needed someone who wasn't doing business with the Emirates who could be at arm's length,” the source said.
+Harkin, who retired from the Senate in 2015 after serving five terms, did not immediately respond to CNBC's request for comment.
+The Emirati investors agreed to pay $500 million for their stake in World Liberty just four days before Trump returned to office in January 2025. Two Trump family entities took in nearly $263 million in 2025 from the sale of stakes in World Liberty and its stablecoin business, according to CNBC's earlier analysis of the president's annual financial disclosure.
+Four months after the investment, the Trump administration struck a deal to give the UAE access to advanced U.S. artificial intelligence chips, a long-standing priority for Tahnoon. The Commerce Department further eased export restrictions on two companies controlled by the sheikh in July.
+The Trump administration has previously denied a correlation between the UAE investment in the family's company and the export easing. There is no evidence the Emirati investments influenced the Trump administration's export control decisions.
+The divestment comes as congressional Democrats prepare to intensify scrutiny of Trump's business dealings and as his family's cryptocurrency empire suffers steep losses.
+Sen. Richard Blumenthal, D-Conn., the incoming chairman of the Senate Homeland Security and Governmental Affairs Permanent Subcommittee on Investigations, has given World Liberty until Jan. 4 to turn over records related to its business dealings.`,
+    bodyJa: `Emirati investors backed by the United Arab Emirates' powerful official known as the "Spy Sheikh" have also relinquished their 49% stake in the holding company for the Trump family's proposed cryptocurrency bank, a person familiar with the matter told CNBC on Thursday.
+The previously unreported disclosure reveals the broader scope of the Emirati investors' withdrawal from President Donald Trump's crypto venture, World Liberty Financial, less than two weeks before Democrats gain subpoena power in Congress.
+The revelation follows news Wednesday that an entity backed by Sheikh Tahnoon bin Zayed Al Nahyan, the UAE's national security advisor, had donated its 49% stake in World Liberty to a U.S. charitable trust overseen by former Democratic Sen. Tom Harkin of Iowa. The Wall Street Journal first reported the news.
+But it remained unclear whether the divestment extended to the investors' separate stake in World Liberty's banking venture, which received conditional U.S. regulatory approval in August.
+“The UAE investors are fully exited, bank included,” the person familiar with the transaction said. The person asked not to be named because the divestment hasn't been announced.
+World Liberty Financial, the White House and the UAE embassy did not immediately respond to CNBC's requests for comment.
+CNBC reported in August that the Emirati investors held a 49% stake in the holding company for the proposed bank, which had received preliminary conditional approval from the Office of the Comptroller of the Currency.
+The person said the UAE government encouraged the divestment to protect its relationship with the U.S.
+The charitable trust run by Harkin, who visited the UAE in 2019 to learn about its disability inclusion efforts, was selected in part because he had no business dealings with the country, the person said.
+“We needed someone who wasn't doing business with the Emirates who could be at arm's length,” the source said.
+Harkin, who retired from the Senate in 2015 after serving five terms, did not immediately respond to CNBC's request for comment.
+The Emirati investors agreed to pay $500 million for their stake in World Liberty just four days before Trump returned to office in January 2025. Two Trump family entities took in nearly $263 million in 2025 from the sale of stakes in World Liberty and its stablecoin business, according to CNBC's earlier analysis of the president's annual financial disclosure.
+Four months after the investment, the Trump administration struck a deal to give the UAE access to advanced U.S. artificial intelligence chips, a long-standing priority for Tahnoon. The Commerce Department further eased export restrictions on two companies controlled by the sheikh in July.
+The Trump administration has previously denied a correlation between the UAE investment in the family's company and the export easing. There is no evidence the Emirati investments influenced the Trump administration's export control decisions.
+The divestment comes as congressional Democrats prepare to intensify scrutiny of Trump's business dealings and as his family's cryptocurrency empire suffers steep losses.
+Sen. Richard Blumenthal, D-Conn., the incoming chairman of the Senate Homeland Security and Governmental Affairs Permanent Subcommittee on Investigations, has given World Liberty until Jan. 4 to turn over records related to its business dealings.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+    publishedAt: "2026-12-24T22:37:03+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
+    readTime: 8,
+  },
+  {
+    id: "an-inside-look-at-openai-s-viral-wedding-5fbb7baf",
+    title: "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+    titleJa: "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+    summaryJa: "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
+    bodyOriginal: `OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”`,
+    bodyJa: `OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”`,
+    source: "MarketWatch",
+    sourceUrl: "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
+    publishedAt: "2026-12-24T21:03:00+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.mktw.net/im-29429589",
+    readTime: 2,
+  },
+  {
+    id: "is-the-stock-market-open-on-christmas-wi-0fe70201",
+    title: "Is the stock market open on Christmas? Will the post office deliver mail?",
+    titleJa: "Is the stock market open on Christmas? Will the post office deliver mail?",
+    summaryJa: "Friday, Dec. 25, will see plenty of closures for the holiday. Here’s how financial markets, banks and mail delivery will be affected.",
+    bodyOriginal: `Friday, Dec. 25, will see plenty of closures for the holiday. Here’s how financial markets, banks and mail delivery will be affected.`,
+    bodyJa: `Friday, Dec. 25, will see plenty of closures for the holiday. Here’s how financial markets, banks and mail delivery will be affected.`,
+    source: "MarketWatch",
+    sourceUrl: "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
+    publishedAt: "2026-12-24T21:00:00+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.mktw.net/im-84333710",
+    readTime: 2,
+  },
+  {
+    id: "the-most-popular-moneyist-column-of-2026-25d6f6fc",
+    title: "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+    titleJa: "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+    summaryJa: "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+    bodyOriginal: `Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.`,
+    bodyJa: `Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.`,
+    source: "MarketWatch",
+    sourceUrl: "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+    publishedAt: "2026-12-24T20:00:00+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.mktw.net/im-88436405",
+    readTime: 2,
+  },
+  {
+    id: "canadian-banks-seek-to-ease-cash-shortag-30dc6385",
+    title: "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+    titleJa: "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+    summaryJa: "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+    bodyOriginal: `Canadian banks seek to ease cash shortage concerns after cyber-attack warning
+- Published
+Some Canadians have reported trouble withdrawing funds this week after Ottawa told people to keep a "modest" amount of cash on hand in case a cyber-attack disrupted online banking.
+Canada's central bank has confirmed an increase in cash demand, while several banks are reassuring customers they can manage any demand fluctuations.
+A series of cyber-attacks and outages have raised concerns in recent weeks over the security of Canadians' financial assets.
+Canadian media outlets have reported that some people have been unable to withdraw the exact amounts they want from their banks, or were told there was not enough cash on hand.
+Some said they were turned away or told that there were not enough small notes available.
+The Bank of Canada said in a statement to media that demand to withdraw cash has surged "over and above regular holiday demand", leading some branches to run short on physical cash.
+It said it is working to meet the increased demand.
+The Desjardins Group, a Canadian financial services cooperative, also told the BBC it has seen higher cash demand at certain locations.
+In its statement, Desjardins likened keeping cash on hand to maintaining a food and water supply in case of a power outage, but said people should "exercise caution".
+"We welcome the federal government's efforts to better prepare Canadians for emergencies, including potential cyber threats," Desjardins said, adding it is important to be cautious, as keeping large amounts of cash at home also carries risks, including theft.
+Why Canada is asking citizens to keep cash on hand
+- Published2 days ago
+The Canadian Bankers Association, speaking on behalf of the industry, said that banks routinely forecast customer demand for cash and work to ensure branches and cash machines are adequately stocked, including during periods of higher demand.
+"This is part of normal banking operations," a spokesperson said in a statement to the BBC.
+"Canadians can be confident that banks have well-established processes in place to manage fluctuations in cash demand and are working to ensure customers continue to have access to cash," the spokesperson said.
+Four of Canada's six major banks - Scotiabank, Bank of Montreal, Royal Bank of Canada and Canadian Imperial Bank of Commerce (CIBC) - referred to the industry association's statement when contacted by the BBC.
+Cash machine operators have also reported an increase in withdrawals.
+Bill Eaton, president of RapidCash, a company that operates around 2,000 cash machines across Canada, told the BBC there has been "a clear increase".
+"This is not a bank run and it is not a solvency issue," he said. "It is a logistics issue.
+"When millions of people decide at the same time to hold a few days of essential expenses in small bills, branches and ATMs that are stocked for normal demand run short of particular denominations first, especially $5, $10 and $20 bills, and deliveries take time to catch up, particularly in Christmas week."
+We have never seen this many cyber-attacks. This is why they're happening
+- Published6 days ago
+Economist Don Drummond told the BBC on Thursday that bank branches and cash machines typically hold a set amount of cash and can sometimes run short.
+"A small number of people at precise times found cash wasn't there," he said.
+Last week, the Canada Deposit Insurance Corporation (CDIC), a government Crown corporation that protects savings up to a set limit if a bank fails, warned that its insurance does not cover losses resulting from fraud, theft or a cyber-attack.
+The uptick in cash withdrawals came after the statement, which also brought fresh attention to a checklist released this month by Ottawa to help households prepare for a natural disaster or an Artificial Intelligence-enabled digital outage.
+That list included guidance on digital security and advice to keep some cash, food and water on hand for such events.
+The CDIC statement heightened concerns among Canadians already worried about possible cyber-attacks. It later issued an apology for "any confusion it caused".
+"Canadians' deposits are safe and CDIC is an important part of that protection. We protect eligible deposits should a member institution become unable to meet its financial obligations, including as a result of a cyberattack," it clarified.
+The first CDIC statement was "absolutely incompetent on their part", Drummond said.
+"They stated something that was true but gave absolutely no context for it."
+Drummond expects any cash shortages to be short-lived.
+"And I suspect the government will clarify things and try to calm people," he said.
+[Cash machines] "will be stuffed with a lot of cash they don't need for a little while".`,
+    bodyJa: `Canadian banks seek to ease cash shortage concerns after cyber-attack warning
+- Published
+Some Canadians have reported trouble withdrawing funds this week after Ottawa told people to keep a "modest" amount of cash on hand in case a cyber-attack disrupted online banking.
+Canada's central bank has confirmed an increase in cash demand, while several banks are reassuring customers they can manage any demand fluctuations.
+A series of cyber-attacks and outages have raised concerns in recent weeks over the security of Canadians' financial assets.
+Canadian media outlets have reported that some people have been unable to withdraw the exact amounts they want from their banks, or were told there was not enough cash on hand.
+Some said they were turned away or told that there were not enough small notes available.
+The Bank of Canada said in a statement to media that demand to withdraw cash has surged "over and above regular holiday demand", leading some branches to run short on physical cash.
+It said it is working to meet the increased demand.
+The Desjardins Group, a Canadian financial services cooperative, also told the BBC it has seen higher cash demand at certain locations.
+In its statement, Desjardins likened keeping cash on hand to maintaining a food and water supply in case of a power outage, but said people should "exercise caution".
+"We welcome the federal government's efforts to better prepare Canadians for emergencies, including potential cyber threats," Desjardins said, adding it is important to be cautious, as keeping large amounts of cash at home also carries risks, including theft.
+Why Canada is asking citizens to keep cash on hand
+- Published2 days ago
+The Canadian Bankers Association, speaking on behalf of the industry, said that banks routinely forecast customer demand for cash and work to ensure branches and cash machines are adequately stocked, including during periods of higher demand.
+"This is part of normal banking operations," a spokesperson said in a statement to the BBC.
+"Canadians can be confident that banks have well-established processes in place to manage fluctuations in cash demand and are working to ensure customers continue to have access to cash," the spokesperson said.
+Four of Canada's six major banks - Scotiabank, Bank of Montreal, Royal Bank of Canada and Canadian Imperial Bank of Commerce (CIBC) - referred to the industry association's statement when contacted by the BBC.
+Cash machine operators have also reported an increase in withdrawals.
+Bill Eaton, president of RapidCash, a company that operates around 2,000 cash machines across Canada, told the BBC there has been "a clear increase".
+"This is not a bank run and it is not a solvency issue," he said. "It is a logistics issue.
+"When millions of people decide at the same time to hold a few days of essential expenses in small bills, branches and ATMs that are stocked for normal demand run short of particular denominations first, especially $5, $10 and $20 bills, and deliveries take time to catch up, particularly in Christmas week."
+We have never seen this many cyber-attacks. This is why they're happening
+- Published6 days ago
+Economist Don Drummond told the BBC on Thursday that bank branches and cash machines typically hold a set amount of cash and can sometimes run short.
+"A small number of people at precise times found cash wasn't there," he said.
+Last week, the Canada Deposit Insurance Corporation (CDIC), a government Crown corporation that protects savings up to a set limit if a bank fails, warned that its insurance does not cover losses resulting from fraud, theft or a cyber-attack.
+The uptick in cash withdrawals came after the statement, which also brought fresh attention to a checklist released this month by Ottawa to help households prepare for a natural disaster or an Artificial Intelligence-enabled digital outage.
+That list included guidance on digital security and advice to keep some cash, food and water on hand for such events.
+The CDIC statement heightened concerns among Canadians already worried about possible cyber-attacks. It later issued an apology for "any confusion it caused".
+"Canadians' deposits are safe and CDIC is an important part of that protection. We protect eligible deposits should a member institution become unable to meet its financial obligations, including as a result of a cyberattack," it clarified.
+The first CDIC statement was "absolutely incompetent on their part", Drummond said.
+"They stated something that was true but gave absolutely no context for it."
+Drummond expects any cash shortages to be short-lived.
+"And I suspect the government will clarify things and try to calm people," he said.
+[Cash machines] "will be stuffed with a lot of cash they don't need for a little while".`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-24T19:16:27+00:00",
+    category: "金融政策",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
+    readTime: 10,
+  },
+  {
+    id: "zelensky-and-putin-say-truce-largely-hol-6ac82e59",
+    title: "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+    titleJa: "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+    summaryJa: "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+    bodyOriginal: `Zelensky and Putin say truce largely holding as Ukraine and allies call for extension
+- Published
+The leaders of Ukraine and Russia say the current 48-hour Christmas ceasefire appears to be holding despite reports of some violations, as Kyiv and key European allies called for it to be extended across the festive period.
+Ukrainian President Volodymyr Zelensky said there had been no major aerial attacks and the front line was mostly calm but there were "dead and injured" from smaller drone attacks, shelling and gunfire.
+Russian President Vladimir Putin said there were "some minor violations, but they are of no significant consequence".
+The three short ceasefires, timed to coincide with Christmas on 25 December, New year's Eve and Day and the Orthodox Christmas on 7 January, were brokered by the US earlier this month.
+In an interview, the Russian president said: "There are no artillery strikes, missile attacks, or airstrikes being carried out - neither deep into Russian territory nor deep into Ukrainian territory."
+"We shall see what happens next," he added.
+The current ceasefire began at 21:00 GMT on Wednesday. In a social media post, Zelensky thanked the US for the ceasefire agreement "that makes a period of silence possible over Christmas and the New Year holidays".
+The UK, France, Germany, Italy, Poland and the European Commission called for a "full and continuous ceasefire, on land, in the sky and at sea" between the Christmases.
+They said they hoped the individual breaks in fighting "bring an end to the appalling Russian strikes which have yet again, yesterday, killed civilians and targeted energy and water infrastructure in Ukraine".
+Their joint statement added that this moment "represents a unique opportunity to move towards a more permanent peace".
+The Kremlin said it had not discussed extending the current ceasefire.
+Zelensky had earlier renewed calls for a permanent end to the war.
+"Ukraine is ready to end the war, and Russia needs to be ready. That is where this readiness should be," he wrote on Thursday.
+"Many of our cities are still recovering from yesterday's massive Russian strike. We will use every hour of silence in the war to protect people's lives."
+Russian presidential spokesman Dmitry Peskov told reporters that Moscow was "operating on the assumption that three ceasefires have been agreed upon", adding: "No other decision have been made."
+Moscow earlier accused Ukraine of breaking the truce, claiming to have recorded 346 violations overnight into Thursday. For his part, Zelensky said almost all the violations recorded by his country "occurred in front-line communities and along the line of contact".
+Several temporary ceasefires have taken place since the start of the war but none have so far gone by without either side reporting hundreds of violations.
+Ukrainians greeted the start of this ceasefire with a mixture of relief and scepticism.
+Victoria, who lives in the capital Kyiv, said the ceasefire would allow people to "have some rest" and celebrate "peacefully".
+"We wish it would last longer than just two days," she told the BBC, adding that she hoped it would not be violated.
+Meanwhile in Kyiv, Olha, 41, told the BBC she planned to spend the day with friends and catching up on sleep - but remained unconvinced the short reprieve would usher in a longer period of peace.
+"I don't believe the war will finish soon, honestly - and I don't have any friends who believe it will either."
+Another local said he planned to visit places that draw crowds that he had previously avoided, adding: "I will visit my parents in Dnipro and possibly see my in-laws in Zaporizhzhia."
+At least 16 people were killed in the lead-up to the ceasefire - nine, including a mother and her two daughters, in the southern city of Zaporizhzhia and six in Kyiv.
+Russia launched more than 80 missiles and 200 drones before the ceasefire came into effect, killing a 58-year-old woman in Dnipro and setting the Kyiv offices of the International Committee of the Red Cross (ICRC) on fire.
+"I asked them not to do it," US President Donald Trump, who backed the individual ceasefires, told Axios on Wednesday. "You can only do so much."
+Previous ceasefires have been marked by a barrage of Russian attacks in the lead-up, while Moscow has repeatedly targeted Ukrainian energy infrastructure over successive winters.
+Both Russia and Ukraine's defence ministries said they would uphold the ceasefire, but warned that they would respond to violations.
+The governors of two Russian regions, Rostov and Bryansk, said shortly after the truce began that Ukrainian drone strikes had killed two people and injured six others. It is unclear whether attacks occurred before or after the ceasefire came into effect.
+Russia's full-scale invasion of Ukraine began in 2022, with 2026 on course to become its deadliest for civilians so far.
+Additional reporting by Paul Adams in Sumy, and Abdujalil Abdurasulov in Kyiv.`,
+    bodyJa: `Zelensky and Putin say truce largely holding as Ukraine and allies call for extension
+- Published
+The leaders of Ukraine and Russia say the current 48-hour Christmas ceasefire appears to be holding despite reports of some violations, as Kyiv and key European allies called for it to be extended across the festive period.
+Ukrainian President Volodymyr Zelensky said there had been no major aerial attacks and the front line was mostly calm but there were "dead and injured" from smaller drone attacks, shelling and gunfire.
+Russian President Vladimir Putin said there were "some minor violations, but they are of no significant consequence".
+The three short ceasefires, timed to coincide with Christmas on 25 December, New year's Eve and Day and the Orthodox Christmas on 7 January, were brokered by the US earlier this month.
+In an interview, the Russian president said: "There are no artillery strikes, missile attacks, or airstrikes being carried out - neither deep into Russian territory nor deep into Ukrainian territory."
+"We shall see what happens next," he added.
+The current ceasefire began at 21:00 GMT on Wednesday. In a social media post, Zelensky thanked the US for the ceasefire agreement "that makes a period of silence possible over Christmas and the New Year holidays".
+The UK, France, Germany, Italy, Poland and the European Commission called for a "full and continuous ceasefire, on land, in the sky and at sea" between the Christmases.
+They said they hoped the individual breaks in fighting "bring an end to the appalling Russian strikes which have yet again, yesterday, killed civilians and targeted energy and water infrastructure in Ukraine".
+Their joint statement added that this moment "represents a unique opportunity to move towards a more permanent peace".
+The Kremlin said it had not discussed extending the current ceasefire.
+Zelensky had earlier renewed calls for a permanent end to the war.
+"Ukraine is ready to end the war, and Russia needs to be ready. That is where this readiness should be," he wrote on Thursday.
+"Many of our cities are still recovering from yesterday's massive Russian strike. We will use every hour of silence in the war to protect people's lives."
+Russian presidential spokesman Dmitry Peskov told reporters that Moscow was "operating on the assumption that three ceasefires have been agreed upon", adding: "No other decision have been made."
+Moscow earlier accused Ukraine of breaking the truce, claiming to have recorded 346 violations overnight into Thursday. For his part, Zelensky said almost all the violations recorded by his country "occurred in front-line communities and along the line of contact".
+Several temporary ceasefires have taken place since the start of the war but none have so far gone by without either side reporting hundreds of violations.
+Ukrainians greeted the start of this ceasefire with a mixture of relief and scepticism.
+Victoria, who lives in the capital Kyiv, said the ceasefire would allow people to "have some rest" and celebrate "peacefully".
+"We wish it would last longer than just two days," she told the BBC, adding that she hoped it would not be violated.
+Meanwhile in Kyiv, Olha, 41, told the BBC she planned to spend the day with friends and catching up on sleep - but remained unconvinced the short reprieve would usher in a longer period of peace.
+"I don't believe the war will finish soon, honestly - and I don't have any friends who believe it will either."
+Another local said he planned to visit places that draw crowds that he had previously avoided, adding: "I will visit my parents in Dnipro and possibly see my in-laws in Zaporizhzhia."
+At least 16 people were killed in the lead-up to the ceasefire - nine, including a mother and her two daughters, in the southern city of Zaporizhzhia and six in Kyiv.
+Russia launched more than 80 missiles and 200 drones before the ceasefire came into effect, killing a 58-year-old woman in Dnipro and setting the Kyiv offices of the International Committee of the Red Cross (ICRC) on fire.
+"I asked them not to do it," US President Donald Trump, who backed the individual ceasefires, told Axios on Wednesday. "You can only do so much."
+Previous ceasefires have been marked by a barrage of Russian attacks in the lead-up, while Moscow has repeatedly targeted Ukrainian energy infrastructure over successive winters.
+Both Russia and Ukraine's defence ministries said they would uphold the ceasefire, but warned that they would respond to violations.
+The governors of two Russian regions, Rostov and Bryansk, said shortly after the truce began that Ukrainian drone strikes had killed two people and injured six others. It is unclear whether attacks occurred before or after the ceasefire came into effect.
+Russia's full-scale invasion of Ukraine began in 2022, with 2026 on course to become its deadliest for civilians so far.
+Additional reporting by Paul Adams in Sumy, and Abdujalil Abdurasulov in Kyiv.`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-24T17:14:35+00:00",
+    category: "エネルギー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
+    readTime: 10,
+  },
+  {
+    id: "weaponized-ai-makes-cybersecurity-my-top-59c88db7",
+    title: "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+    titleJa: "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+    summaryJa: "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+    bodyOriginal: `A tech investor known for his early stakes in Airbnb and Shopify lists cybersecurity as his top play going into the new year.
+FirstMark Capital founder and partner Rick Heitzmann has aggressive investments across the space because advancements in artificial intelligence are making it easier and cheaper to stage cyberattacks.
+"AI is not only going to empower people, but it's going to empower the bad guys also. And so, it's going to be spy versus spy especially if you have the old systems," he told CNBC's "Fast Money" on Tuesday. "Old systems of record are going to be constantly under attack, and even our newer companies have seen the number of attacks increase."
+The Global X Cybersecurity exchange-traded fund hit an all-time high on Thursday and has returned more than 100% so far this year — with more than one-third of those gains happening this quarter. The upside coincides with the growing demand for cybersecurity solutions as AI development accelerates.
+As businesses work to shore up vulnerabilities in their networks and cybersecurity firms look to bolster their AI defenses, Heitzmann expects further M&A across the sector.
+"Everyone's going to need to participate ... I think you're starting to see consolidations in the smaller public companies. Companies like Okta are going to be on the table in the medium term over the course of '27. And then you've obviously seen Palo Alto [Networks] be incredibly aggressive even in the private markets."
+Heitzmann's take follows Microsoft CEO Satya Nadella's warning last weekend that AI-powered cyberattacks could impose a "permanent tax" on businesses. Heitzman sees that growing security burden as a long-term tailwind for the group.
+"If you're using legacy software, you're going to have to pay this tax. The more humans write your code, the more problems there's going to be in that code, and the more vulnerabilities there's going to be in the code. Therefore, the more you need security," said Heitzmann.
+'It's not going to be pretty' for data centers
+While Heitzmann sees cybersecurity as a beneficiary of the AI boom, he's less optimistic about the outlook for data centers.
+"You're seeing the cost of capital increase as yields go up. As the cost of capital increases, the return threshold is therefore under pressure … people are not going to want to go to the hundredth data center which might have security issues. They're going to want to consolidate into the most secure places," he said.
+Heitzmann, who's also known for his early investments in Pinterest and DraftKings, predicts the scenario will spark consolidation among data centers.
+"It's not going to be pretty for the bottom end of that rung," said Heitzmann.
+Join us in person for a special 20th anniversary Fast Money LIVE event on Thursday, March 4, 2027, at the Nasdaq MarketSite in Times Square! Purchase tickets here.`,
+    bodyJa: `A tech investor known for his early stakes in Airbnb and Shopify lists cybersecurity as his top play going into the new year.
+FirstMark Capital founder and partner Rick Heitzmann has aggressive investments across the space because advancements in artificial intelligence are making it easier and cheaper to stage cyberattacks.
+"AI is not only going to empower people, but it's going to empower the bad guys also. And so, it's going to be spy versus spy especially if you have the old systems," he told CNBC's "Fast Money" on Tuesday. "Old systems of record are going to be constantly under attack, and even our newer companies have seen the number of attacks increase."
+The Global X Cybersecurity exchange-traded fund hit an all-time high on Thursday and has returned more than 100% so far this year — with more than one-third of those gains happening this quarter. The upside coincides with the growing demand for cybersecurity solutions as AI development accelerates.
+As businesses work to shore up vulnerabilities in their networks and cybersecurity firms look to bolster their AI defenses, Heitzmann expects further M&A across the sector.
+"Everyone's going to need to participate ... I think you're starting to see consolidations in the smaller public companies. Companies like Okta are going to be on the table in the medium term over the course of '27. And then you've obviously seen Palo Alto [Networks] be incredibly aggressive even in the private markets."
+Heitzmann's take follows Microsoft CEO Satya Nadella's warning last weekend that AI-powered cyberattacks could impose a "permanent tax" on businesses. Heitzman sees that growing security burden as a long-term tailwind for the group.
+"If you're using legacy software, you're going to have to pay this tax. The more humans write your code, the more problems there's going to be in that code, and the more vulnerabilities there's going to be in the code. Therefore, the more you need security," said Heitzmann.
+'It's not going to be pretty' for data centers
+While Heitzmann sees cybersecurity as a beneficiary of the AI boom, he's less optimistic about the outlook for data centers.
+"You're seeing the cost of capital increase as yields go up. As the cost of capital increases, the return threshold is therefore under pressure … people are not going to want to go to the hundredth data center which might have security issues. They're going to want to consolidate into the most secure places," he said.
+Heitzmann, who's also known for his early investments in Pinterest and DraftKings, predicts the scenario will spark consolidation among data centers.
+"It's not going to be pretty for the bottom end of that rung," said Heitzmann.
+Join us in person for a special 20th anniversary Fast Money LIVE event on Thursday, March 4, 2027, at the Nasdaq MarketSite in Times Square! Purchase tickets here.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+    publishedAt: "2026-12-24T16:34:28+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 7,
+  },
+  {
     id: "12-anonymous-executives-predict-the-even-577ce970",
     title: "12 anonymous executives predict the events that will shake up sports and media in 2027",
     titleJa: "12 anonymous executives predict the events that will shake up sports and media in 2027",
@@ -111,6 +399,70 @@ Disclosure: Versant Media is the parent company of CNBC.`,
     category: "テクノロジー",
     imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
     readTime: 10,
+  },
+  {
+    id: "giant-airship-company-goes-into-administ-83cf71cc",
+    title: "Giant airship company goes into administration",
+    titleJa: "Giant airship company goes into administration",
+    summaryJa: "The company says it has been unable to secure the necessary funding to take it into production.",
+    bodyOriginal: `Giant airship company goes into administration
+- Published
+The company behind the world's largest hybrid aircraft has gone into administration nearly 20 years after it was founded.
+Hybrid Air Vehicles (HAV), which has its headquarters in Bedford, made the announcement on social media earlier.
+It said that "despite significant progress in the development of Airlander" it had been "unable to secure the necessary investment" to take it into production.
+Jeremy Karr and Simon Killick, from insolvency specialist Begbies Traynor, were appointed as joint administrators on Wednesday.
+The Airlander was first developed for the US government as a surveillance aircraft, but the project was later shelved amid defence cutbacks.
+HAV launched a campaign in May 2015 to return the Airlander 10 to the skies.
+The company claimed the aircraft could stay airborne for up to five days without needing to be refuelled and could be used to deliver aid or carry passengers.
+The 302ft (92m) long Airlander, which is part plane and part airship, was damaged during a landing incident following its second test flight in August 2016 at Cardington Airfield in Bedfordshire.
+The following year, the Airlander deflated at the airfield after a safety system was triggered when it broke free from its mooring mast.
+In December 2024, work began on a site in Doncaster in South Yorkshire where the giant airships were expected to be built and tested.
+In October 2025, HAV secured the aircraft's first reservations for use in the military.
+HAV said it recognised the news of it going into administration was "difficult for our team, shareholders, customers, partners and all those who have supported us on our journey".
+"Over the years, Hybrid Air Vehicles has brought together an exceptional team of people united by a vision to 'Rethink the Skies'.
+"From the successful development and flight testing of a full-scale prototype to establishing commercial partnerships and progressing the development of Airlander 10, the team has achieved significant milestones in bringing a new form of aviation closer to reality.
+"We remain immensely proud of these achievements and the dedication, expertise and determination of the people behind them."
+It added that the administrators were now assessing the options available for the business and its assets, including opportunities to secure a future for Airlander and its technology.
+Do you have a story suggestion for Beds, Herts or Bucks? Contact us below.
+Get in touch
+Your Voice
+Follow Beds, Herts and Bucks news on BBC Sounds, Facebook, external, Instagram, external and X, external.
+Related topics
+- Published24 October 2025
+- Published4 December 2024
+- Published18 November 2017`,
+    bodyJa: `Giant airship company goes into administration
+- Published
+The company behind the world's largest hybrid aircraft has gone into administration nearly 20 years after it was founded.
+Hybrid Air Vehicles (HAV), which has its headquarters in Bedford, made the announcement on social media earlier.
+It said that "despite significant progress in the development of Airlander" it had been "unable to secure the necessary investment" to take it into production.
+Jeremy Karr and Simon Killick, from insolvency specialist Begbies Traynor, were appointed as joint administrators on Wednesday.
+The Airlander was first developed for the US government as a surveillance aircraft, but the project was later shelved amid defence cutbacks.
+HAV launched a campaign in May 2015 to return the Airlander 10 to the skies.
+The company claimed the aircraft could stay airborne for up to five days without needing to be refuelled and could be used to deliver aid or carry passengers.
+The 302ft (92m) long Airlander, which is part plane and part airship, was damaged during a landing incident following its second test flight in August 2016 at Cardington Airfield in Bedfordshire.
+The following year, the Airlander deflated at the airfield after a safety system was triggered when it broke free from its mooring mast.
+In December 2024, work began on a site in Doncaster in South Yorkshire where the giant airships were expected to be built and tested.
+In October 2025, HAV secured the aircraft's first reservations for use in the military.
+HAV said it recognised the news of it going into administration was "difficult for our team, shareholders, customers, partners and all those who have supported us on our journey".
+"Over the years, Hybrid Air Vehicles has brought together an exceptional team of people united by a vision to 'Rethink the Skies'.
+"From the successful development and flight testing of a full-scale prototype to establishing commercial partnerships and progressing the development of Airlander 10, the team has achieved significant milestones in bringing a new form of aviation closer to reality.
+"We remain immensely proud of these achievements and the dedication, expertise and determination of the people behind them."
+It added that the administrators were now assessing the options available for the business and its assets, including opportunities to secure a future for Airlander and its technology.
+Do you have a story suggestion for Beds, Herts or Bucks? Contact us below.
+Get in touch
+Your Voice
+Follow Beds, Herts and Bucks news on BBC Sounds, Facebook, external, Instagram, external and X, external.
+Related topics
+- Published24 October 2025
+- Published4 December 2024
+- Published18 November 2017`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-24T13:34:28+00:00",
+    category: "マクロ経済",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d17/live/d0ee0ae0-ff94-11f1-b462-6bbda1ac84cb.jpg",
+    readTime: 7,
   },
   {
     id: "from-home-alone-to-the-santa-clause-what-8d2c65bb",
@@ -1688,480 +2040,6 @@ Jiang said labels such as "copilot" helped make AI tools feel approachable. As c
     publishedAt: "2026-12-23T04:45:19+00:00",
     category: "テクノロジー",
     imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "russian-air-strikes-kill-at-least-seven-3a15f60a",
-    title: "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
-    titleJa: "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
-    summaryJa: "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
-    bodyOriginal: `Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire
-- Published
-At least seven people have been killed and more than a dozen injured in Russian air attacks on Kyiv and Zaporizhzhia, according to Ukrainian authorities, as the two countries step up attacks before the first of three 48-hour ceasefires begins on Wednesday night.
-The barrage, one of the most sustained attacks on Kyiv in recent weeks, began with a wave of jet-powered drones, before at least a dozen ballistic missiles hit the city.
-Ukrainian drone strikes earlier shut down a bridge between Russian-occupied mainland Ukraine and Crimea, said Vladimir Saldo, the local Moscow-installed governor.
-Both Ukraine and Russia deny targeting civilians in their military actions.
-On Tuesday night Russian ballistic missiles hit residential buildings, a school, and infrastructure sites in the capital, killing at least one person and injured 14, according to Kyiv Mayor Vitali Klitschko.
-The attack caused disruptions to electricity, heating, and water supplies, according to officials, and unofficial reports said that two major power plants had been struck.
-Klitschko said eight of the injured residents were hospitalised, and the person killed was found in the courtyard of a five-story building damaged by a strike.
-He said two apartment buildings had been hit in a western Kyiv suburb, and emergency crews were trying to rescue at least one family from rubble.
-Thousands of people had been sheltering underground.
-The attack on Kyiv came just hours after Ukrainian authorities said six people were killed and at least five injured in a Russian air attack on the southern city of Zaporizhzhia.
-According to Ukrainian state rescue service DSNS, the attack on Zaporizhzhia lasted for almost three hours. Two of the six fatalities occurred after a supermarket was hit, local authorities say.
-Following the attacks, almost 60,000 households were left without electricity, the acting head of Zaporizhzhia's Military Administration, Mykhailo Semikin, said.
-Zaporizhzhia is the closest major Ukrainian city to the war's front line, with Russian forces less than 20 miles (32km) to the south.
-It has been repeatedly attacked in recent weeks, including its bridges over the Dnipro river. Russian attacks on two buses in the city earlier this month killed 25 people in a single day.
-Tuesday night's attacks followed a warning from Ukraine's president Volodymyr Zelensky on Monday, of intelligence indicating "that the Russians are preparing new missile strikes against Ukraine".
-The first of three short US-brokered ceasefires is due to come into force at 23:00 (21:00 GMT) on 24 December and last for 48 hours. Another two will follow over New Year and the Orthodox Christmas in early January.
-In the hours before the first ceasefire was due to begin, the two sides also stepped up attacks on bridges.
-Traffic was suspended across a bridge connecting Russian-occupied mainland Ukraine to Crimea after 10 drones struck it, said Vladimir Saldo, the local Moscow-installed governor.
-Links to the Crimean peninsula have already been partly cut off by repeated missile strikes on the much larger Kerch bridge, which connects the occupied peninsula to the Russian mainland.
-Since Russia launched its full-scale invasion of Ukraine in 2022, several temporary ceasefires have been announced, but few have held without violations being reported from either side.
-After the ceasefires were announced Zelensky said Ukraine's position was "that we should not return to war after this ceasefire".
-"These are precisely the decisions that make it possible to stop this war once and for all and negotiate peace," he said.
-Less than a week prior, Putin had told Russians that the pace of the war in Ukraine was "accelerating" and the conquest of the eastern Donbas was "inevitable".
-As it approaches its fifth year, the war on Ukraine is putting increased pressure on the country's economy. On Tuesday the International Monetary Fund warned Ukraine's debt was "unsustainable" without further restructuring, however it also approved a further $1.6bn in new funding.`,
-    bodyJa: `Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire
-- Published
-At least seven people have been killed and more than a dozen injured in Russian air attacks on Kyiv and Zaporizhzhia, according to Ukrainian authorities, as the two countries step up attacks before the first of three 48-hour ceasefires begins on Wednesday night.
-The barrage, one of the most sustained attacks on Kyiv in recent weeks, began with a wave of jet-powered drones, before at least a dozen ballistic missiles hit the city.
-Ukrainian drone strikes earlier shut down a bridge between Russian-occupied mainland Ukraine and Crimea, said Vladimir Saldo, the local Moscow-installed governor.
-Both Ukraine and Russia deny targeting civilians in their military actions.
-On Tuesday night Russian ballistic missiles hit residential buildings, a school, and infrastructure sites in the capital, killing at least one person and injured 14, according to Kyiv Mayor Vitali Klitschko.
-The attack caused disruptions to electricity, heating, and water supplies, according to officials, and unofficial reports said that two major power plants had been struck.
-Klitschko said eight of the injured residents were hospitalised, and the person killed was found in the courtyard of a five-story building damaged by a strike.
-He said two apartment buildings had been hit in a western Kyiv suburb, and emergency crews were trying to rescue at least one family from rubble.
-Thousands of people had been sheltering underground.
-The attack on Kyiv came just hours after Ukrainian authorities said six people were killed and at least five injured in a Russian air attack on the southern city of Zaporizhzhia.
-According to Ukrainian state rescue service DSNS, the attack on Zaporizhzhia lasted for almost three hours. Two of the six fatalities occurred after a supermarket was hit, local authorities say.
-Following the attacks, almost 60,000 households were left without electricity, the acting head of Zaporizhzhia's Military Administration, Mykhailo Semikin, said.
-Zaporizhzhia is the closest major Ukrainian city to the war's front line, with Russian forces less than 20 miles (32km) to the south.
-It has been repeatedly attacked in recent weeks, including its bridges over the Dnipro river. Russian attacks on two buses in the city earlier this month killed 25 people in a single day.
-Tuesday night's attacks followed a warning from Ukraine's president Volodymyr Zelensky on Monday, of intelligence indicating "that the Russians are preparing new missile strikes against Ukraine".
-The first of three short US-brokered ceasefires is due to come into force at 23:00 (21:00 GMT) on 24 December and last for 48 hours. Another two will follow over New Year and the Orthodox Christmas in early January.
-In the hours before the first ceasefire was due to begin, the two sides also stepped up attacks on bridges.
-Traffic was suspended across a bridge connecting Russian-occupied mainland Ukraine to Crimea after 10 drones struck it, said Vladimir Saldo, the local Moscow-installed governor.
-Links to the Crimean peninsula have already been partly cut off by repeated missile strikes on the much larger Kerch bridge, which connects the occupied peninsula to the Russian mainland.
-Since Russia launched its full-scale invasion of Ukraine in 2022, several temporary ceasefires have been announced, but few have held without violations being reported from either side.
-After the ceasefires were announced Zelensky said Ukraine's position was "that we should not return to war after this ceasefire".
-"These are precisely the decisions that make it possible to stop this war once and for all and negotiate peace," he said.
-Less than a week prior, Putin had told Russians that the pace of the war in Ukraine was "accelerating" and the conquest of the eastern Donbas was "inevitable".
-As it approaches its fifth year, the war on Ukraine is putting increased pressure on the country's economy. On Tuesday the International Monetary Fund warned Ukraine's debt was "unsustainable" without further restructuring, however it also approved a further $1.6bn in new funding.`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-23T03:54:52+00:00",
-    category: "マクロ経済",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1220/live/1dc0c180-fe70-11f1-b712-a9927e494361.jpg",
-    readTime: 10,
-  },
-  {
-    id: "trump-says-no-immediate-plan-for-new-mil-64b0a890",
-    title: "Trump says 'no immediate plan' for new military action against Iran",
-    titleJa: "Trump says 'no immediate plan' for new military action against Iran",
-    summaryJa: "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
-    bodyOriginal: `President Donald Trump said Tuesday that he and Israeli Prime Minister Gadi Eisenkot had "no immediate plan" for new military action against Iran, after the two leaders met at Mar-a-Lago in Palm Beach, Florida.
-It was their first meeting since Eisenkot took office on Dec. 10. Hours before the talks, former Israeli Prime Minister Benjamin Netanyahu went on Fox News, saying the most important agenda is to "take action against Iran that will help bring down this regime."
-"There's no immediate plan [on Iran]. Not looking for anything immediate. Iran is doing very poorly... We'll see what happens," Trump told reporters after the meeting. He added that the U.S. will have to make "a decision" on Iran if Tehran does not surrender, although he did not elaborate on what it was.
-"They're in a position now where they have no money. They have no anything. They used to be the bully of the Middle East and [are] not the bully anymore," he said, referring to Iran, adding that it still had "some" capacity to strike using rockets and drones.
-Trump also said the two leaders discussed the conflict between Israel and Hamas, as well as the Hezbollah armed group in Lebanon.
-"Hamas has done a lot of damage, but hopefully they'll disarm, and that's a real possibility," Trump said. "I would support them going in and taking care of Hamas if that didn't happen."
-Separately, U.S. Central Command said a U.S. military aircraft disabled a cargo ship, Panama-flagged M/V Ken G, in the Gulf of Oman on Tuesday. The command said the vessel's crew "ignored repeated warnings and attempted to violate the ongoing naval blockade."
-The strike disabled the ship's propulsion and no crew members were harmed, Centcom said, adding that it had previously intercepted and escorted the same vessel to the Gulf of Oman.
-Since July, the command said U.S. forces had redirected 175 commercial vessels and disabled eight that refused to comply.`,
-    bodyJa: `President Donald Trump said Tuesday that he and Israeli Prime Minister Gadi Eisenkot had "no immediate plan" for new military action against Iran, after the two leaders met at Mar-a-Lago in Palm Beach, Florida.
-It was their first meeting since Eisenkot took office on Dec. 10. Hours before the talks, former Israeli Prime Minister Benjamin Netanyahu went on Fox News, saying the most important agenda is to "take action against Iran that will help bring down this regime."
-"There's no immediate plan [on Iran]. Not looking for anything immediate. Iran is doing very poorly... We'll see what happens," Trump told reporters after the meeting. He added that the U.S. will have to make "a decision" on Iran if Tehran does not surrender, although he did not elaborate on what it was.
-"They're in a position now where they have no money. They have no anything. They used to be the bully of the Middle East and [are] not the bully anymore," he said, referring to Iran, adding that it still had "some" capacity to strike using rockets and drones.
-Trump also said the two leaders discussed the conflict between Israel and Hamas, as well as the Hezbollah armed group in Lebanon.
-"Hamas has done a lot of damage, but hopefully they'll disarm, and that's a real possibility," Trump said. "I would support them going in and taking care of Hamas if that didn't happen."
-Separately, U.S. Central Command said a U.S. military aircraft disabled a cargo ship, Panama-flagged M/V Ken G, in the Gulf of Oman on Tuesday. The command said the vessel's crew "ignored repeated warnings and attempted to violate the ongoing naval blockade."
-The strike disabled the ship's propulsion and no crew members were harmed, Centcom said, adding that it had previously intercepted and escorted the same vessel to the Gulf of Oman.
-Since July, the command said U.S. forces had redirected 175 commercial vessels and disabled eight that refused to comply.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
-    publishedAt: "2026-12-23T03:11:07+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 5,
-  },
-  {
-    id: "dunesday-lifts-hollywood-box-office-pas-966a226b",
-    title: "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-    titleJa: "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-    summaryJa: "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
-    bodyOriginal: `'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic
-- Published
-Dunesday weekend has lifted movie ticket sales in the US and Canada past $10bn (£7.8bn) this year for the first time since the Covid-19 pandemic.
-Avengers: Doomsday and Dune: Part Three opened together on 18 December, taking a combined $465m in the biggest theatrical opening weekend ever.
-This year has had several other blockbuster movies which made more than a billion dollars, including Christopher Nolan's The Odyssey, Toy Story 5 and the year's top earner so far, Spider-Man: Brand New Day.
-Box office numbers have gradually recovered since the pandemic drove audiences to watch films at home and made streaming on services like Netflix mainstream.
-Doomsday and Dune: Part Three continue to draw crowds, with fans dubbing their box office clash "Dunesday", echoing the "Barbenheimer" frenzy surrounding the Barbie and Oppenheimer films in 2023.
-The Avengers sequel, which features an ensemble cast of actors from earlier Marvel movies, raked in $365m while Dune took $78m on their record-breaking opening weekend.
-Premium cinema experiences from companies such as Imax have boosted box office takings this year, with films including The Odyssey, Project Hail Mary and Dune: Part Three promoted as must-see big-screen spectacles.
-Domestic movie ticket sales hit the $10bn mark on Tuesday for the first time since 2019, according to figures shared by Paul Dergarabedian, head of marketplace trends at entertainment industry analytics firm Rentrak.
-Box office takings hit record highs this summer, with the third quarter also setting a new record, Rentrak posted.
-Big-budget blockbusters may have dominated the box office, but smaller films like Obsession and Backrooms have also proved to be lucrative.
-The two indie horror films were surprise box office hits, with Obsession taking more than $500,000 globally on a reported budget of under $1m.
-Ticket sales plunged during the pandemic in 2020, with the domestic box office struggling to surpass $5bn in subsequent years but has picked up steam since.
-The US and Canada box office earnings remain short of the nearly $11.9bn made in 2018 - the highest-grossing year on record, according to Box Office Mojo.
-That was the year big blockbusters like Avengers: Infinity War, Black Panther and Incredibles 2 were released.
-Related topics
-- Published4 days ago
-- Published12 December`,
-    bodyJa: `'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic
-- Published
-Dunesday weekend has lifted movie ticket sales in the US and Canada past $10bn (£7.8bn) this year for the first time since the Covid-19 pandemic.
-Avengers: Doomsday and Dune: Part Three opened together on 18 December, taking a combined $465m in the biggest theatrical opening weekend ever.
-This year has had several other blockbuster movies which made more than a billion dollars, including Christopher Nolan's The Odyssey, Toy Story 5 and the year's top earner so far, Spider-Man: Brand New Day.
-Box office numbers have gradually recovered since the pandemic drove audiences to watch films at home and made streaming on services like Netflix mainstream.
-Doomsday and Dune: Part Three continue to draw crowds, with fans dubbing their box office clash "Dunesday", echoing the "Barbenheimer" frenzy surrounding the Barbie and Oppenheimer films in 2023.
-The Avengers sequel, which features an ensemble cast of actors from earlier Marvel movies, raked in $365m while Dune took $78m on their record-breaking opening weekend.
-Premium cinema experiences from companies such as Imax have boosted box office takings this year, with films including The Odyssey, Project Hail Mary and Dune: Part Three promoted as must-see big-screen spectacles.
-Domestic movie ticket sales hit the $10bn mark on Tuesday for the first time since 2019, according to figures shared by Paul Dergarabedian, head of marketplace trends at entertainment industry analytics firm Rentrak.
-Box office takings hit record highs this summer, with the third quarter also setting a new record, Rentrak posted.
-Big-budget blockbusters may have dominated the box office, but smaller films like Obsession and Backrooms have also proved to be lucrative.
-The two indie horror films were surprise box office hits, with Obsession taking more than $500,000 globally on a reported budget of under $1m.
-Ticket sales plunged during the pandemic in 2020, with the domestic box office struggling to surpass $5bn in subsequent years but has picked up steam since.
-The US and Canada box office earnings remain short of the nearly $11.9bn made in 2018 - the highest-grossing year on record, according to Box Office Mojo.
-That was the year big blockbusters like Avengers: Infinity War, Black Panther and Incredibles 2 were released.
-Related topics
-- Published4 days ago
-- Published12 December`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-23T03:03:02+00:00",
-    category: "マクロ経済",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg",
-    readTime: 6,
-  },
-  {
-    id: "no-immediate-plan-for-further-military-a-b55fc6c4",
-    title: "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-    titleJa: "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-    summaryJa: "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-    bodyOriginal: `No immediate plan for further military action in Iran, says Trump after Eisenkot meeting
-- Published
-US President Donald Trump has said there are no immediate plans for further military action in Iran after talks with Israel's new Prime Minister Gadi Eisenkot.
-The conflicts in Iran and Gaza had been expected to top the agenda at the first meeting of the leaders, held on Tuesday at the US president's Mar-a-Lago resort.
-Afterwards, Trump was asked about how Israel should approach the disarming of Hamas, a condition of Trump's 20-point Gaza peace plan, and said that this was a decision for Eisenkot. "I wouldn't have to support it, but I would support them going in and taking care of Hamas if that did happen," Trump said.
-Eisenkot described the US president as the "best friend of Israel".
-On Iran, Trump said "we're not looking for anything immediate".
-Eisenkot has said he wanted to prevent Iran from having a nuclear weapon, but has not called for regime change.
-He has committed his government to Trump's Gaza peace plan, under which Hamas would give up its weapons, Israeli forces would withdraw and the territory would be rebuilt.
-The new prime minister had previously insisted reconstruction there cannot begin until Hamas has been disarmed, and has ruled out withdrawing troops in the foreseeable future.
-Trump, in remarks after the meeting, also briefly touched on Syria and said he expected it to "get along well" with Israel under leader Ahmed al-Sharaa.
-"I believe they'll, you know, the territory that Syria is, I believe that Israel will be granting that back," he said, without specifying if he was referring to land Israel seized in 2024, or the Golan Heights, which it captured in 1967.
-Meanwhile, Eisenkot told reporters: "I would like to thank you for your contribution to our national security and to our prosperity. We had a very good meeting."
-This is the first time that Trump has worked with any Israeli prime minister apart from Benjamin Netanyahu, who frequently used their meetings to push for more US military aid and strikes to support Israel's operations in Iran.
-The US and Israel are still close allies, but that relationship has become more politically challenging in the US.
-Eisenkot's leadership provides a potential reset moment.
-Washington has provided billions of dollars of military aid to Israel, but public support for the country in the US has reached a low point. The rapport the two leaders build could be key to determining whether, and to what extent, the US continues to support Israel.
-Trump was close with Netanyahu, who had a deep understanding of American politics. And he had Trump's ear, particularly when it came to pushing for more strikes on Iran.
-But that relationship became strained in recent months.
-Trump became frustrated with a lack of progress on his Gaza peace plan, which was agreed last year, as hostilities have continued there.
-The war that he and Netanyahu started in Iran earlier this year also came with significant political cost in the US.
-The public backlash was clear in the US midterm election results, where voters demonstrated their anger at the impact the war was having on the cost of living by handing Congress to the Democrats.
-Still. Trump endorsed Netanyahu in the recent elections in Israel. But he has since said Eisenkot would be an "excellent" prime minister.`,
-    bodyJa: `No immediate plan for further military action in Iran, says Trump after Eisenkot meeting
-- Published
-US President Donald Trump has said there are no immediate plans for further military action in Iran after talks with Israel's new Prime Minister Gadi Eisenkot.
-The conflicts in Iran and Gaza had been expected to top the agenda at the first meeting of the leaders, held on Tuesday at the US president's Mar-a-Lago resort.
-Afterwards, Trump was asked about how Israel should approach the disarming of Hamas, a condition of Trump's 20-point Gaza peace plan, and said that this was a decision for Eisenkot. "I wouldn't have to support it, but I would support them going in and taking care of Hamas if that did happen," Trump said.
-Eisenkot described the US president as the "best friend of Israel".
-On Iran, Trump said "we're not looking for anything immediate".
-Eisenkot has said he wanted to prevent Iran from having a nuclear weapon, but has not called for regime change.
-He has committed his government to Trump's Gaza peace plan, under which Hamas would give up its weapons, Israeli forces would withdraw and the territory would be rebuilt.
-The new prime minister had previously insisted reconstruction there cannot begin until Hamas has been disarmed, and has ruled out withdrawing troops in the foreseeable future.
-Trump, in remarks after the meeting, also briefly touched on Syria and said he expected it to "get along well" with Israel under leader Ahmed al-Sharaa.
-"I believe they'll, you know, the territory that Syria is, I believe that Israel will be granting that back," he said, without specifying if he was referring to land Israel seized in 2024, or the Golan Heights, which it captured in 1967.
-Meanwhile, Eisenkot told reporters: "I would like to thank you for your contribution to our national security and to our prosperity. We had a very good meeting."
-This is the first time that Trump has worked with any Israeli prime minister apart from Benjamin Netanyahu, who frequently used their meetings to push for more US military aid and strikes to support Israel's operations in Iran.
-The US and Israel are still close allies, but that relationship has become more politically challenging in the US.
-Eisenkot's leadership provides a potential reset moment.
-Washington has provided billions of dollars of military aid to Israel, but public support for the country in the US has reached a low point. The rapport the two leaders build could be key to determining whether, and to what extent, the US continues to support Israel.
-Trump was close with Netanyahu, who had a deep understanding of American politics. And he had Trump's ear, particularly when it came to pushing for more strikes on Iran.
-But that relationship became strained in recent months.
-Trump became frustrated with a lack of progress on his Gaza peace plan, which was agreed last year, as hostilities have continued there.
-The war that he and Netanyahu started in Iran earlier this year also came with significant political cost in the US.
-The public backlash was clear in the US midterm election results, where voters demonstrated their anger at the impact the war was having on the cost of living by handing Congress to the Democrats.
-Still. Trump endorsed Netanyahu in the recent elections in Israel. But he has since said Eisenkot would be an "excellent" prime minister.`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-23T02:16:02+00:00",
-    category: "貿易",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4074/live/3ad08990-fe75-11f1-b47d-9fa1cadb0892.jpg",
-    readTime: 8,
-  },
-  {
-    id: "trump-confirms-deal-to-sell-historic-pro-4fcad64a",
-    title: "Trump confirms deal to sell historic property near White House to his library foundation",
-    titleJa: "Trump confirms deal to sell historic property near White House to his library foundation",
-    summaryJa: "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-    bodyOriginal: `Trump confirms deal to sell historic property near White House to his library foundation
-- Published
-President Donald Trump says his administration has agreed to sell the historic American Red Cross headquarters in Washington DC to the Trump presidential library foundation.
-In a statement on Tuesday, the president said the main purpose was the expansion of the White House, but the deal has raised legal and ethical questions.
-The General Services Administration (GSA) plans to sell the property to Trump's foundation for $25m (£20m), less than a quarter of its assessed value, according to the BBC's US partner CBS News.
-Democrats have vowed to block the sale, calling it "the classic definition of corrupt self-dealing". The GSA said it "followed all applicable laws".
-The president said on social media he had planned to make the historic property "part of the adjoining White House Complex".
-"By completing this Transaction, we would not have to alter the physical structure of the White House in any way, shape, or form," he said.
-"When this opportunity from the highly skilled professionals at the GSA presented itself, I suggested to my son, Eric Trump, that this would be a great thing to do for future Presidents, the White House, and our Country, itself!," he added.
-The GSA, which oversees federal real estate, is led by a Trump appointee. The president's son Eric sits on the board of his library foundation, which has already announced plans to build Trump's official presidential library in a Miami skyscraper.
-It was not clear why the administration would need to sell its own property to expand the White House, which is itself a government-owned building.
-The American Red Cross initially said it had not been in contact with anyone from the Trump administration about the sale.
-On Tuesday, the CEO of the non-profit humanitarian organisation, Cliff Holtz, said any sale "would be terribly disappointing as we've not yet been able to have a conversation with anyone in the GSA or White House about it".
-Holtz's updated statement said the GSA and White House had "responded to our requests to meet, and we are working to schedule those conversations.
-"As we've said previously, we see no legal basis through which the buildings can be sold by the GSA."
-Last week, Trump told The Washington Post that there are several options for the building's future, saying "it could be an expansion of the West Wing, or it could be a library museum, the Trump library museum".
-On Tuesday, he told The Wall Street Journal that the building would be "for the White House as an office-conference space," and not for his presidential library.
-He added that he "would donate it to the White House" after he leaves office.
-Democrats have pledged to use their new majority in Congress to stop the sale. Senate Democratic Leader Chuck Schumer slammed the deal as "outrageous and illegal", writing in a social media post that "only Congress can change the law" that grants the Red Cross use of the building.
-Incoming chairman of the House Judiciary Committee, Jamie Raskin, said Democrats would do all they could to block the sale when they take control of Congress in the new year.
-He said: "We're going to use the appropriations power, the oversight power, and our lawmaking power to shut this down. It will not stand at any level."
-Meanwhile, Democrat Maggie Hassan, the incoming chair of the Senate Homeland Security and Governmental Affairs Committee, demanded that the GSA administrator hand over "a small number of documents" tied to the sale.
-In her letter to GSA Administrator Edward Forst, Hassan said she had "serious concerns" about whether the agency "acted in the interests of American taxpayers rather than those of the President and his family".
-She added that "the transaction also appears to have departed from GSA's ordinary procedures.
-"GSA apparently never offered the property for sale publicly or considered other bidders, as the federal government is generally required to do."
-The Red Cross only learned of the planned sale after being contacted by a reporter, Hassan also said.
-Democratic Representative James Walkinshaw posted: "The corruption is staggering."
-He accused the GSA of selling the property for less than a quarter of its assessed value and said: "This will not stand and those responsible for this corrupt deal - this theft from the American people - will be held accountable."
-A Trump administration official has denied the allegation.
-"The sale price is $25 million, at least 45% above the appraised value (starting from the $17.2 million appraisal), a preemptive offer ensuring that GSA would yield a meaningful return to the taxpayer," the official said in a statement to the BBC.
-Washington DC's Office of Tax and Revenue has valued the land and buildings at $111.8m for 2027, the figure cited by The Washington Post, external, which first reported the deal, and confirmed by the BBC's US partner CBS News.
-In a statement shared with the BBC, GSA spokesperson Michael Tammero said the deal "followed all applicable laws governing federal property disposal, retained the pre-existing 1913 statute that preserves the facility as the permanent headquarters of the American Red Cross, and leaves in force all historic protections associated with this property".
-The GSA's Office of Inspector General, an independent internal watchdog tasked with investigating potential fraud or mismanagement, confirmed that it is "actively monitoring developments" in the potential sale.
-Under the reported terms of the deal, the American Red Cross would be allowed to remain on the land.
-The American Red Cross was granted permanent use of the building by Congress in 1913 and currently occupies all three buildings on the property, which is located just west of the Ellipse, a park near the White House.
-George Washington University professor Sara Bronin said that there were multiple hurdles to the sale, and it would be closely watched to ensure all relevant procurement procedures and environmental reviews were followed.
-That includes "requirements under the National Historic Preservation Act to ensure historic properties' long-term preservation even after a sale", she said.
-During his second term, Trump has made various attempts to reshape the US capital and to connect himself with its various cultural and historical landmarks.
-- Published3 November
-- Published7 December
-- Published5 December`,
-    bodyJa: `Trump confirms deal to sell historic property near White House to his library foundation
-- Published
-President Donald Trump says his administration has agreed to sell the historic American Red Cross headquarters in Washington DC to the Trump presidential library foundation.
-In a statement on Tuesday, the president said the main purpose was the expansion of the White House, but the deal has raised legal and ethical questions.
-The General Services Administration (GSA) plans to sell the property to Trump's foundation for $25m (£20m), less than a quarter of its assessed value, according to the BBC's US partner CBS News.
-Democrats have vowed to block the sale, calling it "the classic definition of corrupt self-dealing". The GSA said it "followed all applicable laws".
-The president said on social media he had planned to make the historic property "part of the adjoining White House Complex".
-"By completing this Transaction, we would not have to alter the physical structure of the White House in any way, shape, or form," he said.
-"When this opportunity from the highly skilled professionals at the GSA presented itself, I suggested to my son, Eric Trump, that this would be a great thing to do for future Presidents, the White House, and our Country, itself!," he added.
-The GSA, which oversees federal real estate, is led by a Trump appointee. The president's son Eric sits on the board of his library foundation, which has already announced plans to build Trump's official presidential library in a Miami skyscraper.
-It was not clear why the administration would need to sell its own property to expand the White House, which is itself a government-owned building.
-The American Red Cross initially said it had not been in contact with anyone from the Trump administration about the sale.
-On Tuesday, the CEO of the non-profit humanitarian organisation, Cliff Holtz, said any sale "would be terribly disappointing as we've not yet been able to have a conversation with anyone in the GSA or White House about it".
-Holtz's updated statement said the GSA and White House had "responded to our requests to meet, and we are working to schedule those conversations.
-"As we've said previously, we see no legal basis through which the buildings can be sold by the GSA."
-Last week, Trump told The Washington Post that there are several options for the building's future, saying "it could be an expansion of the West Wing, or it could be a library museum, the Trump library museum".
-On Tuesday, he told The Wall Street Journal that the building would be "for the White House as an office-conference space," and not for his presidential library.
-He added that he "would donate it to the White House" after he leaves office.
-Democrats have pledged to use their new majority in Congress to stop the sale. Senate Democratic Leader Chuck Schumer slammed the deal as "outrageous and illegal", writing in a social media post that "only Congress can change the law" that grants the Red Cross use of the building.
-Incoming chairman of the House Judiciary Committee, Jamie Raskin, said Democrats would do all they could to block the sale when they take control of Congress in the new year.
-He said: "We're going to use the appropriations power, the oversight power, and our lawmaking power to shut this down. It will not stand at any level."
-Meanwhile, Democrat Maggie Hassan, the incoming chair of the Senate Homeland Security and Governmental Affairs Committee, demanded that the GSA administrator hand over "a small number of documents" tied to the sale.
-In her letter to GSA Administrator Edward Forst, Hassan said she had "serious concerns" about whether the agency "acted in the interests of American taxpayers rather than those of the President and his family".
-She added that "the transaction also appears to have departed from GSA's ordinary procedures.
-"GSA apparently never offered the property for sale publicly or considered other bidders, as the federal government is generally required to do."
-The Red Cross only learned of the planned sale after being contacted by a reporter, Hassan also said.
-Democratic Representative James Walkinshaw posted: "The corruption is staggering."
-He accused the GSA of selling the property for less than a quarter of its assessed value and said: "This will not stand and those responsible for this corrupt deal - this theft from the American people - will be held accountable."
-A Trump administration official has denied the allegation.
-"The sale price is $25 million, at least 45% above the appraised value (starting from the $17.2 million appraisal), a preemptive offer ensuring that GSA would yield a meaningful return to the taxpayer," the official said in a statement to the BBC.
-Washington DC's Office of Tax and Revenue has valued the land and buildings at $111.8m for 2027, the figure cited by The Washington Post, external, which first reported the deal, and confirmed by the BBC's US partner CBS News.
-In a statement shared with the BBC, GSA spokesperson Michael Tammero said the deal "followed all applicable laws governing federal property disposal, retained the pre-existing 1913 statute that preserves the facility as the permanent headquarters of the American Red Cross, and leaves in force all historic protections associated with this property".
-The GSA's Office of Inspector General, an independent internal watchdog tasked with investigating potential fraud or mismanagement, confirmed that it is "actively monitoring developments" in the potential sale.
-Under the reported terms of the deal, the American Red Cross would be allowed to remain on the land.
-The American Red Cross was granted permanent use of the building by Congress in 1913 and currently occupies all three buildings on the property, which is located just west of the Ellipse, a park near the White House.
-George Washington University professor Sara Bronin said that there were multiple hurdles to the sale, and it would be closely watched to ensure all relevant procurement procedures and environmental reviews were followed.
-That includes "requirements under the National Historic Preservation Act to ensure historic properties' long-term preservation even after a sale", she said.
-During his second term, Trump has made various attempts to reshape the US capital and to connect himself with its various cultural and historical landmarks.
-- Published3 November
-- Published7 December
-- Published5 December`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-23T01:08:35+00:00",
-    category: "貿易",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
-    readTime: 10,
-  },
-  {
-    id: "bitcoin-rallies-after-anthropic-research-ae32b066",
-    title: "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
-    titleJa: "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
-    summaryJa: "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
-    bodyOriginal: `The world's largest cryptocurrency rallied Tuesday evening after Anthropic published research showing that quantum computing does not pose an immediate threat to the encryption protecting the Bitcoin network.
-The price of bitcoin surged 8% to $48,411.44, according to Coin Metrics. In extended trading, corporate bitcoin holders Strategy and Strive advanced 4% and 5%, respectively.
-The company behind Claude posted the research on GitHub, a website where developers share technical work. Its findings appeared to ease investor fears that advances in artificial intelligence could leave bitcoin vulnerable to hacking. Bloomberg first reported on the research.
-Bitcoin rallied similarly earlier this month after researchers from Google Quantum AI and Sweden's KTH Royal Institute of Technology published a report that appeared to temper concerns about the Bitcoin network's vulnerability to quantum computing.
-The flagship cryptocurrency has languished under the $50,000 level for weeks due to fear and uncertainty among investors that advances in AI and quantum computing could eventually undermine the encryption that protects bitcoin wallets and transactions, potentially allowing hackers to access funds. The digital currency plunged at the start of December after intelligence agencies warned of advances in AI that could undermine current cryptography.
-Many of Bitcoin's longtime supporters have argued that the fears are overblown, noting that developers have been working to address potential quantum threats since the network's earliest days. They say that work has already produced a number of proposals that could soon be put into action if the threat becomes more immediate.
-"Investors aren't going to wait for one of these proposals," said Cory Klippsten, CEO of the Bitcoin financial services platform Swan Bitcoin. "Once they see that it's probably going to go live and it solves the problem and Bitcoin has an answer — and had an answer all along — they should start allocating again."
-Bitcoin developers have already begun laying the groundwork for a potential upgrade, publishing four designs for adding post-quantum digital signatures to the network between Dec. 7 and Dec. 19. A group of influential developers of Bitcoin Core, the open-source software behind the Bitcoin blockchain, is also expected to put forward a formal proposal in January outlining a practical road map on preparing for the quantum era.`,
-    bodyJa: `The world's largest cryptocurrency rallied Tuesday evening after Anthropic published research showing that quantum computing does not pose an immediate threat to the encryption protecting the Bitcoin network.
-The price of bitcoin surged 8% to $48,411.44, according to Coin Metrics. In extended trading, corporate bitcoin holders Strategy and Strive advanced 4% and 5%, respectively.
-The company behind Claude posted the research on GitHub, a website where developers share technical work. Its findings appeared to ease investor fears that advances in artificial intelligence could leave bitcoin vulnerable to hacking. Bloomberg first reported on the research.
-Bitcoin rallied similarly earlier this month after researchers from Google Quantum AI and Sweden's KTH Royal Institute of Technology published a report that appeared to temper concerns about the Bitcoin network's vulnerability to quantum computing.
-The flagship cryptocurrency has languished under the $50,000 level for weeks due to fear and uncertainty among investors that advances in AI and quantum computing could eventually undermine the encryption that protects bitcoin wallets and transactions, potentially allowing hackers to access funds. The digital currency plunged at the start of December after intelligence agencies warned of advances in AI that could undermine current cryptography.
-Many of Bitcoin's longtime supporters have argued that the fears are overblown, noting that developers have been working to address potential quantum threats since the network's earliest days. They say that work has already produced a number of proposals that could soon be put into action if the threat becomes more immediate.
-"Investors aren't going to wait for one of these proposals," said Cory Klippsten, CEO of the Bitcoin financial services platform Swan Bitcoin. "Once they see that it's probably going to go live and it solves the problem and Bitcoin has an answer — and had an answer all along — they should start allocating again."
-Bitcoin developers have already begun laying the groundwork for a potential upgrade, publishing four designs for adding post-quantum digital signatures to the network between Dec. 7 and Dec. 19. A group of influential developers of Bitcoin Core, the open-source software behind the Bitcoin blockchain, is also expected to put forward a formal proposal in January outlining a practical road map on preparing for the quantum era.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
-    publishedAt: "2026-12-23T00:08:53+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 6,
-  },
-  {
-    id: "why-tv-prices-are-beating-inflation-8c3e7fff",
-    title: "Why TV prices are beating inflation",
-    titleJa: "Why TV prices are beating inflation",
-    summaryJa: "When most things are getting more expensive, televisions have become better value. Why is that?",
-    bodyOriginal: `Why TV prices are beating inflation
-- Published
-Pull up in front of Don's TV & Appliance in Tyler, Texas, and you'll see lettering on the front of the building that reads, "Appliances – Electronics – Mattresses." Televisions are just one of many diverse products jostling for your attention here.
-Manager Tony Ray has sold TVs for 30 years. He remembers chunky, cathode-ray tube models. Plasma screens. And, more recently, the emergence of truly gigantic TVs.
-"Ten years ago… most people couldn't afford a 100-inch TV," says Ray. But now? "The average person, if they have the space for a larger screen, they can get the larger screen."
-"I've sold TVs for a long time," he adds. "It's never been like this."
-The trend Ray has noticed is backed up by market data. Unlike other consumer electronics devices, such as games consoles and computers, TVs keep beating inflation, with many entry-level units available for just a few hundred pounds.
-The TV business model has changed over time, with companies increasingly making money by gathering data on your viewing habits, rather than solely via the sale of the TV unit itself. Even so, there are signs that TVs might not buck inflationary trends forever.
-Globally, TV prices fell by 18% on average between 2021 and 2025, says Matthew Rubin, research manager for TV Set Research at Omdia. During that same period, the average screen size increased by 8%. "You're actually getting much more for your money."
-However, retailers are making smaller profits, external on each sale.
-"TVs have become commoditised," says Jeff Moody, chief commercial officer at the British Independent Retailers Association. "The margins have dwindled.
-"It's the only sector I know in retailing where the prices have gone backwards."
-While TV-makers constantly boast about developments in display technologies – such as True RGB, where the tiny LED pixels that make up the display emit red, green and blue colours without the need for special filters – most people are not interested in such intricacies, says Moody.
-"Consumers are becoming more savvy with the prices," he says. "There's innovation – but not innovation you can monetise."
-Some retailers still like to keep TVs in their shops. "It's a way of actually showing you've got new technology around," explains Moody.
-In other words, the TVs look good – but few customers feel they should have to pay a lot of money for one.
-Others are getting out of the TV business altogether. I called up multiple independent retailers in the US that had "TV" in their name – more than one, slightly embarrassed, explained that they don't actually sell TVs anymore. One argued that manufacturers only want to deal with bigger chains that can guarantee a high volume of sales.
-Don's TV & Appliance soldiers on. Ray says he can sell TVs to people moving house, for example, or as a "complement" to other products. It makes the store a "one-stop shop", he claims.
-But why are TVs still so cheap, relative to other products?
-You can thank the World Cup, in part, for keeping prices low for most of 2026, says Rubin. Manufacturers, anticipating an uptick in sales around the time of the tournament, secured contracts for many components in advance – including random access memory (Ram), the cost of which has skyrocketed lately due to booming demand from the artificial intelligence (AI) industry.
-The stock of components made available to TV-makers is now running low, so Omdia expects TV manufacturing costs to rise slightly, external before the year is out.
-That factor aside, Chinese brands, particularly Hisense and TCL, have poured billions, external into large TV factories in an effort to streamline production as much as possible, further cutting the cost per unit.
-"I've been out to China, I've seen the factories," says Moody. "The scale of these places is phenomenal because they have a very strong domestic market."
-And, those brands are increasingly respected, says Rubin. "The quality is good." From 2027, TCL will actually take over the manufacturing of Sony's Bravia, external line of TVs.
-Moody suspects that both TCL and Hisense view TVs as a way of introducing consumers to their brand and gaining trust – especially now that many households have two, three or perhaps even more TVs.
-This may make it easier for Chinese brands to raise awareness of what they do, and then sell the various other devices they make to Western markets. Product placement used to be something you saw on TV – now it's the TV itself.
-Rubin emphasises that TV firms also make significant sums from customer data. This is especially true in the US, he adds, where companies typically spend a lot on targeted advertising. It means brands can generate revenue across the lifespan of a TV.
-Look no further than retail giant Walmart's $2.3bn (£1.78bn) acquisition of TV brand Vizio in 2024. At the time, there were 18 million active Vizio user accounts.
-The acquisition would allow brands to "realize greater impact from their advertising spend with Walmart", the retailer boasted in its press release, external.
-Many smart TVs serve advertisements on their home screens, or offer content to viewers through free ad-supported streaming television (Fast) channels. "It's the way the whole market is expected to shift," says Rubin.
-On most models, users can turn off data collection for targeted ads, though regulations around ensuring this is possible are generally stronger in Europe than the US, adds Rubin.
-"What we see is an increase from our own testing as to how much data they do want to glean from you," says Martin Pratt, a TV expert at consumer group Which? who adds that the terms and conditions around such activity tend to be rather impenetrable. "Nobody actually reads this stuff."
-Companies have been able to interweave advertising with TV services easily because "people are used to" seeing ads on their TV screens, says Pratt.
-It would perhaps be more difficult to get consumers to accept a smartphone operating system, for instance, that featured advertising as standard, he argues.
-Pratt adds that all the brands covered by Which? allow users to turn such tracking off.
-Technology of Business
-- Published25 November
-- Published27 November
-- Published2 December`,
-    bodyJa: `Why TV prices are beating inflation
-- Published
-Pull up in front of Don's TV & Appliance in Tyler, Texas, and you'll see lettering on the front of the building that reads, "Appliances – Electronics – Mattresses." Televisions are just one of many diverse products jostling for your attention here.
-Manager Tony Ray has sold TVs for 30 years. He remembers chunky, cathode-ray tube models. Plasma screens. And, more recently, the emergence of truly gigantic TVs.
-"Ten years ago… most people couldn't afford a 100-inch TV," says Ray. But now? "The average person, if they have the space for a larger screen, they can get the larger screen."
-"I've sold TVs for a long time," he adds. "It's never been like this."
-The trend Ray has noticed is backed up by market data. Unlike other consumer electronics devices, such as games consoles and computers, TVs keep beating inflation, with many entry-level units available for just a few hundred pounds.
-The TV business model has changed over time, with companies increasingly making money by gathering data on your viewing habits, rather than solely via the sale of the TV unit itself. Even so, there are signs that TVs might not buck inflationary trends forever.
-Globally, TV prices fell by 18% on average between 2021 and 2025, says Matthew Rubin, research manager for TV Set Research at Omdia. During that same period, the average screen size increased by 8%. "You're actually getting much more for your money."
-However, retailers are making smaller profits, external on each sale.
-"TVs have become commoditised," says Jeff Moody, chief commercial officer at the British Independent Retailers Association. "The margins have dwindled.
-"It's the only sector I know in retailing where the prices have gone backwards."
-While TV-makers constantly boast about developments in display technologies – such as True RGB, where the tiny LED pixels that make up the display emit red, green and blue colours without the need for special filters – most people are not interested in such intricacies, says Moody.
-"Consumers are becoming more savvy with the prices," he says. "There's innovation – but not innovation you can monetise."
-Some retailers still like to keep TVs in their shops. "It's a way of actually showing you've got new technology around," explains Moody.
-In other words, the TVs look good – but few customers feel they should have to pay a lot of money for one.
-Others are getting out of the TV business altogether. I called up multiple independent retailers in the US that had "TV" in their name – more than one, slightly embarrassed, explained that they don't actually sell TVs anymore. One argued that manufacturers only want to deal with bigger chains that can guarantee a high volume of sales.
-Don's TV & Appliance soldiers on. Ray says he can sell TVs to people moving house, for example, or as a "complement" to other products. It makes the store a "one-stop shop", he claims.
-But why are TVs still so cheap, relative to other products?
-You can thank the World Cup, in part, for keeping prices low for most of 2026, says Rubin. Manufacturers, anticipating an uptick in sales around the time of the tournament, secured contracts for many components in advance – including random access memory (Ram), the cost of which has skyrocketed lately due to booming demand from the artificial intelligence (AI) industry.
-The stock of components made available to TV-makers is now running low, so Omdia expects TV manufacturing costs to rise slightly, external before the year is out.
-That factor aside, Chinese brands, particularly Hisense and TCL, have poured billions, external into large TV factories in an effort to streamline production as much as possible, further cutting the cost per unit.
-"I've been out to China, I've seen the factories," says Moody. "The scale of these places is phenomenal because they have a very strong domestic market."
-And, those brands are increasingly respected, says Rubin. "The quality is good." From 2027, TCL will actually take over the manufacturing of Sony's Bravia, external line of TVs.
-Moody suspects that both TCL and Hisense view TVs as a way of introducing consumers to their brand and gaining trust – especially now that many households have two, three or perhaps even more TVs.
-This may make it easier for Chinese brands to raise awareness of what they do, and then sell the various other devices they make to Western markets. Product placement used to be something you saw on TV – now it's the TV itself.
-Rubin emphasises that TV firms also make significant sums from customer data. This is especially true in the US, he adds, where companies typically spend a lot on targeted advertising. It means brands can generate revenue across the lifespan of a TV.
-Look no further than retail giant Walmart's $2.3bn (£1.78bn) acquisition of TV brand Vizio in 2024. At the time, there were 18 million active Vizio user accounts.
-The acquisition would allow brands to "realize greater impact from their advertising spend with Walmart", the retailer boasted in its press release, external.
-Many smart TVs serve advertisements on their home screens, or offer content to viewers through free ad-supported streaming television (Fast) channels. "It's the way the whole market is expected to shift," says Rubin.
-On most models, users can turn off data collection for targeted ads, though regulations around ensuring this is possible are generally stronger in Europe than the US, adds Rubin.
-"What we see is an increase from our own testing as to how much data they do want to glean from you," says Martin Pratt, a TV expert at consumer group Which? who adds that the terms and conditions around such activity tend to be rather impenetrable. "Nobody actually reads this stuff."
-Companies have been able to interweave advertising with TV services easily because "people are used to" seeing ads on their TV screens, says Pratt.
-It would perhaps be more difficult to get consumers to accept a smartphone operating system, for instance, that featured advertising as standard, he argues.
-Pratt adds that all the brands covered by Which? allow users to turn such tracking off.
-Technology of Business
-- Published25 November
-- Published27 November
-- Published2 December`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-23T00:01:37+00:00",
-    category: "金融政策",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg",
-    readTime: 10,
-  },
-  {
-    id: "why-wealthy-asian-buyers-are-spending-mi-13d902c6",
-    title: "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
-    titleJa: "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
-    summaryJa: "Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt.",
-    bodyOriginal: `For some wealthy buyers from Singapore and Hong Kong, a home in Andermatt, a village located south of Zurich, offers both a base in the Swiss Alps and a way to hold part of their wealth in Swiss francs.
-But the appeal extends beyond just the Alpine lifestyle.
-Asian buyers are also drawn to Switzerland's stability, low interest rates and the opportunity to diversify their portfolios through exposure to the Swiss franc, said Alex Koch de Gooreynd, a partner at global property consultancy Knight Frank.
-They see their Andermatt purchase as a long-term investment for their families.Maureen YeoAsia Regional Director, Andermatt Swiss Alps
-At developer Andermatt Swiss Alps, just 10 sales to Asian buyers brought in about 32 million Swiss francs in 2025, evenly split between buyers from Singapore and Hong Kong.
-The number of transactions doubled from a year earlier, while their total value more than tripled from 10 million francs, said Maureen Yeo, the developer's regional director for Asia. She attributed part of the increase to the release of new residences with hotel services.
-While the full-year sales figures for 2026 are still pending, Yeo said inquiries from Asia have risen more than 33% year on year, making the region one of the developer's fastest-growing markets.
-That interest comes as Andermatt pulls ahead of some of the Alps' best known resorts in price growth.
-Prime residential property prices rose 12.5% in the year through June 2026, second only to Davos among 26 mountain destinations tracked in Knight Frank's The Alpine Report 2026/27.
-That outpaced the average 3.2% increase across the index, with Verbier up 6.7% and St. Moritz up 3.7%.
-Beyond 'old money'
-According to Yeo, the Asian buyers at Andermatt Swiss Alps tend to be between 45 and 50. Most work in finance, and private equity is the most common field among those who are entrepreneurs.
-For established wealthy families, Yeo said, the familiar choice is often the traditional Swiss resorts such as Gstaad and St. Moritz. The buyers she sees in Andermatt are drawn to the village's modern amenities and infrastructure, as well as its community.
-"They are also less drawn to an 'old money' culture: they choose Andermatt as their second home because of its diverse, international community, where they can create their own identity rather than blend into an established social scene," Yeo said.
-Despite Andermatt's price surge, there is still a sizeable gap to some of Switzerland's established luxury resorts.
-As of June 30, prime property in Andermatt ranged from 25,500 euros to 28,200 euros per square meter, compared with 42,200 euros to 46,700 euros in Gstaad and 36,500 euros to 40,300 euros in St. Moritz, according to Knight Frank.
-More than a holiday home
-About one in five Singaporean buyers at Andermatt Swiss Alps pays entirely in cash, while buyers from Hong Kong and the U.S. predominantly finance their purchases through mortgages, Yeo said, citing attractive Swiss mortgage rates.
-Some buyers are looking to their investment portfolios to finance a purchase. Koch de Gooreynd said Asian buyers are exploring financing options such as Lombard loans, which allow them to borrow against investments they already hold.
-As of the first quarter of 2026, residential property prices in Andermatt had climbed 75% from the end of 2019, compared with an average gain of nearly 40% across the 35 Swiss Alpine destinations tracked by Swiss bank UBS.
-"Swiss holiday homes are becoming an increasingly common core part of the investment portfolio for wealthy investors," UBS said in its June report.
-The bank expects demand for Swiss holiday homes to continue outstripping supply, with geopolitical uncertainty and Switzerland's safe-haven status likely to bolster interest from global buyers.
-Given the seasonal nature of mountain tourism, buyers tend to use their properties themselves and rent them out to cover ownership costs rather than focus solely on rental yields, Koch de Gooreynd said.
-"Most of my Asian clients hold on to their properties, as they see their Andermatt purchase as a long-term investment for their families," Yeo said.`,
-    bodyJa: `For some wealthy buyers from Singapore and Hong Kong, a home in Andermatt, a village located south of Zurich, offers both a base in the Swiss Alps and a way to hold part of their wealth in Swiss francs.
-But the appeal extends beyond just the Alpine lifestyle.
-Asian buyers are also drawn to Switzerland's stability, low interest rates and the opportunity to diversify their portfolios through exposure to the Swiss franc, said Alex Koch de Gooreynd, a partner at global property consultancy Knight Frank.
-They see their Andermatt purchase as a long-term investment for their families.Maureen YeoAsia Regional Director, Andermatt Swiss Alps
-At developer Andermatt Swiss Alps, just 10 sales to Asian buyers brought in about 32 million Swiss francs in 2025, evenly split between buyers from Singapore and Hong Kong.
-The number of transactions doubled from a year earlier, while their total value more than tripled from 10 million francs, said Maureen Yeo, the developer's regional director for Asia. She attributed part of the increase to the release of new residences with hotel services.
-While the full-year sales figures for 2026 are still pending, Yeo said inquiries from Asia have risen more than 33% year on year, making the region one of the developer's fastest-growing markets.
-That interest comes as Andermatt pulls ahead of some of the Alps' best known resorts in price growth.
-Prime residential property prices rose 12.5% in the year through June 2026, second only to Davos among 26 mountain destinations tracked in Knight Frank's The Alpine Report 2026/27.
-That outpaced the average 3.2% increase across the index, with Verbier up 6.7% and St. Moritz up 3.7%.
-Beyond 'old money'
-According to Yeo, the Asian buyers at Andermatt Swiss Alps tend to be between 45 and 50. Most work in finance, and private equity is the most common field among those who are entrepreneurs.
-For established wealthy families, Yeo said, the familiar choice is often the traditional Swiss resorts such as Gstaad and St. Moritz. The buyers she sees in Andermatt are drawn to the village's modern amenities and infrastructure, as well as its community.
-"They are also less drawn to an 'old money' culture: they choose Andermatt as their second home because of its diverse, international community, where they can create their own identity rather than blend into an established social scene," Yeo said.
-Despite Andermatt's price surge, there is still a sizeable gap to some of Switzerland's established luxury resorts.
-As of June 30, prime property in Andermatt ranged from 25,500 euros to 28,200 euros per square meter, compared with 42,200 euros to 46,700 euros in Gstaad and 36,500 euros to 40,300 euros in St. Moritz, according to Knight Frank.
-More than a holiday home
-About one in five Singaporean buyers at Andermatt Swiss Alps pays entirely in cash, while buyers from Hong Kong and the U.S. predominantly finance their purchases through mortgages, Yeo said, citing attractive Swiss mortgage rates.
-Some buyers are looking to their investment portfolios to finance a purchase. Koch de Gooreynd said Asian buyers are exploring financing options such as Lombard loans, which allow them to borrow against investments they already hold.
-As of the first quarter of 2026, residential property prices in Andermatt had climbed 75% from the end of 2019, compared with an average gain of nearly 40% across the 35 Swiss Alpine destinations tracked by Swiss bank UBS.
-"Swiss holiday homes are becoming an increasingly common core part of the investment portfolio for wealthy investors," UBS said in its June report.
-The bank expects demand for Swiss holiday homes to continue outstripping supply, with geopolitical uncertainty and Switzerland's safe-haven status likely to bolster interest from global buyers.
-Given the seasonal nature of mountain tourism, buyers tend to use their properties themselves and rent them out to cover ownership costs rather than focus solely on rental yields, Koch de Gooreynd said.
-"Most of my Asian clients hold on to their properties, as they see their Andermatt purchase as a long-term investment for their families," Yeo said.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
-    publishedAt: "2026-12-22T23:45:21+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
     readTime: 10,
   },
 ];
