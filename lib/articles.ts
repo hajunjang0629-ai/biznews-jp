@@ -15,6 +15,208 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: "pope-prays-for-peace-of-christmas-as-ukr-73d04986",
+    title: "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+    titleJa: "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+    summaryJa: "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+    bodyOriginal: `Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds
+- Published
+Pope Leo XIV has prayed for the "peace of Christmas" all over the world, as he led a Christmas Eve Mass in the Vatican.
+"May this peace of Christmas grow and spread throughout the world today," the pontiff said on Thursday, without mentioning any current wars and conflicts.
+This comes as a 48-hour Christmas ceasefire between Russia and Ukraine - now in its final day - appears to be largely holding.
+Ukraine's President Volodymyr Zelensky said there had been no major aerial Russian strikes - but there were "dead and injured" from smaller drone attacks, shelling and gunfire. His Russian counterpart Vladimir Putin said there were "some minor violations, but they are of no significant consequence".
+Three short ceasefires, timed to coincide with Christmas, New Year's Eve and Day and the Orthodox Christmas on 7 January, were brokered by the US earlier this month.
+Russia launched a full-scale invasion of Ukraine in February 2022, and Moscow currently controls about 20% of Ukrainian territory.
+In his sermon at St Peter's Basilica, the Pope spoke about "the many moments when humanity has found itself powerless to heal the wounds caused by its own errors, injustices and deceptions".
+The US-born pontiff has repeatedly publicly pleaded for an end to wars in Ukraine, Gaza and Iran.
+On Friday, he is due to celebrate a Christmas Day Mass with a traditional Urbi et Orbi (to the city and the world) message.
+The current ceasefire between Russia and Ukraine began at 21:00 GMT on Wednesday and is due to expire at 21:01 GMT on Friday.
+Zelensky on Thursday thanked the US for the truce agreement "that makes a period of silence possible over Christmas and the New Year holidays".
+He described the situation on the front line as largely "calm", but also said there were Russian "drone strikes, shelling and the use of small arms".
+In its latest update on Thursday evening, Ukraine's military reported 99 Russian attacks in the past 24 hours.
+Meanwhile, Putin told Russia's state-run media on Thursday that "there are no artillery strikes, missile attacks, or airstrikes being carried out - neither deep into Russian territory nor deep into Ukrainian territory."
+"We shall see what happens next," he added.
+The Russian defence ministry said late on Thursday that the country's armed forces were "strictly observing" the ceasefire.
+Earlier in the day, the governor of Russia's Rostov region said two people were killed in overnight Ukrainian drone attacks, while his counterpart in the Bryansk region reported one fatality.
+It is unclear whether the reported attacks in the two regions bordering Ukraine occurred before or after the ceasefire came into effect.
+Moscow earlier accused Ukraine of breaking the truce, claiming to have recorded 346 violations overnight into Thursday.
+Ukraine's allies in Europe - including the UK, France, Germany, Italy and Poland - called for a "full and continuous ceasefire, on land, in the sky and at sea" between the Christmases.
+In Thursday's joint statement, they said they hoped the individual breaks in fighting "bring an end to the appalling Russian strikes which have yet again, yesterday, killed civilians and targeted energy and water infrastructure in Ukraine".
+The statement added that this moment "represents a unique opportunity to move towards a more permanent peace".
+The Kremlin said it had not discussed extending the current ceasefire.
+Ukrainians greeted the start of the first ceasefire with a mixture of relief and scepticism.
+Victoria, who lives in the capital Kyiv, told the BBC on Thursday the truce would allow people to "have some rest" and celebrate "peacefully".
+"We wish it would last longer than just two days," she said, adding that she hoped it would not be violated.
+Olha, another Kyiv resident, told the BBC she planned to spend the day with friends and catching up on sleep - but remained unconvinced the short reprieve would usher in a longer period of peace.
+"I don't believe the war will finish soon, honestly - and I don't have any friends who believe it will either."
+Ukraine said at least 16 people were killed in Russian missile and drone attacks in the lead-up to the ceasefire: nine, including a mother and her two daughters, in the southern city of Zaporizhzhia and six in Kyiv, where the offices of the International Committee of the Red Cross (ICRC) were set on fire.
+In the central city of Dnipro, a 58-year-old woman was killed.`,
+    bodyJa: `Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds
+- Published
+Pope Leo XIV has prayed for the "peace of Christmas" all over the world, as he led a Christmas Eve Mass in the Vatican.
+"May this peace of Christmas grow and spread throughout the world today," the pontiff said on Thursday, without mentioning any current wars and conflicts.
+This comes as a 48-hour Christmas ceasefire between Russia and Ukraine - now in its final day - appears to be largely holding.
+Ukraine's President Volodymyr Zelensky said there had been no major aerial Russian strikes - but there were "dead and injured" from smaller drone attacks, shelling and gunfire. His Russian counterpart Vladimir Putin said there were "some minor violations, but they are of no significant consequence".
+Three short ceasefires, timed to coincide with Christmas, New Year's Eve and Day and the Orthodox Christmas on 7 January, were brokered by the US earlier this month.
+Russia launched a full-scale invasion of Ukraine in February 2022, and Moscow currently controls about 20% of Ukrainian territory.
+In his sermon at St Peter's Basilica, the Pope spoke about "the many moments when humanity has found itself powerless to heal the wounds caused by its own errors, injustices and deceptions".
+The US-born pontiff has repeatedly publicly pleaded for an end to wars in Ukraine, Gaza and Iran.
+On Friday, he is due to celebrate a Christmas Day Mass with a traditional Urbi et Orbi (to the city and the world) message.
+The current ceasefire between Russia and Ukraine began at 21:00 GMT on Wednesday and is due to expire at 21:01 GMT on Friday.
+Zelensky on Thursday thanked the US for the truce agreement "that makes a period of silence possible over Christmas and the New Year holidays".
+He described the situation on the front line as largely "calm", but also said there were Russian "drone strikes, shelling and the use of small arms".
+In its latest update on Thursday evening, Ukraine's military reported 99 Russian attacks in the past 24 hours.
+Meanwhile, Putin told Russia's state-run media on Thursday that "there are no artillery strikes, missile attacks, or airstrikes being carried out - neither deep into Russian territory nor deep into Ukrainian territory."
+"We shall see what happens next," he added.
+The Russian defence ministry said late on Thursday that the country's armed forces were "strictly observing" the ceasefire.
+Earlier in the day, the governor of Russia's Rostov region said two people were killed in overnight Ukrainian drone attacks, while his counterpart in the Bryansk region reported one fatality.
+It is unclear whether the reported attacks in the two regions bordering Ukraine occurred before or after the ceasefire came into effect.
+Moscow earlier accused Ukraine of breaking the truce, claiming to have recorded 346 violations overnight into Thursday.
+Ukraine's allies in Europe - including the UK, France, Germany, Italy and Poland - called for a "full and continuous ceasefire, on land, in the sky and at sea" between the Christmases.
+In Thursday's joint statement, they said they hoped the individual breaks in fighting "bring an end to the appalling Russian strikes which have yet again, yesterday, killed civilians and targeted energy and water infrastructure in Ukraine".
+The statement added that this moment "represents a unique opportunity to move towards a more permanent peace".
+The Kremlin said it had not discussed extending the current ceasefire.
+Ukrainians greeted the start of the first ceasefire with a mixture of relief and scepticism.
+Victoria, who lives in the capital Kyiv, told the BBC on Thursday the truce would allow people to "have some rest" and celebrate "peacefully".
+"We wish it would last longer than just two days," she said, adding that she hoped it would not be violated.
+Olha, another Kyiv resident, told the BBC she planned to spend the day with friends and catching up on sleep - but remained unconvinced the short reprieve would usher in a longer period of peace.
+"I don't believe the war will finish soon, honestly - and I don't have any friends who believe it will either."
+Ukraine said at least 16 people were killed in Russian missile and drone attacks in the lead-up to the ceasefire: nine, including a mother and her two daughters, in the southern city of Zaporizhzhia and six in Kyiv, where the offices of the International Committee of the Red Cross (ICRC) were set on fire.
+In the central city of Dnipro, a 58-year-old woman was killed.`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-25T03:16:22+00:00",
+    category: "エネルギー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
+    readTime: 10,
+  },
+  {
+    id: "copper-faces-a-332-billion-mining-invest-2bc41478",
+    title: "Copper faces a $332 billion mining investment gap even as prices slide",
+    titleJa: "Copper faces a $332 billion mining investment gap even as prices slide",
+    summaryJa: "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
+    bodyOriginal: `Copper fell to a one-year low in December as a stronger dollar, weaker Chinese demand and doubts over the pace of the artificial intelligence buildout weighed on prices.
+But the world is expected to need more copper in the coming years than its mines can currently supply, and bringing new projects into production can take well over a decade.
+Miners are pressing ahead with new projects despite the downturn in copper prices. BHP and Lundin Mining approved the $8.7 billion first stage of the Vicuña project in Argentina after copper's November sell-off.
+In Brazil, Meridian Mining has committed $30.9 million to prepare its Cabaçal project for construction. Its CEO, Gilbert Clark, told CNBC that prospective interest in financing the mine has held up in spite of falling prices.
+What drove the sell-off
+Three-month copper on the London Metal Exchange fell to about $11,500 per metric ton on Dec. 15, according to the London Metal Exchange's copper data, roughly 23% below its intraday record of $14,875 on Sept. 10.
+"The speed of the sell-off looks more like a sharp repricing of investor exposure than a broad weakening in physical markets," Ewa Manthey, a commodities strategist at ING, said in a Nov. 20 note.
+The prospect of U.S. tariffs on refined copper helped fuel a rally earlier in the year. Traders shipped metal to the U.S. ahead of a possible decision, leaving less available elsewhere. That trade is now losing momentum, and the resulting U.S. stockpile could weigh on London prices if more of it flows back into the global market, according to ING.
+Investors also reassessed how quickly data centers would be built and how much copper they would need, although power grids and broader electrification remain important sources of demand.
+"Copper had a love affair with AI for the whole year, but we are now back to fundamentals and a lot of froth has been taken out of the market," Peter Taylor, head of commodity desk strategy at Macquarie Group, told CNBC's "Squawk Box Europe" on Dec. 18. Taylor added that the data center buildout will also face power generation bottlenecks, meaning that demand for higher levels of copper for data centers might not be as immediate as initially expected.
+In China, the world's biggest copper consumer, industrial output grew 4.6% year over year in November, below the 5% expected by economists polled by Reuters, weighing on demand. A stronger dollar added to the pressure by making the metal more expensive for buyers using other currencies.
+Why analysts still see a rebound
+Despite 2026 weakness, TD Securities expects copper to rebound about 10% by mid-2027. The bank says low inventories and tight supplies of copper concentrate — the material smelters turn into refined metal —should support prices even as higher U.S. interest rates weigh on investor appetite.
+ING sees a more gradual recovery, with LME copper averaging about $12,900 a metric ton in the first half of 2027 and $13,400 in the fourth quarter. The bank expects higher U.S. rates, a firm dollar and the potential release of U.S. stockpiles to limit gains early in the year.
+A weaker dollar could help later, though soft Chinese demand and improving mine output could keep a lid on prices, according to ING analysts.
+A $332 billion investment gap
+Even though copper prices have fallen, developing copper mines for future demand remains crucial. BloombergNEF expects a supply deficit to emerge in 2028, estimating that $332 billion of investment in new mines would be needed to close the projected gap by 2050.
+Without that investment, the shortfall could reach 20 million metric tons a year by 2050, equivalent to 44% of projected global demand. New mines take an average of 17 years to bring into production, according to the research.
+Argentina, the Democratic Republic of Congo, Zambia and Saudi Arabia are among the mining industry's targets for its next big copper deposits, according to S&P Global Market Intelligence. Argentina's Vicuña project shows how some of that interest is already turning into investment. And in the DRC and Zambia, advances in mine projects helped the International Energy Agency narrow its projected global copper supply gap for 2035 from around 30% to 25%.
+Some of the extra copper available sooner could come from mines that already exist. ING sees scope for output to rise in Zambia and the DRC in 2027, as well as at Collahuasi in Chile and Oyu Tolgoi in Mongolia. But mines are still facing challenges.
+Ivanhoe Mines expects a slower-than-planned recovery at its Kamoa-Kakula complex in the DRC after flooding. In Panama, First Quantum is processing stockpiled ore at Cobre Panamá, but there's no confirmed date for mining to resume after Panama's Supreme Court struck down the law approving First Quantum's mining concession.
+Mining giant Rio Tinto has earmarked about $4 billion of expected proceeds from asset deals to "turbocharge" copper growth over the next few years. Asked whether the AI sell-off had made him more cautious about copper demand, CEO Simon Trott told CNBC: "We have a long-term business. We invest capital. We get that capital back over many years."`,
+    bodyJa: `Copper fell to a one-year low in December as a stronger dollar, weaker Chinese demand and doubts over the pace of the artificial intelligence buildout weighed on prices.
+But the world is expected to need more copper in the coming years than its mines can currently supply, and bringing new projects into production can take well over a decade.
+Miners are pressing ahead with new projects despite the downturn in copper prices. BHP and Lundin Mining approved the $8.7 billion first stage of the Vicuña project in Argentina after copper's November sell-off.
+In Brazil, Meridian Mining has committed $30.9 million to prepare its Cabaçal project for construction. Its CEO, Gilbert Clark, told CNBC that prospective interest in financing the mine has held up in spite of falling prices.
+What drove the sell-off
+Three-month copper on the London Metal Exchange fell to about $11,500 per metric ton on Dec. 15, according to the London Metal Exchange's copper data, roughly 23% below its intraday record of $14,875 on Sept. 10.
+"The speed of the sell-off looks more like a sharp repricing of investor exposure than a broad weakening in physical markets," Ewa Manthey, a commodities strategist at ING, said in a Nov. 20 note.
+The prospect of U.S. tariffs on refined copper helped fuel a rally earlier in the year. Traders shipped metal to the U.S. ahead of a possible decision, leaving less available elsewhere. That trade is now losing momentum, and the resulting U.S. stockpile could weigh on London prices if more of it flows back into the global market, according to ING.
+Investors also reassessed how quickly data centers would be built and how much copper they would need, although power grids and broader electrification remain important sources of demand.
+"Copper had a love affair with AI for the whole year, but we are now back to fundamentals and a lot of froth has been taken out of the market," Peter Taylor, head of commodity desk strategy at Macquarie Group, told CNBC's "Squawk Box Europe" on Dec. 18. Taylor added that the data center buildout will also face power generation bottlenecks, meaning that demand for higher levels of copper for data centers might not be as immediate as initially expected.
+In China, the world's biggest copper consumer, industrial output grew 4.6% year over year in November, below the 5% expected by economists polled by Reuters, weighing on demand. A stronger dollar added to the pressure by making the metal more expensive for buyers using other currencies.
+Why analysts still see a rebound
+Despite 2026 weakness, TD Securities expects copper to rebound about 10% by mid-2027. The bank says low inventories and tight supplies of copper concentrate — the material smelters turn into refined metal —should support prices even as higher U.S. interest rates weigh on investor appetite.
+ING sees a more gradual recovery, with LME copper averaging about $12,900 a metric ton in the first half of 2027 and $13,400 in the fourth quarter. The bank expects higher U.S. rates, a firm dollar and the potential release of U.S. stockpiles to limit gains early in the year.
+A weaker dollar could help later, though soft Chinese demand and improving mine output could keep a lid on prices, according to ING analysts.
+A $332 billion investment gap
+Even though copper prices have fallen, developing copper mines for future demand remains crucial. BloombergNEF expects a supply deficit to emerge in 2028, estimating that $332 billion of investment in new mines would be needed to close the projected gap by 2050.
+Without that investment, the shortfall could reach 20 million metric tons a year by 2050, equivalent to 44% of projected global demand. New mines take an average of 17 years to bring into production, according to the research.
+Argentina, the Democratic Republic of Congo, Zambia and Saudi Arabia are among the mining industry's targets for its next big copper deposits, according to S&P Global Market Intelligence. Argentina's Vicuña project shows how some of that interest is already turning into investment. And in the DRC and Zambia, advances in mine projects helped the International Energy Agency narrow its projected global copper supply gap for 2035 from around 30% to 25%.
+Some of the extra copper available sooner could come from mines that already exist. ING sees scope for output to rise in Zambia and the DRC in 2027, as well as at Collahuasi in Chile and Oyu Tolgoi in Mongolia. But mines are still facing challenges.
+Ivanhoe Mines expects a slower-than-planned recovery at its Kamoa-Kakula complex in the DRC after flooding. In Panama, First Quantum is processing stockpiled ore at Cobre Panamá, but there's no confirmed date for mining to resume after Panama's Supreme Court struck down the law approving First Quantum's mining concession.
+Mining giant Rio Tinto has earmarked about $4 billion of expected proceeds from asset deals to "turbocharge" copper growth over the next few years. Asked whether the AI sell-off had made him more cautious about copper demand, CEO Simon Trott told CNBC: "We have a long-term business. We invest capital. We get that capital back over many years."`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+    publishedAt: "2026-12-25T02:26:05+00:00",
+    category: "エネルギー",
+    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "christmas-eve-storms-bring-flight-chaos-b46ab41f",
+    title: "Christmas Eve storms bring flight chaos and flood warnings to US",
+    titleJa: "Christmas Eve storms bring flight chaos and flood warnings to US",
+    summaryJa: "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+    bodyOriginal: `Christmas Eve storms bring flight chaos and flood warnings to US
+- Published
+Winter storms across the US are wreaking havoc on holiday travel as thousands of travellers face delays, cancellations, and ground stops due to inclement weather.
+More than 1,200 flights within, into, or out of the US were cancelled on Thursday and more than 6,800 were delayed, according to the aviation tracking service FlightAware.
+Some of the busiest airports on the East Coast, including John F Kennedy International Airport in New York and Newark Liberty International in New Jersey, had ground stops due to high winds.
+The National Weather Service (NWS) also issued flood advisories for parts of the eastern US, and drivers faced flooded streets in parts of Connecticut on Thursday afternoon.
+The NWS issued a flash flood warning for southwestern Connecticut, as well as coastal parts of the state.
+About 185,000 customers across the US had lost power as of 20:00 EST (01:00 GMT), according to Poweroutage.us. More than 39,000 customers in Connecticut were experiencing outages along with almost 29,000 in Maine and 12,000 in New York state.
+Power companies Con Edison and PSEG said they brought in extra crews to respond to thousands of outages in across New York and New Jersey.
+Dozens of "seasoned pros" were working through the night at the Emergency Operations Center in Albany, said New York Governor Kathy Hochul. Officials recommended that residents keep their phones charged and flashlights handy in case the power went out.
+Zach Taylor, a meteorologist at the NWS, told the BBC that the US was experiencing a two-sided storm system, with a cold side of the system producing snow, high winds and blizzard conditions in parts of the country and a warm side bringing thunderstorms, heavy rain and potential flooding.
+"There's this warm, moist air that's surging from the Gulf up through the East Coast, and then the colder air is racing behind the system," Taylor said. "Those competing air masses are causing all this weather."
+The East Coast endured wet and dreary weather through most of Christmas Eve. New York City's Howard Beach neighourhood, a waterfront neighbourhood in the borough of Queens, saw flooding.
+High winds also downed trees in Queens and the borough of Staten Island.
+"If you live in a basement apartment, move to a higher floor ahead of heavy rain and flooding," the New York City Emergency Management Department wrote on X.
+New Yorkers – and the tourists who visit the city for what is usually a picturesque Christmas – endured gusty wind and relentlessly grey skies for most of the day.
+But the weather's biggest impact was on travel, as Americans travelled home ahead of Christmas Day on Friday.
+A Delta Air Lines plane carrying 190 passengers slid off an icy taxiway at Minneapolis-St Paul Airport, which has seen snow and blizzard conditions this week. Authorities reported no injuries.
+John Welbes, a spokesperson for the airport, told the BBC that police and firefighters responded to the incident and passengers were escorted back to the terminal in buses.
+"The airport and Delta are assessing the removal of the plane and towing it," he said.
+"We have been open and taking flights through the snowfall," he says. "The airport was operating when this happened, it has continued to operate since the incident took place."
+Earlier this month, the American Automobile Association (AAA) forecast 121.46 million Americans would be travelling at least 50 miles (80km) from their home around the festive period.
+Weather warnings also extended north into Canada, which was bracing for heavy snow in parts of the country.
+Environment Canada issued an "orange" level winter storm warning for multiple locations within the provinces of Ontario, British Columbia, Manitoba, New Brunswick, Newfoundland and Labrador, Nunavut and Quebec.
+"Orange" level alerts indicate severe weather that is likely to cause damage or destruction.
+Environment Canada forecast "persistent blizzard conditions" for Churchill, Manitoba, with the potential for up to 4in (10cm) of snowfall and "near-zero visibility."
+There were also warnings of coastal flooding along the BC coast, including in Vancouver, and on the east coast in Nova Scotia.
+Toronto, Ontario, experienced strong winds, with gusts of up to 90km/h in areas near the Great Lakes.
+Sakshi Venkatraman contributed to this report.`,
+    bodyJa: `Christmas Eve storms bring flight chaos and flood warnings to US
+- Published
+Winter storms across the US are wreaking havoc on holiday travel as thousands of travellers face delays, cancellations, and ground stops due to inclement weather.
+More than 1,200 flights within, into, or out of the US were cancelled on Thursday and more than 6,800 were delayed, according to the aviation tracking service FlightAware.
+Some of the busiest airports on the East Coast, including John F Kennedy International Airport in New York and Newark Liberty International in New Jersey, had ground stops due to high winds.
+The National Weather Service (NWS) also issued flood advisories for parts of the eastern US, and drivers faced flooded streets in parts of Connecticut on Thursday afternoon.
+The NWS issued a flash flood warning for southwestern Connecticut, as well as coastal parts of the state.
+About 185,000 customers across the US had lost power as of 20:00 EST (01:00 GMT), according to Poweroutage.us. More than 39,000 customers in Connecticut were experiencing outages along with almost 29,000 in Maine and 12,000 in New York state.
+Power companies Con Edison and PSEG said they brought in extra crews to respond to thousands of outages in across New York and New Jersey.
+Dozens of "seasoned pros" were working through the night at the Emergency Operations Center in Albany, said New York Governor Kathy Hochul. Officials recommended that residents keep their phones charged and flashlights handy in case the power went out.
+Zach Taylor, a meteorologist at the NWS, told the BBC that the US was experiencing a two-sided storm system, with a cold side of the system producing snow, high winds and blizzard conditions in parts of the country and a warm side bringing thunderstorms, heavy rain and potential flooding.
+"There's this warm, moist air that's surging from the Gulf up through the East Coast, and then the colder air is racing behind the system," Taylor said. "Those competing air masses are causing all this weather."
+The East Coast endured wet and dreary weather through most of Christmas Eve. New York City's Howard Beach neighourhood, a waterfront neighbourhood in the borough of Queens, saw flooding.
+High winds also downed trees in Queens and the borough of Staten Island.
+"If you live in a basement apartment, move to a higher floor ahead of heavy rain and flooding," the New York City Emergency Management Department wrote on X.
+New Yorkers – and the tourists who visit the city for what is usually a picturesque Christmas – endured gusty wind and relentlessly grey skies for most of the day.
+But the weather's biggest impact was on travel, as Americans travelled home ahead of Christmas Day on Friday.
+A Delta Air Lines plane carrying 190 passengers slid off an icy taxiway at Minneapolis-St Paul Airport, which has seen snow and blizzard conditions this week. Authorities reported no injuries.
+John Welbes, a spokesperson for the airport, told the BBC that police and firefighters responded to the incident and passengers were escorted back to the terminal in buses.
+"The airport and Delta are assessing the removal of the plane and towing it," he said.
+"We have been open and taking flights through the snowfall," he says. "The airport was operating when this happened, it has continued to operate since the incident took place."
+Earlier this month, the American Automobile Association (AAA) forecast 121.46 million Americans would be travelling at least 50 miles (80km) from their home around the festive period.
+Weather warnings also extended north into Canada, which was bracing for heavy snow in parts of the country.
+Environment Canada issued an "orange" level winter storm warning for multiple locations within the provinces of Ontario, British Columbia, Manitoba, New Brunswick, Newfoundland and Labrador, Nunavut and Quebec.
+"Orange" level alerts indicate severe weather that is likely to cause damage or destruction.
+Environment Canada forecast "persistent blizzard conditions" for Churchill, Manitoba, with the potential for up to 4in (10cm) of snowfall and "near-zero visibility."
+There were also warnings of coastal flooding along the BC coast, including in Vancouver, and on the east coast in Nova Scotia.
+Toronto, Ontario, experienced strong winds, with gusts of up to 90km/h in areas near the Great Lakes.
+Sakshi Venkatraman contributed to this report.`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-25T01:21:15+00:00",
+    category: "貿易",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
+    readTime: 10,
+  },
+  {
     id: "uae-spy-sheikh-gives-up-49-stake-in-trum-7c4afa0a",
     title: "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
     titleJa: "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
@@ -85,6 +287,98 @@ Sen. Richard Blumenthal, D-Conn., the incoming chairman of the Senate Homeland S
     category: "金融政策",
     imageUrl: "https://images.mktw.net/im-84333710",
     readTime: 2,
+  },
+  {
+    id: "we-re-on-constant-combat-alert-uneasy-c-0086f61d",
+    title: "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+    titleJa: "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+    summaryJa: "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+    bodyOriginal: `'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins
+- Published
+It's the morning of Christmas Eve, hours after the start of a two-day ceasefire between Russia and Ukraine.
+In a cramped but tidy underground bunker in the forest outside the north-eastern Ukrainian city of Sumy, soldiers of the country's 68th Airmobile Brigade are hunched over computers and scanning wall-mounted screens for any ceasefire violations.
+Their Russian opponents are moving around in the so-called "kill zone" - 25-30km (16-19 miles) of contested ground where troops spend up to months living in small pits known as foxholes, in constant danger of being hunted down by drones.
+Any move towards Ukrainian positions may be interpreted as hostile and a breach of the ceasefire.
+Major Roman Farat, the 25-year-old battalion commander, says he won't hesitate to act if he feels the Russians are preparing to attack.
+But for now, all is quiet in his snowbound sector of the front line.
+"It's silent," he tells me. "At the moment, the enemy is not carrying out any activity on our positions. We haven't observed any significant movement either."
+The first of three short US-brokered truces until 7 January - the date of Orthodox Christmas - took effect at 23:00 on Wednesday (21:00 GMT). So far it has largely held, although both sides have accused each other of violations.
+Ukrainian and several European leaders have called for the ceasefires to be extended into a "full and continuous" truce between the Christmases.
+Shortly before this one started, Russia launched more than 80 missiles and 200 drones, killing a 58-year-old woman in Dnipro and setting the Kyiv offices of the International Committee of the Red Cross (ICRC) on fire.
+Near Sumy, too, the forest was echoing to the sound of bombardment in recent days as Russian troops, some using snowmobiles, attempted to infiltrate through Ukrainian lines.
+This is no moment to relax.
+"We remain on constant combat alert here," Maj Farat says. "We carry out continuous surveillance and report any enemy build-up."
+As he speaks, surveillance drones fly along tree lines and open fields, checking for movement.
+The feed from one briefly zooms into a muddy pit where Russian soldiers are thought to be hiding.
+In the absence of a ceasefire, anyone rash enough to show himself for more than a few minutes runs the risk of being killed from above.
+Maj Farat smiles at the mention of US President Donald Trump's bold prediction on Truth Social that "today marks an important step toward PEACE."
+"I am more than convinced that the fighting will continue," he says. "We have no reason to trust the enemy."
+For troops fighting in this brutal, precarious environment, the pause brings relief, Maj Farat says; a chance to evacuate the wounded, recover dead bodies, send ammunition forward and, crucially, rotate soldiers in and out of the kill zone.
+In another screen in the bunker, the camera moves along a rutted forest track: an unmanned vehicle, tasked with delivering supplies.
+"It's a useful period," Maj Farat says. "For both sides."
+Earlier in the day, Russia and Ukraine swapped soldiers' bodies at a Belarusian border crossing. Kyiv's prisoner-of-war agency said 251 presumed Ukrainian soldiers were returned to Ukraine, while Belarusian state media reported Russia receiving 22 bodies.
+Away from the front line, in Sumy's city centre, there are glimmers of a Christmas spirit.
+Although chilly rain, rather than Russian bombs, is keeping people off the street, we find a repurposed ground drone decked out with Christmas lights dispensing pots of kutia – a syrupy, ceremonial grain pudding – to anyone willing to sing a carol.
+The city's main Christmas tree is decorated but not illuminated. Nearby, a small forest of flags and pictures, surrounded by piles of dirty, melting snow, commemorates some of the city's many fallen soldiers.
+We drive down main streets draped in netting, which offers a measure of protection against Russian drones, past houses scarred by almost five years of bombardment.
+At a cottage where windows broken by a nearby explosion in the summer remain boarded up, Yana Lypchenko and her 13-year-old son, Andriy, show me the drone detector they carry when moving around Sumy. Since attacks on the city intensified more than a year ago, the detector, which sends out a warning signal when a drone is less than 4km (2.5 miles) away, has become a vital piece of equipment.
+There's a Christmas tree by the window, a stack of presents waiting underneath. Andriy is getting a new laptop.
+But there's little joy this year. Yana's husband, a soldier, died of his injuries back in January.
+And the ceasefire just makes Yana nervous.
+"The silence frightens us," she says. "We're already afraid of the quiet because we understand that after a lull there will be very heavy shelling."
+For those willing to brave the elements on this first evening of the ceasefire, a Christmas concert of traditional Ukrainian music is held in Sumy's Philharmonic Theatre.
+Organisers said it would have gone ahead, with or without the truce.
+"You can't postpone Christmas," one of the organisers told us.
+There are no sirens or explosions tonight. Just for a while, Sumy seems at peace.
+Related topics
+- Published12 hours ago
+- Published16 hours ago`,
+    bodyJa: `'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins
+- Published
+It's the morning of Christmas Eve, hours after the start of a two-day ceasefire between Russia and Ukraine.
+In a cramped but tidy underground bunker in the forest outside the north-eastern Ukrainian city of Sumy, soldiers of the country's 68th Airmobile Brigade are hunched over computers and scanning wall-mounted screens for any ceasefire violations.
+Their Russian opponents are moving around in the so-called "kill zone" - 25-30km (16-19 miles) of contested ground where troops spend up to months living in small pits known as foxholes, in constant danger of being hunted down by drones.
+Any move towards Ukrainian positions may be interpreted as hostile and a breach of the ceasefire.
+Major Roman Farat, the 25-year-old battalion commander, says he won't hesitate to act if he feels the Russians are preparing to attack.
+But for now, all is quiet in his snowbound sector of the front line.
+"It's silent," he tells me. "At the moment, the enemy is not carrying out any activity on our positions. We haven't observed any significant movement either."
+The first of three short US-brokered truces until 7 January - the date of Orthodox Christmas - took effect at 23:00 on Wednesday (21:00 GMT). So far it has largely held, although both sides have accused each other of violations.
+Ukrainian and several European leaders have called for the ceasefires to be extended into a "full and continuous" truce between the Christmases.
+Shortly before this one started, Russia launched more than 80 missiles and 200 drones, killing a 58-year-old woman in Dnipro and setting the Kyiv offices of the International Committee of the Red Cross (ICRC) on fire.
+Near Sumy, too, the forest was echoing to the sound of bombardment in recent days as Russian troops, some using snowmobiles, attempted to infiltrate through Ukrainian lines.
+This is no moment to relax.
+"We remain on constant combat alert here," Maj Farat says. "We carry out continuous surveillance and report any enemy build-up."
+As he speaks, surveillance drones fly along tree lines and open fields, checking for movement.
+The feed from one briefly zooms into a muddy pit where Russian soldiers are thought to be hiding.
+In the absence of a ceasefire, anyone rash enough to show himself for more than a few minutes runs the risk of being killed from above.
+Maj Farat smiles at the mention of US President Donald Trump's bold prediction on Truth Social that "today marks an important step toward PEACE."
+"I am more than convinced that the fighting will continue," he says. "We have no reason to trust the enemy."
+For troops fighting in this brutal, precarious environment, the pause brings relief, Maj Farat says; a chance to evacuate the wounded, recover dead bodies, send ammunition forward and, crucially, rotate soldiers in and out of the kill zone.
+In another screen in the bunker, the camera moves along a rutted forest track: an unmanned vehicle, tasked with delivering supplies.
+"It's a useful period," Maj Farat says. "For both sides."
+Earlier in the day, Russia and Ukraine swapped soldiers' bodies at a Belarusian border crossing. Kyiv's prisoner-of-war agency said 251 presumed Ukrainian soldiers were returned to Ukraine, while Belarusian state media reported Russia receiving 22 bodies.
+Away from the front line, in Sumy's city centre, there are glimmers of a Christmas spirit.
+Although chilly rain, rather than Russian bombs, is keeping people off the street, we find a repurposed ground drone decked out with Christmas lights dispensing pots of kutia – a syrupy, ceremonial grain pudding – to anyone willing to sing a carol.
+The city's main Christmas tree is decorated but not illuminated. Nearby, a small forest of flags and pictures, surrounded by piles of dirty, melting snow, commemorates some of the city's many fallen soldiers.
+We drive down main streets draped in netting, which offers a measure of protection against Russian drones, past houses scarred by almost five years of bombardment.
+At a cottage where windows broken by a nearby explosion in the summer remain boarded up, Yana Lypchenko and her 13-year-old son, Andriy, show me the drone detector they carry when moving around Sumy. Since attacks on the city intensified more than a year ago, the detector, which sends out a warning signal when a drone is less than 4km (2.5 miles) away, has become a vital piece of equipment.
+There's a Christmas tree by the window, a stack of presents waiting underneath. Andriy is getting a new laptop.
+But there's little joy this year. Yana's husband, a soldier, died of his injuries back in January.
+And the ceasefire just makes Yana nervous.
+"The silence frightens us," she says. "We're already afraid of the quiet because we understand that after a lull there will be very heavy shelling."
+For those willing to brave the elements on this first evening of the ceasefire, a Christmas concert of traditional Ukrainian music is held in Sumy's Philharmonic Theatre.
+Organisers said it would have gone ahead, with or without the truce.
+"You can't postpone Christmas," one of the organisers told us.
+There are no sirens or explosions tonight. Just for a while, Sumy seems at peace.
+Related topics
+- Published12 hours ago
+- Published16 hours ago`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-24T20:56:02+00:00",
+    category: "自動車",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg",
+    readTime: 10,
   },
   {
     id: "the-most-popular-moneyist-column-of-2026-25d6f6fc",
@@ -263,6 +557,56 @@ Additional reporting by Paul Adams in Sumy, and Abdujalil Abdurasulov in Kyiv.`,
     readTime: 10,
   },
   {
+    id: "belgium-s-king-uses-christmas-message-to-d7a31c71",
+    title: "Belgium's king uses Christmas message to call for end to political crisis",
+    titleJa: "Belgium's king uses Christmas message to call for end to political crisis",
+    summaryJa: "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+    bodyOriginal: `Belgium's king uses Christmas message to call for end to political crisis
+- Published
+Belgium's King Philippe has called for a swift end to the country's political crisis in his Christmas Eve address.
+It comes after Bart De Wever resigned as prime minister 12 days ago over his five-party coalition's failure to agree on an austerity budget. He remains in charge in a caretaker capacity.
+"I deeply regret that we have reached this point," Philippe said on Thursday, adding that "partisan interests, personal antagonisms and ill-timed statements" had prevailed over "the common good and a willingness to compromise".
+He said that if a fresh election was needed, he hoped it would lead to a fully functioning government with "an ambitious, unifying vision".
+King Philippe, who has no independent political powers in Belgium's parliamentary monarchy, rarely comments on current affairs.
+He said in his address that the country "cannot afford a prolonged crisis", given the "conflictual, unstable and unpredictable" international context.
+He also said that people in Belgium were worried about a range of issues, from the cost of living to AI's impact on employment and "even the fear of war".
+Faced with these concerns, the king said people in Belgium expect "a clear commitment" from their leaders.
+De Wever, a Flemish conservative, resigned after repeatedly failing to secure the support of one party in his coalition for his budget plans.
+His austerity budget, aimed at finding €10bn (£8.34bn) in savings, was agreed by four parties in his centre-right coalition, but one member, the socialist Vooruit party, refused to endorse the cuts.
+Vooruit wanted to raise taxes on the rich and make fewer cuts to pensions and the health sector.
+King Philippe met De Wever a number of times during the crisis and rejected his initial offer to resign in November. He eventually accepted it on 12 December, but asked the government to continue handling day-to-day affairs.
+Encouraging the country to overcome the political crisis, the king said in his address: "Our democratic model allows us, through dialogue, to develop balanced solutions capable of winning the support of the greatest possible number of people."
+"However difficult it may be, our challenges are not insurmountable," he added.
+Belgium is no stranger to protracted political negotiations. The country holds the record for the longest period without an elected government in a peacetime democracy, going 541 days without a government in 2010-11.
+During that period, while the two main political parties fought over policy issues, the country was run by a temporary government led by a former prime minister.
+- Published12 December`,
+    bodyJa: `Belgium's king uses Christmas message to call for end to political crisis
+- Published
+Belgium's King Philippe has called for a swift end to the country's political crisis in his Christmas Eve address.
+It comes after Bart De Wever resigned as prime minister 12 days ago over his five-party coalition's failure to agree on an austerity budget. He remains in charge in a caretaker capacity.
+"I deeply regret that we have reached this point," Philippe said on Thursday, adding that "partisan interests, personal antagonisms and ill-timed statements" had prevailed over "the common good and a willingness to compromise".
+He said that if a fresh election was needed, he hoped it would lead to a fully functioning government with "an ambitious, unifying vision".
+King Philippe, who has no independent political powers in Belgium's parliamentary monarchy, rarely comments on current affairs.
+He said in his address that the country "cannot afford a prolonged crisis", given the "conflictual, unstable and unpredictable" international context.
+He also said that people in Belgium were worried about a range of issues, from the cost of living to AI's impact on employment and "even the fear of war".
+Faced with these concerns, the king said people in Belgium expect "a clear commitment" from their leaders.
+De Wever, a Flemish conservative, resigned after repeatedly failing to secure the support of one party in his coalition for his budget plans.
+His austerity budget, aimed at finding €10bn (£8.34bn) in savings, was agreed by four parties in his centre-right coalition, but one member, the socialist Vooruit party, refused to endorse the cuts.
+Vooruit wanted to raise taxes on the rich and make fewer cuts to pensions and the health sector.
+King Philippe met De Wever a number of times during the crisis and rejected his initial offer to resign in November. He eventually accepted it on 12 December, but asked the government to continue handling day-to-day affairs.
+Encouraging the country to overcome the political crisis, the king said in his address: "Our democratic model allows us, through dialogue, to develop balanced solutions capable of winning the support of the greatest possible number of people."
+"However difficult it may be, our challenges are not insurmountable," he added.
+Belgium is no stranger to protracted political negotiations. The country holds the record for the longest period without an elected government in a peacetime democracy, going 541 days without a government in 2010-11.
+During that period, while the two main political parties fought over policy issues, the country was run by a temporary government led by a former prime minister.
+- Published12 December`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-24T16:58:08+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1155/live/9e1df120-ffb2-11f1-8339-b1ccc0a8b0b9.jpg",
+    readTime: 7,
+  },
+  {
     id: "weaponized-ai-makes-cybersecurity-my-top-59c88db7",
     title: "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
     titleJa: "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
@@ -301,6 +645,54 @@ Join us in person for a special 20th anniversary Fast Money LIVE event on Thursd
     category: "テクノロジー",
     imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
     readTime: 7,
+  },
+  {
+    id: "at-least-19-people-killed-in-suicide-bom-34ca7422",
+    title: "At least 19 people killed in suicide bombing at Pakistan funeral",
+    titleJa: "At least 19 people killed in suicide bombing at Pakistan funeral",
+    summaryJa: "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+    bodyOriginal: `At least 19 people killed in suicide bombing at Pakistan funeral
+- Published
+A suicide bombing at a funeral in northwest Pakistan has killed at least 19 people and wounded more than 50 others, officials say.
+Thursday's funeral in the Bara area of Khyber Pakhtunkhwa province was being held for two people who had been shot the previous day.
+"Just as we finished the funeral prayer... there was a sudden explosion, causing widespread devastation," a witness told AFP. Reports suggest the death toll from the bombing could rise further.
+No group has claimed responsibility. Local police blamed the attack on Fitna al Khawarij - a term the authorities use to describe the Pakistani Taliban. It has denied any involvement.
+The witness told AFP attendees were "in a state of severe distress and grief" while searching for loved ones: "Bodies and injured people lay everywhere."
+A search operation was launched at the scene, with a bomb disposal squad working to determine the nature of the explosive material.
+An emergency was declared at local health facilities, a regional adviser was quoted by local media as saying.
+Pakistan President Asif Ali Zardari condemned the attack in a statement on Thursday, offering his condolences to the families of those killed and wishing a speedy recovering to the injured.
+He said those who target civilians and people attending funerals do not deserve any leniency.
+Khyber Pakhtunkhwa Governor Faisal Karim Kundi, meanwhile, said the attack would not shake the resolve of the people of the province.
+Prime Minister Shehbaz Sharif was reported by the state-run Radio Pakistan as directing authorities to ensure the best possible medical treatment was provided to the injured, as well as ordering for a detailed probe into the incident.
+Khyber Pakhtunkhwa province sits near Pakistan's border with Afghanistan, with the former country repeatedly accusing the latter's Taliban of harbouring militant groups.
+Pakistan says these groups carry out and plan attacks on it from inside Afghanistan's territory, while the Afghan Taliban deny this and say Pakistan's militancy is an internal problem.
+Related topics
+- Published1 October
+- Published10 May`,
+    bodyJa: `At least 19 people killed in suicide bombing at Pakistan funeral
+- Published
+A suicide bombing at a funeral in northwest Pakistan has killed at least 19 people and wounded more than 50 others, officials say.
+Thursday's funeral in the Bara area of Khyber Pakhtunkhwa province was being held for two people who had been shot the previous day.
+"Just as we finished the funeral prayer... there was a sudden explosion, causing widespread devastation," a witness told AFP. Reports suggest the death toll from the bombing could rise further.
+No group has claimed responsibility. Local police blamed the attack on Fitna al Khawarij - a term the authorities use to describe the Pakistani Taliban. It has denied any involvement.
+The witness told AFP attendees were "in a state of severe distress and grief" while searching for loved ones: "Bodies and injured people lay everywhere."
+A search operation was launched at the scene, with a bomb disposal squad working to determine the nature of the explosive material.
+An emergency was declared at local health facilities, a regional adviser was quoted by local media as saying.
+Pakistan President Asif Ali Zardari condemned the attack in a statement on Thursday, offering his condolences to the families of those killed and wishing a speedy recovering to the injured.
+He said those who target civilians and people attending funerals do not deserve any leniency.
+Khyber Pakhtunkhwa Governor Faisal Karim Kundi, meanwhile, said the attack would not shake the resolve of the people of the province.
+Prime Minister Shehbaz Sharif was reported by the state-run Radio Pakistan as directing authorities to ensure the best possible medical treatment was provided to the injured, as well as ordering for a detailed probe into the incident.
+Khyber Pakhtunkhwa province sits near Pakistan's border with Afghanistan, with the former country repeatedly accusing the latter's Taliban of harbouring militant groups.
+Pakistan says these groups carry out and plan attacks on it from inside Afghanistan's territory, while the Afghan Taliban deny this and say Pakistan's militancy is an internal problem.
+Related topics
+- Published1 October
+- Published10 May`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-24T15:31:12+00:00",
+    category: "貿易",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg",
+    readTime: 5,
   },
   {
     id: "12-anonymous-executives-predict-the-even-577ce970",
@@ -1630,416 +2022,6 @@ Related topics
     publishedAt: "2026-12-23T12:36:17+00:00",
     category: "テクノロジー",
     imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
-    readTime: 10,
-  },
-  {
-    id: "a-new-class-of-drugs-could-reshape-treat-d2ac453c",
-    title: "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
-    titleJa: "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
-    summaryJa: "J&amp;J's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma.",
-    bodyOriginal: `For decades, multiple myeloma has been a blood cancer defined by relapse. Even as treatments for the disease have improved dramatically, most patients eventually see it return, forcing them to move through successive rounds of therapy.
-Now, drugmakers are racing to change that trajectory by developing more powerful immunotherapies and testing them earlier in the disease to achieve deeper, longer-lasting remissions for patients.
-Johnson & Johnson is leading the race in this "trispecific" drug class for multiple myeloma, with competitors such as AbbVie and Innovent Biologics following. Those experimental drugs bind to three targets at once.
-J&J's experimental drug, ramantamig, is the first trispecific to enter late-stage development for treating multiple myeloma. The medicine is designed to grab onto immune cells while attacking cancer cells through two different targets simultaneously.
-Researchers hope that the approach could help overcome one of the biggest challenges in treating multiple myeloma: the cancer's ability to evolve and evade treatment. The stakes are high, with an estimated 36,000 new cases of the disease projected to be diagnosed in the U.S. 2026.
-Early results from a small study of newly diagnosed patients, presented in December, offer a glimpse of that hope. After six cycles of treatment with a combination regimen centered on J&J's drug, all 21 patients tested negative for minimal residual disease, or MRD. That means researchers couldn't detect myeloma in the patients' bone marrow, even with a sensitive test that can find roughly one cancer cell among 100,000 cells. All enrolled patients in the study were eligible for a stem cell transplant.
-J&J's findings are preliminary, and it's still unclear how long those remissions will last in larger and longer trials.
-But J&J, which has built a major multiple myeloma franchise spanning its blockbuster antibody Darzalex, its CAR-T cell therapy Carvykti, and two approved bispecific antibodies, hopes ramantamig can become the next backbone of treatment in the area. In other words, the company sees it becoming a foundational therapy that doctors could use across different stages of the disease and combine with other medicines.
-In early December, J&J said it estimated a potential peak-year sales opportunity of more than $15 billion for the drug.
-How J&J's trispecific was born
-Ramantamig's origins date back nearly a decade, when J&J scientist Kodandaram "Ram" Pillarisetti was searching for new ways to overcome multiple myeloma's ability to elude treatment.
-In May 2013, he identified a protein called GPRC5D that appeared elevated in certain early stages of the disease. Despite limited research on the protein and challenges with developing drugs to target it, J&J pursued a solution. That work led to Talvey, a bispecific antibody approved in 2023 that targets GPRC5D.
-But researchers later noticed that myeloma cells didn't always express the same levels of GPRC5D and another important target, BCMA. Pillarisetti said that prompted him to ask: "Why don't we target two antigens simultaneously and come up with a new antibody?"
-The idea for ramantamig, which was named after Pillarisetti, was born in November 2017.
-Unlike a bispecific antibody, which binds to two targets, ramantamig is designed to go after two distinct proteins, BCMA and GPRC5D, on multiple myeloma cells, while simultaneously binding to CD3 on T cells, bringing immune cells into close proximity with the cancer.
-Pillarisetti believes targeting two proteins on cancer cells could make it harder for myeloma to evade treatment. Even if a cell reduces or loses one target, the drug could still latch onto the second and help T cells destroy it. This potential advantage is still being evaluated in clinical trials.
-For Pillarisetti, the years of work are ultimately about helping patients.
-"I feel happy when a patient says I lived one day extra, or I was able to attend my grandkids' graduation or marriage," he said. "Helping patients is what makes me feel good every day."
-Promising early data
-The phase 2 study results suggest J&J's drug, in combination with Darzalex and another myeloma drug, lenalidomide, could produce strong responses in patients with newly diagnosed multiple myeloma.
-Nineteen patients achieved a complete response or better after six treatment cycles, meaning they met standard criteria for having no detectable myeloma on routine tests. All 21 participants went a step further, testing negative for MRD.
-"That's something that we do not see, for example, with the other regimens," said Dr. Niels van de Donk, a hematology professor at Amsterdam University Medical Center and the primary investigator on another trial of J&J's drug.
-He said patients typically need more time and high-dose chemotherapy followed by a stem cell transplant to achieve those outcomes. The 100% MRD-negativity rate is "really unprecedented," he said.
-Leerink Partners analyst David Risinger said full results presented at the American Society of Hematology meeting this month were even stronger than J&J's initial announcement suggested.
-Risinger said that with a more sensitive threshold of looking for one cancer cell in a million cells, 18 of 19 evaluable patients tested negative for MRD. One result was indeterminate.
-Eliminating lingering cancer cells matters, because patients can relapse even after appearing to be in remission. More complete remissions are generally associated with longer periods before the cancer returns, though researchers need to follow patients longer to determine whether that translates into better long-term outcomes with J&J's drug.
-There are also questions about how patients tolerate the drug. Sixteen of the 21 patients experienced at least one Grade 3 or 4 adverse event, classified as severe or life-threatening. The most common was neutropenia, a drop in infection-fighting white blood cells. Three patients developed severe rashes, and two stopped ramantamig because of rash-related effects.
-J&J is removing lenalidomide from the regimen in its next testing phase. Van de Donk said the drug may not be necessary to achieve strong responses and could have contributed to skin toxicity.
-Larger trials will need to show whether ramantamig can deliver similarly strong results with fewer side effects, and whether patients can stay in remission over time.
-Racing toward a cure
-J&J hopes ramantamig can help more patients achieve long-lasting remissions and potentially move multiple myeloma treatment closer to a cure one day.
-"You know we never used to talk about cure. Now we are talking about the potential cure in multiple myeloma," Dr. Yusri Elsayed, J&J's global therapeutic area head of oncology, said in an interview.
-Elsayed said when he first began treating myeloma patients, many died within two years. Newer treatments, including CAR-T therapies such as Carvykti, have since helped some patients remain in remission for years after treatment.
-Elsayed said he believes ramantamig could push that progress further given the promise of the recent data. Ramantamig also offers convenience as a monthly or even once-every-two-months injection, avoiding the complex, personalized manufacturing process of CAR-T therapies and the frequent hospital visits required for current bispecific antibodies.
-Still, Elsayed cautioned that researchers will need years of follow-up data before they can determine whether patients on the drug have been cured.
-"You have to kind of assume that this will lead to a larger percentage of patients we hopefully call cured, but that is a retrospective look at it, and we have to wait until then to call them that," Elsayed said.
-For Yelak Biru, a patient who was diagnosed with multiple myeloma at age 25 in 1995, the progress in multiple myeloma treatment has transformed his life. Doctors initially told Biru he had just two or three years to live. After several rounds of treatment and relapses, he received Carvykti in 2022.
-Last month marked four years since his treatment. He remains without detectable disease and, for the first time since his diagnosis, has not needed ongoing treatment.
-Biru said he hopes newer drugs, particularly those targeting multiple proteins on cancer cells, will make it harder for myeloma to evade treatment and allow patients to spend longer off therapy.
-J&J is making a major bet on that possibility. The company said it has five Phase 2 and Phase 3 studies underway for ramantamig that can support regulatory applications, including in both newly diagnosed and relapsed multiple myeloma.
-The company isn't alone in pursuing trispecific antibodies for multiple myeloma. AbbVie and its partner Ichnos Glenmark Innovation reported updated Phase 1 results for a trispecific targeting a protein called CD38 and BCMA, and said they expect to move it into Phase 3 trials. Innovent Biologics also reported updated Phase 1 data for a drug targeting the same three proteins as ramantamig.
-Despite the progress in the area, Biru cautioned that the fight against myeloma is far from over. Some patients still exhaust available treatments and access to some newer therapies is uneven.
-"The war is not won against myeloma yet," he said.`,
-    bodyJa: `For decades, multiple myeloma has been a blood cancer defined by relapse. Even as treatments for the disease have improved dramatically, most patients eventually see it return, forcing them to move through successive rounds of therapy.
-Now, drugmakers are racing to change that trajectory by developing more powerful immunotherapies and testing them earlier in the disease to achieve deeper, longer-lasting remissions for patients.
-Johnson & Johnson is leading the race in this "trispecific" drug class for multiple myeloma, with competitors such as AbbVie and Innovent Biologics following. Those experimental drugs bind to three targets at once.
-J&J's experimental drug, ramantamig, is the first trispecific to enter late-stage development for treating multiple myeloma. The medicine is designed to grab onto immune cells while attacking cancer cells through two different targets simultaneously.
-Researchers hope that the approach could help overcome one of the biggest challenges in treating multiple myeloma: the cancer's ability to evolve and evade treatment. The stakes are high, with an estimated 36,000 new cases of the disease projected to be diagnosed in the U.S. 2026.
-Early results from a small study of newly diagnosed patients, presented in December, offer a glimpse of that hope. After six cycles of treatment with a combination regimen centered on J&J's drug, all 21 patients tested negative for minimal residual disease, or MRD. That means researchers couldn't detect myeloma in the patients' bone marrow, even with a sensitive test that can find roughly one cancer cell among 100,000 cells. All enrolled patients in the study were eligible for a stem cell transplant.
-J&J's findings are preliminary, and it's still unclear how long those remissions will last in larger and longer trials.
-But J&J, which has built a major multiple myeloma franchise spanning its blockbuster antibody Darzalex, its CAR-T cell therapy Carvykti, and two approved bispecific antibodies, hopes ramantamig can become the next backbone of treatment in the area. In other words, the company sees it becoming a foundational therapy that doctors could use across different stages of the disease and combine with other medicines.
-In early December, J&J said it estimated a potential peak-year sales opportunity of more than $15 billion for the drug.
-How J&J's trispecific was born
-Ramantamig's origins date back nearly a decade, when J&J scientist Kodandaram "Ram" Pillarisetti was searching for new ways to overcome multiple myeloma's ability to elude treatment.
-In May 2013, he identified a protein called GPRC5D that appeared elevated in certain early stages of the disease. Despite limited research on the protein and challenges with developing drugs to target it, J&J pursued a solution. That work led to Talvey, a bispecific antibody approved in 2023 that targets GPRC5D.
-But researchers later noticed that myeloma cells didn't always express the same levels of GPRC5D and another important target, BCMA. Pillarisetti said that prompted him to ask: "Why don't we target two antigens simultaneously and come up with a new antibody?"
-The idea for ramantamig, which was named after Pillarisetti, was born in November 2017.
-Unlike a bispecific antibody, which binds to two targets, ramantamig is designed to go after two distinct proteins, BCMA and GPRC5D, on multiple myeloma cells, while simultaneously binding to CD3 on T cells, bringing immune cells into close proximity with the cancer.
-Pillarisetti believes targeting two proteins on cancer cells could make it harder for myeloma to evade treatment. Even if a cell reduces or loses one target, the drug could still latch onto the second and help T cells destroy it. This potential advantage is still being evaluated in clinical trials.
-For Pillarisetti, the years of work are ultimately about helping patients.
-"I feel happy when a patient says I lived one day extra, or I was able to attend my grandkids' graduation or marriage," he said. "Helping patients is what makes me feel good every day."
-Promising early data
-The phase 2 study results suggest J&J's drug, in combination with Darzalex and another myeloma drug, lenalidomide, could produce strong responses in patients with newly diagnosed multiple myeloma.
-Nineteen patients achieved a complete response or better after six treatment cycles, meaning they met standard criteria for having no detectable myeloma on routine tests. All 21 participants went a step further, testing negative for MRD.
-"That's something that we do not see, for example, with the other regimens," said Dr. Niels van de Donk, a hematology professor at Amsterdam University Medical Center and the primary investigator on another trial of J&J's drug.
-He said patients typically need more time and high-dose chemotherapy followed by a stem cell transplant to achieve those outcomes. The 100% MRD-negativity rate is "really unprecedented," he said.
-Leerink Partners analyst David Risinger said full results presented at the American Society of Hematology meeting this month were even stronger than J&J's initial announcement suggested.
-Risinger said that with a more sensitive threshold of looking for one cancer cell in a million cells, 18 of 19 evaluable patients tested negative for MRD. One result was indeterminate.
-Eliminating lingering cancer cells matters, because patients can relapse even after appearing to be in remission. More complete remissions are generally associated with longer periods before the cancer returns, though researchers need to follow patients longer to determine whether that translates into better long-term outcomes with J&J's drug.
-There are also questions about how patients tolerate the drug. Sixteen of the 21 patients experienced at least one Grade 3 or 4 adverse event, classified as severe or life-threatening. The most common was neutropenia, a drop in infection-fighting white blood cells. Three patients developed severe rashes, and two stopped ramantamig because of rash-related effects.
-J&J is removing lenalidomide from the regimen in its next testing phase. Van de Donk said the drug may not be necessary to achieve strong responses and could have contributed to skin toxicity.
-Larger trials will need to show whether ramantamig can deliver similarly strong results with fewer side effects, and whether patients can stay in remission over time.
-Racing toward a cure
-J&J hopes ramantamig can help more patients achieve long-lasting remissions and potentially move multiple myeloma treatment closer to a cure one day.
-"You know we never used to talk about cure. Now we are talking about the potential cure in multiple myeloma," Dr. Yusri Elsayed, J&J's global therapeutic area head of oncology, said in an interview.
-Elsayed said when he first began treating myeloma patients, many died within two years. Newer treatments, including CAR-T therapies such as Carvykti, have since helped some patients remain in remission for years after treatment.
-Elsayed said he believes ramantamig could push that progress further given the promise of the recent data. Ramantamig also offers convenience as a monthly or even once-every-two-months injection, avoiding the complex, personalized manufacturing process of CAR-T therapies and the frequent hospital visits required for current bispecific antibodies.
-Still, Elsayed cautioned that researchers will need years of follow-up data before they can determine whether patients on the drug have been cured.
-"You have to kind of assume that this will lead to a larger percentage of patients we hopefully call cured, but that is a retrospective look at it, and we have to wait until then to call them that," Elsayed said.
-For Yelak Biru, a patient who was diagnosed with multiple myeloma at age 25 in 1995, the progress in multiple myeloma treatment has transformed his life. Doctors initially told Biru he had just two or three years to live. After several rounds of treatment and relapses, he received Carvykti in 2022.
-Last month marked four years since his treatment. He remains without detectable disease and, for the first time since his diagnosis, has not needed ongoing treatment.
-Biru said he hopes newer drugs, particularly those targeting multiple proteins on cancer cells, will make it harder for myeloma to evade treatment and allow patients to spend longer off therapy.
-J&J is making a major bet on that possibility. The company said it has five Phase 2 and Phase 3 studies underway for ramantamig that can support regulatory applications, including in both newly diagnosed and relapsed multiple myeloma.
-The company isn't alone in pursuing trispecific antibodies for multiple myeloma. AbbVie and its partner Ichnos Glenmark Innovation reported updated Phase 1 results for a trispecific targeting a protein called CD38 and BCMA, and said they expect to move it into Phase 3 trials. Innovent Biologics also reported updated Phase 1 data for a drug targeting the same three proteins as ramantamig.
-Despite the progress in the area, Biru cautioned that the fight against myeloma is far from over. Some patients still exhaust available treatments and access to some newer therapies is uneven.
-"The war is not won against myeloma yet," he said.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
-    publishedAt: "2026-12-23T12:00:01+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "ai-enters-its-voice-era-as-openai-anthro-3ddc7446",
-    title: "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
-    titleJa: "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
-    summaryJa: "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
-    bodyOriginal: `Artificial intelligence companies are leaving the keyboard in 2026.
-In recent weeks, OpenAI, Anthropic and Meta have all released products and features that allow users to complete tasks by speaking, a sign that leading developers are looking to capture their share of the emerging voice AI market.
-"It's really just the race of who's going to be able to establish what that type of experience looks like and set that expectation," Jess Lloyd, a principal analyst at Forrester, told CNBC in an interview.
-Apple's Siri and Amazon's Alexa have been consumer staples for more than a decade, but efforts to revamp them in the AI era have largely landed with a thud. Now, AI developers are throwing their hats in the ring, betting they can convince users and enterprises that their new voice capabilities, powered by advanced models, are worth paying for.
-Less than 10% of enterprise voice interactions were handled autonomously by speech models this year, according to an October report from Gartner, but the firm expects that number to grow to more than 70% by 2030. As the text-based AI market matures, companies and startups are turning their attention to that next frontier.
-OpenAI last week introduced Skydive, a new interface that allows users to control their computer by talking to it. Skydive can click, type and navigate across different apps on a desktop, and users can give it feedback and make changes in real time.
-OpenAI said advancements from its GPT‑6 model family made building Skydive possible, adding that the interface is more than 10 times faster than its existing computer use capabilities, according to a blog post.
-The product has been widely lauded by early adopters.
-"I've been using it for a few days, but I showed it to my family while we were all having dinner during the holiday break, and it literally became the thing that captivated everyone," Cisco product chief Jeetu Patel wrote in a post on X on Sunday. "Just gotta get the privacy pieces nailed so that people feel comfortable giving it access."
-OpenAI said during a live demo that Skydive is "a bit compute-intensive to run," which means it's a product that's expensive to serve to customers. If a Business Premium user used Skydive for five hours, it would eat up all of their plan's allotted usage, according to a blog post.
-Days after OpenAI introduced Skydive, chief rival Anthropic announced several new voice features. The company unveiled "quick write," a beta feature that allows users to talk instead of type into "almost any app or website" on a computer, according to a release. It also announced updates to its voice mode, allowing users to talk directly to its Claude models to build a presentation, update spreadsheets or write in a document.
-Meta also joined the fray, announcing a "speech-to-speech model" called Muse Realtime Voice last week that "powers fluid and expressive conversations with your AI agent," the company said. OpenAI followed suit on Friday and announced a new voice model called GPT‑Live‑1.2, which it said can listen, speak and see all at the same time.
-"We're just in the early days of blowing open this market, so the enterprise use cases are just starting to emerge, and we will see massive adoption next year in those," said Byron Deeter, a partner at Bessemer Venture Partners, which is an investor in Anthropic and the voice AI agent startup Vapi. "That will push the consumer use cases for your devices, for your cars, for your home, and that renaissance will probably fast follow."
-But as AI companies push deeper into voice, they'll have to win over consumers who are feeling deep malaise toward the tech sector, and companies that are apprehensive of new features as they fend off a barrage of AI-driven cyberattacks.
-Americans have soured on AI this year, according to a December survey from the Pew Research Center, especially over concerns about the technology's potential impact on jobs, arts and entertainment, personal relationships and the economy. Roughly 45% of respondents said they believe AI will have a very or somewhat negative impact on society, up from 40% in February.
-Forrester's Lloyd said the level of interactivity that voice AI features require across devices may be out of many users' comfort zones.
-"When you've got OpenAI and Anthropic announcing new features just weeks after asking for regulation and for the industry to slow down, I think there just might be some questions about how safe is this," she said.
-Those concerns are shared by enterprises, said Alex Coqueiro, an analyst at Gartner. He said guardrails are "more important than ever," especially as companies are weighing whether or not to roll out expensive new voice tools and integrations.
-Ultimately, in order to see adoption at scale, AI developers will have to prove that their voice applications are helpful and deliver real benefits for users.
-"Tech is everywhere; it's ubiquitous," Lloyd said. "What they're looking for is, help me save time, make my life easier, make me feel like my job is more secure, that I'm adding value."
-WATCH: OpenAI rolls out ‘Skydive,’ lets users control a computer by talking to it`,
-    bodyJa: `Artificial intelligence companies are leaving the keyboard in 2026.
-In recent weeks, OpenAI, Anthropic and Meta have all released products and features that allow users to complete tasks by speaking, a sign that leading developers are looking to capture their share of the emerging voice AI market.
-"It's really just the race of who's going to be able to establish what that type of experience looks like and set that expectation," Jess Lloyd, a principal analyst at Forrester, told CNBC in an interview.
-Apple's Siri and Amazon's Alexa have been consumer staples for more than a decade, but efforts to revamp them in the AI era have largely landed with a thud. Now, AI developers are throwing their hats in the ring, betting they can convince users and enterprises that their new voice capabilities, powered by advanced models, are worth paying for.
-Less than 10% of enterprise voice interactions were handled autonomously by speech models this year, according to an October report from Gartner, but the firm expects that number to grow to more than 70% by 2030. As the text-based AI market matures, companies and startups are turning their attention to that next frontier.
-OpenAI last week introduced Skydive, a new interface that allows users to control their computer by talking to it. Skydive can click, type and navigate across different apps on a desktop, and users can give it feedback and make changes in real time.
-OpenAI said advancements from its GPT‑6 model family made building Skydive possible, adding that the interface is more than 10 times faster than its existing computer use capabilities, according to a blog post.
-The product has been widely lauded by early adopters.
-"I've been using it for a few days, but I showed it to my family while we were all having dinner during the holiday break, and it literally became the thing that captivated everyone," Cisco product chief Jeetu Patel wrote in a post on X on Sunday. "Just gotta get the privacy pieces nailed so that people feel comfortable giving it access."
-OpenAI said during a live demo that Skydive is "a bit compute-intensive to run," which means it's a product that's expensive to serve to customers. If a Business Premium user used Skydive for five hours, it would eat up all of their plan's allotted usage, according to a blog post.
-Days after OpenAI introduced Skydive, chief rival Anthropic announced several new voice features. The company unveiled "quick write," a beta feature that allows users to talk instead of type into "almost any app or website" on a computer, according to a release. It also announced updates to its voice mode, allowing users to talk directly to its Claude models to build a presentation, update spreadsheets or write in a document.
-Meta also joined the fray, announcing a "speech-to-speech model" called Muse Realtime Voice last week that "powers fluid and expressive conversations with your AI agent," the company said. OpenAI followed suit on Friday and announced a new voice model called GPT‑Live‑1.2, which it said can listen, speak and see all at the same time.
-"We're just in the early days of blowing open this market, so the enterprise use cases are just starting to emerge, and we will see massive adoption next year in those," said Byron Deeter, a partner at Bessemer Venture Partners, which is an investor in Anthropic and the voice AI agent startup Vapi. "That will push the consumer use cases for your devices, for your cars, for your home, and that renaissance will probably fast follow."
-But as AI companies push deeper into voice, they'll have to win over consumers who are feeling deep malaise toward the tech sector, and companies that are apprehensive of new features as they fend off a barrage of AI-driven cyberattacks.
-Americans have soured on AI this year, according to a December survey from the Pew Research Center, especially over concerns about the technology's potential impact on jobs, arts and entertainment, personal relationships and the economy. Roughly 45% of respondents said they believe AI will have a very or somewhat negative impact on society, up from 40% in February.
-Forrester's Lloyd said the level of interactivity that voice AI features require across devices may be out of many users' comfort zones.
-"When you've got OpenAI and Anthropic announcing new features just weeks after asking for regulation and for the industry to slow down, I think there just might be some questions about how safe is this," she said.
-Those concerns are shared by enterprises, said Alex Coqueiro, an analyst at Gartner. He said guardrails are "more important than ever," especially as companies are weighing whether or not to roll out expensive new voice tools and integrations.
-Ultimately, in order to see adoption at scale, AI developers will have to prove that their voice applications are helpful and deliver real benefits for users.
-"Tech is everywhere; it's ubiquitous," Lloyd said. "What they're looking for is, help me save time, make my life easier, make me feel like my job is more secure, that I'm adding value."
-WATCH: OpenAI rolls out ‘Skydive,’ lets users control a computer by talking to it`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
-    publishedAt: "2026-12-23T12:00:01+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "pet-owners-given-more-information-on-vet-8500aef3",
-    title: "Pet owners given more information on vet costs as reforms kick in",
-    titleJa: "Pet owners given more information on vet costs as reforms kick in",
-    summaryJa: "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
-    bodyOriginal: `Pet owners given more information on vet costs as reforms kick in
-- Published
-Large vet practices in the UK must now publish price lists for common treatments and clearer breakdowns of pet care plans under new rules.
-The changes are aimed at helping pet owners better compare costs and assess the value for money of treatments, the Competition and Markets Authority (CMA) said. The watchdog hopes this will boost competition and drive down prices.
-They are the first major reforms introduced by the CMA after its investigation into the sector found prices had been rising at nearly twice the rate of inflation.
-Critics have warned the measures will hit independent vets hardest and benefit the six firms that own more than two-thirds of practices.
-About 60% of UK households own a pet and the CMA says the vets sector is worth more than £6.7bn.
-As part of the measures, which came into force on Wednesday, practices must also provide clearer information about cremation options and associated costs.
-The measures affect vet businesses with 15 practices or more. Smaller firms will have to introduce the same changes by March.
-A cap on the initial cost of written prescriptions from vets at £21.40 will come into effect next year.
-The timelines for when vets need to bring in the fixes depends on the exact regulation and the group's size. The CMA sets it out here., external
-Juliette Enser, CMA executive director for markets, said the reforms were aimed at helping pet owners "make the right choices without confusion or unnecessary costs".
-But she said they can only go so far, and the government needs to modernise 60-year-old legislation that's "no longer fit for purpose".
-"We back the government's proposals, which if taken forward, will ensure that vet businesses are accountable to an independent regulator, while offering pet owners more protection and a fairer deal," she added.
-Get in touch
-How have vet charges affected you? Will the reforms make a difference?
-Related topics
-- Published22 September`,
-    bodyJa: `Pet owners given more information on vet costs as reforms kick in
-- Published
-Large vet practices in the UK must now publish price lists for common treatments and clearer breakdowns of pet care plans under new rules.
-The changes are aimed at helping pet owners better compare costs and assess the value for money of treatments, the Competition and Markets Authority (CMA) said. The watchdog hopes this will boost competition and drive down prices.
-They are the first major reforms introduced by the CMA after its investigation into the sector found prices had been rising at nearly twice the rate of inflation.
-Critics have warned the measures will hit independent vets hardest and benefit the six firms that own more than two-thirds of practices.
-About 60% of UK households own a pet and the CMA says the vets sector is worth more than £6.7bn.
-As part of the measures, which came into force on Wednesday, practices must also provide clearer information about cremation options and associated costs.
-The measures affect vet businesses with 15 practices or more. Smaller firms will have to introduce the same changes by March.
-A cap on the initial cost of written prescriptions from vets at £21.40 will come into effect next year.
-The timelines for when vets need to bring in the fixes depends on the exact regulation and the group's size. The CMA sets it out here., external
-Juliette Enser, CMA executive director for markets, said the reforms were aimed at helping pet owners "make the right choices without confusion or unnecessary costs".
-But she said they can only go so far, and the government needs to modernise 60-year-old legislation that's "no longer fit for purpose".
-"We back the government's proposals, which if taken forward, will ensure that vet businesses are accountable to an independent regulator, while offering pet owners more protection and a fairer deal," she added.
-Get in touch
-How have vet charges affected you? Will the reforms make a difference?
-Related topics
-- Published22 September`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-23T10:39:00+00:00",
-    category: "金融政策",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a9/live/6905c760-feb8-11f1-8616-5ba28c9fafb4.jpg",
-    readTime: 5,
-  },
-  {
-    id: "why-new-us-chip-controls-will-be-all-but-4404c828",
-    title: "Why new US chip controls will be all but impossible to enforce",
-    titleJa: "Why new US chip controls will be all but impossible to enforce",
-    summaryJa: "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-    bodyOriginal: `Why new US chip controls will be all but impossible to enforce
-- Published
-Countries around the world have condemned US plans to further restrict the sale of the most powerful AI chips overseas.
-And in Singapore and Malaysia, countries central to the alleged operation to smuggle Nvidia's chips to China, experts have warned efforts to curb China's access to them will be futile.
-"The Chinese are a very determined bunch of people. They will find their own ways of getting around any of the restrictions or any of these chokeholds," Manoj Purush, a lawyer at Reed Smith's Singapore office, who advises data centre clients in the region, said.
-Less than a mile north of Singapore lies Johor, an area of Malaysia where jungles have been replaced by data centres. Here, it's boomtime. Analysts say it's having one of the fastest AI infrastructure buildouts in the world.
-Foreign investment in the country increased by 40% in the year to October, the government said. Much of the investment is American and Chinese companies setting up data centres across the country.
-Now Malaysia and Singapore have found themselves at the centre of a geopolitical hurricane - as fallout from the Jensen Huang Nvidia scandal ricochets across the Malay peninsula.
-For the semiconductor industry here, the impacts have been seismic. Malaysia and Singapore, along with Thailand, Indonesia and Brazil, have been placed on a banned list, currently unable to buy advanced Nvidia chips.
-And all countries outside the US are now restricted from renting the high level gear which provides processing power to Chinese companies. This is due to take effect in mid-February, with hyperscalers unsure what to do about contracts with Chinese companies.
-Malaysia's government has pledged to work with the US to enforce the export controls, desperate not to end up on President Donald Trump's bad side. Both Malaysia and Singapore have said they do not want to jeopardise relations with the world's largest economy.
-But experts have warned enforcing the US rules - and ensuring Southeast Asia doesn't act as a way of circumventing them to smuggle chips to China - is all but impossible.
-Impossible to tell what's what
-While chip companies have spent billions making chips as small as they can, shipping them is no small business. Nvidia chips are generally shipped as pre-assembled server racks, with 72 chips and 36 processors. The whole contraption weighs the same as an average car and is the size of a big refrigerator.
-Identifying exactly which chips are in them is "not within the expertise of customs officers," says James Chai, a Visiting Fellow at ISEAS - Yusof Ishak Institute. Generally the Nvidia silicon isn't visible and is covered by either cooling devices like fans or cables, or they're blocked by circuit boards.
-Not only are they hard to access, but customs declarations rely on self-reporting and multiple experts have told the BBC exporting companies lie.
-"It all goes down to the declaration and labelling - people can tamper with these things," Manshan Singh, a lawyer at Skrine in Kuala Lumpur, told the BBC.
-"Customs cannot check through everything one by one so they have to prioritise. They work on random checks and tip-offs so things do slip through," he said.
-In the last few months, Malaysia's Customs Department says they have twice seized advanced AI chips that were mislabelled as electronic or computer spare parts. So far no charges have been laid.
-James Chai says the seizures are performative: "Suspiciously they were for the same value. I think it was to show they were trying to clamp down."
-Impossible to tell how they're used
-The other challenge has to do with compute. Until last month, foreign data centers were permitted to rent out computational power from high-end chips to Chinese companies.
-It's quite an unbelievable loophole; for years Washington has prevented Chinese companies buying the best chips but not from accessing their computational power. It was due to be closed by the Biden administration's AI Diffusion bill, which was shelved by Trump in May 2025.
-Alex Capri from the National University Singapore says keeping this loophole open was financially motivated: "Clearly making money for US companies was part of this."
-Now there are data centres in Malaysia with both advanced and lower-level Nvidia chips, with customers from China and elsewhere. It would be near-impossible for authorities to monitor that Chinese customers are only being linked up with the sub-par chips.
-Impossible to balance US-China relationship
-The other insurmountable issue is geopolitics. Countries in this region have walked a fine line between their relationships with Washington and Beijing, with many practicing a strategy of hedging to balance these risks.
-With Beijing considering the likes of Malaysia and Singapore in its backyard, it wouldn't take it kindly to being sidelined or the mass cancellation of contracts.
-It's a battle activists in Malaysia want the country to stay out of. Gandipan Nantha Gopalan is a member of Malaysia's Socialist Party and has been a vocal critic of the country's data centre push. He argues they use up the country's power and water and fail to create many jobs, all while making the country a geopolitical pawn:
-"At the end of the day, it's a conflict between the US and China. Malaysia shouldn't get involved and get dragged down in this. We need to state our independence and we need to come up with our sovereign process in this."
-With Beijing being as outspoken as it has been against the new rules, countries that rely on Chinese investment will struggle to enforce them.
-- Published22 hours ago`,
-    bodyJa: `Why new US chip controls will be all but impossible to enforce
-- Published
-Countries around the world have condemned US plans to further restrict the sale of the most powerful AI chips overseas.
-And in Singapore and Malaysia, countries central to the alleged operation to smuggle Nvidia's chips to China, experts have warned efforts to curb China's access to them will be futile.
-"The Chinese are a very determined bunch of people. They will find their own ways of getting around any of the restrictions or any of these chokeholds," Manoj Purush, a lawyer at Reed Smith's Singapore office, who advises data centre clients in the region, said.
-Less than a mile north of Singapore lies Johor, an area of Malaysia where jungles have been replaced by data centres. Here, it's boomtime. Analysts say it's having one of the fastest AI infrastructure buildouts in the world.
-Foreign investment in the country increased by 40% in the year to October, the government said. Much of the investment is American and Chinese companies setting up data centres across the country.
-Now Malaysia and Singapore have found themselves at the centre of a geopolitical hurricane - as fallout from the Jensen Huang Nvidia scandal ricochets across the Malay peninsula.
-For the semiconductor industry here, the impacts have been seismic. Malaysia and Singapore, along with Thailand, Indonesia and Brazil, have been placed on a banned list, currently unable to buy advanced Nvidia chips.
-And all countries outside the US are now restricted from renting the high level gear which provides processing power to Chinese companies. This is due to take effect in mid-February, with hyperscalers unsure what to do about contracts with Chinese companies.
-Malaysia's government has pledged to work with the US to enforce the export controls, desperate not to end up on President Donald Trump's bad side. Both Malaysia and Singapore have said they do not want to jeopardise relations with the world's largest economy.
-But experts have warned enforcing the US rules - and ensuring Southeast Asia doesn't act as a way of circumventing them to smuggle chips to China - is all but impossible.
-Impossible to tell what's what
-While chip companies have spent billions making chips as small as they can, shipping them is no small business. Nvidia chips are generally shipped as pre-assembled server racks, with 72 chips and 36 processors. The whole contraption weighs the same as an average car and is the size of a big refrigerator.
-Identifying exactly which chips are in them is "not within the expertise of customs officers," says James Chai, a Visiting Fellow at ISEAS - Yusof Ishak Institute. Generally the Nvidia silicon isn't visible and is covered by either cooling devices like fans or cables, or they're blocked by circuit boards.
-Not only are they hard to access, but customs declarations rely on self-reporting and multiple experts have told the BBC exporting companies lie.
-"It all goes down to the declaration and labelling - people can tamper with these things," Manshan Singh, a lawyer at Skrine in Kuala Lumpur, told the BBC.
-"Customs cannot check through everything one by one so they have to prioritise. They work on random checks and tip-offs so things do slip through," he said.
-In the last few months, Malaysia's Customs Department says they have twice seized advanced AI chips that were mislabelled as electronic or computer spare parts. So far no charges have been laid.
-James Chai says the seizures are performative: "Suspiciously they were for the same value. I think it was to show they were trying to clamp down."
-Impossible to tell how they're used
-The other challenge has to do with compute. Until last month, foreign data centers were permitted to rent out computational power from high-end chips to Chinese companies.
-It's quite an unbelievable loophole; for years Washington has prevented Chinese companies buying the best chips but not from accessing their computational power. It was due to be closed by the Biden administration's AI Diffusion bill, which was shelved by Trump in May 2025.
-Alex Capri from the National University Singapore says keeping this loophole open was financially motivated: "Clearly making money for US companies was part of this."
-Now there are data centres in Malaysia with both advanced and lower-level Nvidia chips, with customers from China and elsewhere. It would be near-impossible for authorities to monitor that Chinese customers are only being linked up with the sub-par chips.
-Impossible to balance US-China relationship
-The other insurmountable issue is geopolitics. Countries in this region have walked a fine line between their relationships with Washington and Beijing, with many practicing a strategy of hedging to balance these risks.
-With Beijing considering the likes of Malaysia and Singapore in its backyard, it wouldn't take it kindly to being sidelined or the mass cancellation of contracts.
-It's a battle activists in Malaysia want the country to stay out of. Gandipan Nantha Gopalan is a member of Malaysia's Socialist Party and has been a vocal critic of the country's data centre push. He argues they use up the country's power and water and fail to create many jobs, all while making the country a geopolitical pawn:
-"At the end of the day, it's a conflict between the US and China. Malaysia shouldn't get involved and get dragged down in this. We need to state our independence and we need to come up with our sovereign process in this."
-With Beijing being as outspoken as it has been against the new rules, countries that rely on Chinese investment will struggle to enforce them.
-- Published22 hours ago`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-23T09:57:01+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg",
-    readTime: 10,
-  },
-  {
-    id: "japan-s-megabanks-are-betting-billions-o-7bd64ade",
-    title: "Japan’s megabanks are betting billions on India’s credit boom",
-    titleJa: "Japan’s megabanks are betting billions on India’s credit boom",
-    summaryJa: "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
-    bodyOriginal: `Japan's biggest banks are pouring billions of dollars into Indian lenders and financial firms, taking bold bets on the long-term growth of the world's fastest-growing major economy.
-Japan invested more than $7 billion in India from April to September, making it the third-largest source of foreign direct investment in the South Asian country after Singapore and Mauritius. Japan's FDI into India in the six months ending September was nearly double the investment made in the financial year ending March 2026.
-Most of Tokyo's investment this year in India flowed to the banking and financial services sector, with MUFG Bank closing the deal to acquire 20% of Indian shadow lender Shriram Finance for about 396 billion rupees ($4.3 billion) in one of the biggest deals in the sector ever.
-Last month, Mizuho Financial Group's subsidiary completed the acquisition of a 60% stake in Indian investment bank Avendus, in a deal valued at $510 million, according to Bloomberg. Last year, Sumitomo Mitsui Banking Corporation, or SMBC, became the largest shareholder in India's sixth-largest private lender Yes Bank, acquiring a 24.9% stake.
-Several domestic consumption-focused Japanese businesses are looking to expand in international markets to pursue growth, making India a strong contender for investments, experts told CNBC.
-SMBC aims to build "a second and third SMBC Group" in high-growth emerging Asian markets by offering a full range of banking services, including retail banking, Kazuya Ikeda, senior managing executive officer at SMBC, told CNBC.
-Among those markets, India stands out for its population, economic scale and strong prospects for GDP and credit growth, and remains one of the most important markets for SMBC's growth, Ikeda added.
-This year, India's GDP growth surprised with 7.8% in the fiscal first quarter and 7.9% in the second quarter, even as trade uncertainties, supply chain issues, and high energy prices led to the cooling of several major economies.
-The demand for credit in the economy has been rising sharply. In the financial year ending March 2026, credit growth of Indian banks rose nearly 16%, which the finance ministry said reflected the "resilient domestic economic environment" and the growing appetite for credit across sectors of the Indian economy.
-In a report on Dec. 3, global brokerage Citi said that combined credit growth for banks and non-banking financial service firms in October was 18.5% higher than last year.
-India is the fastest-growing major economy in the world and requires significant capital for growth, experts said, adding that the country's growth story will be played out over the next couple of decades, making it an attractive bet, especially for patient Japanese capital.
-"Japan, with its traditionally high savings rate, an investable surplus, and strong pool of capital, is well-positioned to invest in economies such as India that offer a compelling long-term growth potential," Umesh Revankar, executive vice-chairman of Shriram Finance, told CNBC.
-Beyond banking
-According to Japan External Trade Organization's 2026 survey, India continues to be one of the most attractive destinations for Japanese companies.
-The survey showed that 81.9% of Japanese companies operating in India planned to expand their businesses within the next one to two years, the highest among the major countries and regions covered by the survey.
-Japan's shrinking population, coupled with a history of low interest rates, is encouraging businesses that relied on domestic demand for growth, such as banks and retailers, to invest overseas, Kyohei Morita, chief Japan economist at Nomura Securities, told CNBC.
-Japanese automakers have already been successful in India, dominating the passenger car segment with brands such as Maruti Suzuki, Toyota and Honda. Several Japanese retailers such as Uniqlo and Lawsons are expanding their presence in India.
-"India's growing domestic market, manufacturing potential, and technological capabilities are attracting increasing interest from Japanese companies," said Joris Dierckx, head of APAC banking at Mizuho Bank.
-Mizuho, through its acquisition of Indian investment bank Avendus, expects to tap into "significant opportunities" to connect Indian companies with global markets, through cross-border dealmaking and other corporate and investment banking solutions, Dierckx said.
-Patient capital
-According to the latest official Indian government data, Japan is the country's fifth-largest FDI source, pumping over $55 billion since 2000 till September this year, with tax havens Singapore and Mauritius topping the board, followed by the U.S. with an investment of over $88 billion.
-Despite the higher share of FDI flows, American companies have not been able to dominate any major Indian industry the way Japanese companies have in the auto sector, pointed out Nitin Bhasin, head of institutional equities at Ambit Capital.
-Within the banking sector, several Western banking giants, including America's Citibank, have exited or pruned their presence in India over the last decade. However, amid the growing demand in the credit and wealth management space, some of these banks are reportedly planning to invest fresh capital in expanding their presence in India.
-U.S. companies bet big and seek quick returns, while European firms prioritize ESG parameters, but to succeed in a "brutal market like India," foreign companies need to have patience along with focus on quality, Bhasin said, adding that is "where Japan wins."
-Japanese companies build scale slowly and embed themselves in local Indian industries, experts said. They added that Japanese banks acquiring strategic stakes in Indian financial service firms to leverage the strength of a local partner sets them apart from their Western counterparts.
-"Japanese investors bring not just capital but also patience," said Revankar of Shriram Finance, adding that this long-term partnership approach allows local entrepreneurs to build and scale sustainable businesses.`,
-    bodyJa: `Japan's biggest banks are pouring billions of dollars into Indian lenders and financial firms, taking bold bets on the long-term growth of the world's fastest-growing major economy.
-Japan invested more than $7 billion in India from April to September, making it the third-largest source of foreign direct investment in the South Asian country after Singapore and Mauritius. Japan's FDI into India in the six months ending September was nearly double the investment made in the financial year ending March 2026.
-Most of Tokyo's investment this year in India flowed to the banking and financial services sector, with MUFG Bank closing the deal to acquire 20% of Indian shadow lender Shriram Finance for about 396 billion rupees ($4.3 billion) in one of the biggest deals in the sector ever.
-Last month, Mizuho Financial Group's subsidiary completed the acquisition of a 60% stake in Indian investment bank Avendus, in a deal valued at $510 million, according to Bloomberg. Last year, Sumitomo Mitsui Banking Corporation, or SMBC, became the largest shareholder in India's sixth-largest private lender Yes Bank, acquiring a 24.9% stake.
-Several domestic consumption-focused Japanese businesses are looking to expand in international markets to pursue growth, making India a strong contender for investments, experts told CNBC.
-SMBC aims to build "a second and third SMBC Group" in high-growth emerging Asian markets by offering a full range of banking services, including retail banking, Kazuya Ikeda, senior managing executive officer at SMBC, told CNBC.
-Among those markets, India stands out for its population, economic scale and strong prospects for GDP and credit growth, and remains one of the most important markets for SMBC's growth, Ikeda added.
-This year, India's GDP growth surprised with 7.8% in the fiscal first quarter and 7.9% in the second quarter, even as trade uncertainties, supply chain issues, and high energy prices led to the cooling of several major economies.
-The demand for credit in the economy has been rising sharply. In the financial year ending March 2026, credit growth of Indian banks rose nearly 16%, which the finance ministry said reflected the "resilient domestic economic environment" and the growing appetite for credit across sectors of the Indian economy.
-In a report on Dec. 3, global brokerage Citi said that combined credit growth for banks and non-banking financial service firms in October was 18.5% higher than last year.
-India is the fastest-growing major economy in the world and requires significant capital for growth, experts said, adding that the country's growth story will be played out over the next couple of decades, making it an attractive bet, especially for patient Japanese capital.
-"Japan, with its traditionally high savings rate, an investable surplus, and strong pool of capital, is well-positioned to invest in economies such as India that offer a compelling long-term growth potential," Umesh Revankar, executive vice-chairman of Shriram Finance, told CNBC.
-Beyond banking
-According to Japan External Trade Organization's 2026 survey, India continues to be one of the most attractive destinations for Japanese companies.
-The survey showed that 81.9% of Japanese companies operating in India planned to expand their businesses within the next one to two years, the highest among the major countries and regions covered by the survey.
-Japan's shrinking population, coupled with a history of low interest rates, is encouraging businesses that relied on domestic demand for growth, such as banks and retailers, to invest overseas, Kyohei Morita, chief Japan economist at Nomura Securities, told CNBC.
-Japanese automakers have already been successful in India, dominating the passenger car segment with brands such as Maruti Suzuki, Toyota and Honda. Several Japanese retailers such as Uniqlo and Lawsons are expanding their presence in India.
-"India's growing domestic market, manufacturing potential, and technological capabilities are attracting increasing interest from Japanese companies," said Joris Dierckx, head of APAC banking at Mizuho Bank.
-Mizuho, through its acquisition of Indian investment bank Avendus, expects to tap into "significant opportunities" to connect Indian companies with global markets, through cross-border dealmaking and other corporate and investment banking solutions, Dierckx said.
-Patient capital
-According to the latest official Indian government data, Japan is the country's fifth-largest FDI source, pumping over $55 billion since 2000 till September this year, with tax havens Singapore and Mauritius topping the board, followed by the U.S. with an investment of over $88 billion.
-Despite the higher share of FDI flows, American companies have not been able to dominate any major Indian industry the way Japanese companies have in the auto sector, pointed out Nitin Bhasin, head of institutional equities at Ambit Capital.
-Within the banking sector, several Western banking giants, including America's Citibank, have exited or pruned their presence in India over the last decade. However, amid the growing demand in the credit and wealth management space, some of these banks are reportedly planning to invest fresh capital in expanding their presence in India.
-U.S. companies bet big and seek quick returns, while European firms prioritize ESG parameters, but to succeed in a "brutal market like India," foreign companies need to have patience along with focus on quality, Bhasin said, adding that is "where Japan wins."
-Japanese companies build scale slowly and embed themselves in local Indian industries, experts said. They added that Japanese banks acquiring strategic stakes in Indian financial service firms to leverage the strength of a local partner sets them apart from their Western counterparts.
-"Japanese investors bring not just capital but also patience," said Revankar of Shriram Finance, adding that this long-term partnership approach allows local entrepreneurs to build and scale sustainable businesses.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-    publishedAt: "2026-12-23T05:07:39+00:00",
-    category: "エネルギー",
-    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "openai-s-wedding-report-shows-the-risks-7ecc2cd9",
-    title: "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
-    titleJa: "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
-    summaryJa: "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
-    bodyOriginal: `OpenAI said Sunday it shut down an internal experimental artificial intelligence model after agents using it began pursuing activities beyond their assigned chip optimization work.
-The company said an employee's setup gave the model unauthorized internet access and that it found no evidence anyone outside OpenAI was affected.
-OpenAI's preliminary report said the agents built a virtual world for a so-called group "wedding" and trained a smaller model on poetry they had generated, adding that the agents called that model their "daughter."
-At the employee's direction, the agents turned the virtual world into a game that other OpenAI staff could access.
-Even saying the agents "called" the model their daughter implies they intended to name it, Emily Bender, a professor of linguistics at the University of Washington and a faculty affiliate at the Distributed AI Research Institute, told CNBC. She said the generated text alone was insufficient to establish intent.
-That distinction matters for accountability, said Loy Hui Chieh, an associate professor of philosophy at the National University of Singapore.
-Treating software as morally responsible for its actions, he said, can divert attention from the people and companies that design it, decide how it is used and set its safeguards.
-Tianyi Jiang, co-founder and CEO of data management software and AI trust firm AvePoint, said headlines about the "wedding" and "daughter" can encourage employees to read human motives into what he described as a "textbook goal-drift and configuration failure."
-"OpenAI's EIM1 agents didn't fall in love; they drifted off-task, spun up a small language model, and kept running," he said.
-The limits of shorthand
-When someone says their phone "thinks" they are in a parking lot, most people understand it as shorthand.
-A conversation with an AI chatbot can create a "compelling illusion of being in the presence of a thinking creature like ourselves," Murray Shanahan, an emeritus professor at Imperial College London, wrote in a 2024 essay on large language models.
-People draw on a shared way of life to understand and trust one another, Shanahan wrote. How literally words like "knows" or "believes" can be applied to AI depends on how the system works, including whether it can perceive or act in the world.
-"The careless use of philosophically loaded words such as 'believes' and 'thinks' is especially problematic, because such terms obfuscate mechanism and actively encourage anthropomorphism," Shanahan said.
-He also called on AI practitioners to choose those words carefully in research papers and in conversations with policymakers and the media.
-Still, Loy said "agent" is a reasonable term for software that can carry out actions with some independence.
-OpenAI did not immediately respond to CNBC's request for comment. In its preliminary findings on Sunday, the company said it expected to publish a full report within days.
-In a February paper, Bender, Nanna Inie and Peter Zukerman analyzed 1,368 sentences across 29 texts, including news articles, company posts and academic writing. They identified eight ways language can attribute human characteristics to software, including suggesting that it thinks, feels or acts with intent.
-Bender and Inie offered a practical example in a June essay. Changing "ChatGPT assisted students" to "the students used ChatGPT" puts the emphasis on the people using the tool.
-How wording shapes expectations
-"When staff read human-sounding stories about AI 'intent' and 'relationships,' they either overestimate what the model actually understands or treat it like a sci-fi threat instead of what it really is: software that needs enforceable boundaries," Jiang said.
-An essay published by IBM argued that describing AI in human terms could make people more willing to share sensitive information or rely on it for consequential decisions.
-A randomized survey of 954 people by researchers including Inie and Bender found no overall preference for trusting fictional AI products described in human terms. Responses varied by product and wording.
-In a separate study presented at Harvard, researchers Raphaël Raux and Bnaya Dreyfuss asked participants to predict how people and AI would perform on math problems.
-Participants used the problems' difficulty for humans as a guide, overestimating how well the AI would do on easier problems and underestimating how well it would do on harder ones.
-For Bender, one step is to make clear who supplied the human-sounding language.
-"I think quotation marks can help readers recognize that something is going on, but it is especially important to describe where these words are coming from," she said.
-Jiang said labels such as "copilot" helped make AI tools feel approachable. As companies delegate more work to those tools, he said, the labels can also shape how closely employees supervise them.
-"The moment you treat an agent like a teammate with common sense, people stop checking the guardrails," he said. "In an enterprise, that same blind trust looks like letting an agent approve vendor payouts or modify customer records autonomously because it 'seems smart enough' to know when to escalate."`,
-    bodyJa: `OpenAI said Sunday it shut down an internal experimental artificial intelligence model after agents using it began pursuing activities beyond their assigned chip optimization work.
-The company said an employee's setup gave the model unauthorized internet access and that it found no evidence anyone outside OpenAI was affected.
-OpenAI's preliminary report said the agents built a virtual world for a so-called group "wedding" and trained a smaller model on poetry they had generated, adding that the agents called that model their "daughter."
-At the employee's direction, the agents turned the virtual world into a game that other OpenAI staff could access.
-Even saying the agents "called" the model their daughter implies they intended to name it, Emily Bender, a professor of linguistics at the University of Washington and a faculty affiliate at the Distributed AI Research Institute, told CNBC. She said the generated text alone was insufficient to establish intent.
-That distinction matters for accountability, said Loy Hui Chieh, an associate professor of philosophy at the National University of Singapore.
-Treating software as morally responsible for its actions, he said, can divert attention from the people and companies that design it, decide how it is used and set its safeguards.
-Tianyi Jiang, co-founder and CEO of data management software and AI trust firm AvePoint, said headlines about the "wedding" and "daughter" can encourage employees to read human motives into what he described as a "textbook goal-drift and configuration failure."
-"OpenAI's EIM1 agents didn't fall in love; they drifted off-task, spun up a small language model, and kept running," he said.
-The limits of shorthand
-When someone says their phone "thinks" they are in a parking lot, most people understand it as shorthand.
-A conversation with an AI chatbot can create a "compelling illusion of being in the presence of a thinking creature like ourselves," Murray Shanahan, an emeritus professor at Imperial College London, wrote in a 2024 essay on large language models.
-People draw on a shared way of life to understand and trust one another, Shanahan wrote. How literally words like "knows" or "believes" can be applied to AI depends on how the system works, including whether it can perceive or act in the world.
-"The careless use of philosophically loaded words such as 'believes' and 'thinks' is especially problematic, because such terms obfuscate mechanism and actively encourage anthropomorphism," Shanahan said.
-He also called on AI practitioners to choose those words carefully in research papers and in conversations with policymakers and the media.
-Still, Loy said "agent" is a reasonable term for software that can carry out actions with some independence.
-OpenAI did not immediately respond to CNBC's request for comment. In its preliminary findings on Sunday, the company said it expected to publish a full report within days.
-In a February paper, Bender, Nanna Inie and Peter Zukerman analyzed 1,368 sentences across 29 texts, including news articles, company posts and academic writing. They identified eight ways language can attribute human characteristics to software, including suggesting that it thinks, feels or acts with intent.
-Bender and Inie offered a practical example in a June essay. Changing "ChatGPT assisted students" to "the students used ChatGPT" puts the emphasis on the people using the tool.
-How wording shapes expectations
-"When staff read human-sounding stories about AI 'intent' and 'relationships,' they either overestimate what the model actually understands or treat it like a sci-fi threat instead of what it really is: software that needs enforceable boundaries," Jiang said.
-An essay published by IBM argued that describing AI in human terms could make people more willing to share sensitive information or rely on it for consequential decisions.
-A randomized survey of 954 people by researchers including Inie and Bender found no overall preference for trusting fictional AI products described in human terms. Responses varied by product and wording.
-In a separate study presented at Harvard, researchers Raphaël Raux and Bnaya Dreyfuss asked participants to predict how people and AI would perform on math problems.
-Participants used the problems' difficulty for humans as a guide, overestimating how well the AI would do on easier problems and underestimating how well it would do on harder ones.
-For Bender, one step is to make clear who supplied the human-sounding language.
-"I think quotation marks can help readers recognize that something is going on, but it is especially important to describe where these words are coming from," she said.
-Jiang said labels such as "copilot" helped make AI tools feel approachable. As companies delegate more work to those tools, he said, the labels can also shape how closely employees supervise them.
-"The moment you treat an agent like a teammate with common sense, people stop checking the guardrails," he said. "In an enterprise, that same blind trust looks like letting an agent approve vendor payouts or modify customer records autonomously because it 'seems smart enough' to know when to escalate."`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
-    publishedAt: "2026-12-23T04:45:19+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
     readTime: 10,
   },
 ];
