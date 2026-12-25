@@ -15,6 +15,310 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: "christmas-truce-between-russia-and-ukrai-ebaf11b5",
+    title: "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+    titleJa: "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+    summaryJa: "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
+    bodyOriginal: `Christmas truce between Russia and Ukraine ends with no reports of major strikes
+- Published
+A two-day Christmas ceasefire between Russia and Ukraine has ended, with neither side reporting major strikes - although both have accused the other of repeated violations.
+The temporary pause in hostilities officially ended at 21:01 GMT on Friday.
+The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas on 7 January.
+Kyiv and its allies had called for a "full and continuous" truce between the Christmases, but Moscow refused an extension.
+Russia launched a full-scale invasion of Ukraine in February 2022 and currently controls about 20% of Ukrainian territory.
+Shortly before the truce expired, the Finnish defence ministry said a Russian military aircraft was suspected of violating the country's airspace.
+The aircraft was detected above the Gulf of Finland, off the coast of Porvoo, it said on X.
+Earlier on Friday, Finnish President Alexander Stubb said an unmanned flying object that was most likely a Russian missile had been shot down after violating his country's airspace on 23 December.
+Finland said it had summoned the Russian ambassador.
+Kremlin spokesman Dmitry Peskov told the AFP news agency he would not comment "until a proper investigation has been conducted".
+Russia and Ukraine, meanwhile, accused each other of violating the truce.
+Russia's defence ministry said on Friday morning that Ukraine had broken the ceasefire 3,210 times in the past 24 hours. Ukraine reported more than 1,300 violations by Russia over the past two days.
+In Ukraine's southern Zaporizhzhia region, a woman was killed on Friday when a Russian drone hit a car with civilians evacuating from a village near the front line town of Orikhiv, local officials said.
+In the eastern Donetsk region, one person was killed in a drone attack on the city of Sloviansk, regional head Vadym Filashkin said.
+Ukraine earlier said at least 16 people had been killed in Russian missile and drone attacks in the lead-up to the ceasefire: nine, including a mother and her two daughters, in the city of Zaporizhzhia and six in Kyiv, where the offices of the International Committee of the Red Cross (ICRC) were set on fire.
+In the central city of Dnipro, a 58-year-old woman was killed.
+Russia also reported losses. On Thursday, the governor of the Rostov region said two people had been killed in overnight Ukrainian drone attacks, while his counterpart in the Bryansk region reported one fatality.
+It was unclear whether the reported attacks in the two regions bordering Ukraine occurred before or after the ceasefire came into effect on Wednesday night.
+In his annual Christmas Day blessing, Pope Leo XIV on Friday prayed for civilian victims of conflicts around the world, including Ukraine.
+"The baby Jesus is born in the gloom of the night to illumine the darkness of our world... Yet how resistant the darkness is, how much it still surrounds us," the Pope said from Saint Peter's Basilica in Vatican City.
+Related topics
+- Published9 hours ago`,
+    bodyJa: `Christmas truce between Russia and Ukraine ends with no reports of major strikes
+- Published
+A two-day Christmas ceasefire between Russia and Ukraine has ended, with neither side reporting major strikes - although both have accused the other of repeated violations.
+The temporary pause in hostilities officially ended at 21:01 GMT on Friday.
+The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas on 7 January.
+Kyiv and its allies had called for a "full and continuous" truce between the Christmases, but Moscow refused an extension.
+Russia launched a full-scale invasion of Ukraine in February 2022 and currently controls about 20% of Ukrainian territory.
+Shortly before the truce expired, the Finnish defence ministry said a Russian military aircraft was suspected of violating the country's airspace.
+The aircraft was detected above the Gulf of Finland, off the coast of Porvoo, it said on X.
+Earlier on Friday, Finnish President Alexander Stubb said an unmanned flying object that was most likely a Russian missile had been shot down after violating his country's airspace on 23 December.
+Finland said it had summoned the Russian ambassador.
+Kremlin spokesman Dmitry Peskov told the AFP news agency he would not comment "until a proper investigation has been conducted".
+Russia and Ukraine, meanwhile, accused each other of violating the truce.
+Russia's defence ministry said on Friday morning that Ukraine had broken the ceasefire 3,210 times in the past 24 hours. Ukraine reported more than 1,300 violations by Russia over the past two days.
+In Ukraine's southern Zaporizhzhia region, a woman was killed on Friday when a Russian drone hit a car with civilians evacuating from a village near the front line town of Orikhiv, local officials said.
+In the eastern Donetsk region, one person was killed in a drone attack on the city of Sloviansk, regional head Vadym Filashkin said.
+Ukraine earlier said at least 16 people had been killed in Russian missile and drone attacks in the lead-up to the ceasefire: nine, including a mother and her two daughters, in the city of Zaporizhzhia and six in Kyiv, where the offices of the International Committee of the Red Cross (ICRC) were set on fire.
+In the central city of Dnipro, a 58-year-old woman was killed.
+Russia also reported losses. On Thursday, the governor of the Rostov region said two people had been killed in overnight Ukrainian drone attacks, while his counterpart in the Bryansk region reported one fatality.
+It was unclear whether the reported attacks in the two regions bordering Ukraine occurred before or after the ceasefire came into effect on Wednesday night.
+In his annual Christmas Day blessing, Pope Leo XIV on Friday prayed for civilian victims of conflicts around the world, including Ukraine.
+"The baby Jesus is born in the gloom of the night to illumine the darkness of our world... Yet how resistant the darkness is, how much it still surrounds us," the Pope said from Saint Peter's Basilica in Vatican City.
+Related topics
+- Published9 hours ago`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-25T22:23:34+00:00",
+    category: "自動車",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
+    readTime: 8,
+  },
+  {
+    id: "us-storms-leave-thousands-without-power-92fe5c30",
+    title: "US storms leave thousands without power and travel disrupted on Christmas Day",
+    titleJa: "US storms leave thousands without power and travel disrupted on Christmas Day",
+    summaryJa: "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+    bodyOriginal: `US storms leave thousands without power and travel disrupted on Christmas Day
+- Published
+Winter storms threatened Christmas celebrations across the US as gusty winds, snow and rain left hundreds of thousands without power and disrupted travel plans.
+About 150,000 customers, mainly on the East Coast, were still without power as of 16:00 EST (21:00 GMT), according to Poweroutage.us, a monitoring website.
+More than 2,600 flights originating from or bound for the US had been delayed as of Friday afternoon, and 400 had been cancelled, according to the tracking service FlightAware. On Christmas Eve, nearly 800 flights were cancelled.
+The National Weather Service (NWS) said the Great Lakes and eastern US would continue to be affected by "strong thunderstorms through Christmas".
+At midday, more than 200,000 customers were experiencing power cuts, including more than 100,000 in Maine, 22,000 in Connecticut and 11,000 in New York.
+Several states were expecting snow, including Washington, Philadelphia, New York and Boston.
+On Christmas Eve, power companies Con Edison and PSEG said extra crews had been brought in to respond to outages across New York and New Jersey.
+Officials urged residents to keep phones charged and torches at hand in case the power goes out.
+Travel plans have also been disrupted in what was set to be the busiest holiday season for US airlines in 20 years, according to the Federal Aviation Administration (FAA). More than 305,000 flights were expected between 21 and 27 December.
+A Delta Air Lines plane carrying 190 passengers slid off an taxiway at Minneapolis-St Paul Airport on Thursday amid blizzard conditions. No injuries were reported.
+Airport spokesperson John Welbes, said the facility continued to operate despite the incident.
+Earlier this month, some 121 million Americans were forecast to be travelling at least 50 miles (80km) from their home around the festive period, according to the American Automobile Association (AAA).
+The NWS has also issued various flood warnings, including one for flash flooding in New York until 07:15 EST.
+New Jersey has a flood warning in place until Saturday evening, while coastal flood warnings are in place for areas of California's Northern Coastal Humboldt region through the weekend.
+Weather alerts also extended north into Canada, where heavy snow has hit parts of the country.
+Environment Canada issued orange-level warnings - including for winter storms, blizzards and wind - in Ontario, Manitoba, New Brunswick, Newfoundland and Labrador, Nunavut and Quebec.
+Orange-level alerts indicate weather that is likely to cause damage or destruction.
+There were also warnings of coastal flooding in British Columbia, New Brunswick, Quebec and Nova Scotia.
+Related topics
+- Published21 hours ago`,
+    bodyJa: `US storms leave thousands without power and travel disrupted on Christmas Day
+- Published
+Winter storms threatened Christmas celebrations across the US as gusty winds, snow and rain left hundreds of thousands without power and disrupted travel plans.
+About 150,000 customers, mainly on the East Coast, were still without power as of 16:00 EST (21:00 GMT), according to Poweroutage.us, a monitoring website.
+More than 2,600 flights originating from or bound for the US had been delayed as of Friday afternoon, and 400 had been cancelled, according to the tracking service FlightAware. On Christmas Eve, nearly 800 flights were cancelled.
+The National Weather Service (NWS) said the Great Lakes and eastern US would continue to be affected by "strong thunderstorms through Christmas".
+At midday, more than 200,000 customers were experiencing power cuts, including more than 100,000 in Maine, 22,000 in Connecticut and 11,000 in New York.
+Several states were expecting snow, including Washington, Philadelphia, New York and Boston.
+On Christmas Eve, power companies Con Edison and PSEG said extra crews had been brought in to respond to outages across New York and New Jersey.
+Officials urged residents to keep phones charged and torches at hand in case the power goes out.
+Travel plans have also been disrupted in what was set to be the busiest holiday season for US airlines in 20 years, according to the Federal Aviation Administration (FAA). More than 305,000 flights were expected between 21 and 27 December.
+A Delta Air Lines plane carrying 190 passengers slid off an taxiway at Minneapolis-St Paul Airport on Thursday amid blizzard conditions. No injuries were reported.
+Airport spokesperson John Welbes, said the facility continued to operate despite the incident.
+Earlier this month, some 121 million Americans were forecast to be travelling at least 50 miles (80km) from their home around the festive period, according to the American Automobile Association (AAA).
+The NWS has also issued various flood warnings, including one for flash flooding in New York until 07:15 EST.
+New Jersey has a flood warning in place until Saturday evening, while coastal flood warnings are in place for areas of California's Northern Coastal Humboldt region through the weekend.
+Weather alerts also extended north into Canada, where heavy snow has hit parts of the country.
+Environment Canada issued orange-level warnings - including for winter storms, blizzards and wind - in Ontario, Manitoba, New Brunswick, Newfoundland and Labrador, Nunavut and Quebec.
+Orange-level alerts indicate weather that is likely to cause damage or destruction.
+There were also warnings of coastal flooding in British Columbia, New Brunswick, Quebec and Nova Scotia.
+Related topics
+- Published21 hours ago`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-25T21:15:05+00:00",
+    category: "貿易",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
+    readTime: 7,
+  },
+  {
+    id: "this-keeps-me-awake-at-night-could-rogu-5f6db799",
+    title: "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+    titleJa: "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+    summaryJa: "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+    bodyOriginal: `The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.`,
+    bodyJa: `The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.`,
+    source: "MarketWatch",
+    sourceUrl: "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    publishedAt: "2026-12-25T20:30:00+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.mktw.net/im-88436405",
+    readTime: 2,
+  },
+  {
+    id: "south-african-influencer-sbahle-mpisane-63bb4ae7",
+    title: "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+    titleJa: "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+    summaryJa: "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg- Published",
+    bodyOriginal: `South African influencer Sbahle Mpisane, 33, found dead in Johannesburg
+- Published
+A South African fitness influencer and reality TV star, Sbahle Mpisane, has been found dead in Johannesburg, local media report.
+The 33-year-old's body was discovered by a passer-by on Thursday in the suburb of Brixton, news outlet eNCA said.
+Police say Mpisane had been stabbed. A "person of interest" was being interviewed in connection with the case, they said.
+Police say they are trying to establish whether Mpisane was killed where she was found or her body dumped at the scene.
+Mpisane - known as FitnessBunnie - built up a following of about 2.4 million people on Instagram through her fitness, fashion and lifestyle posts.
+She also appeared in a reality TV series which followed the lives of her family, including her stepmother, prominent South African businesswoman Shauwn Mkhize.
+In 2018, Mpisane survived a near-fatal car crash which left her in hospital for months. She documented her long road to recovery in social media posts and interviews.
+Mkhize paid tribute to her "beautiful daughter" on Instagram.
+"This is an incredibly difficult and painful time for our family and words cannot fully express the emotions I am experiencing," she wrote.
+"Rest peacefully... You will forever remain in my heart."
+Correction, 25th December 2026: An earlier version of this story used a picture wrongly identified as Sbahle Mpisane, based on an inaccurate caption supplied by the image provider. This has now been changed.`,
+    bodyJa: `South African influencer Sbahle Mpisane, 33, found dead in Johannesburg
+- Published
+A South African fitness influencer and reality TV star, Sbahle Mpisane, has been found dead in Johannesburg, local media report.
+The 33-year-old's body was discovered by a passer-by on Thursday in the suburb of Brixton, news outlet eNCA said.
+Police say Mpisane had been stabbed. A "person of interest" was being interviewed in connection with the case, they said.
+Police say they are trying to establish whether Mpisane was killed where she was found or her body dumped at the scene.
+Mpisane - known as FitnessBunnie - built up a following of about 2.4 million people on Instagram through her fitness, fashion and lifestyle posts.
+She also appeared in a reality TV series which followed the lives of her family, including her stepmother, prominent South African businesswoman Shauwn Mkhize.
+In 2018, Mpisane survived a near-fatal car crash which left her in hospital for months. She documented her long road to recovery in social media posts and interviews.
+Mkhize paid tribute to her "beautiful daughter" on Instagram.
+"This is an incredibly difficult and painful time for our family and words cannot fully express the emotions I am experiencing," she wrote.
+"Rest peacefully... You will forever remain in my heart."
+Correction, 25th December 2026: An earlier version of this story used a picture wrongly identified as Sbahle Mpisane, based on an inaccurate caption supplied by the image provider. This has now been changed.`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-25T19:26:38+00:00",
+    category: "自動車",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg",
+    readTime: 4,
+  },
+  {
+    id: "pope-leo-prays-for-children-in-ukraine-g-98bdc775",
+    title: "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+    titleJa: "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+    summaryJa: "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+    bodyOriginal: `Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing
+- Published
+Pope Leo XIV has highlighted the suffering of children in Gaza, Ukraine and Sudan in his annual Christmas Day blessing at the Vatican, saying the message of Christ's birth is a "wake-up call" to "act with humanity".
+"The baby Jesus is born in the gloom of the night to illumine the darkness of our world... Yet how resistant the darkness is, how much it still surrounds us," the Pope said.
+He spoke of the darkness of youth violence and "societies driven more by the thirst for profit", as well as that felt by the lonely and homeless.
+"The age in which we live, marked by extraordinary technological advances but also by so many contradictions, demands an awakening of our conscience," he said.
+The Pope told those assembled to hear him at St Peter's Basilica on Friday that "insufficient" humanitarian aid had been delivered to Gaza and that the "plight" of children there "has been made worse by insufficient humanitarian aid and the rains of recent months".
+Most of Gaza's population is displaced and an estimated 1.4 million people are currently living in tents or makeshift shelters that offer little protection from the cold, rain and wind. Flooding has made conditions even worse recently.
+The Israeli defence ministry unit responsible for controlling access to Gaza said on Friday it remained committed to coordinating aid for the territory, in the face of increased international pressure, to boost food, shelter and medical supplies.
+Meanwhile, Israeli attacks on Gaza have continued. At least seven Palestinians were killed earlier this week, according to first responders and health officials. The Israeli military said the strikes were targeting Hamas fighters.
+Gaza's health ministry says more than 74,940 people have been killed in Israeli attacks in the territory since the conflict was triggered by the Hamas-led attack on southern Israel on 7 October 2023, when about 1,200 people were killed and 251 others were taken hostage.
+The Pope also spoke about the war in Ukraine and the "darkness and cold that children are enduring" and "where civilian casualties are becoming even more numerous".
+A 48-hour Christmas ceasefire between Russia and Ukraine is due to expire at 21:01 GMT on Friday, with both sides saying the truce is holding despite mutual accusations of numerous violations.
+On Sudan, which the UN has described the conflict as the world's largest humanitarian crisis, the Pope said: "It is the darkness and hunger experienced by the children of Sudan, a country ravaged by a seemingly endless war and a humanitarian crisis that has left millions of people without food or medicine."
+More than 150,000 people have died in the country, and more than 12 million have been displaced, after civil war broke out in 2023.
+"It is the darkness of the many conflicts being fought around the world at this moment in which grave violations of humanitarian international of war are also taking place," Pope Leo said.
+The pontiff's remarks on technological advances follow a year of international debate over the growing power of artificial intelligence (AI), something he himself has weighed in on.
+Despite much of his speech focusing on darkness, Pope Leo also struck a lighter note, saying: "Yet in the darkness a star shines, inviting us to reawaken, and to look beyond the gloom."
+"We are grateful for the good things we receive. We are grateful to those who bring us comfort, to those who protect our cities, and to those who care for the sick, the poor, the marginalised and migrants," he added.
+"We are grateful to all men and women of goodwill, to those who work for peace, to all who tirelessly strive to foster harmony and heal divisions, to those who believe in the power of law and not in the law of power."
+Related topics
+- Published16 November
+- Published15 November
+- Published15 November`,
+    bodyJa: `Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing
+- Published
+Pope Leo XIV has highlighted the suffering of children in Gaza, Ukraine and Sudan in his annual Christmas Day blessing at the Vatican, saying the message of Christ's birth is a "wake-up call" to "act with humanity".
+"The baby Jesus is born in the gloom of the night to illumine the darkness of our world... Yet how resistant the darkness is, how much it still surrounds us," the Pope said.
+He spoke of the darkness of youth violence and "societies driven more by the thirst for profit", as well as that felt by the lonely and homeless.
+"The age in which we live, marked by extraordinary technological advances but also by so many contradictions, demands an awakening of our conscience," he said.
+The Pope told those assembled to hear him at St Peter's Basilica on Friday that "insufficient" humanitarian aid had been delivered to Gaza and that the "plight" of children there "has been made worse by insufficient humanitarian aid and the rains of recent months".
+Most of Gaza's population is displaced and an estimated 1.4 million people are currently living in tents or makeshift shelters that offer little protection from the cold, rain and wind. Flooding has made conditions even worse recently.
+The Israeli defence ministry unit responsible for controlling access to Gaza said on Friday it remained committed to coordinating aid for the territory, in the face of increased international pressure, to boost food, shelter and medical supplies.
+Meanwhile, Israeli attacks on Gaza have continued. At least seven Palestinians were killed earlier this week, according to first responders and health officials. The Israeli military said the strikes were targeting Hamas fighters.
+Gaza's health ministry says more than 74,940 people have been killed in Israeli attacks in the territory since the conflict was triggered by the Hamas-led attack on southern Israel on 7 October 2023, when about 1,200 people were killed and 251 others were taken hostage.
+The Pope also spoke about the war in Ukraine and the "darkness and cold that children are enduring" and "where civilian casualties are becoming even more numerous".
+A 48-hour Christmas ceasefire between Russia and Ukraine is due to expire at 21:01 GMT on Friday, with both sides saying the truce is holding despite mutual accusations of numerous violations.
+On Sudan, which the UN has described the conflict as the world's largest humanitarian crisis, the Pope said: "It is the darkness and hunger experienced by the children of Sudan, a country ravaged by a seemingly endless war and a humanitarian crisis that has left millions of people without food or medicine."
+More than 150,000 people have died in the country, and more than 12 million have been displaced, after civil war broke out in 2023.
+"It is the darkness of the many conflicts being fought around the world at this moment in which grave violations of humanitarian international of war are also taking place," Pope Leo said.
+The pontiff's remarks on technological advances follow a year of international debate over the growing power of artificial intelligence (AI), something he himself has weighed in on.
+Despite much of his speech focusing on darkness, Pope Leo also struck a lighter note, saying: "Yet in the darkness a star shines, inviting us to reawaken, and to look beyond the gloom."
+"We are grateful for the good things we receive. We are grateful to those who bring us comfort, to those who protect our cities, and to those who care for the sick, the poor, the marginalised and migrants," he added.
+"We are grateful to all men and women of goodwill, to those who work for peace, to all who tirelessly strive to foster harmony and heal divisions, to those who believe in the power of law and not in the law of power."
+Related topics
+- Published16 November
+- Published15 November
+- Published15 November`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-25T16:09:00+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg",
+    readTime: 10,
+  },
+  {
+    id: "china-warns-of-global-economic-chaos-ove-583f584b",
+    title: "China warns of global economic chaos over US chip law",
+    titleJa: "China warns of global economic chaos over US chip law",
+    summaryJa: "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+    bodyOriginal: `China warns of global economic chaos over US chip law
+- Published
+China has warned that new US controls on chip exports will lead to "massive disruption and chaos in international supply chains" if they become law.
+Late on Thursday, President Trump said "I'll sign it" after Congress passed the legislation earlier in the week.
+It means chip exports face tighter licensing conditions, requirements to keep track of their locations and more controls on chipmaking equipment.
+The most advanced technology is crucial to the AI race, and scrutiny over it has increased because of the Nvidia scandal.
+In an unusually strong and direct statement on its website, the Chinese Commerce Ministry said the legislation "seriously interferes with the sovereignty of other countries" and "severely undermines the international economic and trade order".
+It added that "China will definitely take resolute countermeasures" to protect its own interests.
+"If the US legislation is implemented, it will inevitably trigger massive disruption and chaos in international supply chains, and the US should bear full responsibility for this," the statement said.
+Trump acknowledged the potentially serious impact on the global economy Wednesday when he told the Wall Street Journal the new laws would "likely cause a large-scale trade war, and worse".
+The strength of the language used in the Chinese statement calls into question the extension to the trade war truce that the world's two biggest economies announced earlier this week.
+It was intended to remove uncertainty about tariffs and the flow of rare earths from China to the US. The raw materials are crucial to much technology manufacturing, including computer chips.
+Beijing controls global supplies with around 90% of refining capacity and has used them as leverage in trade talks in the past.
+The US government has been working to reduce that dependence and the six-month extension gave it more time to boost domestic production and find alternative sources.
+In a hint that he may try to limit the damage caused by the new chip controls, Trump emphasised that "a lot of the details are up to the president", before adding that "we want to guard our elite chips, but other chips, we want to sell".
+The details of how any US laws are applied are likely to draw close scrutiny from Congress given that issue was at the heart of the combative testimony Commerce Secretary Howard Lutnick gave last week.
+He rejected accusations that he hadn't been strong enough in enforcing the rules but acknowledged that chip "smuggling happens".
+Since 2022, the US has banned the most advanced chips from being sent to China over fears they could aid Beijing's military and technological capabilities.
+The chips have become crucial to the development of AI technology and related tools that both of the world's biggest economies want to dominate.
+When it comes to the chips that make AI possible "the US plus its partners in Taiwan and Korea have a commanding lead" over China, according to Chris Miller of Tufts University, author of Chip War.
+Trade in computer chips and other goods that enable AI reached nearly $4.2tn (£3.3tn) last year and is on course to grow again as the world uses more AI services.
+That growth has offset negative global economic effects from the war in the Middle East, but could now be in jeopardy.
+US allies the European Union (EU) and Japan have criticised the new controls given they have companies that stand to lose out on sales to China.
+Amongst those is Netherlands-based ASML, which is Europe's most valuable company and makes the most advanced chipmaking machines in the world.
+Those are already banned from China, but lower-level machines and maintenance services could be affected by the new laws which the company warned "could further disrupt global semiconductor supply chains, exacerbating existing shortages".
+The EU Chamber of Commerce in China said the legislation could leave its members facing US penalties for failing to comply, and Chinese retaliation for complying.
+US firms have also warned that their sales will be hurt and that could dent the country's economic growth.
+Nvidia is regarded as the world's key producer of AI chips, and according to the tech analyst Dan Ives "in a worst case scenario" 15%-20% of its chip sales could be affected.
+President Trump may feel he has little choice but to sign the new laws into force given the strong support in Washington from both Republicans and Democrats.
+However, he may have to deal with even more retaliation from Beijing in the new year given that Democrats are already talking about trying to impose more export controls when they take control of Congress.
+- Published1 day ago
+- Published10 July 2025`,
+    bodyJa: `China warns of global economic chaos over US chip law
+- Published
+China has warned that new US controls on chip exports will lead to "massive disruption and chaos in international supply chains" if they become law.
+Late on Thursday, President Trump said "I'll sign it" after Congress passed the legislation earlier in the week.
+It means chip exports face tighter licensing conditions, requirements to keep track of their locations and more controls on chipmaking equipment.
+The most advanced technology is crucial to the AI race, and scrutiny over it has increased because of the Nvidia scandal.
+In an unusually strong and direct statement on its website, the Chinese Commerce Ministry said the legislation "seriously interferes with the sovereignty of other countries" and "severely undermines the international economic and trade order".
+It added that "China will definitely take resolute countermeasures" to protect its own interests.
+"If the US legislation is implemented, it will inevitably trigger massive disruption and chaos in international supply chains, and the US should bear full responsibility for this," the statement said.
+Trump acknowledged the potentially serious impact on the global economy Wednesday when he told the Wall Street Journal the new laws would "likely cause a large-scale trade war, and worse".
+The strength of the language used in the Chinese statement calls into question the extension to the trade war truce that the world's two biggest economies announced earlier this week.
+It was intended to remove uncertainty about tariffs and the flow of rare earths from China to the US. The raw materials are crucial to much technology manufacturing, including computer chips.
+Beijing controls global supplies with around 90% of refining capacity and has used them as leverage in trade talks in the past.
+The US government has been working to reduce that dependence and the six-month extension gave it more time to boost domestic production and find alternative sources.
+In a hint that he may try to limit the damage caused by the new chip controls, Trump emphasised that "a lot of the details are up to the president", before adding that "we want to guard our elite chips, but other chips, we want to sell".
+The details of how any US laws are applied are likely to draw close scrutiny from Congress given that issue was at the heart of the combative testimony Commerce Secretary Howard Lutnick gave last week.
+He rejected accusations that he hadn't been strong enough in enforcing the rules but acknowledged that chip "smuggling happens".
+Since 2022, the US has banned the most advanced chips from being sent to China over fears they could aid Beijing's military and technological capabilities.
+The chips have become crucial to the development of AI technology and related tools that both of the world's biggest economies want to dominate.
+When it comes to the chips that make AI possible "the US plus its partners in Taiwan and Korea have a commanding lead" over China, according to Chris Miller of Tufts University, author of Chip War.
+Trade in computer chips and other goods that enable AI reached nearly $4.2tn (£3.3tn) last year and is on course to grow again as the world uses more AI services.
+That growth has offset negative global economic effects from the war in the Middle East, but could now be in jeopardy.
+US allies the European Union (EU) and Japan have criticised the new controls given they have companies that stand to lose out on sales to China.
+Amongst those is Netherlands-based ASML, which is Europe's most valuable company and makes the most advanced chipmaking machines in the world.
+Those are already banned from China, but lower-level machines and maintenance services could be affected by the new laws which the company warned "could further disrupt global semiconductor supply chains, exacerbating existing shortages".
+The EU Chamber of Commerce in China said the legislation could leave its members facing US penalties for failing to comply, and Chinese retaliation for complying.
+US firms have also warned that their sales will be hurt and that could dent the country's economic growth.
+Nvidia is regarded as the world's key producer of AI chips, and according to the tech analyst Dan Ives "in a worst case scenario" 15%-20% of its chip sales could be affected.
+President Trump may feel he has little choice but to sign the new laws into force given the strong support in Washington from both Republicans and Democrats.
+However, he may have to deal with even more retaliation from Beijing in the new year given that Democrats are already talking about trying to impose more export controls when they take control of Congress.
+- Published1 day ago
+- Published10 July 2025`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-25T14:01:20+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+    readTime: 10,
+  },
+  {
     id: "ai-is-accelerating-cyberattacks-the-play-9f313e6c",
     title: "AI is accelerating cyberattacks. The playbook looks familiar",
     titleJa: "AI is accelerating cyberattacks. The playbook looks familiar",
@@ -1655,246 +1959,6 @@ Trump signed the farm bill at Mar-a-Lago. He's been vocal in his support of the 
     category: "金融政策",
     imageUrl: "https://images.mktw.net/im-06786767",
     readTime: 2,
-  },
-  {
-    id: "u-s-china-extend-trade-truce-by-six-mont-bf1d3d83",
-    title: "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-    titleJa: "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-    summaryJa: "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
-    bodyOriginal: `The U.S. and China agreed Wednesday to extend their trade truce by six months, as President Donald Trump weighs whether to sign sweeping bipartisan legislation tightening U.S. export controls on advanced artificial intelligence chips.
-Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer announced in a joint statement that the agreement, which was set to expire Jan. 10, would be extended through July 10.
-"This avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries," Bessent and Greer said in the statement.
-Speaking at a bill-signing ceremony at his Mar-a-Lago club in Florida on Wednesday, Trump said "both sides will avoid further escalation" on tariffs and hinted at additional developments in trade talks without elaborating.
-Trump on Tuesday declined to commit to signing the export control legislation, which sailed through both chambers of Congress in the past week. The bill would limit the administration's authority to approve advanced AI chip sales to China and press U.S. allies to restrict exports of chipmaking equipment.
-The extended détente may give Trump a fresh reason to hesitate over the bill, which he warned in a text message to The Wall Street Journal early Wednesday, could "likely cause a large-scale trade war."
-China's Commerce Ministry on Tuesday threatened retaliation over the legislation, warning that it would disrupt global semiconductor supply chains. Reuters reported Wednesday that Beijing was weighing broader restrictions on rare-earth exports, including a possible outright ban.
-Chip stocks extended their gains in the final minutes of trading Wednesday following the announcement, while shares of U.S. rare earth miners gave up much of their earlier rally. Nvidia closed up 4.4%, nearly erasing Tuesday's losses, while MP Materials, which had gained as much as 11% earlier Wednesday, ended nearly 2% lower.
-The original trade truce, struck by Trump and Chinese President Xi Jinping in October 2025 saw Washington ease trade restrictions in exchange for Beijing relaxing its curbs on critical mineral exports and pledging to buy more U.S. agricultural products.
-The deal helped stabilize relations between the world's two largest economies after a trade war that roiled global markets and saw U.S. tariffs on Chinese imports climb as high as 145%.
-The extension, the second since September, follows Trump and Xi's fourth in-person meeting this year at last week's Group of 20 summit in Florida.
-Trump's rapprochement with Beijing has become a flashpoint in an unusually public Cabinet feud over whether trade negotiations came at the expense of U.S. national security.
-Commerce Secretary Howard Lutnick last week in Senate testimony blamed the two officials who announced Wednesday's extension, telling Congress that Bessent and Greer had blocked efforts to blacklist Chinese companies to preserve trade ties with Beijing.
-Bessent, meanwhile, told CNBC in November that four federal agencies had pushed for months to blacklist Nvidia customer Megaspeed, but that Commerce "has the pen." The Singapore-based company, suspected of diverting Nvidia chips to China, is at the center of the scandal that prompted CEO Jensen Huang's brief resignation over an affair with a former Megaspeed executive suspected of ties to Chinese intelligence.
-Trump intervened to reinstate Huang and met with Bessent and Lutnick on Friday to defuse their dispute.
-Wednesday's announcement leaves unclear whether the administration will also extend its suspension of a rule aimed at preventing blacklisted companies from circumventing U.S. export controls through their subsidiaries.
-The suspension, a key concession under the Busan agreement, is set to expire Jan. 10.`,
-    bodyJa: `The U.S. and China agreed Wednesday to extend their trade truce by six months, as President Donald Trump weighs whether to sign sweeping bipartisan legislation tightening U.S. export controls on advanced artificial intelligence chips.
-Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer announced in a joint statement that the agreement, which was set to expire Jan. 10, would be extended through July 10.
-"This avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries," Bessent and Greer said in the statement.
-Speaking at a bill-signing ceremony at his Mar-a-Lago club in Florida on Wednesday, Trump said "both sides will avoid further escalation" on tariffs and hinted at additional developments in trade talks without elaborating.
-Trump on Tuesday declined to commit to signing the export control legislation, which sailed through both chambers of Congress in the past week. The bill would limit the administration's authority to approve advanced AI chip sales to China and press U.S. allies to restrict exports of chipmaking equipment.
-The extended détente may give Trump a fresh reason to hesitate over the bill, which he warned in a text message to The Wall Street Journal early Wednesday, could "likely cause a large-scale trade war."
-China's Commerce Ministry on Tuesday threatened retaliation over the legislation, warning that it would disrupt global semiconductor supply chains. Reuters reported Wednesday that Beijing was weighing broader restrictions on rare-earth exports, including a possible outright ban.
-Chip stocks extended their gains in the final minutes of trading Wednesday following the announcement, while shares of U.S. rare earth miners gave up much of their earlier rally. Nvidia closed up 4.4%, nearly erasing Tuesday's losses, while MP Materials, which had gained as much as 11% earlier Wednesday, ended nearly 2% lower.
-The original trade truce, struck by Trump and Chinese President Xi Jinping in October 2025 saw Washington ease trade restrictions in exchange for Beijing relaxing its curbs on critical mineral exports and pledging to buy more U.S. agricultural products.
-The deal helped stabilize relations between the world's two largest economies after a trade war that roiled global markets and saw U.S. tariffs on Chinese imports climb as high as 145%.
-The extension, the second since September, follows Trump and Xi's fourth in-person meeting this year at last week's Group of 20 summit in Florida.
-Trump's rapprochement with Beijing has become a flashpoint in an unusually public Cabinet feud over whether trade negotiations came at the expense of U.S. national security.
-Commerce Secretary Howard Lutnick last week in Senate testimony blamed the two officials who announced Wednesday's extension, telling Congress that Bessent and Greer had blocked efforts to blacklist Chinese companies to preserve trade ties with Beijing.
-Bessent, meanwhile, told CNBC in November that four federal agencies had pushed for months to blacklist Nvidia customer Megaspeed, but that Commerce "has the pen." The Singapore-based company, suspected of diverting Nvidia chips to China, is at the center of the scandal that prompted CEO Jensen Huang's brief resignation over an affair with a former Megaspeed executive suspected of ties to Chinese intelligence.
-Trump intervened to reinstate Huang and met with Bessent and Lutnick on Friday to defuse their dispute.
-Wednesday's announcement leaves unclear whether the administration will also extend its suspension of a rule aimed at preventing blacklisted companies from circumventing U.S. export controls through their subsidiaries.
-The suspension, a key concession under the Busan agreement, is set to expire Jan. 10.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-    publishedAt: "2026-12-23T22:12:49+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
-    readTime: 9,
-  },
-  {
-    id: "u-s-and-china-extend-trade-truce-by-six-2127da48",
-    title: "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
-    titleJa: "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
-    summaryJa: "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.",
-    bodyOriginal: `China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.`,
-    bodyJa: `China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.`,
-    source: "MarketWatch",
-    sourceUrl: "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-    publishedAt: "2026-12-23T22:03:00+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.mktw.net/im-19985744",
-    readTime: 2,
-  },
-  {
-    id: "spacex-says-it-found-extensive-unauthori-dd7819ae",
-    title: "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-    titleJa: "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-    summaryJa: "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
-    bodyOriginal: `SpaceX said Wednesday that it throttled Starlink service in Ukraine after it learned in mid-October that the lines could be used for drone warfare.
-"Following these changes, SpaceX discovered that unauthorized drone use on the lines had been extensive. Much of that use ran through commercial Starlink 'minis' bought at retail stores and not through CSCO-authorized military terminals," the company said, referring to the Air Force Commercial Satellite Communications Office.
-"SpaceX has never agreed to support that activity," the company added.
-The company's statement on Wednesday is its latest attempt to explain what happened to the internet service, which has proved vital to Ukraine in its war against Russia. In the days following Ukrainian complaints about disruptions, CEO Elon Musk and President Donald Trump shifted blame for the service slowdown.
-Russia has continued its bombardment of Ukrainian cities, including the capital of Kyiv, in advance of an expected Christmas ceasefire. Attacks overnight into Wednesday killed at least 19 people, according to Reuters.
-The Ukrainian Embassy in the U.S. said it had not received any advance notice about the misuse of Starlink in Ukraine before SpaceX throttled the speed limit.
-"To the Embassy's understanding, the use case involving low-speed aerial platforms has been incorporated into the existing contract between the U.S. Air Force and SpaceX," Ukrainian diplomat Denys Sienik told CNBC.
-Sienik said that the limiting of service "coincided with a significant escalation of Russian aerial attacks against Ukraine" and that the restrictions remain in place.
-In its statement Wednesday, SpaceX said it limited the speed of all Starlink communications in Ukraine to 80 mph, the highest road speed limit in the country, "to prevent misuse." The company said the speed limit remains in place in Russian-controlled parts of Ukraine "to prevent offensive drone operations," though it lifted the 80 mph cap in other areas.
-Musk said in a post on X on Oct. 24 that Ukraine violated Starlink's terms of service, writing, "Ukraine military violated Starlink terms of service and used it for offensive drone strikes to kill people. That loophole was closed last week."
-"SpaceX has done more to defend Ukraine than any private company on Earth BY FAR," he added.
-The company said Wednesday that it has briefed both chambers of Congress on the issue, after Rep. Sam Liccardo, D-Calif., last week introduced a bill to pause federal funds to SpaceX until probes into the Starlink restrictions are complete.
-Liccardo said Wednesday that SpaceX's acknowledgement that it throttled Starlink in Ukraine underscored the need for legislation.
-"Today, SpaceX made the case for that legislation far more effectively than I could have," Liccardo said in a statement. "We cannot entrust any American company with critical national security missions if it demonstrates a practice of injecting politics, partiality, or arbitrariness in the performance of its duty."`,
-    bodyJa: `SpaceX said Wednesday that it throttled Starlink service in Ukraine after it learned in mid-October that the lines could be used for drone warfare.
-"Following these changes, SpaceX discovered that unauthorized drone use on the lines had been extensive. Much of that use ran through commercial Starlink 'minis' bought at retail stores and not through CSCO-authorized military terminals," the company said, referring to the Air Force Commercial Satellite Communications Office.
-"SpaceX has never agreed to support that activity," the company added.
-The company's statement on Wednesday is its latest attempt to explain what happened to the internet service, which has proved vital to Ukraine in its war against Russia. In the days following Ukrainian complaints about disruptions, CEO Elon Musk and President Donald Trump shifted blame for the service slowdown.
-Russia has continued its bombardment of Ukrainian cities, including the capital of Kyiv, in advance of an expected Christmas ceasefire. Attacks overnight into Wednesday killed at least 19 people, according to Reuters.
-The Ukrainian Embassy in the U.S. said it had not received any advance notice about the misuse of Starlink in Ukraine before SpaceX throttled the speed limit.
-"To the Embassy's understanding, the use case involving low-speed aerial platforms has been incorporated into the existing contract between the U.S. Air Force and SpaceX," Ukrainian diplomat Denys Sienik told CNBC.
-Sienik said that the limiting of service "coincided with a significant escalation of Russian aerial attacks against Ukraine" and that the restrictions remain in place.
-In its statement Wednesday, SpaceX said it limited the speed of all Starlink communications in Ukraine to 80 mph, the highest road speed limit in the country, "to prevent misuse." The company said the speed limit remains in place in Russian-controlled parts of Ukraine "to prevent offensive drone operations," though it lifted the 80 mph cap in other areas.
-Musk said in a post on X on Oct. 24 that Ukraine violated Starlink's terms of service, writing, "Ukraine military violated Starlink terms of service and used it for offensive drone strikes to kill people. That loophole was closed last week."
-"SpaceX has done more to defend Ukraine than any private company on Earth BY FAR," he added.
-The company said Wednesday that it has briefed both chambers of Congress on the issue, after Rep. Sam Liccardo, D-Calif., last week introduced a bill to pause federal funds to SpaceX until probes into the Starlink restrictions are complete.
-Liccardo said Wednesday that SpaceX's acknowledgement that it throttled Starlink in Ukraine underscored the need for legislation.
-"Today, SpaceX made the case for that legislation far more effectively than I could have," Liccardo said in a statement. "We cannot entrust any American company with critical national security missions if it demonstrates a practice of injecting politics, partiality, or arbitrariness in the performance of its duty."`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-    publishedAt: "2026-12-23T21:55:01+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 8,
-  },
-  {
-    id: "altimeter-s-gerstner-got-back-into-buyin-6ef74106",
-    title: "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-    titleJa: "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-    summaryJa: "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
-    bodyOriginal: `Altimeter Capital's Brad Gerstner said his firm has gotten back into Nvidia and CoreWeave after dramatically reducing its exposure to the artificial intelligence buildout earlier this year, because the stocks got "too cheap to ignore."
-"We are somewhat concerned about the economy next year, but we think you're being paid to take the risk now with these prices as low as they've been," Gerstner told CNBC's "Halftime Report" on Wednesday.
-Gerstner, a longtime backer of Nvidia, said the decision to buy more shares in the chipmaker came two weeks ago when CEO Jensen Huang testified in front of Congress about his affair with an alleged Chinese spy and about how his company's restricted AI chips ended up in China.
-"Nvidia was down 50%. CoreWeave was down 75%. So that got us back in the market," Gerstner said. "We thought that might mark the bottom, we don't know for sure."
-Nvidia reached its low for the year on Dec. 15, closing at $119.22, more than 50% below its record high from October. Even after rallying back over $136, the stock is trading for 8.7 times forward earnings, according to FactSet, compared with a forward price-to-earnings ratio of 27.3 for rival Advanced Micro Devices.
-CoreWeave hit its 2026 closing low on Nov. 20 at $39.51, down more than 70% from its high for the year in May. The stock is now trading at over $55.
-In May, Gerstner went "from large positioning to small positioning" in AI infrastructure stocks because "things had run too far, too fast," he said.
-"I thought the world was going to be concerned about the commoditization of models and open-source chips," Gerstner said. "I thought the world was going to be concerned about the AI demand, and was also just concerned that prices were high."
-When Huang was ousted as CEO in November, Gerstner posted a letter on X urging the Nvidia board to consider reinstating the embattled founder. A week later, he was back at the helm.
-Meanwhile, Gerstner told CNBC on Nov. 16 that Altimeter Capital was aiming to invest $5 billion in the Anthropic initial public offering, a record offering that took place later that week. That was five times as much as he'd ever put into an IPO in the past.
-Nvidia was Altimeter Capital's largest equity holding in its most recent disclosure, with just over 10 million shares worth about $2.3 billion as of Sept. 30. Based on Gerstner's comments, that number has since gone up.
-"We basically sat out the market for the better part of the last five-and-a-half months, and now we're in a medium-large position in our portfolios," Gerstner said.
-WATCH: Jensen Huang back as Nvidia CEO as Congress scrutiny continues`,
-    bodyJa: `Altimeter Capital's Brad Gerstner said his firm has gotten back into Nvidia and CoreWeave after dramatically reducing its exposure to the artificial intelligence buildout earlier this year, because the stocks got "too cheap to ignore."
-"We are somewhat concerned about the economy next year, but we think you're being paid to take the risk now with these prices as low as they've been," Gerstner told CNBC's "Halftime Report" on Wednesday.
-Gerstner, a longtime backer of Nvidia, said the decision to buy more shares in the chipmaker came two weeks ago when CEO Jensen Huang testified in front of Congress about his affair with an alleged Chinese spy and about how his company's restricted AI chips ended up in China.
-"Nvidia was down 50%. CoreWeave was down 75%. So that got us back in the market," Gerstner said. "We thought that might mark the bottom, we don't know for sure."
-Nvidia reached its low for the year on Dec. 15, closing at $119.22, more than 50% below its record high from October. Even after rallying back over $136, the stock is trading for 8.7 times forward earnings, according to FactSet, compared with a forward price-to-earnings ratio of 27.3 for rival Advanced Micro Devices.
-CoreWeave hit its 2026 closing low on Nov. 20 at $39.51, down more than 70% from its high for the year in May. The stock is now trading at over $55.
-In May, Gerstner went "from large positioning to small positioning" in AI infrastructure stocks because "things had run too far, too fast," he said.
-"I thought the world was going to be concerned about the commoditization of models and open-source chips," Gerstner said. "I thought the world was going to be concerned about the AI demand, and was also just concerned that prices were high."
-When Huang was ousted as CEO in November, Gerstner posted a letter on X urging the Nvidia board to consider reinstating the embattled founder. A week later, he was back at the helm.
-Meanwhile, Gerstner told CNBC on Nov. 16 that Altimeter Capital was aiming to invest $5 billion in the Anthropic initial public offering, a record offering that took place later that week. That was five times as much as he'd ever put into an IPO in the past.
-Nvidia was Altimeter Capital's largest equity holding in its most recent disclosure, with just over 10 million shares worth about $2.3 billion as of Sept. 30. Based on Gerstner's comments, that number has since gone up.
-"We basically sat out the market for the better part of the last five-and-a-half months, and now we're in a medium-large position in our portfolios," Gerstner said.
-WATCH: Jensen Huang back as Nvidia CEO as Congress scrutiny continues`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-    publishedAt: "2026-12-23T21:37:12+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 7,
-  },
-  {
-    id: "bitcoin-s-four-year-cycle-faces-a-major-964be9b9",
-    title: "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-    titleJa: "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-    summaryJa: "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
-    bodyOriginal: `Bitcoin is heading toward its first consecutive annual losses on record, raising questions about whether the cryptocurrency's historically reliable four-year market cycle is beginning to break down.
-The cycle historically consists of three consecutive up years followed by a down year. This past cycle deviated from that pattern, however, with bitcoin posting a modest 6% decline in 2025. A late 2024 rally fueled by President Donald Trump's election victory fueled speculation that some of the expected 2026 correction had been pulled forward. Bitcoin is now down nearly 50% for the year, bringing its performance more in line with the 50%-plus drawdowns typically seen in its bear markets.
-Now, the four-year cycle faces a major test in 2027 as expectations of a recovery year collide with rising interest rates and quantum computing concerns. Whether institutional demand can recover enough to support a bull market amid those headwinds and uphold the four-year cycle will be a key question for investors in the new year.
-Bitcoin's market cycle has historically revolved around its halving — a programmed event that cuts the rate at which new bitcoin enters circulation roughly every four years. Historically, bull markets have followed halvings, with the slowdown in the creation of new bitcoin helping push prices higher, although that pattern isn't guaranteed to repeat.
-"Bitcoin's now pretty much flat for six years with very high volatility — that's not a combination that appeals to most institutions. So that leaves bitcoin in retail's hands," said Matt Sigel, VanEck's head of digital assets research. "Maybe institutions will revisit it higher when the news flow is better, but I don't think there's too many institutions that are buying this bottom right now."
-U.S. bitcoin exchange-traded funds offer a mixed picture of institutional demand. After attracting $6.1 billion in net inflows in August and September, the funds have seen a sharp reversal, with $6.2 billion in outflows in November alone and a further $1.92 billion in December to date.
-Citi expects inflows to recover gradually as financial advisors and brokerages expand their adoption of crypto, Citi analyst Alex Saunders said in a recent note. He added that concerns over quantum computing and dormant wallets — long-inactive bitcoin holdings that could potentially become vulnerable to future technological advances — could continue to weigh on sentiment and adoption.
-Corporate buying has continued, though at an increasingly uneven pace. Michael Saylor's Strategy has bought about 2,500 BTC in December, while Strive has purchased 898 BTC, overtaking Japan's Metaplanet to become the world's second-largest publicly traded bitcoin treasury company. Metaplanet, meanwhile, has scrapped its near-term accumulation target of 100,000 BTC and opened the door to selling up to 15% of its holdings.
-Sam Callahan, director of bitcoin research and strategy at bitcoin treasury firm OranjeBTC, said the recent slowdown in buying doesn't necessarily mean institutional demand has peaked, arguing that more investors could enter the market as conditions improve.
-"Institutional adoption has reached a point where it can meaningfully support that recovery," he said. "There is often a considerable lag between when financial institutions make bitcoin available to their clients and when that access translates into meaningful portfolio allocations. Much of the groundwork laid over the past several years could translate into incremental demand in 2027."
-Interest rate hikes and Bitcoin's ability to transition to quantum-resistant security before the technology becomes a credible threat will be key factors shaping institutional demand.
-Bitcoin staged a modest relief rally Wednesday evening after Anthropic published research on quantum-resistant cryptography that appeared to ease fears that advances in artificial intelligence could leave bitcoin vulnerable to hacking. But the early-December scare by intelligence agencies and AI companies, which triggered bitcoin's plunge below $50,000, has already galvanized the industry and accelerated efforts to develop and implement security upgrades.
-Polymarket traders currently assign an 18% probability to Bitcoin activating a quantum-resistant upgrade by June 2027. That probability rises to 57% by the end of 2027.
-"The market wants to see those odds start to rise," Sigel said. "There's going to be a formal proposal in January from a handful of influential [Bitcoin] Core developers on what a Bitcoin improvement proposal would look like. Market participants want to see a positive reaction to that proposal, along with, of course, a weaker dollar and a Fed pause."
-The dollar had been rallying in December, contributing to bitcoin's recent weakness given their historically inverse relationship. That pressure could persist as markets price in a quarter-point Fed rate hike in January 2027, followed by another increase in March.
-Whether institutional capital can return strongly enough to overcome those headwinds could determine not only the market's next direction but how much influence the traditional halving cycle maintains from here.
-"As Bitcoin matures, I expect global liquidity conditions, monetary and fiscal policy, and institutional capital flows to play an increasingly important role in shaping Bitcoin's market cycles," Callahan said. "Ultimately, I have far more conviction in the long-term demand for a scarce, decentralized monetary asset like bitcoin than I do in the precision of any four-year price cycle."`,
-    bodyJa: `Bitcoin is heading toward its first consecutive annual losses on record, raising questions about whether the cryptocurrency's historically reliable four-year market cycle is beginning to break down.
-The cycle historically consists of three consecutive up years followed by a down year. This past cycle deviated from that pattern, however, with bitcoin posting a modest 6% decline in 2025. A late 2024 rally fueled by President Donald Trump's election victory fueled speculation that some of the expected 2026 correction had been pulled forward. Bitcoin is now down nearly 50% for the year, bringing its performance more in line with the 50%-plus drawdowns typically seen in its bear markets.
-Now, the four-year cycle faces a major test in 2027 as expectations of a recovery year collide with rising interest rates and quantum computing concerns. Whether institutional demand can recover enough to support a bull market amid those headwinds and uphold the four-year cycle will be a key question for investors in the new year.
-Bitcoin's market cycle has historically revolved around its halving — a programmed event that cuts the rate at which new bitcoin enters circulation roughly every four years. Historically, bull markets have followed halvings, with the slowdown in the creation of new bitcoin helping push prices higher, although that pattern isn't guaranteed to repeat.
-"Bitcoin's now pretty much flat for six years with very high volatility — that's not a combination that appeals to most institutions. So that leaves bitcoin in retail's hands," said Matt Sigel, VanEck's head of digital assets research. "Maybe institutions will revisit it higher when the news flow is better, but I don't think there's too many institutions that are buying this bottom right now."
-U.S. bitcoin exchange-traded funds offer a mixed picture of institutional demand. After attracting $6.1 billion in net inflows in August and September, the funds have seen a sharp reversal, with $6.2 billion in outflows in November alone and a further $1.92 billion in December to date.
-Citi expects inflows to recover gradually as financial advisors and brokerages expand their adoption of crypto, Citi analyst Alex Saunders said in a recent note. He added that concerns over quantum computing and dormant wallets — long-inactive bitcoin holdings that could potentially become vulnerable to future technological advances — could continue to weigh on sentiment and adoption.
-Corporate buying has continued, though at an increasingly uneven pace. Michael Saylor's Strategy has bought about 2,500 BTC in December, while Strive has purchased 898 BTC, overtaking Japan's Metaplanet to become the world's second-largest publicly traded bitcoin treasury company. Metaplanet, meanwhile, has scrapped its near-term accumulation target of 100,000 BTC and opened the door to selling up to 15% of its holdings.
-Sam Callahan, director of bitcoin research and strategy at bitcoin treasury firm OranjeBTC, said the recent slowdown in buying doesn't necessarily mean institutional demand has peaked, arguing that more investors could enter the market as conditions improve.
-"Institutional adoption has reached a point where it can meaningfully support that recovery," he said. "There is often a considerable lag between when financial institutions make bitcoin available to their clients and when that access translates into meaningful portfolio allocations. Much of the groundwork laid over the past several years could translate into incremental demand in 2027."
-Interest rate hikes and Bitcoin's ability to transition to quantum-resistant security before the technology becomes a credible threat will be key factors shaping institutional demand.
-Bitcoin staged a modest relief rally Wednesday evening after Anthropic published research on quantum-resistant cryptography that appeared to ease fears that advances in artificial intelligence could leave bitcoin vulnerable to hacking. But the early-December scare by intelligence agencies and AI companies, which triggered bitcoin's plunge below $50,000, has already galvanized the industry and accelerated efforts to develop and implement security upgrades.
-Polymarket traders currently assign an 18% probability to Bitcoin activating a quantum-resistant upgrade by June 2027. That probability rises to 57% by the end of 2027.
-"The market wants to see those odds start to rise," Sigel said. "There's going to be a formal proposal in January from a handful of influential [Bitcoin] Core developers on what a Bitcoin improvement proposal would look like. Market participants want to see a positive reaction to that proposal, along with, of course, a weaker dollar and a Fed pause."
-The dollar had been rallying in December, contributing to bitcoin's recent weakness given their historically inverse relationship. That pressure could persist as markets price in a quarter-point Fed rate hike in January 2027, followed by another increase in March.
-Whether institutional capital can return strongly enough to overcome those headwinds could determine not only the market's next direction but how much influence the traditional halving cycle maintains from here.
-"As Bitcoin matures, I expect global liquidity conditions, monetary and fiscal policy, and institutional capital flows to play an increasingly important role in shaping Bitcoin's market cycles," Callahan said. "Ultimately, I have far more conviction in the long-term demand for a scarce, decentralized monetary asset like bitcoin than I do in the precision of any four-year price cycle."`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-    publishedAt: "2026-12-23T21:02:02+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "pet-owners-given-more-information-on-vet-8500aef3",
-    title: "Pet owners given more information on vet costs as reforms kick in",
-    titleJa: "Pet owners given more information on vet costs as reforms kick in",
-    summaryJa: "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
-    bodyOriginal: `Pet owners given more information on vet costs as reforms kick in
-- Published
-Large vet practices in the UK must now publish price lists for common treatments and clearer breakdowns of pet care plans under new rules.
-The changes are aimed at helping pet owners better compare costs and assess the value for money of treatments, the Competition and Markets Authority (CMA) said. The watchdog hopes this will boost competition and drive down prices.
-They are the first major reforms introduced by the CMA after its investigation into the sector found prices had been rising at nearly twice the rate of inflation.
-Critics have warned the measures will hit independent vets hardest and benefit the six firms that own more than two-thirds of practices.
-About 60% of UK households own a pet and the CMA says the vets sector is worth more than £6.7bn.
-As part of the measures, which came into force on Wednesday, practices must also provide clearer information about cremation options and associated costs.
-The measures affect vet businesses with 15 practices or more. Smaller firms will have to introduce the same changes by March.
-A cap on the initial cost of written prescriptions from vets at £21.40 will come into effect next year.
-The timelines for when vets need to bring in the fixes depends on the exact regulation and the group's size. The CMA sets it out here., external
-Juliette Enser, CMA executive director for markets, said the reforms were aimed at helping pet owners "make the right choices without confusion or unnecessary costs".
-But she said they can only go so far, and the government needs to modernise 60-year-old legislation that's "no longer fit for purpose".
-"We back the government's proposals, which if taken forward, will ensure that vet businesses are accountable to an independent regulator, while offering pet owners more protection and a fairer deal," she added.
-The British Veterinary Association, which represents around 19,000 vets and vet students in the UK, said practices were "for the most part already complying" with the measures being introduced by the CMA.
-Its senior vice president Dr Rob Williams said the biggest benefit for pet owners, animals and vets would be for for the CMA to back its calls for an overhaul of the Veterinary Surgeons Act, including regulation of vet businesses.
-Separate to the CMA rules, the Department for Environment, Food and Rural Affairs said the government was "taking forward wider reforms to modernise veterinary regulation, building on its Veterinary Surgeons Act White Paper".
-It said these proposals include more oversight and accountability and would "give pet owners a clearer route to resolving complaints".
-Get in touch
-How have vet charges affected you? Will the reforms make a difference?
-Related topics
-- Published22 September`,
-    bodyJa: `Pet owners given more information on vet costs as reforms kick in
-- Published
-Large vet practices in the UK must now publish price lists for common treatments and clearer breakdowns of pet care plans under new rules.
-The changes are aimed at helping pet owners better compare costs and assess the value for money of treatments, the Competition and Markets Authority (CMA) said. The watchdog hopes this will boost competition and drive down prices.
-They are the first major reforms introduced by the CMA after its investigation into the sector found prices had been rising at nearly twice the rate of inflation.
-Critics have warned the measures will hit independent vets hardest and benefit the six firms that own more than two-thirds of practices.
-About 60% of UK households own a pet and the CMA says the vets sector is worth more than £6.7bn.
-As part of the measures, which came into force on Wednesday, practices must also provide clearer information about cremation options and associated costs.
-The measures affect vet businesses with 15 practices or more. Smaller firms will have to introduce the same changes by March.
-A cap on the initial cost of written prescriptions from vets at £21.40 will come into effect next year.
-The timelines for when vets need to bring in the fixes depends on the exact regulation and the group's size. The CMA sets it out here., external
-Juliette Enser, CMA executive director for markets, said the reforms were aimed at helping pet owners "make the right choices without confusion or unnecessary costs".
-But she said they can only go so far, and the government needs to modernise 60-year-old legislation that's "no longer fit for purpose".
-"We back the government's proposals, which if taken forward, will ensure that vet businesses are accountable to an independent regulator, while offering pet owners more protection and a fairer deal," she added.
-The British Veterinary Association, which represents around 19,000 vets and vet students in the UK, said practices were "for the most part already complying" with the measures being introduced by the CMA.
-Its senior vice president Dr Rob Williams said the biggest benefit for pet owners, animals and vets would be for for the CMA to back its calls for an overhaul of the Veterinary Surgeons Act, including regulation of vet businesses.
-Separate to the CMA rules, the Department for Environment, Food and Rural Affairs said the government was "taking forward wider reforms to modernise veterinary regulation, building on its Veterinary Surgeons Act White Paper".
-It said these proposals include more oversight and accountability and would "give pet owners a clearer route to resolving complaints".
-Get in touch
-How have vet charges affected you? Will the reforms make a difference?
-Related topics
-- Published22 September`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-23T15:14:00+00:00",
-    category: "金融政策",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a9/live/6905c760-feb8-11f1-8616-5ba28c9fafb4.jpg",
-    readTime: 7,
   },
 ];
 
