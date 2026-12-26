@@ -15,6 +15,406 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: "u-s-navy-warship-spotted-off-cuba-as-fea-0183efce",
+    title: "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+    titleJa: "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+    summaryJa: "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
+    bodyOriginal: `Fears that the Trump administration is considering possible military action against political leaders in Cuba have the region on edge.
+Cruise passengers spotted a U.S. Navy warship off Cuba on Christmas Eve as the island's communist government prepared for a possible U.S. strike and the Trump administration raised the prospect of an invasion.
+A passenger's video showed the USS Hershel "Woody" Williams about 7.5 miles from Cuba's Playa Covarrubias beach, Reuters reported on Dec. 25. Reuters said the U.S. Southern Command has yet to explain the ship's purpose in the region.
+Separately, more than a dozen Air Force aerial-refueling tankers landed in Florida on Friday and Saturday, the Miami Herald reported, citing flight-tracking data. At least eight KC-135 Stratotankers landed at MacDill Air Force Base in Tampa and eight KC-46A Pegasus planes landed at Cecil Airport in Jacksonville, according to the paper. The Herald said the Defense Department has not publicly explained the flights.
+The White House and the Defense Department did not immediately respond to CNBC's request for comment.
+The warship sighting comes as the U.S. military has conducted multiple maritime and amphibious drills in the Caribbean over recent days, prompting the Cuban government to update its own defense plans and raising fears about the possibility of strikes over the Christmas holiday.
+President Donald Trump is weighing options to force political change in communist-run Cuba, including proposals that involve killing or capturing senior political leaders or an assault on some of its military defenses, The Wall Street Journal reported Wednesday, citing people familiar with the matter.
+Trump told reporters on Dec. 24 that Secretary of State Marco Rubio had been speaking to the Cuban government, warning that the island should have no weapons capable of threatening the United States.
+A reporter asked whether he wanted Cuba's leaders ousted.
+"We'll see what happens with Cuba," Trump said.
+UN Ambassador Mike Waltz posted a video on social media early Saturday criticizing the international community's past support to end the U.S. embargo on Cuba, calling the island's annual UN resolution a way to "whitewash its crimes" and "blame America for its own failures."
+"Folks, the regime is losing its footing. It's shaky. It's the most diplomatically isolated than it has ever been and the mythology, the fake propaganda on which it's sustained itself for nearly seven decades, is crumbling and falling apart before the eyes of the world," Waltz said.
+In October, the UN General Assembly once again called for an end to the Cuban embargo, though the backing for the resolution was at its weakest levels in two decades. The vote ended with 130 countries in favor, 17 against and 25 abstaining.
+The Trump administration imposed new sanctions in November on Cuban state entities and an oil shipping network. At the time, Trump said he wants to "get Cuba done" before leaving office in 2029.
+In January, Washington cut off Venezuelan oil shipments to Cuba after U.S. forces captured Venezuelan President Nicolás Maduro. The oil cutoff has exacerbated Cuba's already severe economic crisis.
+Despite Trump's call for action against Cuba, U.S. lawmakers have raised concerns about the possibility of an attack against the Caribbean island nation.
+On Christmas Day, Sen. Bill Cassidy, R-La., said Congress should approve any preemptive strike absent an imminent threat, adding that the administration had made "zero effort" to show Cuba posed a serious national security risk. On Monday, Rep. Gregory Meeks, D-N.Y., said Democrats would introduce legislation to block funding for what he called an "illegal war against Cuba."`,
+    bodyJa: `Fears that the Trump administration is considering possible military action against political leaders in Cuba have the region on edge.
+Cruise passengers spotted a U.S. Navy warship off Cuba on Christmas Eve as the island's communist government prepared for a possible U.S. strike and the Trump administration raised the prospect of an invasion.
+A passenger's video showed the USS Hershel "Woody" Williams about 7.5 miles from Cuba's Playa Covarrubias beach, Reuters reported on Dec. 25. Reuters said the U.S. Southern Command has yet to explain the ship's purpose in the region.
+Separately, more than a dozen Air Force aerial-refueling tankers landed in Florida on Friday and Saturday, the Miami Herald reported, citing flight-tracking data. At least eight KC-135 Stratotankers landed at MacDill Air Force Base in Tampa and eight KC-46A Pegasus planes landed at Cecil Airport in Jacksonville, according to the paper. The Herald said the Defense Department has not publicly explained the flights.
+The White House and the Defense Department did not immediately respond to CNBC's request for comment.
+The warship sighting comes as the U.S. military has conducted multiple maritime and amphibious drills in the Caribbean over recent days, prompting the Cuban government to update its own defense plans and raising fears about the possibility of strikes over the Christmas holiday.
+President Donald Trump is weighing options to force political change in communist-run Cuba, including proposals that involve killing or capturing senior political leaders or an assault on some of its military defenses, The Wall Street Journal reported Wednesday, citing people familiar with the matter.
+Trump told reporters on Dec. 24 that Secretary of State Marco Rubio had been speaking to the Cuban government, warning that the island should have no weapons capable of threatening the United States.
+A reporter asked whether he wanted Cuba's leaders ousted.
+"We'll see what happens with Cuba," Trump said.
+UN Ambassador Mike Waltz posted a video on social media early Saturday criticizing the international community's past support to end the U.S. embargo on Cuba, calling the island's annual UN resolution a way to "whitewash its crimes" and "blame America for its own failures."
+"Folks, the regime is losing its footing. It's shaky. It's the most diplomatically isolated than it has ever been and the mythology, the fake propaganda on which it's sustained itself for nearly seven decades, is crumbling and falling apart before the eyes of the world," Waltz said.
+In October, the UN General Assembly once again called for an end to the Cuban embargo, though the backing for the resolution was at its weakest levels in two decades. The vote ended with 130 countries in favor, 17 against and 25 abstaining.
+The Trump administration imposed new sanctions in November on Cuban state entities and an oil shipping network. At the time, Trump said he wants to "get Cuba done" before leaving office in 2029.
+In January, Washington cut off Venezuelan oil shipments to Cuba after U.S. forces captured Venezuelan President Nicolás Maduro. The oil cutoff has exacerbated Cuba's already severe economic crisis.
+Despite Trump's call for action against Cuba, U.S. lawmakers have raised concerns about the possibility of an attack against the Caribbean island nation.
+On Christmas Day, Sen. Bill Cassidy, R-La., said Congress should approve any preemptive strike absent an imminent threat, adding that the administration had made "zero effort" to show Cuba posed a serious national security risk. On Monday, Rep. Gregory Meeks, D-N.Y., said Democrats would introduce legislation to block funding for what he called an "illegal war against Cuba."`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+    publishedAt: "2026-12-26T21:04:40+00:00",
+    category: "エネルギー",
+    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
+    readTime: 9,
+  },
+  {
+    id: "the-house-feels-hostile-as-we-age-we-sp-030b761a",
+    title: "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+    titleJa: "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+    summaryJa: "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
+    bodyOriginal: `Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.`,
+    bodyJa: `Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.`,
+    source: "MarketWatch",
+    sourceUrl: "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+    publishedAt: "2026-12-26T19:58:00+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.mktw.net/im-55163284",
+    readTime: 2,
+  },
+  {
+    id: "turkey-put-hamas-chief-under-protection-a7e76374",
+    title: "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+    titleJa: "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+    summaryJa: "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+    bodyOriginal: `Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC
+- Published
+Turkey placed the head of Hamas under tight security protection and restricted his communications in the final weeks of Israeli Prime Minister Benjamin Netanyahu's time in office over fears of an assassination attempt, a Palestinian official familiar with the step has told the BBC.
+The official said Turkish authorities moved Khalil al-Hayya to a heavily fortified facility in Istanbul and stopped him from using electronic communications.
+He claimed Turkey had informed al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.
+The BBC has approached Turkish and Israeli officials for comment.
+Al-Hayya succeeded Yahya Sinwar, widely considered to have mastermind the 7 October 2023 attack on Israel, as Hamas's overall leader after Sinwar was killed by Israeli forces in October 2024.
+He survived an Israeli air strike on his office in Doha, Qatar, on 9 September 2025, alongside other senior Hamas officials.
+The attack targeted the movement's leadership as it was meeting to discuss a US proposal for a ceasefire in Gaza.
+Hamas has accused Israel of carrying out assassinations of its officials in Jordan, the United Arab Emirates, Malaysia, Lebanon, Iran and Qatar.
+Israel has a long history of targeting Hamas's political and military leaders abroad but never on Turkish soil - a place Hamas has considered a safe haven.
+Turkey has announced on several occasions that it had arrested individuals and dismantled alleged Mossad-linked networks operating inside the country.
+Ankara said these networks had been monitoring the movements of Palestinian political figures affiliated with Hamas and other factions who were living in Turkey.
+Relations between Israel and Turkey have sharply deteriorated in recent years, particularly over Israel's war in Gaza and Turkish President Recep Tayyip Erdogan's outspoken criticism of Israel.
+Israel continues to launch near-daily attacks on targets in Gaza, killing more than 1,700 Palestinians since the ceasefire, according to the Hamas-run health ministry.
+The attacks have raised serious questions about the viability of the October 2025 ceasefire and the prospects for moving to its next phase.
+The BBC understands that contact between Hamas officials and a Lebanese-American adviser working with Donald Trump's son-in-law Jared Kushner's team took place in Istanbul just over a week ago. The relatively junior-level official had urged Hamas to give the Eisenkot government a chance to succeed.
+A Palestinian official familiar with the discussions told the BBC Hamas reaffirmed to the Americans and mediators from Qatar, Egypt and Turkey its full commitment to Trump's 20-point peace plan for Gaza, provided Israel also honoured its commitments.
+He said Hamas remained committed to the agreement's terms, which provide for handing over its offensive weapons to a Palestinian entity, on condition that they are stored in Gaza and not transferred to Israel. Under the Trump plan, Israel would withdraw from Gaza in stages in return.
+The official said a new round of negotiations was expected to begin in Cairo next week.
+Related topics
+- Published31 July`,
+    bodyJa: `Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC
+- Published
+Turkey placed the head of Hamas under tight security protection and restricted his communications in the final weeks of Israeli Prime Minister Benjamin Netanyahu's time in office over fears of an assassination attempt, a Palestinian official familiar with the step has told the BBC.
+The official said Turkish authorities moved Khalil al-Hayya to a heavily fortified facility in Istanbul and stopped him from using electronic communications.
+He claimed Turkey had informed al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.
+The BBC has approached Turkish and Israeli officials for comment.
+Al-Hayya succeeded Yahya Sinwar, widely considered to have mastermind the 7 October 2023 attack on Israel, as Hamas's overall leader after Sinwar was killed by Israeli forces in October 2024.
+He survived an Israeli air strike on his office in Doha, Qatar, on 9 September 2025, alongside other senior Hamas officials.
+The attack targeted the movement's leadership as it was meeting to discuss a US proposal for a ceasefire in Gaza.
+Hamas has accused Israel of carrying out assassinations of its officials in Jordan, the United Arab Emirates, Malaysia, Lebanon, Iran and Qatar.
+Israel has a long history of targeting Hamas's political and military leaders abroad but never on Turkish soil - a place Hamas has considered a safe haven.
+Turkey has announced on several occasions that it had arrested individuals and dismantled alleged Mossad-linked networks operating inside the country.
+Ankara said these networks had been monitoring the movements of Palestinian political figures affiliated with Hamas and other factions who were living in Turkey.
+Relations between Israel and Turkey have sharply deteriorated in recent years, particularly over Israel's war in Gaza and Turkish President Recep Tayyip Erdogan's outspoken criticism of Israel.
+Israel continues to launch near-daily attacks on targets in Gaza, killing more than 1,700 Palestinians since the ceasefire, according to the Hamas-run health ministry.
+The attacks have raised serious questions about the viability of the October 2025 ceasefire and the prospects for moving to its next phase.
+The BBC understands that contact between Hamas officials and a Lebanese-American adviser working with Donald Trump's son-in-law Jared Kushner's team took place in Istanbul just over a week ago. The relatively junior-level official had urged Hamas to give the Eisenkot government a chance to succeed.
+A Palestinian official familiar with the discussions told the BBC Hamas reaffirmed to the Americans and mediators from Qatar, Egypt and Turkey its full commitment to Trump's 20-point peace plan for Gaza, provided Israel also honoured its commitments.
+He said Hamas remained committed to the agreement's terms, which provide for handing over its offensive weapons to a Palestinian entity, on condition that they are stored in Gaza and not transferred to Israel. Under the Trump plan, Israel would withdraw from Gaza in stages in return.
+The official said a new round of negotiations was expected to begin in Cairo next week.
+Related topics
+- Published31 July`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-26T19:03:59+00:00",
+    category: "貿易",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg",
+    readTime: 8,
+  },
+  {
+    id: "it-pays-to-book-your-spring-break-flight-b8aedfc0",
+    title: "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
+    titleJa: "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
+    summaryJa: "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.",
+    bodyOriginal: `Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.`,
+    bodyJa: `Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.`,
+    source: "MarketWatch",
+    sourceUrl: "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
+    publishedAt: "2026-12-26T18:38:00+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.mktw.net/im-58821547",
+    readTime: 2,
+  },
+  {
+    id: "boxing-day-sales-footfall-down-11-year-o-d33d86a8",
+    title: "Boxing Day sales footfall down 11% year on year",
+    titleJa: "Boxing Day sales footfall down 11% year on year",
+    summaryJa: "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+    bodyOriginal: `Boxing Day sales footfall down 11% year on year
+- Published
+The Boxing Day sales have seen 11% less footfall than 2025, with high streets hit the hardest, according to figures.
+Data released by MRI Software showed footfall at all UK retail destinations by 17:00 GMT on Saturday was down, after preliminary midday figures suggested sales were off to a steady start.
+High streets saw the sharpest decline with a 15.5% fall since 2025, followed by retail parks at 10.8%.
+MRI said that although the figures suggest "a more subdued Boxing Day than last year", unsettled weather may have had an impact - adding that the post-Christmas period is "far from over" with retailers hoping for more visits before the New Year.
+Footfall up until midday on Saturday across all UK retail destinations was 0.2% below last year's level, according to MRI's preliminary data.
+MRI suggested the post-midday dip may have been driven by "worsening weather" which could have "discouraged some shoppers from heading out", particularly on more leisurely shopping visits.
+Shopping centres, which had recorded a 6% increase at midday, also slipped into the negative territory with a 2% decrease on last year's footfall.
+"Boxing Day is no longer solely about shopping; people may be heading into towns and cities to enjoy dining, cinema trips and other leisure activities, alongside browsing the sales, so the weather may have influenced these decisions too," MRI said.
+The figures come after a survey commissioned by Barclays found that more than a third of UK adults planned on shopping, an increase from 26% last year, but that overall spending was projected to fall from £3.6bn last year to about £3bn this year.
+Much of the spending is also expected to take place online, the survey found. Some major retailers including Aldi, John Lewis, Marks and Spencer, and Next have kept most of their physical shops shut on Boxing Day this year.
+Senior lecturer Dr Amna Khan told BBC News that Boxing Day "isn't what it used to be", partly because of "economic uncertainty" which she says makes shoppers more "conscious, considered and intentional" with their spend.
+"[Boxing Day shopping] can be a social event. It's not just about grabbing a bargain, it can be to actually connect with other people too", said Khan, who specialises in consumer behaviour and retailing at Manchester Metropolitan University Business School.
+She added that fashion retailers have "suffered a bit this year" in the lead up to Christmas, due to the milder Christmas Day weather.
+The winter discount period has also extended with Black Friday sales becoming a key part of the shopping calendar from late November.
+Related topics
+- Published59 minutes ago
+- Published26 December 2025`,
+    bodyJa: `Boxing Day sales footfall down 11% year on year
+- Published
+The Boxing Day sales have seen 11% less footfall than 2025, with high streets hit the hardest, according to figures.
+Data released by MRI Software showed footfall at all UK retail destinations by 17:00 GMT on Saturday was down, after preliminary midday figures suggested sales were off to a steady start.
+High streets saw the sharpest decline with a 15.5% fall since 2025, followed by retail parks at 10.8%.
+MRI said that although the figures suggest "a more subdued Boxing Day than last year", unsettled weather may have had an impact - adding that the post-Christmas period is "far from over" with retailers hoping for more visits before the New Year.
+Footfall up until midday on Saturday across all UK retail destinations was 0.2% below last year's level, according to MRI's preliminary data.
+MRI suggested the post-midday dip may have been driven by "worsening weather" which could have "discouraged some shoppers from heading out", particularly on more leisurely shopping visits.
+Shopping centres, which had recorded a 6% increase at midday, also slipped into the negative territory with a 2% decrease on last year's footfall.
+"Boxing Day is no longer solely about shopping; people may be heading into towns and cities to enjoy dining, cinema trips and other leisure activities, alongside browsing the sales, so the weather may have influenced these decisions too," MRI said.
+The figures come after a survey commissioned by Barclays found that more than a third of UK adults planned on shopping, an increase from 26% last year, but that overall spending was projected to fall from £3.6bn last year to about £3bn this year.
+Much of the spending is also expected to take place online, the survey found. Some major retailers including Aldi, John Lewis, Marks and Spencer, and Next have kept most of their physical shops shut on Boxing Day this year.
+Senior lecturer Dr Amna Khan told BBC News that Boxing Day "isn't what it used to be", partly because of "economic uncertainty" which she says makes shoppers more "conscious, considered and intentional" with their spend.
+"[Boxing Day shopping] can be a social event. It's not just about grabbing a bargain, it can be to actually connect with other people too", said Khan, who specialises in consumer behaviour and retailing at Manchester Metropolitan University Business School.
+She added that fashion retailers have "suffered a bit this year" in the lead up to Christmas, due to the milder Christmas Day weather.
+The winter discount period has also extended with Black Friday sales becoming a key part of the shopping calendar from late November.
+Related topics
+- Published59 minutes ago
+- Published26 December 2025`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-26T18:08:04+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6dd/live/8fccf430-014d-11f2-b462-6bbda1ac84cb.jpg",
+    readTime: 7,
+  },
+  {
+    id: "finland-accuses-russia-of-new-airspace-v-8fa8dc50",
+    title: "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+    titleJa: "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+    summaryJa: "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+    bodyOriginal: `Finland accuses Russia of new airspace violation, days after shooting down suspected missile
+- Published
+Finland has accused a Russian military plane of violating its airspace, just hours after announcing that an object shot down earlier in the week was most likely a Russian missile.
+The Finnish Defence Ministry said the incursion happened over the Gulf of Finland, near the southern city of Porvoo.
+Defence minister Antti Hakkanen said Finland took the "suspected territorial violation seriously and an investigation has been initiated immediately".
+Perhaps the more serious incident happened on 23 December, when what is now thought to be a Russian Kh-101 cruise missile entered Finnish airspace.
+F/A-18 Hornet fighters scrambled to follow it, shooting it down over open countryside in Havukkamäki.
+It was thought to be the first time an unidentified object has been shot down over Finnish airspace since World War Two.
+According to air force commander Maj Gen Timo Herranen, it was flying on a path that would have taken it over one of the country's most important ammunition depots.
+Speaking at a press conference, he also said that Russian air traffic control had warned their Finnish counterparts before the object entered Finnish airspace.
+Writing on social media, President Alexander Stubb said it was "extremely serious and exceptional". He did, however, say that his assessment was that "Finland is not facing a military threat."
+Finland's allies quickly condemned the violation. Nato Secretary General Mark Rutte said it was "yet another dangerous incident" caused by Russia's invasion of Ukraine. The EU's top diplomat, Kaja Kallas, called it the latest in "an ever-growing series of reckless provocations by Moscow."
+Finland's Foreign Minister Elina Valtonen told the BBC News Channel that Nato would be reinforcing defences on its eastern and northern flanks.
+She also said her country "will be closely co-operating" with members of the alliance, adding that she had been in contact with the UK's Foreign Secretary Ed Miliband.
+"I think this is a very critical situation where each and every one in the alliance needs to make sure that we bolster our defence and deterrence," Valtonen said.
+Russia is yet to comment on either incident, but their ambassador has been summoned by authorities in Helsinki.
+Finland's defence committee chairman Heikki Autto said that Russia's full-scale invasion of Ukraine, which began in 2022, was causing "all kinds of dangerous situations all around Europe".
+However, he told BBC Radio 4's Today programme it did not have any evidence to suggest the latest alleged airspace violation had been deliberate and the government did not see "any immediate threat".
+According to Justin Crump, CEO of the defence intelligence firm Sibylline, a deliberate provocation is nonetheless the most likely explanation for the missile flying into Finnish territory.
+He told the BBC it was unlikely that a "comparatively modern missile with electronic systems that are quite sophisticated" went off course in this way, especially since it was "on a route that would take it to Finland's main armaments depot, and if you extend it far enough, the Norwegian military headquarters".
+For Crump, it is more likely that a missile was deliberately sent into Finnish territory, in such a way that it would test defences and resolve, without causing an escalation.
+He said it would be "very useful for the Russians to learn an awful lot about Nato air defences, reaction times over Finland, how quick we'll respond to something", all the while maintaining "plausible deniability".
+There have been growing warnings about Russian grey-zone or hybrid warfare in Europe, from explosive drones found in Leipzig airport to allegations of arson and sabotage plots at defence manufacturing sites.
+The ultimate goal, he argues, is to "paralyse us in terms of our decision-making by lots of small incidents happening until you don't know where the threshold is anymore."`,
+    bodyJa: `Finland accuses Russia of new airspace violation, days after shooting down suspected missile
+- Published
+Finland has accused a Russian military plane of violating its airspace, just hours after announcing that an object shot down earlier in the week was most likely a Russian missile.
+The Finnish Defence Ministry said the incursion happened over the Gulf of Finland, near the southern city of Porvoo.
+Defence minister Antti Hakkanen said Finland took the "suspected territorial violation seriously and an investigation has been initiated immediately".
+Perhaps the more serious incident happened on 23 December, when what is now thought to be a Russian Kh-101 cruise missile entered Finnish airspace.
+F/A-18 Hornet fighters scrambled to follow it, shooting it down over open countryside in Havukkamäki.
+It was thought to be the first time an unidentified object has been shot down over Finnish airspace since World War Two.
+According to air force commander Maj Gen Timo Herranen, it was flying on a path that would have taken it over one of the country's most important ammunition depots.
+Speaking at a press conference, he also said that Russian air traffic control had warned their Finnish counterparts before the object entered Finnish airspace.
+Writing on social media, President Alexander Stubb said it was "extremely serious and exceptional". He did, however, say that his assessment was that "Finland is not facing a military threat."
+Finland's allies quickly condemned the violation. Nato Secretary General Mark Rutte said it was "yet another dangerous incident" caused by Russia's invasion of Ukraine. The EU's top diplomat, Kaja Kallas, called it the latest in "an ever-growing series of reckless provocations by Moscow."
+Finland's Foreign Minister Elina Valtonen told the BBC News Channel that Nato would be reinforcing defences on its eastern and northern flanks.
+She also said her country "will be closely co-operating" with members of the alliance, adding that she had been in contact with the UK's Foreign Secretary Ed Miliband.
+"I think this is a very critical situation where each and every one in the alliance needs to make sure that we bolster our defence and deterrence," Valtonen said.
+Russia is yet to comment on either incident, but their ambassador has been summoned by authorities in Helsinki.
+Finland's defence committee chairman Heikki Autto said that Russia's full-scale invasion of Ukraine, which began in 2022, was causing "all kinds of dangerous situations all around Europe".
+However, he told BBC Radio 4's Today programme it did not have any evidence to suggest the latest alleged airspace violation had been deliberate and the government did not see "any immediate threat".
+According to Justin Crump, CEO of the defence intelligence firm Sibylline, a deliberate provocation is nonetheless the most likely explanation for the missile flying into Finnish territory.
+He told the BBC it was unlikely that a "comparatively modern missile with electronic systems that are quite sophisticated" went off course in this way, especially since it was "on a route that would take it to Finland's main armaments depot, and if you extend it far enough, the Norwegian military headquarters".
+For Crump, it is more likely that a missile was deliberately sent into Finnish territory, in such a way that it would test defences and resolve, without causing an escalation.
+He said it would be "very useful for the Russians to learn an awful lot about Nato air defences, reaction times over Finland, how quick we'll respond to something", all the while maintaining "plausible deniability".
+There have been growing warnings about Russian grey-zone or hybrid warfare in Europe, from explosive drones found in Leipzig airport to allegations of arson and sabotage plots at defence manufacturing sites.
+The ultimate goal, he argues, is to "paralyse us in terms of our decision-making by lots of small incidents happening until you don't know where the threshold is anymore."`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-26T16:48:08+00:00",
+    category: "貿易",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
+    readTime: 10,
+  },
+  {
+    id: "buffett-s-children-remain-in-control-at-c0353450",
+    title: "Buffett's children remain in control at Berkshire... for now",
+    titleJa: "Buffett's children remain in control at Berkshire... for now",
+    summaryJa: "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
+    bodyOriginal: `(This is the Warren Buffett Watch newsletter, news and analysis on all things Warren Buffett and Berkshire Hathaway. You can sign up here to receive it every Friday evening in your inbox.)
+Buffett's children remain in control at Berkshire ... for now
+The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholder voting power, retaining the effective control over the company that Buffett maintained for six decades since taking over the failing textile company in 1965.
+SEC filings this week formally disclose the estate owns 182,140 Class A shares, which is 38.4% of outstanding A shares.
+It also owns 1,162 Class B shares. That's less than 0.01% of B shares outstanding.
+The share numbers are unchanged from Warren Buffett's reported holdings as of mid-November, after he made his $5.5 billion of Thanksgiving donations to four family foundations.
+The B shares carry 1/1,500th of the A shares' economic interest but have only 1/10,000th of the A shares' voting power. (Investopedia has an explainer.)
+As a result, the filing says the estate controls "29.6% of the aggregate voting power of the outstanding shares of both classes and 12.9% of the economic interest of the outstanding shares of both classes."
+As of Thursday's close, the estate's shares are valued at $160.6 billion.
+The filing notes that in keeping with Buffett's will, his three children, Susan A. Buffett, Howard G. Buffett, and Peter A. Buffett, were "duly appointed" on December 14 by a Douglas County (Nebraska) probate court to jointly administer the estate, and "unless otherwise provided by Mr. Buffett's last will and testament, must act jointly in voting and disposing of the shares."
+In July, Buffett said he wanted all his Berkshire shares to be donated by the end of 2034.
+His death and that mandate have raised concerns on the board and elsewhere that Berkshire, and its almost $400 billion in cash, could be targeted by activist investors. Some shareholders may also push Berkshire to drop Buffett's long-standing refusal to pay a dividend.
+At the 2016 annual meeting, Buffett said he thought an activist attack was "very, very unlikely" because the "numbers would be staggering" and Berkshire share buybacks would keep its share price roughly in line with its intrinsic value so there would not be "a lot of money to be made by breaking [the company] up." (See Highlights from CNBC's Buffett Archive below.)
+That was, though, before Berkshire had accumulated its very large cash pile.
+Even so, Buffett's longtime friend, corporate governance expert Lawrence Cunningham tells Fortune he predicts any attack is probably several years away.
+While he guesses "at least one [to] three of the giant activist firms have somebody who is knowledgeable and paying some attention to this," the Buffett family still has voting control, and it takes a lot of time to organize a campaign.
+In addition, Berkshire's stock has remained strong. Cunningham says CEO Greg Abel has to make sure there are no weak spots for activists to exploit.
+"The primary test of whether an activist will go after a company is performance. If a company outperforms every year, the activist has no case to challenge. Greg's first line of defense is just to maintain performance."
+Prominent VC: Buffett was 'obituary maxxing' with 'left-wing contributions.' Musk apparently agrees.
+Some prominent venture capitalists, including President Trump's former AI and crypto czar David Sacks, are criticizing Warren Buffett for donating almost all of his more than $160 billion net worth to "woke" charities instead of leaving it to his family.
+The comments last Friday by Sacks and two of his co-hosts on their "All-In" podcast, Jason Calacanis and Chamath Palihapitiya, generated lots of internet comments, including a one-word post from Elon Musk, the world's richest person.
+In an X post responding to an excerpt of the podcast, Musk wrote, "Yeah."
+In the clip, Sacks said Buffett was directing his money to foundations that "are run by people with super left-wing views...who are paying for abortions and funding a bunch of things that only very woke people, I think, could ever really agree with. It doesn't really benefit the average person."
+Sacks said giving huge amounts to charities is a "great model," but he thinks Buffett should have donated to "libraries and parks and public works — things that benefit the public," as steel industrialist Andrew Carnegie did at the beginning of the 20th century.
+He agreed with a co-host's suggestion Buffett should have donated Berkshire shares to American children through Trump Accounts, but "that doesn't get you a better obituary in The New York Times... He was obituary maxxing."
+Sacks thinks it was "kind of weird" that Buffett's grandchildren each received just $500,000 and each of his children got $20 million. "I guess they can buy a nice beach house, but they don't have the money to upkeep it."
+Business Insider quotes a fourth co-host, David Friedberg, offering what it calls a "partial defense," arguing that Buffett gave his children a "blessing" by allowing them the "opportunity to spend their lives being charitable."
+It also quotes from a statement it received from Sacks saying he has praised Buffett as "one of the greatest investors who ever lived" with "tremendous integrity," but his "comments about his will stand."
+BI reports clips of the podcast "drew criticism from other members of the tech and VC communities," including Seth Bannon who wrote an extensive rebuttal on X, contending the criticism reflects the "moral rot" in modern society.
+"People who criticize this are essentially saying 'You should use your wealth to spend on yourself, on your family, and on your friends. Not on some poor child you've never met in a city you've never even been to.'
+"We must reject that with everything we've got."
+BUFFETT & BERKSHIRE AROUND THE INTERNET
+Some links may require a subscription:
+- Fortune on MSN: Warren Buffett's Berkshire made an estimated $7 billion on BYD. Now Michael Burry owns the stock too
+- Fortune on MSN (opinion): Warren Buffett's will reveals why the great wealth transfer isn't really going to women
+- Harvard Business School: Remembering Warren Buffett: 'A model of integrity, care and optimism'
+- New Hampshire Union Leader (opinion): Jeff Woodburn: A lesson Warren Buffett learned in NH
+- Stansberry Research (Whitney Tilson): What Warren Buffett Taught Me
+HIGHLIGHTS FROM CNBC'S BUFFETT ARCHIVE
+Should Berkshire guard against activist investors? (2016)
+Warren Buffett and Charlie Munger explain why they're not that concerned about the threat of activist investors to Berkshire's future.
+CAROL LOOMIS: Have you considered installing corporate defenses that might prevent future generations of activists from trying to break up Berkshire Hathaway?
+WARREN BUFFETT: Yeah, I used to worry more about that than I do now.
+Partly, size is one factor.
+I think the more important factor would be that Berkshire will always be in a position to repurchase very significant amounts of stock, and as long as it's willing to buy that stock at some price — and it should be — close to intrinsic value, there should not be a large margin, in terms of anybody that might come along and think there'd be a lot of money to be made by breaking up.
+There would be money lost by breaking it up, in terms of we'd lose — there'd be certain advantages lost...
+I think the numbers involved would be staggering, and I think we have a shareholder base that recognizes the advantages of both the Berkshire businesses and its culture and — so I think it's very, very unlikely...
+But there have been periods in business history where stocks sold at — where practically all stocks — sold at dramatic discounts from what you might call intrinsic value. And it's interesting that very little activity occurred there.
+CHARLIE MUNGER: I think we have almost no worries at all on this subject, and that most other people have a lot of thoroughly justifiable worry, and I think that helps us. So, I look forward on this subject with optimism.
+WARREN BUFFETT: You want to explain how it helps us, Charlie?
+CHARLIE MUNGER: Well, if you're being attacked by people you regard as evil and destructive and so on, and you want a strong ally, how many people would you pick in preference to Berkshire?
+WARREN BUFFETT: My name is Warren Buffett and I approve of that message. (Laughter)
+BERKSHIRE STOCK WATCH
+Four weeks
+Twelve months
+BRK.A stock price: $882,000.00
+BRK.B stock price: $587.84
+BRK.B P/E (TTM): 16.41
+Berkshire market capitalization: $1,248,992,912,377
+Berkshire Cash as of Sept. 30: $377.4 billion (Up 3.3% from June 30)
+Excluding Rail Cash and Subtracting T-Bills Payable: $352.3 billion (Down 1.9% from June 30)
+Berkshire repurchased $9.6 billion of its shares in Q3 2026.
+BERKSHIRE'S TOP EQUITY HOLDINGS - Dec. 24, 2026
+Berkshire's top holdings of disclosed publicly traded stocks in the U.S. and Japan, by market value, based on the latest closing prices.
+Holdings are as of September 30, 2026, as reported in Berkshire Hathaway's 13F filing on November 16, 2026, except for:
+- Mitsubishi, which is as of April 30, 2026
+The full list of holdings and current market values is available from CNBC.com's Berkshire Hathaway Portfolio Tracker.
+QUESTIONS OR COMMENTS
+Correction: Last week's newsletter included an erroneous link to Berkshire's SEC filing disclosing its purchase of Delta Air Lines shares. This is the correct link.
+Please send any questions or comments about the newsletter to me at alex.crippen@cnbc.com. (Sorry, but we don't forward questions or comments to Berkshire Hathaway.)
+If you aren't already subscribed to this newsletter, you can sign up here.
+Previous newsletters are available here.
+Also, Buffett's annual letters to shareholders are highly recommended reading. They are collected here on Berkshire's website.
+-- Alex Crippen, Editor, Warren Buffett Watch`,
+    bodyJa: `(This is the Warren Buffett Watch newsletter, news and analysis on all things Warren Buffett and Berkshire Hathaway. You can sign up here to receive it every Friday evening in your inbox.)
+Buffett's children remain in control at Berkshire ... for now
+The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholder voting power, retaining the effective control over the company that Buffett maintained for six decades since taking over the failing textile company in 1965.
+SEC filings this week formally disclose the estate owns 182,140 Class A shares, which is 38.4% of outstanding A shares.
+It also owns 1,162 Class B shares. That's less than 0.01% of B shares outstanding.
+The share numbers are unchanged from Warren Buffett's reported holdings as of mid-November, after he made his $5.5 billion of Thanksgiving donations to four family foundations.
+The B shares carry 1/1,500th of the A shares' economic interest but have only 1/10,000th of the A shares' voting power. (Investopedia has an explainer.)
+As a result, the filing says the estate controls "29.6% of the aggregate voting power of the outstanding shares of both classes and 12.9% of the economic interest of the outstanding shares of both classes."
+As of Thursday's close, the estate's shares are valued at $160.6 billion.
+The filing notes that in keeping with Buffett's will, his three children, Susan A. Buffett, Howard G. Buffett, and Peter A. Buffett, were "duly appointed" on December 14 by a Douglas County (Nebraska) probate court to jointly administer the estate, and "unless otherwise provided by Mr. Buffett's last will and testament, must act jointly in voting and disposing of the shares."
+In July, Buffett said he wanted all his Berkshire shares to be donated by the end of 2034.
+His death and that mandate have raised concerns on the board and elsewhere that Berkshire, and its almost $400 billion in cash, could be targeted by activist investors. Some shareholders may also push Berkshire to drop Buffett's long-standing refusal to pay a dividend.
+At the 2016 annual meeting, Buffett said he thought an activist attack was "very, very unlikely" because the "numbers would be staggering" and Berkshire share buybacks would keep its share price roughly in line with its intrinsic value so there would not be "a lot of money to be made by breaking [the company] up." (See Highlights from CNBC's Buffett Archive below.)
+That was, though, before Berkshire had accumulated its very large cash pile.
+Even so, Buffett's longtime friend, corporate governance expert Lawrence Cunningham tells Fortune he predicts any attack is probably several years away.
+While he guesses "at least one [to] three of the giant activist firms have somebody who is knowledgeable and paying some attention to this," the Buffett family still has voting control, and it takes a lot of time to organize a campaign.
+In addition, Berkshire's stock has remained strong. Cunningham says CEO Greg Abel has to make sure there are no weak spots for activists to exploit.
+"The primary test of whether an activist will go after a company is performance. If a company outperforms every year, the activist has no case to challenge. Greg's first line of defense is just to maintain performance."
+Prominent VC: Buffett was 'obituary maxxing' with 'left-wing contributions.' Musk apparently agrees.
+Some prominent venture capitalists, including President Trump's former AI and crypto czar David Sacks, are criticizing Warren Buffett for donating almost all of his more than $160 billion net worth to "woke" charities instead of leaving it to his family.
+The comments last Friday by Sacks and two of his co-hosts on their "All-In" podcast, Jason Calacanis and Chamath Palihapitiya, generated lots of internet comments, including a one-word post from Elon Musk, the world's richest person.
+In an X post responding to an excerpt of the podcast, Musk wrote, "Yeah."
+In the clip, Sacks said Buffett was directing his money to foundations that "are run by people with super left-wing views...who are paying for abortions and funding a bunch of things that only very woke people, I think, could ever really agree with. It doesn't really benefit the average person."
+Sacks said giving huge amounts to charities is a "great model," but he thinks Buffett should have donated to "libraries and parks and public works — things that benefit the public," as steel industrialist Andrew Carnegie did at the beginning of the 20th century.
+He agreed with a co-host's suggestion Buffett should have donated Berkshire shares to American children through Trump Accounts, but "that doesn't get you a better obituary in The New York Times... He was obituary maxxing."
+Sacks thinks it was "kind of weird" that Buffett's grandchildren each received just $500,000 and each of his children got $20 million. "I guess they can buy a nice beach house, but they don't have the money to upkeep it."
+Business Insider quotes a fourth co-host, David Friedberg, offering what it calls a "partial defense," arguing that Buffett gave his children a "blessing" by allowing them the "opportunity to spend their lives being charitable."
+It also quotes from a statement it received from Sacks saying he has praised Buffett as "one of the greatest investors who ever lived" with "tremendous integrity," but his "comments about his will stand."
+BI reports clips of the podcast "drew criticism from other members of the tech and VC communities," including Seth Bannon who wrote an extensive rebuttal on X, contending the criticism reflects the "moral rot" in modern society.
+"People who criticize this are essentially saying 'You should use your wealth to spend on yourself, on your family, and on your friends. Not on some poor child you've never met in a city you've never even been to.'
+"We must reject that with everything we've got."
+BUFFETT & BERKSHIRE AROUND THE INTERNET
+Some links may require a subscription:
+- Fortune on MSN: Warren Buffett's Berkshire made an estimated $7 billion on BYD. Now Michael Burry owns the stock too
+- Fortune on MSN (opinion): Warren Buffett's will reveals why the great wealth transfer isn't really going to women
+- Harvard Business School: Remembering Warren Buffett: 'A model of integrity, care and optimism'
+- New Hampshire Union Leader (opinion): Jeff Woodburn: A lesson Warren Buffett learned in NH
+- Stansberry Research (Whitney Tilson): What Warren Buffett Taught Me
+HIGHLIGHTS FROM CNBC'S BUFFETT ARCHIVE
+Should Berkshire guard against activist investors? (2016)
+Warren Buffett and Charlie Munger explain why they're not that concerned about the threat of activist investors to Berkshire's future.
+CAROL LOOMIS: Have you considered installing corporate defenses that might prevent future generations of activists from trying to break up Berkshire Hathaway?
+WARREN BUFFETT: Yeah, I used to worry more about that than I do now.
+Partly, size is one factor.
+I think the more important factor would be that Berkshire will always be in a position to repurchase very significant amounts of stock, and as long as it's willing to buy that stock at some price — and it should be — close to intrinsic value, there should not be a large margin, in terms of anybody that might come along and think there'd be a lot of money to be made by breaking up.
+There would be money lost by breaking it up, in terms of we'd lose — there'd be certain advantages lost...
+I think the numbers involved would be staggering, and I think we have a shareholder base that recognizes the advantages of both the Berkshire businesses and its culture and — so I think it's very, very unlikely...
+But there have been periods in business history where stocks sold at — where practically all stocks — sold at dramatic discounts from what you might call intrinsic value. And it's interesting that very little activity occurred there.
+CHARLIE MUNGER: I think we have almost no worries at all on this subject, and that most other people have a lot of thoroughly justifiable worry, and I think that helps us. So, I look forward on this subject with optimism.
+WARREN BUFFETT: You want to explain how it helps us, Charlie?
+CHARLIE MUNGER: Well, if you're being attacked by people you regard as evil and destructive and so on, and you want a strong ally, how many people would you pick in preference to Berkshire?
+WARREN BUFFETT: My name is Warren Buffett and I approve of that message. (Laughter)
+BERKSHIRE STOCK WATCH
+Four weeks
+Twelve months
+BRK.A stock price: $882,000.00
+BRK.B stock price: $587.84
+BRK.B P/E (TTM): 16.41
+Berkshire market capitalization: $1,248,992,912,377
+Berkshire Cash as of Sept. 30: $377.4 billion (Up 3.3% from June 30)
+Excluding Rail Cash and Subtracting T-Bills Payable: $352.3 billion (Down 1.9% from June 30)
+Berkshire repurchased $9.6 billion of its shares in Q3 2026.
+BERKSHIRE'S TOP EQUITY HOLDINGS - Dec. 24, 2026
+Berkshire's top holdings of disclosed publicly traded stocks in the U.S. and Japan, by market value, based on the latest closing prices.
+Holdings are as of September 30, 2026, as reported in Berkshire Hathaway's 13F filing on November 16, 2026, except for:
+- Mitsubishi, which is as of April 30, 2026
+The full list of holdings and current market values is available from CNBC.com's Berkshire Hathaway Portfolio Tracker.
+QUESTIONS OR COMMENTS
+Correction: Last week's newsletter included an erroneous link to Berkshire's SEC filing disclosing its purchase of Delta Air Lines shares. This is the correct link.
+Please send any questions or comments about the newsletter to me at alex.crippen@cnbc.com. (Sorry, but we don't forward questions or comments to Berkshire Hathaway.)
+If you aren't already subscribed to this newsletter, you can sign up here.
+Previous newsletters are available here.
+Also, Buffett's annual letters to shareholders are highly recommended reading. They are collected here on Berkshire's website.
+-- Alex Crippen, Editor, Warren Buffett Watch`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+    publishedAt: "2026-12-26T13:52:10+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 10,
+  },
+  {
     id: "these-two-professors-say-the-unlikely-so-d4d06da3",
     title: "These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries",
     titleJa: "These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries",
@@ -27,6 +427,76 @@ export const articles: Article[] = [
     category: "金融政策",
     imageUrl: "https://images.mktw.net/im-43624261",
     readTime: 2,
+  },
+  {
+    id: "keep-the-labels-and-sell-it-straight-awa-36c63e28",
+    title: "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+    titleJa: "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+    summaryJa: "From keeping labels intact to avoiding online scammers, experts share their tips.",
+    bodyOriginal: `Keep the labels and sell it straight away - how to make money from unwanted Christmas presents
+- Published
+It's the day after Christmas, and most of us have received a present we don't like, then felt too embarrassed to ask for a receipt so we can exchange it for something else.
+We could regift or donate the item, but there is another option: selling it on a secondhand or resale platform.
+Here, experts share their tips on how to make money from unwanted festive gifts while avoiding pitfalls.
+1. Sell it straight away
+Many people are still looking for bargains in the days immediately after Christmas, and others are spending gift money or vouchers, says Jasmine Birtles, founder of MoneyMagpie, a personal finance website.
+So if you're going to sell something then do it "straight away" on a platform like eBay, Vinted, Facebook Marketplace or Gumtree.
+Designer and branded items can be especially attractive to bargain hunters but make sure you keep all the packaging, labels and tags intact as it can make a big difference to the selling price.
+Beware though of selling something on a platform where the gift-giver may be likely to see it. For instance, if you're friends on Facebook or you know they're a regular Vinted user, you might want to consider listing somewhere else.
+2. Consider using a specialist resale site
+You may be able to get a higher price using a specialist resale site rather than a generalist platform like eBay.
+CeX is a popular choice for electronics, games and entertainment products, says Birtles, while Depop is good for fashion, vintage clothing and accessories.
+Vestiaire Collective is good for designer fashion and luxury accessories, she adds.
+3. Take proper pictures
+Make sure you carefully read the platform's terms and conditions around advertising, photographs and highlighting faults.
+"It's important to understand how items are graded," says Martyn James, a personal finance expert. "You may not be allowed to refer to something as 'new' even if it is new but is out of the packaging."
+He advises photographing the item you're selling from all angles and making sure the description is accurate. Follow the postage instructions "to the letter" and use tracked delivery in case a buyer disputes receiving an item.
+4. Beware of scammers
+Unfortunately, scams are all too common on e-commerce sites. For example, some buyers may claim items are damaged or fake on receipt in the hope they will not be asked to return them.
+James recommends photographing everything before posting it and keeping hold of any proof that the item is genuine.
+"If they allege the goods are fake or damaged, then ask them to show you in a call or by video and flag that there is a dispute [with the platform]."
+Phishing scams are another risk, says Birtles, so you should never:
+send an item because a buyer emails or texts a screenshot claiming to have paid
+pay a courier or insurance fee to receive money
+click payment links sent by buyers.
+Similarly, keep all communications on the platform and be wary if someone wants to move to email or WhatsApp.
+Be careful about local collections too. "Meet somewhere safe, and don't hand over goods until the payment has cleared," she says.
+- Published7 December`,
+    bodyJa: `Keep the labels and sell it straight away - how to make money from unwanted Christmas presents
+- Published
+It's the day after Christmas, and most of us have received a present we don't like, then felt too embarrassed to ask for a receipt so we can exchange it for something else.
+We could regift or donate the item, but there is another option: selling it on a secondhand or resale platform.
+Here, experts share their tips on how to make money from unwanted festive gifts while avoiding pitfalls.
+1. Sell it straight away
+Many people are still looking for bargains in the days immediately after Christmas, and others are spending gift money or vouchers, says Jasmine Birtles, founder of MoneyMagpie, a personal finance website.
+So if you're going to sell something then do it "straight away" on a platform like eBay, Vinted, Facebook Marketplace or Gumtree.
+Designer and branded items can be especially attractive to bargain hunters but make sure you keep all the packaging, labels and tags intact as it can make a big difference to the selling price.
+Beware though of selling something on a platform where the gift-giver may be likely to see it. For instance, if you're friends on Facebook or you know they're a regular Vinted user, you might want to consider listing somewhere else.
+2. Consider using a specialist resale site
+You may be able to get a higher price using a specialist resale site rather than a generalist platform like eBay.
+CeX is a popular choice for electronics, games and entertainment products, says Birtles, while Depop is good for fashion, vintage clothing and accessories.
+Vestiaire Collective is good for designer fashion and luxury accessories, she adds.
+3. Take proper pictures
+Make sure you carefully read the platform's terms and conditions around advertising, photographs and highlighting faults.
+"It's important to understand how items are graded," says Martyn James, a personal finance expert. "You may not be allowed to refer to something as 'new' even if it is new but is out of the packaging."
+He advises photographing the item you're selling from all angles and making sure the description is accurate. Follow the postage instructions "to the letter" and use tracked delivery in case a buyer disputes receiving an item.
+4. Beware of scammers
+Unfortunately, scams are all too common on e-commerce sites. For example, some buyers may claim items are damaged or fake on receipt in the hope they will not be asked to return them.
+James recommends photographing everything before posting it and keeping hold of any proof that the item is genuine.
+"If they allege the goods are fake or damaged, then ask them to show you in a call or by video and flag that there is a dispute [with the platform]."
+Phishing scams are another risk, says Birtles, so you should never:
+send an item because a buyer emails or texts a screenshot claiming to have paid
+pay a courier or insurance fee to receive money
+click payment links sent by buyers.
+Similarly, keep all communications on the platform and be wary if someone wants to move to email or WhatsApp.
+Be careful about local collections too. "Meet somewhere safe, and don't hand over goods until the payment has cleared," she says.
+- Published7 December`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-26T09:50:53+00:00",
+    category: "マクロ経済",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2eab/live/c470a780-fd34-11f1-83aa-1be806eb3ef7.jpg",
+    readTime: 8,
   },
   {
     id: "boko-haram-kills-56-chad-soldiers-near-n-793e53fc",
@@ -1681,434 +2151,6 @@ They also generally exclude injuries that happen while committing a felony or mi
     category: "金融政策",
     imageUrl: "https://images.mktw.net/im-70688151",
     readTime: 2,
-  },
-  {
-    id: "i-m-the-secret-santa-for-an-unpopular-co-d543c417",
-    title: "I’m the Secret Santa for an unpopular coworker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People?’",
-    titleJa: "I’m the Secret Santa for an unpopular coworker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People?’",
-    summaryJa: "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
-    bodyOriginal: `“All he does is grunt and groan, and give people side-eye and the silent treatment.”`,
-    bodyJa: `“All he does is grunt and groan, and give people side-eye and the silent treatment.”`,
-    source: "MarketWatch",
-    sourceUrl: "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-    publishedAt: "2026-12-24T13:15:00+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.mktw.net/im-62481411",
-    readTime: 2,
-  },
-  {
-    id: "business-is-booming-in-the-year-round-ch-4d33cd07",
-    title: "Business is booming in the year-round Christmas town",
-    titleJa: "Business is booming in the year-round Christmas town",
-    summaryJa: "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
-    bodyOriginal: `FRANKENMUTH, Mich. — This town about 100 miles north of Detroit is making a big bet on the business of Christmas — and not just at Christmastime.
-A shop that claims to be the world's largest Christmas store operates year-round. A chapel located on Christmas Lane honors the carol "Silent Night" throughout the year. And there's at least one holiday light display every night, even in the dead of summer.
-Welcome to Frankenmuth, a Michigan town of roughly 5,000 residents that draws millions of people to an off-the-beaten-path part of the state each year. Visitor spending in the region surpassed half a billion dollars annually in recent years, in large part because tourists who were drawn to the town's holiday spirit.
-"Christmas doesn't just come and go these last two months," said Wendy Benzing, owner of Grandpa Tiny's Farm, an agritourism business in Frankenmuth. "Christmas is a feeling to us, and that feeling lives the entire year around."
-Christmastown, USA
-Much of Frankenmuth's Christmastown reputation comes from Bronner's, a holiday goods store that's open 361 days a year. A long list of famous and semi-famous people have visited Bronner's over its 81-year history, including former Vice President Mike Pence, "Paper Roses" singer Marie Osmond and members of the real-life von Trapp family.
-The retailer is known for selling thousands of ornaments — targeted at everyone from newlyweds to college football fans — that can be personalized by in-store artists. The store's vice president, Carla Bronner Spletzer, said Bronner's design team rolls out hundreds of new styles each year for shoppers, many of whom make visiting an annual tradition.
-While it's open year-round, the final months of the year are by far the busiest. During the holiday season, Bronner's personalizes more than 25,000 ornaments a week and does more than half its total business for the year. Bronner's hires hundreds of seasonal workers annually and employs around 600 people during the end-of-year stretch.
-Bronner Spletzer said the business aims to emphasize the religious origins of Christmas. The company's 27-acre property houses a chapel and life-sized Nativity scene. Signage around the store reminds visitors that the holiday is "CHRISTmas" and "HIS birthday."
-Other parts of Frankenmuth, also known as Little Bavaria for its German influences, start to lean into the Christmas cheer as the holidays get closer. There's a light-up Christmas tree and ice skating rink set up downtown. A red trolley whisks riders to the various holiday light displays around the community.
-And Benzing welcomes visitors to her Bavarian Blue-colored farm on weekends around the holidays to meet reindeer, sip hot chocolate and pose for photos in a sleigh. Visitors sometimes tell her, she says, that they didn't realize reindeer were real.
-'Big, grand things'
-Frankenmuth's focus on Christmas appears to be paying off.
-The town's Chamber of Commerce estimates around 3 million people visit annually, though the chamber's CEO, Jamie Furbush, said that number is likely an undercount. The chamber has begun working with a foot-traffic data provider for accurate figures, she said.
-Visitors to Saginaw County, which includes Frankenmuth, spent more than $565 million in 2025, according to data from the Michigan Economic Development Corporation. Total spending rose about 5% last year and 31% since 2019, outpacing the statewide averages of around 3% and 21%, respectively.
-Tourism supported more than 6,000 jobs and about $234 million in personal income in the county last year, according to the MEDC. Visitor spending in Saginaw also provided around $68 million in state and local tax revenue during the year.
-The Christmas traditions are "extremely valuable and something that visitors know right away what makes their trip worth taking," said Kelly Wolgamott, vice president of Pure Michigan, a tourism-focused arm of the MEDC. Wolgamott said tourists are drawn to the town's "unique spirit."
-"Honestly, they could film a Hallmark movie in Frankenmuth," she said.
-To be sure, local businesses told CNBC they have faced some challenges in recent years. Some said they've seen fewer visitors crossing the border from Canada after President Donald Trump imposed tariffs and called for the country to become the 51st U.S. state. Firms also said they are feeling the pinch from higher food and labor costs, and seeing shoppers tightening their purse strings in the face of elevated gas prices.
-One major attraction in Frankenmuth is Zehnder's, a sprawling family-run restaurant that regularly serves thousands of people daily around the holidays, and gets about 60% of its annual business from the season. During that time, the restaurant lines its white facade with garland and red bows, and its bakery sells cookies in the shape of snowmen, candy canes and Christmas trees.
-The restaurant has a lot in common with the Bavarian Inn, located directly across Main Street. Both have wait staff dressed in old-timey outfits serving family-style chicken dinners. Both businesses also manage indoor water parks and hotels.
-Plus, they share a bloodline. The Bavarian Inn is also owned by descendants of the Zehnder family, though the two businesses have operated independently for decades. On occasion, the family has been dubbed the Kennedys of Frankenmuth tourism.
-There wasn't a family fight or boardroom disagreement that led to the split, according to Martha Zehnder Kaczynski, a vice president for the Bavarian Inn. Instead, she described the reason as rather vanilla: a breakup made the Bavarian Inn eligible for a tax-free loan to build its hotel.
-Leaps of faith
-Over the past few years, the local business community of Frankenmuth has pushed to bring in more business outside of the holiday rush.
-Last year, the Bavarian Inn opened its expanded Bavarian Blast Waterpark, which boasts slides, a lazy river and the state's first swim-up bar. With a price tag of about $90 million, it was the company's biggest undertaking to date. Zehnder Kaczynski said the company hired roughly 100 additional workers for the water park.
-"I like to joke that's a lot of family-style chicken dinners to pay off a $90 million loan," Zehnder Kaczynski said. "But we're excited, and you have to take leaps. You have to try new things."
-The town hosts several festivals in each season, including a "dog bowl" in May and "flower festival" over the summer. And the Chamber of Commerce is considering expanding its free shuttle service offered during the busiest days of the holiday season to operate year-round.
-Frankenmuth in October broke ground on an over 100,000-square-foot sporting complex with courts for basketball, volleyball and pickleball. Furbush said the goal is to host youth tournaments outside of the already busy holiday period.
-And Zehnder's opened an upscale, all-suites hotel over the summer in what was formerly a flour mill. President Nick Shelton said the hotel and its other offerings can help bring in business outside of the fourth quarter and have grown to account for about half of all revenue.
-"Just because we're a small town in rural Michigan doesn't mean we can't have big ideas and do big, grand things," Shelton said. "There's no reason that this small community of 5,000 people can't continue to serve millions and millions of guests and can't be a national destination."`,
-    bodyJa: `FRANKENMUTH, Mich. — This town about 100 miles north of Detroit is making a big bet on the business of Christmas — and not just at Christmastime.
-A shop that claims to be the world's largest Christmas store operates year-round. A chapel located on Christmas Lane honors the carol "Silent Night" throughout the year. And there's at least one holiday light display every night, even in the dead of summer.
-Welcome to Frankenmuth, a Michigan town of roughly 5,000 residents that draws millions of people to an off-the-beaten-path part of the state each year. Visitor spending in the region surpassed half a billion dollars annually in recent years, in large part because tourists who were drawn to the town's holiday spirit.
-"Christmas doesn't just come and go these last two months," said Wendy Benzing, owner of Grandpa Tiny's Farm, an agritourism business in Frankenmuth. "Christmas is a feeling to us, and that feeling lives the entire year around."
-Christmastown, USA
-Much of Frankenmuth's Christmastown reputation comes from Bronner's, a holiday goods store that's open 361 days a year. A long list of famous and semi-famous people have visited Bronner's over its 81-year history, including former Vice President Mike Pence, "Paper Roses" singer Marie Osmond and members of the real-life von Trapp family.
-The retailer is known for selling thousands of ornaments — targeted at everyone from newlyweds to college football fans — that can be personalized by in-store artists. The store's vice president, Carla Bronner Spletzer, said Bronner's design team rolls out hundreds of new styles each year for shoppers, many of whom make visiting an annual tradition.
-While it's open year-round, the final months of the year are by far the busiest. During the holiday season, Bronner's personalizes more than 25,000 ornaments a week and does more than half its total business for the year. Bronner's hires hundreds of seasonal workers annually and employs around 600 people during the end-of-year stretch.
-Bronner Spletzer said the business aims to emphasize the religious origins of Christmas. The company's 27-acre property houses a chapel and life-sized Nativity scene. Signage around the store reminds visitors that the holiday is "CHRISTmas" and "HIS birthday."
-Other parts of Frankenmuth, also known as Little Bavaria for its German influences, start to lean into the Christmas cheer as the holidays get closer. There's a light-up Christmas tree and ice skating rink set up downtown. A red trolley whisks riders to the various holiday light displays around the community.
-And Benzing welcomes visitors to her Bavarian Blue-colored farm on weekends around the holidays to meet reindeer, sip hot chocolate and pose for photos in a sleigh. Visitors sometimes tell her, she says, that they didn't realize reindeer were real.
-'Big, grand things'
-Frankenmuth's focus on Christmas appears to be paying off.
-The town's Chamber of Commerce estimates around 3 million people visit annually, though the chamber's CEO, Jamie Furbush, said that number is likely an undercount. The chamber has begun working with a foot-traffic data provider for accurate figures, she said.
-Visitors to Saginaw County, which includes Frankenmuth, spent more than $565 million in 2025, according to data from the Michigan Economic Development Corporation. Total spending rose about 5% last year and 31% since 2019, outpacing the statewide averages of around 3% and 21%, respectively.
-Tourism supported more than 6,000 jobs and about $234 million in personal income in the county last year, according to the MEDC. Visitor spending in Saginaw also provided around $68 million in state and local tax revenue during the year.
-The Christmas traditions are "extremely valuable and something that visitors know right away what makes their trip worth taking," said Kelly Wolgamott, vice president of Pure Michigan, a tourism-focused arm of the MEDC. Wolgamott said tourists are drawn to the town's "unique spirit."
-"Honestly, they could film a Hallmark movie in Frankenmuth," she said.
-To be sure, local businesses told CNBC they have faced some challenges in recent years. Some said they've seen fewer visitors crossing the border from Canada after President Donald Trump imposed tariffs and called for the country to become the 51st U.S. state. Firms also said they are feeling the pinch from higher food and labor costs, and seeing shoppers tightening their purse strings in the face of elevated gas prices.
-One major attraction in Frankenmuth is Zehnder's, a sprawling family-run restaurant that regularly serves thousands of people daily around the holidays, and gets about 60% of its annual business from the season. During that time, the restaurant lines its white facade with garland and red bows, and its bakery sells cookies in the shape of snowmen, candy canes and Christmas trees.
-The restaurant has a lot in common with the Bavarian Inn, located directly across Main Street. Both have wait staff dressed in old-timey outfits serving family-style chicken dinners. Both businesses also manage indoor water parks and hotels.
-Plus, they share a bloodline. The Bavarian Inn is also owned by descendants of the Zehnder family, though the two businesses have operated independently for decades. On occasion, the family has been dubbed the Kennedys of Frankenmuth tourism.
-There wasn't a family fight or boardroom disagreement that led to the split, according to Martha Zehnder Kaczynski, a vice president for the Bavarian Inn. Instead, she described the reason as rather vanilla: a breakup made the Bavarian Inn eligible for a tax-free loan to build its hotel.
-Leaps of faith
-Over the past few years, the local business community of Frankenmuth has pushed to bring in more business outside of the holiday rush.
-Last year, the Bavarian Inn opened its expanded Bavarian Blast Waterpark, which boasts slides, a lazy river and the state's first swim-up bar. With a price tag of about $90 million, it was the company's biggest undertaking to date. Zehnder Kaczynski said the company hired roughly 100 additional workers for the water park.
-"I like to joke that's a lot of family-style chicken dinners to pay off a $90 million loan," Zehnder Kaczynski said. "But we're excited, and you have to take leaps. You have to try new things."
-The town hosts several festivals in each season, including a "dog bowl" in May and "flower festival" over the summer. And the Chamber of Commerce is considering expanding its free shuttle service offered during the busiest days of the holiday season to operate year-round.
-Frankenmuth in October broke ground on an over 100,000-square-foot sporting complex with courts for basketball, volleyball and pickleball. Furbush said the goal is to host youth tournaments outside of the already busy holiday period.
-And Zehnder's opened an upscale, all-suites hotel over the summer in what was formerly a flour mill. President Nick Shelton said the hotel and its other offerings can help bring in business outside of the fourth quarter and have grown to account for about half of all revenue.
-"Just because we're a small town in rural Michigan doesn't mean we can't have big ideas and do big, grand things," Shelton said. "There's no reason that this small community of 5,000 people can't continue to serve millions and millions of guests and can't be a national destination."`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-    publishedAt: "2026-12-24T13:00:02+00:00",
-    category: "エネルギー",
-    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "how-nvidia-tumbled-from-its-perch-as-the-8313d08b",
-    title: "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
-    titleJa: "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
-    summaryJa: "Here’s Nvidia’s stock action over the past two years, charted alongside key events.",
-    bodyOriginal: `Here’s Nvidia’s stock action over the past two years, charted alongside key events.`,
-    bodyJa: `Here’s Nvidia’s stock action over the past two years, charted alongside key events.`,
-    source: "MarketWatch",
-    sourceUrl: "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories",
-    publishedAt: "2026-12-24T12:55:00+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.mktw.net/im-35907765",
-    readTime: 2,
-  },
-  {
-    id: "sale-of-meta-smart-glasses-banned-in-net-06d7cab0",
-    title: "Sale of Meta smart glasses banned in Netherlands",
-    titleJa: "Sale of Meta smart glasses banned in Netherlands",
-    summaryJa: "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-    bodyOriginal: `Sale of Meta smart glasses banned in Netherlands
-- Published
-Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.
-The tech giant was "responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others," Amsterdam District Court said.
-The AI-powered glasses, which have a camera in them, have been at the centre of privacy concerns from consumer groups around the world, but this is one of the toughest restrictions imposed on the product yet.
-Meta said it would appeal the interim decision, which it said was "based on an incorrect assessment of how our products and privacy protections work".
-The ruling also bans Meta from using videos of people who live in the Netherlands to train AI.
-In a statement, Meta added: "Our glasses were built with privacy safeguards that go way beyond what any smartphone offers and comply with applicable regulations, including GDPR."
-GDPR is the privacy law which governs how companies can use people's data in the EU.
-The case was brought to the court by consumer association Consumentenbond and rights groups Offlimits and The Firewall.
-Reuters reported that from 18 January, Meta could face fines of €100,000 (£83,653) per day for non-compliance, up to a cap of €10m.
-While the sale of the glasses has been stopped, it is not thought that usage of previously purchased pairs has been made illegal.
-The ruling "represents an upswell in public sentiment against smart glasses from a privacy standpoint," said Tom Ffiske, editor of The Immersive Wire, a newsletter on smart glasses and other wearables.
-"That feeling has grown all year, and in the second half of 2026 we saw more glasses arrive with privacy features, which is quick going for hardware," he added.
-"By banning sales, the court has clearly put a high value on privacy, and I am curious to see how this affects places beyond the Netherlands."
-In November, the Dutch privacy watchdog told people not to buy smart glasses, but did not specifically name Meta and did not call for a ban.
-It said in its tests of six glasses available on the Dutch market, the devices advised a user on how to date a child, misread medicine instructions, and claimed to have called an ambulance when they had not.
-Meta's smart glasses, made with the Ray-Ban and Oakley brands, have been advertised by the likes of Kris and Kendall Jenner, Chris Pratt and Chris Hemsworth.
-But they have been at the centre of privacy concerns - in particular the misuse of the tech to film women without consent, or to record in places where filming is usually prohibited such as healthcare settings, have been highlighted.
-Meta recently released a version without a camera, with some commentators suggesting this was a response to the privacy backlash.
-But some people, especially those with visual impairment, say they find the glasses to be useful as its camera and AI can describe things in the wearer's environment or to read text.
-Snap and Google also released their own smart glasses this year, while Apple is rumoured to be working on a product to be released in 2027.
-Dutch watchdog tells people not to buy AI smart glasses
-- Published19 November
-They were labelled 'pervert glasses'. Will a camera-free version transform their image?
-- Published24 September
-'I was secretly filmed with smart glasses and then trolled online'
-- Published8 January
-Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.`,
-    bodyJa: `Sale of Meta smart glasses banned in Netherlands
-- Published
-Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.
-The tech giant was "responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others," Amsterdam District Court said.
-The AI-powered glasses, which have a camera in them, have been at the centre of privacy concerns from consumer groups around the world, but this is one of the toughest restrictions imposed on the product yet.
-Meta said it would appeal the interim decision, which it said was "based on an incorrect assessment of how our products and privacy protections work".
-The ruling also bans Meta from using videos of people who live in the Netherlands to train AI.
-In a statement, Meta added: "Our glasses were built with privacy safeguards that go way beyond what any smartphone offers and comply with applicable regulations, including GDPR."
-GDPR is the privacy law which governs how companies can use people's data in the EU.
-The case was brought to the court by consumer association Consumentenbond and rights groups Offlimits and The Firewall.
-Reuters reported that from 18 January, Meta could face fines of €100,000 (£83,653) per day for non-compliance, up to a cap of €10m.
-While the sale of the glasses has been stopped, it is not thought that usage of previously purchased pairs has been made illegal.
-The ruling "represents an upswell in public sentiment against smart glasses from a privacy standpoint," said Tom Ffiske, editor of The Immersive Wire, a newsletter on smart glasses and other wearables.
-"That feeling has grown all year, and in the second half of 2026 we saw more glasses arrive with privacy features, which is quick going for hardware," he added.
-"By banning sales, the court has clearly put a high value on privacy, and I am curious to see how this affects places beyond the Netherlands."
-In November, the Dutch privacy watchdog told people not to buy smart glasses, but did not specifically name Meta and did not call for a ban.
-It said in its tests of six glasses available on the Dutch market, the devices advised a user on how to date a child, misread medicine instructions, and claimed to have called an ambulance when they had not.
-Meta's smart glasses, made with the Ray-Ban and Oakley brands, have been advertised by the likes of Kris and Kendall Jenner, Chris Pratt and Chris Hemsworth.
-But they have been at the centre of privacy concerns - in particular the misuse of the tech to film women without consent, or to record in places where filming is usually prohibited such as healthcare settings, have been highlighted.
-Meta recently released a version without a camera, with some commentators suggesting this was a response to the privacy backlash.
-But some people, especially those with visual impairment, say they find the glasses to be useful as its camera and AI can describe things in the wearer's environment or to read text.
-Snap and Google also released their own smart glasses this year, while Apple is rumoured to be working on a product to be released in 2027.
-Dutch watchdog tells people not to buy AI smart glasses
-- Published19 November
-They were labelled 'pervert glasses'. Will a camera-free version transform their image?
-- Published24 September
-'I was secretly filmed with smart glasses and then trolled online'
-- Published8 January
-Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-24T12:32:00+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
-    readTime: 9,
-  },
-  {
-    id: "tobacco-giant-imperial-brands-set-to-lea-691f3f25",
-    title: "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-    titleJa: "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-    summaryJa: "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
-    bodyOriginal: `Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover
-- Published
-The board of Imperial Brands, one of the UK's largest tobacco companies, has said it is "minded" to accept a £30bn takeover offer from a US and Japanese consortium.
-The Bristol-based firm, which owns Davidoff cigarettes and Blu vapes, said it was likely to support the £40 per share bid from Altria and Japan Tobacco after rejecting four previous offers.
-If the deal is confirmed, Imperial would be the latest big company to leave the UK stock market following a string of foreign takeovers this year.
-Imperial said a final decision would be made by 15 January allowing time for further talks.
-Japan Tobacco owns brands such as Camel and Benson & Hedges, while Altria makes Marlboro cigarettes in the US.
-The merger is aimed at creating a bigger company that is better able to compete as smoking rates fall in many countries and tobacco firms focus on alternatives like vapes and nicotine pouches.
-John Rishton, chair of Imperial Brands, said the board had engaged extensively with its shareholders and was "minded to recommend" the deal.
-However, he said any offer would have to "satisfy deliverability and other criteria", such as what happens to Imperial Brands' around 25,000 global employees.
-EasyJet agrees to £5.7bn takeover by US firm
-- Published6 August
-'Stop throwing shade' - the woman trying to stop firms leaving the UK
-- Published8 October
-Imperial's share price rose by around 5% on Thursday following news of the potential deal.
-However, Susannah Streeter, chief investment strategist at Wealth Club, said the potential loss of such a big company from the UK stock market would be "another blow to London's fortunes".
-A series of large listed firms have either left the UK or been taken over in the last few years, with some experts warning of an exodus.
-Takeovers this year have included the £5.7bn buyout of easyJet by a US private equity company and the £9.9bn sale of investment giant Schroders to a US rival.
-"One of the FTSE's great strengths has been its ability to deliver income to investors, with its roster of established companies paying relatively generous dividends," said Streeter.
-"Imperial has been a particularly important part of that appeal. Losing it would leave another hole in the market at a time when London desperately needs to attract and retain big, successful businesses."
-It is not clear Imperial's shareholders will accept the latest takeover offer, with some analysts saying the company's board should continue to hold out.
-But Jefferies analyst Andrei Andon-Ionita said the investment bank believes shareholders will support it.`,
-    bodyJa: `Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover
-- Published
-The board of Imperial Brands, one of the UK's largest tobacco companies, has said it is "minded" to accept a £30bn takeover offer from a US and Japanese consortium.
-The Bristol-based firm, which owns Davidoff cigarettes and Blu vapes, said it was likely to support the £40 per share bid from Altria and Japan Tobacco after rejecting four previous offers.
-If the deal is confirmed, Imperial would be the latest big company to leave the UK stock market following a string of foreign takeovers this year.
-Imperial said a final decision would be made by 15 January allowing time for further talks.
-Japan Tobacco owns brands such as Camel and Benson & Hedges, while Altria makes Marlboro cigarettes in the US.
-The merger is aimed at creating a bigger company that is better able to compete as smoking rates fall in many countries and tobacco firms focus on alternatives like vapes and nicotine pouches.
-John Rishton, chair of Imperial Brands, said the board had engaged extensively with its shareholders and was "minded to recommend" the deal.
-However, he said any offer would have to "satisfy deliverability and other criteria", such as what happens to Imperial Brands' around 25,000 global employees.
-EasyJet agrees to £5.7bn takeover by US firm
-- Published6 August
-'Stop throwing shade' - the woman trying to stop firms leaving the UK
-- Published8 October
-Imperial's share price rose by around 5% on Thursday following news of the potential deal.
-However, Susannah Streeter, chief investment strategist at Wealth Club, said the potential loss of such a big company from the UK stock market would be "another blow to London's fortunes".
-A series of large listed firms have either left the UK or been taken over in the last few years, with some experts warning of an exodus.
-Takeovers this year have included the £5.7bn buyout of easyJet by a US private equity company and the £9.9bn sale of investment giant Schroders to a US rival.
-"One of the FTSE's great strengths has been its ability to deliver income to investors, with its roster of established companies paying relatively generous dividends," said Streeter.
-"Imperial has been a particularly important part of that appeal. Losing it would leave another hole in the market at a time when London desperately needs to attract and retain big, successful businesses."
-It is not clear Imperial's shareholders will accept the latest takeover offer, with some analysts saying the company's board should continue to hold out.
-But Jefferies analyst Andrei Andon-Ionita said the investment bank believes shareholders will support it.`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-24T11:59:46+00:00",
-    category: "金融政策",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d15d/live/365de2f0-ff82-11f1-8061-f1fe7bbd3e63.jpg",
-    readTime: 7,
-  },
-  {
-    id: "from-a-kospi-boom-to-k-pop-ai-how-the-te-667ab2af",
-    title: "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
-    titleJa: "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
-    summaryJa: "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
-    bodyOriginal: `As South Koreans watched local election results come in on June 3, broadcaster SBS turned candidates into video-game fighters. In artificial intelligence-generated graphics, they brandished tridents and rode on the wings of jumbo jets.
-Those were part of a long-running tradition of making a spectacle of election night results. But in 2026, generative AI gave broadcasters new ways to do it, such as with candidates doing trendy K-pop dance moves in Instagram frames as votes were counted.
-Throughout the year, the AI boom arguably affected South Korea greatly. It drove swings in the stock market, shaped pay disputes at chipmakers and drew students toward semiconductor-related degrees.
-Kospi's rally and reversal
-The AI boom fueled a rally in South Korea's benchmark Kospi in 2026. The index entered the year at 4,214.17, after gaining over 75% in 2025.
-President Lee Jae Myung, at the start of his term in June 2025, had campaigned on lifting the index to 5,000 and pledged corporate governance reforms to bolster investor confidence.
-Just months after the announcement, the Kospi crossed 5,000 for the first time in intraday trading on Jan. 22 before hitting successive record highs. The index climbed to a record close of 9,114.55 on June 22, trading as high as 9,253 that day.
-The rally, built on the shoulders of just two companies, soon took a turn. Samsung Electronics and SK Hynix, both Nvidia memory suppliers, weighed on the index as investors grew more concerned about the pace of AI spending. It was also worsened by a high-profile Nvidia scandal.
-The Kospi plunged into bear-market territory and closed at 5,173.41 on Dec. 22, about 43% below its June closing peak and still nearly 23% above where it ended 2025.
-Despite the selloff, Lee told CNBC this month that South Korean stocks remained undervalued and that "now may be the cheapest time to buy."
-AI in the workplace
-The AI boom also changed what South Korea's chip workers expected to earn. In May, Korean society was rocked when unionized workers at Samsung Electronics threatened to strike over performance bonuses, pointing to the more generous payouts at rival SK Hynix.
-Samsung briefly lost about $66 billion in market value in one trading session before its shares recovered and closed higher.
-Finance Minister Koo Yun-cheol urged the the two sides to reach an agreement, before Labor Minister Kim Young-hoon mediated the talks that produced a last-minute deal, and union members later voted to approve it.
-Under the deal, some workers in Samsung's memory-chip division could receive special bonuses worth about $400,000 or more as early as 2027 if the division meets its profit targets. At SK Hynix, the bonuses could exceed $450,000 if annual operating profit reached 250 trillion won ($186.5 billion).
-The Bank of Korea warned that these large bonuses could add to inflation if wage gains spread beyond the chip sector. But it was a windfall for department stores, which reportedly saw chip workers spending heavily on luxury goods, including watches and jewelry.
-The generous paychecks are not just attracting workers. In South Korea, students are also aiming to get into university programs known as "contract departments," where companies such as Samsung and SK Hynix help design courses.
-Some programs guarantee jobs for graduates who meet the requirements. Others require students to pass a separate hiring process. CNBC found that competition rates for these courses were about 13 to 1 in 2026, and South Korean media have reported that the competition rate reached up to 66 to 1 for the 2027 early admissions cycle.
-AI as a public service
-Even the political sphere was not untouched. While other countries around the world have warned about unchecked AI development and rogue AI agents, South Korea is racing into the sector by launching "AI for All," a free government-backed program, on Dec. 15.
-Prime Minister Han Seong-sook called it a first step toward building domestic AI capabilities and an "AI basic society," making the technology part of the country's public infrastructure, Yonhap reported.
-The service includes three AI agents developed by SK Telecom, KT Corp and Kakao. They can answer questions and carry out some public-service tasks on users' behalf, according to Yonhap.
-Han also asked government agencies to check the accuracy of the answers and how well the service protects personal information.
-In March, Lee pledged to raise $300 million by 2030 for a Singapore-based fund that would invest in startups and AI. His November budget proposal called for 21.3 trillion won in spending on AI and projects spanning semiconductors, physical AI and data centers.
-Neon and beyond
-But one cannot talk about the impact of AI without mentioning South Korea's well-known entertainment sector.
-The country's broadcasters have experimented with AI on variety shows and in K-pop competitions. Some local celebrities had even used it to make music, judge drawings, and decide who would pay the bill in games of chance.
-At its year-end entertainment awards in 2025, SBS used AI to tally airtime for its "Face of SBS" award. The winner, longtime TV host Yoo Jae-suk, had clocked more than 900 minutes on the network's variety shows that year.
-The music industry has also found a use for AI between performances. A2O Entertainment, the agency founded by SM Entertainment founder Lee Soo-man, introduced fans to an app called Blooming Talk in August 2025.
-Starting with girl group A2O May, Blooming Talk's "Human Talk" mode lets fans message artists directly, while "AI Talk" offers personalized replies from simulated versions of the artists. In short, the AI responds in real time when fans speak to the avatar, even though the actual members are not present.
-Developer Blooming Grace said the app also offers AI voice calls.
-In October 2026, technology partner ESTsoft said it had added AI avatars for all 24 members of two additional groups, A2O Soul and A2O Lite. Fans could make video calls with the avatars in languages including Korean, English, Japanese and Chinese.
-By year-end, South Korea's AI bet had reached stock portfolios, chip workers' paychecks, university applications, public services and pop culture. The question for 2027 is how broadly the gains will be felt, and whether they will last.`,
-    bodyJa: `As South Koreans watched local election results come in on June 3, broadcaster SBS turned candidates into video-game fighters. In artificial intelligence-generated graphics, they brandished tridents and rode on the wings of jumbo jets.
-Those were part of a long-running tradition of making a spectacle of election night results. But in 2026, generative AI gave broadcasters new ways to do it, such as with candidates doing trendy K-pop dance moves in Instagram frames as votes were counted.
-Throughout the year, the AI boom arguably affected South Korea greatly. It drove swings in the stock market, shaped pay disputes at chipmakers and drew students toward semiconductor-related degrees.
-Kospi's rally and reversal
-The AI boom fueled a rally in South Korea's benchmark Kospi in 2026. The index entered the year at 4,214.17, after gaining over 75% in 2025.
-President Lee Jae Myung, at the start of his term in June 2025, had campaigned on lifting the index to 5,000 and pledged corporate governance reforms to bolster investor confidence.
-Just months after the announcement, the Kospi crossed 5,000 for the first time in intraday trading on Jan. 22 before hitting successive record highs. The index climbed to a record close of 9,114.55 on June 22, trading as high as 9,253 that day.
-The rally, built on the shoulders of just two companies, soon took a turn. Samsung Electronics and SK Hynix, both Nvidia memory suppliers, weighed on the index as investors grew more concerned about the pace of AI spending. It was also worsened by a high-profile Nvidia scandal.
-The Kospi plunged into bear-market territory and closed at 5,173.41 on Dec. 22, about 43% below its June closing peak and still nearly 23% above where it ended 2025.
-Despite the selloff, Lee told CNBC this month that South Korean stocks remained undervalued and that "now may be the cheapest time to buy."
-AI in the workplace
-The AI boom also changed what South Korea's chip workers expected to earn. In May, Korean society was rocked when unionized workers at Samsung Electronics threatened to strike over performance bonuses, pointing to the more generous payouts at rival SK Hynix.
-Samsung briefly lost about $66 billion in market value in one trading session before its shares recovered and closed higher.
-Finance Minister Koo Yun-cheol urged the the two sides to reach an agreement, before Labor Minister Kim Young-hoon mediated the talks that produced a last-minute deal, and union members later voted to approve it.
-Under the deal, some workers in Samsung's memory-chip division could receive special bonuses worth about $400,000 or more as early as 2027 if the division meets its profit targets. At SK Hynix, the bonuses could exceed $450,000 if annual operating profit reached 250 trillion won ($186.5 billion).
-The Bank of Korea warned that these large bonuses could add to inflation if wage gains spread beyond the chip sector. But it was a windfall for department stores, which reportedly saw chip workers spending heavily on luxury goods, including watches and jewelry.
-The generous paychecks are not just attracting workers. In South Korea, students are also aiming to get into university programs known as "contract departments," where companies such as Samsung and SK Hynix help design courses.
-Some programs guarantee jobs for graduates who meet the requirements. Others require students to pass a separate hiring process. CNBC found that competition rates for these courses were about 13 to 1 in 2026, and South Korean media have reported that the competition rate reached up to 66 to 1 for the 2027 early admissions cycle.
-AI as a public service
-Even the political sphere was not untouched. While other countries around the world have warned about unchecked AI development and rogue AI agents, South Korea is racing into the sector by launching "AI for All," a free government-backed program, on Dec. 15.
-Prime Minister Han Seong-sook called it a first step toward building domestic AI capabilities and an "AI basic society," making the technology part of the country's public infrastructure, Yonhap reported.
-The service includes three AI agents developed by SK Telecom, KT Corp and Kakao. They can answer questions and carry out some public-service tasks on users' behalf, according to Yonhap.
-Han also asked government agencies to check the accuracy of the answers and how well the service protects personal information.
-In March, Lee pledged to raise $300 million by 2030 for a Singapore-based fund that would invest in startups and AI. His November budget proposal called for 21.3 trillion won in spending on AI and projects spanning semiconductors, physical AI and data centers.
-Neon and beyond
-But one cannot talk about the impact of AI without mentioning South Korea's well-known entertainment sector.
-The country's broadcasters have experimented with AI on variety shows and in K-pop competitions. Some local celebrities had even used it to make music, judge drawings, and decide who would pay the bill in games of chance.
-At its year-end entertainment awards in 2025, SBS used AI to tally airtime for its "Face of SBS" award. The winner, longtime TV host Yoo Jae-suk, had clocked more than 900 minutes on the network's variety shows that year.
-The music industry has also found a use for AI between performances. A2O Entertainment, the agency founded by SM Entertainment founder Lee Soo-man, introduced fans to an app called Blooming Talk in August 2025.
-Starting with girl group A2O May, Blooming Talk's "Human Talk" mode lets fans message artists directly, while "AI Talk" offers personalized replies from simulated versions of the artists. In short, the AI responds in real time when fans speak to the avatar, even though the actual members are not present.
-Developer Blooming Grace said the app also offers AI voice calls.
-In October 2026, technology partner ESTsoft said it had added AI avatars for all 24 members of two additional groups, A2O Soul and A2O Lite. Fans could make video calls with the avatars in languages including Korean, English, Japanese and Chinese.
-By year-end, South Korea's AI bet had reached stock portfolios, chip workers' paychecks, university applications, public services and pop culture. The question for 2027 is how broadly the gains will be felt, and whether they will last.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-    publishedAt: "2026-12-24T05:17:54+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "us-and-china-agree-to-extend-trade-truce-518699b6",
-    title: "US and China agree to extend trade truce by six months",
-    titleJa: "US and China agree to extend trade truce by six months",
-    summaryJa: "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-    bodyOriginal: `US and China agree to extend trade truce by six months
-- Published
-The US and China have agreed to extend their trade truce by six months, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on Wednesday.
-The pair said in a statement that the extension "avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries".
-The move comes as US President Donald Trump weighs whether to approve a sweeping bipartisan law to tighten restrictions on advanced American semiconductor exports - a proposal that Beijing has criticised.
-China's Commerce Ministry confirmed the agreement, saying the sides will work together to "promote the stable development" of their economic ties.
-The extension follows "important consensus reached by the two heads of state" during their most recent meeting in Miami this month, the Ministry added.
-Bessent posted on X that Washington's relationship with Beijing was "the strongest it has ever been" on the back of four "historic" meetings with President Xi Jinping.
-"We will continue to work with our Chinese counterparts to deliver a trading relationship that brings more production back to the US, while safeguarding our national security," Bessent wrote.
-The existing trade truce, which put a pause to steep tariffs threatened between the sides, was set to expire on 10 January.
-Trump confirmed the six-month extension during an event in Florida, saying the move would help "avoid further escalation" and allow the US to "continue our unprecedented progress".
-The truce extension would also be great for farmers, Trump said during a signing of a new law that will expand access to loans and other measures for American producers.
-Beijing had previously agreed to buy more US agricultural products as part of a truce agreement with the White House.
-The latest agreement was "good for China, and it's good for us because China's our number one buyer, and they're going to buy now more than they've ever bought before," Trump said.
-The president has long argued that tariffs would address trade imbalances between the US and its economic partners.
-Last year, the US bought more than $200bn more goods from China than it sold to it, down by roughly half from its 2018 peak.
-The extension means that the trade truce agreement struck by the sides in South Korea in October 2025 will now stay in place until at least 10 July next year.
-The sides had agreed to a substantial reduction in tariffs between the world's two biggest economies as well as the removal of export controls that threatened to impair global economic growth.
-Under the deal, Beijing agreed to buy US agricultural goods as well as to suspend export restrictions on rare earths, which are essential for most technology manufacturing and of which China refines 90% of global supplies.
-The latest extension will be useful to both sides given this week's new export controls on computer chips that Congress passed, former Assistant US Trade Representative for China Jeff Moon told the BBC.
-Trump has so far declined to commit to signing the export control legislation that would restrict sales of the most advanced American AI chips abroad.
-Semiconductors are at the centre of the US and China's technology race as chips power AI development, modern military systems and economic competitiveness.
-The US president would need time to work out an arrangement with Beijing and prevent retaliation, Moon said.
-Beijing, meanwhile, wants the time because it believes Trump has temporarily lost control of US export policy, but could gradually blunt Congress' tougher measures through weak enforcement, Moon added.
-Beijing has threatened retaliation over the proposed law, calling the rules "egregious in nature".
-- Published19 hours ago`,
-    bodyJa: `US and China agree to extend trade truce by six months
-- Published
-The US and China have agreed to extend their trade truce by six months, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on Wednesday.
-The pair said in a statement that the extension "avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries".
-The move comes as US President Donald Trump weighs whether to approve a sweeping bipartisan law to tighten restrictions on advanced American semiconductor exports - a proposal that Beijing has criticised.
-China's Commerce Ministry confirmed the agreement, saying the sides will work together to "promote the stable development" of their economic ties.
-The extension follows "important consensus reached by the two heads of state" during their most recent meeting in Miami this month, the Ministry added.
-Bessent posted on X that Washington's relationship with Beijing was "the strongest it has ever been" on the back of four "historic" meetings with President Xi Jinping.
-"We will continue to work with our Chinese counterparts to deliver a trading relationship that brings more production back to the US, while safeguarding our national security," Bessent wrote.
-The existing trade truce, which put a pause to steep tariffs threatened between the sides, was set to expire on 10 January.
-Trump confirmed the six-month extension during an event in Florida, saying the move would help "avoid further escalation" and allow the US to "continue our unprecedented progress".
-The truce extension would also be great for farmers, Trump said during a signing of a new law that will expand access to loans and other measures for American producers.
-Beijing had previously agreed to buy more US agricultural products as part of a truce agreement with the White House.
-The latest agreement was "good for China, and it's good for us because China's our number one buyer, and they're going to buy now more than they've ever bought before," Trump said.
-The president has long argued that tariffs would address trade imbalances between the US and its economic partners.
-Last year, the US bought more than $200bn more goods from China than it sold to it, down by roughly half from its 2018 peak.
-The extension means that the trade truce agreement struck by the sides in South Korea in October 2025 will now stay in place until at least 10 July next year.
-The sides had agreed to a substantial reduction in tariffs between the world's two biggest economies as well as the removal of export controls that threatened to impair global economic growth.
-Under the deal, Beijing agreed to buy US agricultural goods as well as to suspend export restrictions on rare earths, which are essential for most technology manufacturing and of which China refines 90% of global supplies.
-The latest extension will be useful to both sides given this week's new export controls on computer chips that Congress passed, former Assistant US Trade Representative for China Jeff Moon told the BBC.
-Trump has so far declined to commit to signing the export control legislation that would restrict sales of the most advanced American AI chips abroad.
-Semiconductors are at the centre of the US and China's technology race as chips power AI development, modern military systems and economic competitiveness.
-The US president would need time to work out an arrangement with Beijing and prevent retaliation, Moon said.
-Beijing, meanwhile, wants the time because it believes Trump has temporarily lost control of US export policy, but could gradually blunt Congress' tougher measures through weak enforcement, Moon added.
-Beijing has threatened retaliation over the proposed law, calling the rules "egregious in nature".
-- Published19 hours ago`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-24T04:50:47+00:00",
-    category: "金融政策",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
-    readTime: 9,
-  },
-  {
-    id: "south-korea-s-divorce-of-the-century-clo-34bd5398",
-    title: "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-    titleJa: "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-    summaryJa: "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
-    bodyOriginal: `South Korea's 'divorce of the century' closes as court confirms $700m settlement
-- Published
-A bitter divorce battle involving the chairman of one of South Korea's largest firms has come to an end after the country's Supreme Court dismissed his appeal over the settlement with his former wife.
-Chey Tae-won, the chairman of the SK Group conglomerate, is set to pay 944bn won (£554m; $706m) to his former wife Roh Soh-yeong in one of the country's most expensive divorce cases.
-Dubbed by local media as "the divorce of the century", the nine-year legal saga over finances and corporate ownership has gripped South Korea.
-It comes more than a decade after Chey's marriage to Roh - the daughter of a former president - unravelled following the discovery that he had a child with another woman.
-When contacted by the BBC, SK Group said it did not have a statement on the result.
-It forwarded a statement from the chairman's lawyers, saying Chey "respects the Supreme Court's judgment and will faithfully fulfil his obligation to divide the marital assets in accordance with the final ruling".
-Chey will "devote his full efforts" to the company's competitiveness and "creating new engines of growth for the South Korean economy", the lawyers said.
-Chey's firm is one of South Korea's chaebols - large, family-controlled corporations that operate across many industries.
-The group runs SK Hynix, the semiconductor giant that supplies chips to Nvidia and which in July made a record-setting debut on the US stock market.
-Chey, who inherited the SK Group from his father, has an estimated net worth of more than $5bn, according to the Bloomberg Billionaires Index. A large portion of his wealth is tied to stakes in SK Inc, the conglomerate's holding firm.
-The Supreme Court on Thursday upheld a lower court ruling from July, which decided that Roh was entitled to a third of the pair's marital assets.
-The dispute, which dates back to 2017, concerns whether Chey's company shares were considered to be joint marital property. Roh and Chey were married in 1988.
-In an earlier part of the trial, Roh's legal team had successfully argued that Chey had received significant help from his ex-wife's father, Roh Tae-woo, who was South Korea's president from 1988 to 1993.
-The court determined that the former politician had given Chey 30bn Korean won from his slush fund in 1991, and told Chey to pay 1.38tn won to his ex-wife.
-But that verdict was overturned last year by the Supreme Court, which ruled that the slush funds were illegally obtained and could not be considered part of the couple's assets.
-Chey's lawyers previously said the chairman was "deeply sorry" for the concern that the proceedings had caused.
-Roh and Chey met while studying at the University of Chicago and have three children.
-SK Group began as a textile firm in 1953 but quickly grew across multiple industries like telecommunications and energy to become one of South Korea's biggest corporations.
-The group has gained prominence after the artificial intelligence (AI) boom boosted the business of its chip-making subsidiary, SK Hynix.
-Related topics
-- Published26 November`,
-    bodyJa: `South Korea's 'divorce of the century' closes as court confirms $700m settlement
-- Published
-A bitter divorce battle involving the chairman of one of South Korea's largest firms has come to an end after the country's Supreme Court dismissed his appeal over the settlement with his former wife.
-Chey Tae-won, the chairman of the SK Group conglomerate, is set to pay 944bn won (£554m; $706m) to his former wife Roh Soh-yeong in one of the country's most expensive divorce cases.
-Dubbed by local media as "the divorce of the century", the nine-year legal saga over finances and corporate ownership has gripped South Korea.
-It comes more than a decade after Chey's marriage to Roh - the daughter of a former president - unravelled following the discovery that he had a child with another woman.
-When contacted by the BBC, SK Group said it did not have a statement on the result.
-It forwarded a statement from the chairman's lawyers, saying Chey "respects the Supreme Court's judgment and will faithfully fulfil his obligation to divide the marital assets in accordance with the final ruling".
-Chey will "devote his full efforts" to the company's competitiveness and "creating new engines of growth for the South Korean economy", the lawyers said.
-Chey's firm is one of South Korea's chaebols - large, family-controlled corporations that operate across many industries.
-The group runs SK Hynix, the semiconductor giant that supplies chips to Nvidia and which in July made a record-setting debut on the US stock market.
-Chey, who inherited the SK Group from his father, has an estimated net worth of more than $5bn, according to the Bloomberg Billionaires Index. A large portion of his wealth is tied to stakes in SK Inc, the conglomerate's holding firm.
-The Supreme Court on Thursday upheld a lower court ruling from July, which decided that Roh was entitled to a third of the pair's marital assets.
-The dispute, which dates back to 2017, concerns whether Chey's company shares were considered to be joint marital property. Roh and Chey were married in 1988.
-In an earlier part of the trial, Roh's legal team had successfully argued that Chey had received significant help from his ex-wife's father, Roh Tae-woo, who was South Korea's president from 1988 to 1993.
-The court determined that the former politician had given Chey 30bn Korean won from his slush fund in 1991, and told Chey to pay 1.38tn won to his ex-wife.
-But that verdict was overturned last year by the Supreme Court, which ruled that the slush funds were illegally obtained and could not be considered part of the couple's assets.
-Chey's lawyers previously said the chairman was "deeply sorry" for the concern that the proceedings had caused.
-Roh and Chey met while studying at the University of Chicago and have three children.
-SK Group began as a textile firm in 1953 but quickly grew across multiple industries like telecommunications and energy to become one of South Korea's biggest corporations.
-The group has gained prominence after the artificial intelligence (AI) boom boosted the business of its chip-making subsidiary, SK Hynix.
-Related topics
-- Published26 November`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-24T03:20:17+00:00",
-    category: "エネルギー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47d8/live/e3844df0-ff3e-11f1-80f6-8de9d6d309d6.jpg",
-    readTime: 8,
   },
 ];
 
