@@ -15,6 +15,168 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: "these-two-professors-say-the-unlikely-so-d4d06da3",
+    title: "These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries",
+    titleJa: "These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries",
+    summaryJa: "Vijay Govindarajan and Amos Winter, authors of ‘Global by Design,’ explain why products built for poor countries can disrupt rich ones",
+    bodyOriginal: `Vijay Govindarajan and Amos Winter, authors of ‘Global by Design,’ explain why products built for poor countries can disrupt rich ones`,
+    bodyJa: `Vijay Govindarajan and Amos Winter, authors of ‘Global by Design,’ explain why products built for poor countries can disrupt rich ones`,
+    source: "MarketWatch",
+    sourceUrl: "https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories",
+    publishedAt: "2026-12-26T12:35:00+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.mktw.net/im-43624261",
+    readTime: 2,
+  },
+  {
+    id: "boko-haram-kills-56-chad-soldiers-near-n-793e53fc",
+    title: "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+    titleJa: "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+    summaryJa: "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+    bodyOriginal: `Boko Haram kills 56 Chad soldiers near Niger border, army says
+- Published
+Boko Haram has killed 56 Chadian soldiers and injured more than 100 others in the militant group's latest cross-border attacks in the Lake Chad area, according to the country's army.
+More than 200 Boko Haram members were killed including four senior leaders, Chad's military spokesman Gen Chanane Issakha Acheikha said, adding that a further 79 had been injured.
+Chadian soldiers are frequently targeted by the Nigeria-based group in the Lake Chad region, a water source for millions in West Africa that borders Nigeria, Chad, Niger and Cameroon. Thursday's clash took place near Niger's border.
+France - of which Chad was once a colony - has condemned the attack and pledged solidarity with its people.
+"We mourn 56 martyrs who fell in the field of honour and 145 wounded, three of them seriously," Acheikha said.
+He wished a "speedy recovery to the wounded", who included the area commander.
+Acheikha's statement on state television came the day after the attack, which he said occurred on Thursday.
+An earlier statement reported the deadly attack without giving figures. It said the fighting lasted for five hours.
+For more than a decade, the Lake Chad region has become an stronghold for jihadist groups, including Boko Haram, and has played host to a resurgence of attacks recently.
+In May, Boko Haram fighters attacked a military base at Barka Tolorom. The Chadian army said 23 soldiers were killed and 26 others injured.
+Boko Haram and a breakaway faction, Islamic State West Africa Province (Iswap), have waged a long-running insurgency in Nigeria's north-east, with attacks also affecting other nations that border Lake Chad.
+The Multinational Joint Task Force (MNJTF), which includes troops from Nigeria, Chad and Cameroon, was established in 2015 to fight the armed groups operating there.
+Niger announced in March 2025 that it was withdrawing from the force. Its military-led government said it wanted to focus on protecting oil facilities and other security interests within its borders.
+African Union Commission chair Mahmoud Ali Youssouf condemned the latest attack and called for a stronger regional response and greater international support.
+"Terrorism strikes Chad once again," French President Emmanuel Macron said on Friday, as he condemned the attack. "[France] stands with the Chadian people."
+Diplomatic ties between the two countries had soured since Chad ended its military partnership with France in 2024, but recently saw some improvements after they revised their agreement.
+Earlier this month, French forces took part in miliary exercises in the West African nation.
+Related topics
+- Published28 November 2025`,
+    bodyJa: `Boko Haram kills 56 Chad soldiers near Niger border, army says
+- Published
+Boko Haram has killed 56 Chadian soldiers and injured more than 100 others in the militant group's latest cross-border attacks in the Lake Chad area, according to the country's army.
+More than 200 Boko Haram members were killed including four senior leaders, Chad's military spokesman Gen Chanane Issakha Acheikha said, adding that a further 79 had been injured.
+Chadian soldiers are frequently targeted by the Nigeria-based group in the Lake Chad region, a water source for millions in West Africa that borders Nigeria, Chad, Niger and Cameroon. Thursday's clash took place near Niger's border.
+France - of which Chad was once a colony - has condemned the attack and pledged solidarity with its people.
+"We mourn 56 martyrs who fell in the field of honour and 145 wounded, three of them seriously," Acheikha said.
+He wished a "speedy recovery to the wounded", who included the area commander.
+Acheikha's statement on state television came the day after the attack, which he said occurred on Thursday.
+An earlier statement reported the deadly attack without giving figures. It said the fighting lasted for five hours.
+For more than a decade, the Lake Chad region has become an stronghold for jihadist groups, including Boko Haram, and has played host to a resurgence of attacks recently.
+In May, Boko Haram fighters attacked a military base at Barka Tolorom. The Chadian army said 23 soldiers were killed and 26 others injured.
+Boko Haram and a breakaway faction, Islamic State West Africa Province (Iswap), have waged a long-running insurgency in Nigeria's north-east, with attacks also affecting other nations that border Lake Chad.
+The Multinational Joint Task Force (MNJTF), which includes troops from Nigeria, Chad and Cameroon, was established in 2015 to fight the armed groups operating there.
+Niger announced in March 2025 that it was withdrawing from the force. Its military-led government said it wanted to focus on protecting oil facilities and other security interests within its borders.
+African Union Commission chair Mahmoud Ali Youssouf condemned the latest attack and called for a stronger regional response and greater international support.
+"Terrorism strikes Chad once again," French President Emmanuel Macron said on Friday, as he condemned the attack. "[France] stands with the Chadian people."
+Diplomatic ties between the two countries had soured since Chad ended its military partnership with France in 2024, but recently saw some improvements after they revised their agreement.
+Earlier this month, French forces took part in miliary exercises in the West African nation.
+Related topics
+- Published28 November 2025`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-26T08:34:20+00:00",
+    category: "エネルギー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+    readTime: 7,
+  },
+  {
+    id: "an-ai-attack-on-a-central-bank-and-ubs-i-1b62f6e8",
+    title: "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+    titleJa: "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+    summaryJa: "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
+    bodyOriginal: `An artificial intelligence-powered cyberattack on a central bank and UBS moving to Miami are among the 10 potential surprise scenarios Swiss private bank Syz Group imagines for markets in 2027.
+The lender's annual rundown of "What if?" events that could shake financial markets next year ranges from the realistic to the fantastical.
+Topping the list with a medium probability is an AI-enabled cyberattack taking a major central bank's payments system offline for a full business day, forcing it to inject emergency liquidity into the financial system.
+"In 2026, financial regulators became increasingly vocal about the cybersecurity risks posed by artificial intelligence. ... In 2027, these warnings materialize," Charles-Henry Monchau, chief investment officer at Syz Group, wrote of the scenario.
+An alternative possibility involves a hack on Tether's minting and redemption systems, causing the stablecoin to lose its dollar peg and triggering forced sales of U.S. Treasury bills.
+Monchau said such an attack would expose the global financial system's increased vulnerability and its reliance on complex software and a "handful" of technology providers.
+Could weight-loss pills upend Big Food?
+Syz also sees a scenario whereby mass-market oral GLP-1 weight-loss drugs go fully mainstream, hitting demand for packaged foods and drinks. Snacks, sweets, sugary drinks and alcohol would take the biggest hit, with traditional food companies losing their defensive appeal.
+The medium-probability scenario would prompt a major European food and beverage company to break up, separating its snacks business from areas such as coffee, pet care and medical nutrition, Syz said. Pharmaceuticals, protein, fresh food and fitness emerge as the winners.
+Meanwhile, with Switzerland set to push through tough new capital rules for UBS' foreign subsidiaries, Monchau suggested the Swiss banking giant could shift its headquarters to Miami, Florida. The scenario — which has a low probability — also involves UBS buying a midsize U.S. bank.
+The Swiss lower house will debate the sweeping proposals in March.
+Humanoid robots and an AI hedge fund
+The tongue-in-cheek list also posits a humanoid robot costing less than a small car drawing more than 100,000 orders within months; Cannes Mayor David Lisnard winning the French presidency; a Chinese cancer drug breakthrough and bitcoin's creator being revealed as a retired Swiss engineer.
+In markets, Syz also imagines a sharp drop in U.S. inflation sparking a Treasury rally, as well as India becoming the world's best-performing major stock market, aided by falling oil prices and improving monetary conditions.
+"These are not forecasts, but potential macro-economic, geopolitical, technological or market events that are not anticipated by financial markets," Monchau wrote in the bank's blog Dec. 21.
+Syz also imagines a fund with no human portfolio manager topping the global hedge fund rankings.
+"The small issue is that at year-end, the agent requests 20% carried interest, payable in computing power, alongside a four-day working week for 'model maintenance.' It adds that it has received an offer from a competitor," Monchau said.
+"Behind the joke lie two serious questions: who owns the alpha generated by AI, and what happens to income tax revenues when highly paid professionals are replaced by software?"
+Syz's note follows Danish bank Saxo's annual "Outrageous Predictions" for 2027, published Dec. 1. That list included U.S. President Donald Trump's resignation, an S&P 500 bear market, China landing astronauts on the moon and starting work on a permanent base, and the Federal Bureau of Investigation using AI to predict crime.`,
+    bodyJa: `An artificial intelligence-powered cyberattack on a central bank and UBS moving to Miami are among the 10 potential surprise scenarios Swiss private bank Syz Group imagines for markets in 2027.
+The lender's annual rundown of "What if?" events that could shake financial markets next year ranges from the realistic to the fantastical.
+Topping the list with a medium probability is an AI-enabled cyberattack taking a major central bank's payments system offline for a full business day, forcing it to inject emergency liquidity into the financial system.
+"In 2026, financial regulators became increasingly vocal about the cybersecurity risks posed by artificial intelligence. ... In 2027, these warnings materialize," Charles-Henry Monchau, chief investment officer at Syz Group, wrote of the scenario.
+An alternative possibility involves a hack on Tether's minting and redemption systems, causing the stablecoin to lose its dollar peg and triggering forced sales of U.S. Treasury bills.
+Monchau said such an attack would expose the global financial system's increased vulnerability and its reliance on complex software and a "handful" of technology providers.
+Could weight-loss pills upend Big Food?
+Syz also sees a scenario whereby mass-market oral GLP-1 weight-loss drugs go fully mainstream, hitting demand for packaged foods and drinks. Snacks, sweets, sugary drinks and alcohol would take the biggest hit, with traditional food companies losing their defensive appeal.
+The medium-probability scenario would prompt a major European food and beverage company to break up, separating its snacks business from areas such as coffee, pet care and medical nutrition, Syz said. Pharmaceuticals, protein, fresh food and fitness emerge as the winners.
+Meanwhile, with Switzerland set to push through tough new capital rules for UBS' foreign subsidiaries, Monchau suggested the Swiss banking giant could shift its headquarters to Miami, Florida. The scenario — which has a low probability — also involves UBS buying a midsize U.S. bank.
+The Swiss lower house will debate the sweeping proposals in March.
+Humanoid robots and an AI hedge fund
+The tongue-in-cheek list also posits a humanoid robot costing less than a small car drawing more than 100,000 orders within months; Cannes Mayor David Lisnard winning the French presidency; a Chinese cancer drug breakthrough and bitcoin's creator being revealed as a retired Swiss engineer.
+In markets, Syz also imagines a sharp drop in U.S. inflation sparking a Treasury rally, as well as India becoming the world's best-performing major stock market, aided by falling oil prices and improving monetary conditions.
+"These are not forecasts, but potential macro-economic, geopolitical, technological or market events that are not anticipated by financial markets," Monchau wrote in the bank's blog Dec. 21.
+Syz also imagines a fund with no human portfolio manager topping the global hedge fund rankings.
+"The small issue is that at year-end, the agent requests 20% carried interest, payable in computing power, alongside a four-day working week for 'model maintenance.' It adds that it has received an offer from a competitor," Monchau said.
+"Behind the joke lie two serious questions: who owns the alpha generated by AI, and what happens to income tax revenues when highly paid professionals are replaced by software?"
+Syz's note follows Danish bank Saxo's annual "Outrageous Predictions" for 2027, published Dec. 1. That list included U.S. President Donald Trump's resignation, an S&P 500 bear market, China landing astronauts on the moon and starting work on a permanent base, and the Federal Bureau of Investigation using AI to predict crime.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+    publishedAt: "2026-12-26T06:00:01+00:00",
+    category: "エネルギー",
+    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
+    readTime: 9,
+  },
+  {
+    id: "japan-s-defence-minister-admits-failures-23c2329d",
+    title: "Japan's defence minister admits failures over soldier's death",
+    titleJa: "Japan's defence minister admits failures over soldier's death",
+    summaryJa: "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+    bodyOriginal: `Japan's defence minister admits failures over soldier's death
+- Published
+Japanese Defence Minister Shinjiro Koizumi has acknowledged failures including that he did not properly communicate with top officials about the death of a soldier during a "private training session".
+Five people have been arrested since the officer was allegedly beaten to death in the mountains of Matsumoto city in central Japan in September.
+Koizumi's comments on Friday came after an initial investigation into the death found the minister never approached officials about the case until it surfaced in the media earlier this month.
+On Wednesday, Japanese Prime Minister Sanae Takaichi criticised the minister for taking more than two months to inform her about the incident.
+Last week, police arrested a 35-year-old former Self-Defence Force member and four active-duty personnel on suspicion of beating the male soldier with whips and bamboo swords and shocking him with a stun gun over a four-day period from 19 to 22 September.
+Local media reported the alleged victim was a 25-year-old lieutenant who died on 24 September.
+Koizumi and defence officials have faced mounting criticism over why the incident was not publicly disclosed until the news broke on 8 December, the same day Takaichi was notified.
+At a news conference on Friday, Koizumi claimed "ultimate responsibility" for what happened in the defence ministry and Self-Defence Force, and pledged to reflect on the handling of the case to ensure such a thing would not happen again.
+He acknowledged the investigation found that he had not been proactive in seeking out information and noted that it found that the report he received on the incident did not include all of the important information.
+Koizumi said earlier in the week he was informed on 25 September that the soldier had died after taking part in a martial arts event.
+Koizumi said he did not know that the possible cause of death was physical assault until the newspaper Yomiuri reported it and that he ordered an investigation into the death after he met the alleged victim's family on 14 December.
+On Friday, Koizumi said investigations into the death would continue but countermeasures would also be implemented including that all Self-Defence Force deaths inside and outside official duties, excluding illness, be directly reported to him.
+Takaichi told reporters earlier on Friday that she expected "Koizumi to put all his efforts into resolving the case and come up with preventive measures as a person in charge".
+The case has attracted significant attention in Japan and opposition lawmakers have condemned the handling of the situation, with some demanding Koizumi's resignation.`,
+    bodyJa: `Japan's defence minister admits failures over soldier's death
+- Published
+Japanese Defence Minister Shinjiro Koizumi has acknowledged failures including that he did not properly communicate with top officials about the death of a soldier during a "private training session".
+Five people have been arrested since the officer was allegedly beaten to death in the mountains of Matsumoto city in central Japan in September.
+Koizumi's comments on Friday came after an initial investigation into the death found the minister never approached officials about the case until it surfaced in the media earlier this month.
+On Wednesday, Japanese Prime Minister Sanae Takaichi criticised the minister for taking more than two months to inform her about the incident.
+Last week, police arrested a 35-year-old former Self-Defence Force member and four active-duty personnel on suspicion of beating the male soldier with whips and bamboo swords and shocking him with a stun gun over a four-day period from 19 to 22 September.
+Local media reported the alleged victim was a 25-year-old lieutenant who died on 24 September.
+Koizumi and defence officials have faced mounting criticism over why the incident was not publicly disclosed until the news broke on 8 December, the same day Takaichi was notified.
+At a news conference on Friday, Koizumi claimed "ultimate responsibility" for what happened in the defence ministry and Self-Defence Force, and pledged to reflect on the handling of the case to ensure such a thing would not happen again.
+He acknowledged the investigation found that he had not been proactive in seeking out information and noted that it found that the report he received on the incident did not include all of the important information.
+Koizumi said earlier in the week he was informed on 25 September that the soldier had died after taking part in a martial arts event.
+Koizumi said he did not know that the possible cause of death was physical assault until the newspaper Yomiuri reported it and that he ordered an investigation into the death after he met the alleged victim's family on 14 December.
+On Friday, Koizumi said investigations into the death would continue but countermeasures would also be implemented including that all Self-Defence Force deaths inside and outside official duties, excluding illness, be directly reported to him.
+Takaichi told reporters earlier on Friday that she expected "Koizumi to put all his efforts into resolving the case and come up with preventive measures as a person in charge".
+The case has attracted significant attention in Japan and opposition lawmakers have condemned the handling of the situation, with some demanding Koizumi's resignation.`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-26T05:10:00+00:00",
+    category: "貿易",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5af8/live/7bf06a30-010e-11f2-854d-b36a61839c45.jpg",
+    readTime: 7,
+  },
+  {
     id: "christmas-truce-between-russia-and-ukrai-ebaf11b5",
     title: "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
     titleJa: "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
@@ -129,6 +291,56 @@ Related topics
     category: "貿易",
     imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
     readTime: 7,
+  },
+  {
+    id: "bruce-willis-wife-calls-for-us-dementia-3825d5ec",
+    title: "Bruce Willis' wife calls for US dementia registry",
+    titleJa: "Bruce Willis' wife calls for US dementia registry",
+    summaryJa: "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
+    bodyOriginal: `Bruce Willis' wife calls for US dementia registry
+- Published
+The wife of actor Bruce Willis is urging US lawmakers to establish a national dementia registry to better track cases, which she argues would improve research into the disease.
+The Sixth Sense and Die Hard star, 71, was diagnosed with frontotemporal dementia (FTD) more than three years ago.
+The disease involves a progressive loss of nerve cells in the brain's frontal and temporal lobes, leading to changes in personality, behaviour and language skills.
+Emma Heming Willis wrote in an op-ed, external this week that her husband could no longer say "Yippee-ki-yay" - his famous Die Hard line - and an FTD registry would "give researchers a real population to study and drug companies a real reason to invest".
+"It would transform FTD from a largely hidden disease into a measurable public health concern," she wrote in USA TODAY.
+In her essay, Heming Willis said that FTD is the most common type of dementia for people younger than 60 years old, hitting them "in the prime of life, while people are building careers and raising young children".
+The disease affects around 50,000 to 60,000 people in the US, according to the Association for Frontotemporal Degeneration, though estimates vary.
+Heming Willis noted that other neurodegenerative diseases like amyotrophic lateral sclerosis (ALS), multiple sclerosis and Parkinson's disease all have national registries within the US Centers for Disease Control and Prevention.
+She said a lack of reliable data about FTD "has a real cost".
+"Drug companies invest research and development money based on how large and identifiable a patient population looks on paper," she said.
+"If nobody can say how many Americans have FTD, companies have little incentive to fund research and clinical trials."
+Some states - including New York and California - have adopted their own registries for the illness, Heming Willis said. She called on Congress to make a national equivalent to count FTD diagnoses.
+Heming Willis has spoken about the struggles of seeing Willis deteriorate, saying last year that he was in great health, but his brain is "failing him".
+In her essay this week, she said "there is an obvious and painful irony in this disease stymying a man whose lines are part of film history".
+"Bruce can no longer say the line that made him globally famous, and the disease that took it from him is, on paper, mostly invisible," she said, adding: "Congress can change that."
+- Published26 August 2025
+- Published17 February 2023`,
+    bodyJa: `Bruce Willis' wife calls for US dementia registry
+- Published
+The wife of actor Bruce Willis is urging US lawmakers to establish a national dementia registry to better track cases, which she argues would improve research into the disease.
+The Sixth Sense and Die Hard star, 71, was diagnosed with frontotemporal dementia (FTD) more than three years ago.
+The disease involves a progressive loss of nerve cells in the brain's frontal and temporal lobes, leading to changes in personality, behaviour and language skills.
+Emma Heming Willis wrote in an op-ed, external this week that her husband could no longer say "Yippee-ki-yay" - his famous Die Hard line - and an FTD registry would "give researchers a real population to study and drug companies a real reason to invest".
+"It would transform FTD from a largely hidden disease into a measurable public health concern," she wrote in USA TODAY.
+In her essay, Heming Willis said that FTD is the most common type of dementia for people younger than 60 years old, hitting them "in the prime of life, while people are building careers and raising young children".
+The disease affects around 50,000 to 60,000 people in the US, according to the Association for Frontotemporal Degeneration, though estimates vary.
+Heming Willis noted that other neurodegenerative diseases like amyotrophic lateral sclerosis (ALS), multiple sclerosis and Parkinson's disease all have national registries within the US Centers for Disease Control and Prevention.
+She said a lack of reliable data about FTD "has a real cost".
+"Drug companies invest research and development money based on how large and identifiable a patient population looks on paper," she said.
+"If nobody can say how many Americans have FTD, companies have little incentive to fund research and clinical trials."
+Some states - including New York and California - have adopted their own registries for the illness, Heming Willis said. She called on Congress to make a national equivalent to count FTD diagnoses.
+Heming Willis has spoken about the struggles of seeing Willis deteriorate, saying last year that he was in great health, but his brain is "failing him".
+In her essay this week, she said "there is an obvious and painful irony in this disease stymying a man whose lines are part of film history".
+"Bruce can no longer say the line that made him globally famous, and the disease that took it from him is, on paper, mostly invisible," she said, adding: "Congress can change that."
+- Published26 August 2025
+- Published17 February 2023`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-25T21:01:04+00:00",
+    category: "貿易",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a83c/live/a7b6c5c0-009f-11f2-b1cc-e7b97d2bcccc.jpg",
+    readTime: 6,
   },
   {
     id: "this-keeps-me-awake-at-night-could-rogu-5f6db799",
@@ -642,6 +854,78 @@ Athena Peppes, a London-based economist, futurist and author, believes employers
     publishedAt: "2026-12-25T01:00:01+00:00",
     category: "テクノロジー",
     imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "as-bangladesh-s-ousted-leader-says-she-l-da60750c",
+    title: "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+    titleJa: "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+    summaryJa: "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+    bodyOriginal: `As Bangladesh's ousted leader says she'll return any minute, people fear violence
+- Published
+Bangladesh's former Prime Minister Sheikh Hasina caused a "lot of suffering", says Nasima Khatun, a 25-year-old in the capital Dhaka.
+"I don't think it would be right for her to return at this time."
+Hasina fled to India two years ago after ordering a crackdown on an anti-government uprising, during which up to 1,400 people were killed, mostly by security forces, according to a UN estimate.
+Now she insists she will return to her home country between 25-27 December, in spite of being found guilty of crimes against humanity by a Bangladeshi tribunal and sentenced to death.
+Authorities have promised to arrest her on arrival.
+The 79-year-old is a deeply divisive figure and widespread unrest is expected if she returns. Loyal supporters are rooting for her safe arrival, while opponents have called for her execution.
+"Why does she want to return? Is it for the people or for power?" asks 40-year-old Dhaka-based businessman Mehraj Bappy.
+He says coming back now is the wrong thing to do if she's doing it for the "sake of the people".
+"She should take more time before coming back," he says, noting the prospect of her return is already causing problems.
+In recent weeks, Hasina supporters have taken to the streets to demand her safe return.
+At least nine people were killed in clashes between her supporters and security forces last week in Gopalganj and Madharipur, strongholds of her party the Awami League. The BBC has seen evidence that security forces opened fire on Hasina supporters.
+There are fears Hasina's arrival could ignite confrontation between her supporters and their political rivals, who want to see her punished for her 2024 crackdown.
+"I would like to ask Sheikh Hasina: Why did you leave? If you loved the country so much, could the situation not have been resolved in some other way without leaving?" asks Bappy.
+Fariha Rahman, a 34-year-old businesswoman, is adamant Hasina should return.
+"We should forget all past mistakes and differences between the two parties and work together to move Bangladesh forward," she says.
+But she urges the Bangladeshi government to make sure violence doesn't erupt if she does. "If the government provides all-round cooperation and support, there should be no risk of violence."
+Cobbler Sushil Chandra Das, 66, would also welcome her and her party's return to power. "Let her govern," he says. "Let them come back to politics. They need to have a place in parliament; otherwise, mistakes cannot be corrected."
+While 20-year-old student Tasnim Khanam wants to give Hasina a second chance as well, citing her "[contribution] to Bangladesh's development", she notes the fragility of the country's political situation and suggests this isn't the right time.
+She would also like Hasina to express "regret for what she has done".
+During Hasina's time in office, Bangladesh made significant economic strides, with millions estimated to have been lifted out of poverty. But she also grew increasingly autocratic, suppressing dissent and jailing rivals. She was accused of numerous politically motivated arrests and extrajudicial killings - charges she denied.
+The Bangladeshi government is now struggling with mounting domestic pressures from rising global energy prices as well as a stagnating economy, cyber-attacks on banks and the escalating cost of living.
+Hasina's return would add another layer of political instability.
+One way to avoid further tensions, analysts point out, is to reach a deal over how Hasina can return home and what to do about the Awami League ban.
+Mohammad Khairul Bashar Rumel, 45, implies lifting it and appointing a new leader could be the solution, rather than Hasina returning - especially given how much instability that could cause.
+Business owner Zakir Sheikh, 37, believes that the most important thing is how the country is governed.
+"As an ordinary citizen, I want everything to remain peaceful and everyone to stay safe. I want the country to be run smoothly, without any unrest or violence. We don't want any more clashes, bloodshed or killings.
+"We want Bangladesh to be governed properly so that poor people like us can afford to buy food and meet our daily needs."
+- Published2 days ago`,
+    bodyJa: `As Bangladesh's ousted leader says she'll return any minute, people fear violence
+- Published
+Bangladesh's former Prime Minister Sheikh Hasina caused a "lot of suffering", says Nasima Khatun, a 25-year-old in the capital Dhaka.
+"I don't think it would be right for her to return at this time."
+Hasina fled to India two years ago after ordering a crackdown on an anti-government uprising, during which up to 1,400 people were killed, mostly by security forces, according to a UN estimate.
+Now she insists she will return to her home country between 25-27 December, in spite of being found guilty of crimes against humanity by a Bangladeshi tribunal and sentenced to death.
+Authorities have promised to arrest her on arrival.
+The 79-year-old is a deeply divisive figure and widespread unrest is expected if she returns. Loyal supporters are rooting for her safe arrival, while opponents have called for her execution.
+"Why does she want to return? Is it for the people or for power?" asks 40-year-old Dhaka-based businessman Mehraj Bappy.
+He says coming back now is the wrong thing to do if she's doing it for the "sake of the people".
+"She should take more time before coming back," he says, noting the prospect of her return is already causing problems.
+In recent weeks, Hasina supporters have taken to the streets to demand her safe return.
+At least nine people were killed in clashes between her supporters and security forces last week in Gopalganj and Madharipur, strongholds of her party the Awami League. The BBC has seen evidence that security forces opened fire on Hasina supporters.
+There are fears Hasina's arrival could ignite confrontation between her supporters and their political rivals, who want to see her punished for her 2024 crackdown.
+"I would like to ask Sheikh Hasina: Why did you leave? If you loved the country so much, could the situation not have been resolved in some other way without leaving?" asks Bappy.
+Fariha Rahman, a 34-year-old businesswoman, is adamant Hasina should return.
+"We should forget all past mistakes and differences between the two parties and work together to move Bangladesh forward," she says.
+But she urges the Bangladeshi government to make sure violence doesn't erupt if she does. "If the government provides all-round cooperation and support, there should be no risk of violence."
+Cobbler Sushil Chandra Das, 66, would also welcome her and her party's return to power. "Let her govern," he says. "Let them come back to politics. They need to have a place in parliament; otherwise, mistakes cannot be corrected."
+While 20-year-old student Tasnim Khanam wants to give Hasina a second chance as well, citing her "[contribution] to Bangladesh's development", she notes the fragility of the country's political situation and suggests this isn't the right time.
+She would also like Hasina to express "regret for what she has done".
+During Hasina's time in office, Bangladesh made significant economic strides, with millions estimated to have been lifted out of poverty. But she also grew increasingly autocratic, suppressing dissent and jailing rivals. She was accused of numerous politically motivated arrests and extrajudicial killings - charges she denied.
+The Bangladeshi government is now struggling with mounting domestic pressures from rising global energy prices as well as a stagnating economy, cyber-attacks on banks and the escalating cost of living.
+Hasina's return would add another layer of political instability.
+One way to avoid further tensions, analysts point out, is to reach a deal over how Hasina can return home and what to do about the Awami League ban.
+Mohammad Khairul Bashar Rumel, 45, implies lifting it and appointing a new leader could be the solution, rather than Hasina returning - especially given how much instability that could cause.
+Business owner Zakir Sheikh, 37, believes that the most important thing is how the country is governed.
+"As an ordinary citizen, I want everything to remain peaceful and everyone to stay safe. I want the country to be run smoothly, without any unrest or violence. We don't want any more clashes, bloodshed or killings.
+"We want Bangladesh to be governed properly so that poor people like us can afford to buy food and meet our daily needs."
+- Published2 days ago`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-25T00:22:28+00:00",
+    category: "エネルギー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f34/live/43824a60-ffe2-11f1-857b-116d6e26972c.png",
     readTime: 10,
   },
   {
@@ -1825,192 +2109,6 @@ Related topics
     category: "エネルギー",
     imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47d8/live/e3844df0-ff3e-11f1-80f6-8de9d6d309d6.jpg",
     readTime: 8,
-  },
-  {
-    id: "ai-is-getting-smarter-than-people-sam-al-237575d8",
-    title: "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
-    titleJa: "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
-    summaryJa: "As a new Congress prepares to take over, the OpenAI CEO outlined his vision for a federal agency that “will have to place limits on how smart AI can be relative to people.”",
-    bodyOriginal: `As a new Congress prepares to take over, the OpenAI CEO outlined his vision for a federal agency that “will have to place limits on how smart AI can be relative to people.”`,
-    bodyJa: `As a new Congress prepares to take over, the OpenAI CEO outlined his vision for a federal agency that “will have to place limits on how smart AI can be relative to people.”`,
-    source: "MarketWatch",
-    sourceUrl: "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
-    publishedAt: "2026-12-24T02:52:00+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.mktw.net/im-79369983",
-    readTime: 2,
-  },
-  {
-    id: "i-m-no-warren-buffett-i-just-sold-a-pro-4cea01d5",
-    title: "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-    titleJa: "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-    summaryJa: "“I have no other income beyond Social Security, which I started receiving at 62.”",
-    bodyOriginal: `“I have no other income beyond Social Security, which I started receiving at 62.”`,
-    bodyJa: `“I have no other income beyond Social Security, which I started receiving at 62.”`,
-    source: "MarketWatch",
-    sourceUrl: "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-    publishedAt: "2026-12-24T00:45:00+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.mktw.net/im-81259084",
-    readTime: 2,
-  },
-  {
-    id: "tom-lee-defends-188-million-bitmine-pay-6f5f5b09",
-    title: "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-    titleJa: "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-    summaryJa: "Tom Lee defended his $188 million compensation package from Bitmine Immersion Technologies, one of the biggest corporate buyers of ether, where he is chairman, saying in a CNBC interview that the award is performance-based and tied to ambitious five-year targets.",
-    bodyOriginal: `Tom Lee defended his $188 million compensation package from Bitmine Immersion Technologies, one of the biggest corporate buyers of ether, where he is chairman, saying in a CNBC interview that the award is performance-based and tied to ambitious five-year targets.
-The payout, disclosed in an SEC filing on Tuesday, has drawn scrutiny as Bitmine shares have tumbled about 51% this year. The company also is facing roughly $11 billion in unrealized losses on its ether holdings, according to estimates based on the company's disclosed holdings and acquisition costs. Lee's package includes $33 million in cash and $155 million in stock.
-"I understand why everybody is frustrated owning Bitmine stock and in being invested in Ethereum," Lee, who is also co-founder and head of research at Fundstrat, told CNBC's "Closing Bell" Wednesday.
-"The board designed that package, it's not something I created," he continued. "It is 75% incentive-based, paid over five years. A lot of necessary things have to happen, including revenue targets. … This is very much based on a future."
-Lee said the compensation package is contingent on meeting specific performance targets, including generating at least $200 million in annual revenue initially and reaching $500 million by the fifth year. The stock also needs to rise above $125 to unlock certain awards and Lee emphasized he would receive nothing if the milestones aren't met.
-The stock closed at $13.20 on Wednesday.
-Bitmine's business is focused on accumulating and staking ether while investing in blockchain infrastructure and related businesses. Lee, a high-profile market strategist known for his prescient bitcoin price forecasts and stock predictions, was appointed chairman of the board about a year and a half ago amid a wave of public companies rushing to reinvent themselves as crypto treasury firms — copying the corporate accumulation strategy pioneered by Strategy's Michael Saylor, at the height of the digital asset boom.
-The price of ether has also struggled this year amid what has become the longest crypto bear market on record, with economic uncertainty, concerns about quantum computing and waning investor appetite weighing on the broader market.
-Despite the industry-wide shift away from speculative trading and toward using blockchain for financial services infrastructure — a trend that should greatly benefit the token given Ethereum's central role in powering tokenization, decentralized finance and other blockchain applications — the price of ether is down 48% this year.
-"Sometimes price doesn't follow fundamentals," Lee said, adding that he is seeing growing institutional adoption, rising network activity and increasing value locked in Ethereum.
-"Ethereum's price is trailing what would have been visible benchmarks," he added, "but we can say it's been a crypto bear market, and part of it's tied to a Fed that's been hawkish."
-Earlier this week, Bitmine reported it hit its "Alchemy of 5%" target, holding 6,115,953 ETH, or about 5% of ether supply.`,
-    bodyJa: `Tom Lee defended his $188 million compensation package from Bitmine Immersion Technologies, one of the biggest corporate buyers of ether, where he is chairman, saying in a CNBC interview that the award is performance-based and tied to ambitious five-year targets.
-The payout, disclosed in an SEC filing on Tuesday, has drawn scrutiny as Bitmine shares have tumbled about 51% this year. The company also is facing roughly $11 billion in unrealized losses on its ether holdings, according to estimates based on the company's disclosed holdings and acquisition costs. Lee's package includes $33 million in cash and $155 million in stock.
-"I understand why everybody is frustrated owning Bitmine stock and in being invested in Ethereum," Lee, who is also co-founder and head of research at Fundstrat, told CNBC's "Closing Bell" Wednesday.
-"The board designed that package, it's not something I created," he continued. "It is 75% incentive-based, paid over five years. A lot of necessary things have to happen, including revenue targets. … This is very much based on a future."
-Lee said the compensation package is contingent on meeting specific performance targets, including generating at least $200 million in annual revenue initially and reaching $500 million by the fifth year. The stock also needs to rise above $125 to unlock certain awards and Lee emphasized he would receive nothing if the milestones aren't met.
-The stock closed at $13.20 on Wednesday.
-Bitmine's business is focused on accumulating and staking ether while investing in blockchain infrastructure and related businesses. Lee, a high-profile market strategist known for his prescient bitcoin price forecasts and stock predictions, was appointed chairman of the board about a year and a half ago amid a wave of public companies rushing to reinvent themselves as crypto treasury firms — copying the corporate accumulation strategy pioneered by Strategy's Michael Saylor, at the height of the digital asset boom.
-The price of ether has also struggled this year amid what has become the longest crypto bear market on record, with economic uncertainty, concerns about quantum computing and waning investor appetite weighing on the broader market.
-Despite the industry-wide shift away from speculative trading and toward using blockchain for financial services infrastructure — a trend that should greatly benefit the token given Ethereum's central role in powering tokenization, decentralized finance and other blockchain applications — the price of ether is down 48% this year.
-"Sometimes price doesn't follow fundamentals," Lee said, adding that he is seeing growing institutional adoption, rising network activity and increasing value locked in Ethereum.
-"Ethereum's price is trailing what would have been visible benchmarks," he added, "but we can say it's been a crypto bear market, and part of it's tied to a Fed that's been hawkish."
-Earlier this week, Bitmine reported it hit its "Alchemy of 5%" target, holding 6,115,953 ETH, or about 5% of ether supply.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
-    publishedAt: "2026-12-24T00:40:47+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
-    readTime: 8,
-  },
-  {
-    id: "musk-s-spacex-says-it-restricted-starlin-f8ad7276",
-    title: "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-    titleJa: "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-    summaryJa: "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-    bodyOriginal: `Musk's SpaceX says it restricted Starlink in Ukraine over drone use
-- Published
-Elon Musk's SpaceX has confirmed it imposed speed limits on its internet satellite service Starlink in Ukraine in October, saying the country had violated the terms of its contract with the US government.
-The restrictions remain in place in Ukrainian territories occupied by Russia, according to SpaceX and Ukraine.
-In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity during its war with Russia.
-SpaceX said the US Air Force had confirmed that imposing caps on the speed of the service in Ukraine was "consistent with our contractual obligations," a claim the BBC has asked the US Department of Defense to confirm.
-Russia launched its full-scale invasion of Ukraine in February 2022.
-Starlink has become a vital tool for Ukraine's defense. It uses the SpaceX technology for internet access that allows it to fight Russia's jet-powered drones.
-The Chargé d'Affaires at the Ukrainian Embassy in Washington, Denys Sienik, told the BBC that its understanding had been that "the use case involving low-speed aerial platforms" was permitted under its contract. Prior to the speed restrictions, it had received no communications suggesting the systems were being misused.
-Ukraine said it has asked SpaceX and the US military for clarity on the issue.
-"While it is for the US Air Force Programme Office to assess and comment on compliance with the contract between the US Air Force and SpaceX, Ukraine has approached both parties on multiple occasions with a proposal to discuss the matter and seek clarification," Sienik said.
-"The Ukrainian side has also expressed its readiness to engage in immediate consultations should any contractual or technical adjustments be necessary."
-The Department of Defense did not respond to BBC inquiries asking for verification of SpaceX's claim that the throttling of Starlink speeds in Ukraine had been in line with contractual obligations.
-SpaceX said it stopped limiting Ukraine's Starlink usage after it became clear that some of the drone activity was aimed at protecting territory that remains under Ukrainian control.
-It continues to impose a limit in Russian-controlled parts of Ukraine to try and "prevent the use of the Starlink network for offensive drone operations," the company added.
-Sienik said that Russia's occupation does not alter the legal status of those territories as part of Ukraine.
-"Unfortunately, the introduction of these restrictions coincided with a significant escalation of Russian aerial attacks against Ukraine," Sienik said. He cited United Nations data showing more than 14,000 civilian casualties were recorded between June and November 2026 - a 76 percent increase compared with the same period last year.
-The company's briefing on Wednesday comes as Musk and SpaceX prepare for more scrutiny from Congress which will soon be controlled by Democrats.
-In October, after Ukrainian President Volodymyr Zelensky said the unexpected throttling of service hindered operations for days, Democrat Senator Richard Blumenthal responded by launching an inquiry into the US government's dependence on SpaceX.
-SpaceX said on Wednesday that it "has fully briefed members of Congress in both chambers and relevant Committees on a bipartisan basis on this matter."
-And last week, Musk was pictured socialising with Russian Foreign Minister Sergey Lavrov at the G20, hosted by the US at President Donald Trump's Doral resort.
-In October, Musk said he restricted Ukraine's access to Starlink on grounds it violated the company's terms of service, which bans its use for military activity.
-Trump then said he told the Tesla and X owner to "put it back", after repeatedly denying that he had instructed Musk to limit the service.
-SpaceX maintains that "no corporation in the world has done more to support Ukraine."
-Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.`,
-    bodyJa: `Musk's SpaceX says it restricted Starlink in Ukraine over drone use
-- Published
-Elon Musk's SpaceX has confirmed it imposed speed limits on its internet satellite service Starlink in Ukraine in October, saying the country had violated the terms of its contract with the US government.
-The restrictions remain in place in Ukrainian territories occupied by Russia, according to SpaceX and Ukraine.
-In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity during its war with Russia.
-SpaceX said the US Air Force had confirmed that imposing caps on the speed of the service in Ukraine was "consistent with our contractual obligations," a claim the BBC has asked the US Department of Defense to confirm.
-Russia launched its full-scale invasion of Ukraine in February 2022.
-Starlink has become a vital tool for Ukraine's defense. It uses the SpaceX technology for internet access that allows it to fight Russia's jet-powered drones.
-The Chargé d'Affaires at the Ukrainian Embassy in Washington, Denys Sienik, told the BBC that its understanding had been that "the use case involving low-speed aerial platforms" was permitted under its contract. Prior to the speed restrictions, it had received no communications suggesting the systems were being misused.
-Ukraine said it has asked SpaceX and the US military for clarity on the issue.
-"While it is for the US Air Force Programme Office to assess and comment on compliance with the contract between the US Air Force and SpaceX, Ukraine has approached both parties on multiple occasions with a proposal to discuss the matter and seek clarification," Sienik said.
-"The Ukrainian side has also expressed its readiness to engage in immediate consultations should any contractual or technical adjustments be necessary."
-The Department of Defense did not respond to BBC inquiries asking for verification of SpaceX's claim that the throttling of Starlink speeds in Ukraine had been in line with contractual obligations.
-SpaceX said it stopped limiting Ukraine's Starlink usage after it became clear that some of the drone activity was aimed at protecting territory that remains under Ukrainian control.
-It continues to impose a limit in Russian-controlled parts of Ukraine to try and "prevent the use of the Starlink network for offensive drone operations," the company added.
-Sienik said that Russia's occupation does not alter the legal status of those territories as part of Ukraine.
-"Unfortunately, the introduction of these restrictions coincided with a significant escalation of Russian aerial attacks against Ukraine," Sienik said. He cited United Nations data showing more than 14,000 civilian casualties were recorded between June and November 2026 - a 76 percent increase compared with the same period last year.
-The company's briefing on Wednesday comes as Musk and SpaceX prepare for more scrutiny from Congress which will soon be controlled by Democrats.
-In October, after Ukrainian President Volodymyr Zelensky said the unexpected throttling of service hindered operations for days, Democrat Senator Richard Blumenthal responded by launching an inquiry into the US government's dependence on SpaceX.
-SpaceX said on Wednesday that it "has fully briefed members of Congress in both chambers and relevant Committees on a bipartisan basis on this matter."
-And last week, Musk was pictured socialising with Russian Foreign Minister Sergey Lavrov at the G20, hosted by the US at President Donald Trump's Doral resort.
-In October, Musk said he restricted Ukraine's access to Starlink on grounds it violated the company's terms of service, which bans its use for military activity.
-Trump then said he told the Tesla and X owner to "put it back", after repeatedly denying that he had instructed Musk to limit the service.
-SpaceX maintains that "no corporation in the world has done more to support Ukraine."
-Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-23T23:54:02+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
-    readTime: 10,
-  },
-  {
-    id: "stake-in-golden-state-warriors-parent-co-1e8dbbeb",
-    title: "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-    titleJa: "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-    summaryJa: "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
-    bodyOriginal: `A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million, according to two people familiar with the transaction but not authorized to speak on the matter because it is private. The sale puts the valuation of the Golden State Group, which has around $1 billion of debt, at roughly $11 billion.
-The sale is expected to be completed during the next month or so, according to these people, and CNBC could not determine the identities of the seller or buyers of the stake. The roughly $11 billion valuation, according to one of the people with knowledge of the deal, appears to be a steep discount, which suggests that it's a potential control stake valuation. The Golden State Group also owns the Chase Center, the arena in which the Warriors and the Valkyries play.
-It is not unusual for limited partner stakes under 10% where an incoming owner does not have a path to control to sell at discounts of 20% or more. In August, CNBC valued the Warriors at $13 billion, tops in the NBA, and in May CNBC valued the Valkyries at $1 billion, the most in the WNBA.
-The valuation of the Golden State Group limited partner sale appears relatively modest when contrasted with the $10.5 billion NBA expansion fee being paid for the new Las Vegas team by Nancy Walton Laurie and her husband, Bill Laurie. The Vegas owners will also have to come up with another couple of billion dollars for a new arena, meaning an overall capital commitment of around $13 billion. The Vegas team is expected to begin playing in the 2029-30 season.
-The Los Angeles Lakers, who, unlike the Golden State Group, do not own their arena and therefore generate much less revenue than the Warriors, are in the process of being sold for $12.5 billion.
-The Warriors did not respond to a CNBC email inquiring about the limited partner sale.`,
-    bodyJa: `A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million, according to two people familiar with the transaction but not authorized to speak on the matter because it is private. The sale puts the valuation of the Golden State Group, which has around $1 billion of debt, at roughly $11 billion.
-The sale is expected to be completed during the next month or so, according to these people, and CNBC could not determine the identities of the seller or buyers of the stake. The roughly $11 billion valuation, according to one of the people with knowledge of the deal, appears to be a steep discount, which suggests that it's a potential control stake valuation. The Golden State Group also owns the Chase Center, the arena in which the Warriors and the Valkyries play.
-It is not unusual for limited partner stakes under 10% where an incoming owner does not have a path to control to sell at discounts of 20% or more. In August, CNBC valued the Warriors at $13 billion, tops in the NBA, and in May CNBC valued the Valkyries at $1 billion, the most in the WNBA.
-The valuation of the Golden State Group limited partner sale appears relatively modest when contrasted with the $10.5 billion NBA expansion fee being paid for the new Las Vegas team by Nancy Walton Laurie and her husband, Bill Laurie. The Vegas owners will also have to come up with another couple of billion dollars for a new arena, meaning an overall capital commitment of around $13 billion. The Vegas team is expected to begin playing in the 2029-30 season.
-The Los Angeles Lakers, who, unlike the Golden State Group, do not own their arena and therefore generate much less revenue than the Warriors, are in the process of being sold for $12.5 billion.
-The Warriors did not respond to a CNBC email inquiring about the limited partner sale.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
-    publishedAt: "2026-12-23T22:31:49+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 5,
-  },
-  {
-    id: "trump-signs-farm-bill-into-law-shoring-u-cc8c6d40",
-    title: "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-    titleJa: "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-    summaryJa: "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
-    bodyOriginal: `President Donald Trump signed the farm bill into law on Wednesday, finalizing key agriculture legislation that would delay food assistance cuts and bolster support for certain farmers.
-The bill, which both the House and Senate passed with broad, bipartisan support earlier in December, is projected to cost $1.4 trillion over 10 years, according to the Congressional Research Service, and is the first new farm bill since 2018. The legislation will strengthen financial protections for farmers, including crop insurance programs, expand the use of ethanol in gasoline in a boost for corn growers and extend mental health care to rural communities.
-The bill signing gives Trump and congressional leaders of both parties a win to close out 2026 before Democrats take over control of Congress in January. They succeeded in reaching a bipartisan agreement on the agriculture package while failing to do so on a defense policy bill. And Trump has signaled he is unsure whether he will sign an export control package into law amid tech industry opposition to the measure aimed at restricting artificial intelligence chip exports to adversaries.
-The farm bill also requires labeling of imported beef to reflect which country it came from in a win that some U.S. beef producers had pushed for.
-And delays by two years a provision of the 2025 tax cuts and spending measure known as the One Big Beautiful Bill that would have forced some states to share the costs of Supplemental Nutrition Assistance Program benefits with the federal government, a shift some states said would result in less assistance to people in need.
-Including the SNAP provision was criticized by some Republicans but was viewed as a win for Democrats, who ultimately supported the bill in large numbers.
-"In a cruel and un-American act, the Trump administration and the GOP ripped food assistance away from millions of Americans – including more than 2 million children – to fund tax breaks for billionaires," Senate Minority Leader Chuck Schumer, D-N.Y., said after the Senate passed the measure on Friday. "But Democrats fought for months to ensure that kids, seniors, veterans and working families would not go hungry."
-Trump also signed an executive order requiring states to repay food assistance benefits improperly issued due to negligence or fraud. It would also direct the USDA to expand its quality control sampling in states with high error rates.
-"This major step, in combination with signing the Farm Bill this afternoon, proves that nothing will stop President Trump from fighting to guarantee Americans, not criminal fraudsters, can continue to enjoy the most abundant and affordable food supply in the world," White House spokesperson Allison Schuster said in an emailed statement announcing the order.
-The farm bill is a sprawling package that authorizes agricultural support programs and SNAP, which was formerly known as food stamps. Congress typically reauthorizes the farm bill every five years. The last farm bill lapsed in 2023, but Congress passed a series of one-year extensions to keep key agricultural programs operating.
-Trump signed the farm bill at Mar-a-Lago. He's been vocal in his support of the legislation.
-"Great news for our Farmers!" he posted to Truth Social on Friday after the Senate vote. "A strong Bipartisan Victory — Hopefully the first of many I look forward to signing into Law. Congratulations to Republicans and Democrats alike!"`,
-    bodyJa: `President Donald Trump signed the farm bill into law on Wednesday, finalizing key agriculture legislation that would delay food assistance cuts and bolster support for certain farmers.
-The bill, which both the House and Senate passed with broad, bipartisan support earlier in December, is projected to cost $1.4 trillion over 10 years, according to the Congressional Research Service, and is the first new farm bill since 2018. The legislation will strengthen financial protections for farmers, including crop insurance programs, expand the use of ethanol in gasoline in a boost for corn growers and extend mental health care to rural communities.
-The bill signing gives Trump and congressional leaders of both parties a win to close out 2026 before Democrats take over control of Congress in January. They succeeded in reaching a bipartisan agreement on the agriculture package while failing to do so on a defense policy bill. And Trump has signaled he is unsure whether he will sign an export control package into law amid tech industry opposition to the measure aimed at restricting artificial intelligence chip exports to adversaries.
-The farm bill also requires labeling of imported beef to reflect which country it came from in a win that some U.S. beef producers had pushed for.
-And delays by two years a provision of the 2025 tax cuts and spending measure known as the One Big Beautiful Bill that would have forced some states to share the costs of Supplemental Nutrition Assistance Program benefits with the federal government, a shift some states said would result in less assistance to people in need.
-Including the SNAP provision was criticized by some Republicans but was viewed as a win for Democrats, who ultimately supported the bill in large numbers.
-"In a cruel and un-American act, the Trump administration and the GOP ripped food assistance away from millions of Americans – including more than 2 million children – to fund tax breaks for billionaires," Senate Minority Leader Chuck Schumer, D-N.Y., said after the Senate passed the measure on Friday. "But Democrats fought for months to ensure that kids, seniors, veterans and working families would not go hungry."
-Trump also signed an executive order requiring states to repay food assistance benefits improperly issued due to negligence or fraud. It would also direct the USDA to expand its quality control sampling in states with high error rates.
-"This major step, in combination with signing the Farm Bill this afternoon, proves that nothing will stop President Trump from fighting to guarantee Americans, not criminal fraudsters, can continue to enjoy the most abundant and affordable food supply in the world," White House spokesperson Allison Schuster said in an emailed statement announcing the order.
-The farm bill is a sprawling package that authorizes agricultural support programs and SNAP, which was formerly known as food stamps. Congress typically reauthorizes the farm bill every five years. The last farm bill lapsed in 2023, but Congress passed a series of one-year extensions to keep key agricultural programs operating.
-Trump signed the farm bill at Mar-a-Lago. He's been vocal in his support of the legislation.
-"Great news for our Farmers!" he posted to Truth Social on Friday after the Senate vote. "A strong Bipartisan Victory — Hopefully the first of many I look forward to signing into Law. Congratulations to Republicans and Democrats alike!"`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-    publishedAt: "2026-12-23T22:19:53+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 9,
   },
 ];
 
