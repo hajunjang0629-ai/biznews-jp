@@ -15,6 +15,182 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: "hezbollah-s-top-military-commander-kille-0e82ace4",
+    title: "Hezbollah's top military commander killed in Israeli air strike",
+    titleJa: "Hezbollah's top military commander killed in Israeli air strike",
+    summaryJa: "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+    bodyOriginal: `Hezbollah's top military commander killed in Israeli air strike
+- Published
+The Israeli military has assassinated Hezbollah's top military commander in an air strike south of Beirut.
+In a social media post, the Israel Defense Forces (IDF) said it struck Bilal Abu Issa, chief of staff for the Iran-backed Shia Islamist group, "at a hideout in the Mount Lebanon area in order to remove an immediate threat".
+In a post on a Telegram account linked to Hezbollah, the group confirmed the death of its "senior Jihadi commander" Abu Issa, "following a treacherous Israeli attack".
+The strike marks Israel's most significant attack on Hezbollah since Gadi Eisenkot replaced Benjamin Netanyahu as prime minister this month.
+Israel also killed a Hamas West Bank leader, Shakib al-Awiwi, in a strike near Gaza City on Saturday - one of 11 people Gaza emergency services say were killed by Israel that day.
+Abu Issa was second in command to Hezbollah Secretary-General Naim Qassem, taking the role about one year ago. He is the third Hezbollah military chief to have been killed by Israel since October 2023, when Hezbollah began firing at Israeli positions in what it said was in support of Palestinians in Gaza.
+A ceasefire was agreed in November 2024, but fighting resumed in March this year when Hezbollah launched rockets into Israel in retaliation for the killing of Iran's supreme leader in an Israeli strike at the start of the US-Israeli war against Iran.
+Israel accused Abu Issa of directing combat operations during that war, and of being behind Hezbollah's "force build up, operational planning and reconstruction efforts".
+Hezbollah said Abu Issa joined the ranks in the mid 1980s and participated in high-profile operations prior to the end of Israel's occupation of southern Lebanon in 2000.
+It said he led the organisation's military operations during Israel's "Operation Protective Edge" - the 2014 Gaza war - and oversaw capacity building operations in his final role as military commander.
+Israel, Lebanon and the US agreed a ceasefire framework in June providing for Hezbollah's disarmament and the gradual withdrawal of Israeli forces from southern Lebanon as the Lebanese army takes control.
+However, Hezbollah has rejected the plan, and Israeli forces continue to occupy dozens of towns and villages in southern Lebanon while carrying out strikes on what they say are Hezbollah fighters, weapons and infrastructure.
+At least 4,390 people have been killed in Israeli attacks in Lebanon since March, including 660 children and women, according to the Lebanese health ministry, whose figures do not differentiate between combatants and civilians.
+Israeli authorities say at least 41 Israeli soldiers and one civilian military contractor have been killed during combat operations in Lebanon, while two civilians have been killed by Hezbollah attacks in Israel and a third civilian has been killed by Israeli shellfire.
+The assassination of Abu Issa could have regional implications, Dr Randa Slim, Program Lead of the Middle East Program at the Stimson Center in Washington DC, told the BBC.
+"Iran has vowed in the past that they would react to any attack on Beirut's southern suburbs, or any attack targeting senior Hezbollah people, with their own on Israel. We don't know if Iran will follow up on this claim, this vow, but we will see," she said.
+The Israeli military also said it had assassinated a Hamas military leader in a separate operation on Saturday. In a joint statement the IDF and ShinBet - Israel's domestic security agency - said a strike near Gaza City had "eliminated" Shakib al-Awiwi, whom they described as the head of Hamas' West Bank headquarters.
+It said al-Awiwi was among 1,000 individuals released in 2011 as part of a prisoner exchange for an Israeli soldier held hostage by Hamas, and had since been involved in "directing Hamas efforts to advance attacks" in the West Bank.
+Hamas acknowledged al-Awiwi's death, according to AFP, saying he was "a member of the movement's West Bank leadership office".
+The Palestinian Civil Defence in Gaza said one other person was killed in the operation against al-Awiwi, and nine more in other Israeli operations on Saturday. Among the reported deaths was a 12-year-old child killed by Israeli gunfire in Jabalia, the civil defence agency said.
+The IDF said it had "eliminated [two] terrorists" in northern Gaza who crossed the Yellow Line - which demarcates the two thirds of the strip that Israeli troops occupy - and told AFP it struck "several terrorists" in Gaza City and Al-Shati refugee camp. It told AFP it was not aware of any incidents in Jabalia, where the child was allegedly killed, or Khan Younis, where another man was also shot, according to the civil defence agency.
+Palestinian health officials have previously said at least 57 Palestinians have been killed in attacks since Eisenkot took office, among them at least seven children and four women. Israel says it has killed at least 24 Hamas and allied Islamic Jihad militants during that time.
+More than 1,700 people in Gaza have been killed in Israeli attacks since the start of the ceasefire on 10 October last year, according to Gaza's Hamas-run health ministry, whose figures are considered reliable by the UN.
+- Published6 hours ago
+- Published5 December
+- Published6 August`,
+    bodyJa: `Hezbollah's top military commander killed in Israeli air strike
+- Published
+The Israeli military has assassinated Hezbollah's top military commander in an air strike south of Beirut.
+In a social media post, the Israel Defense Forces (IDF) said it struck Bilal Abu Issa, chief of staff for the Iran-backed Shia Islamist group, "at a hideout in the Mount Lebanon area in order to remove an immediate threat".
+In a post on a Telegram account linked to Hezbollah, the group confirmed the death of its "senior Jihadi commander" Abu Issa, "following a treacherous Israeli attack".
+The strike marks Israel's most significant attack on Hezbollah since Gadi Eisenkot replaced Benjamin Netanyahu as prime minister this month.
+Israel also killed a Hamas West Bank leader, Shakib al-Awiwi, in a strike near Gaza City on Saturday - one of 11 people Gaza emergency services say were killed by Israel that day.
+Abu Issa was second in command to Hezbollah Secretary-General Naim Qassem, taking the role about one year ago. He is the third Hezbollah military chief to have been killed by Israel since October 2023, when Hezbollah began firing at Israeli positions in what it said was in support of Palestinians in Gaza.
+A ceasefire was agreed in November 2024, but fighting resumed in March this year when Hezbollah launched rockets into Israel in retaliation for the killing of Iran's supreme leader in an Israeli strike at the start of the US-Israeli war against Iran.
+Israel accused Abu Issa of directing combat operations during that war, and of being behind Hezbollah's "force build up, operational planning and reconstruction efforts".
+Hezbollah said Abu Issa joined the ranks in the mid 1980s and participated in high-profile operations prior to the end of Israel's occupation of southern Lebanon in 2000.
+It said he led the organisation's military operations during Israel's "Operation Protective Edge" - the 2014 Gaza war - and oversaw capacity building operations in his final role as military commander.
+Israel, Lebanon and the US agreed a ceasefire framework in June providing for Hezbollah's disarmament and the gradual withdrawal of Israeli forces from southern Lebanon as the Lebanese army takes control.
+However, Hezbollah has rejected the plan, and Israeli forces continue to occupy dozens of towns and villages in southern Lebanon while carrying out strikes on what they say are Hezbollah fighters, weapons and infrastructure.
+At least 4,390 people have been killed in Israeli attacks in Lebanon since March, including 660 children and women, according to the Lebanese health ministry, whose figures do not differentiate between combatants and civilians.
+Israeli authorities say at least 41 Israeli soldiers and one civilian military contractor have been killed during combat operations in Lebanon, while two civilians have been killed by Hezbollah attacks in Israel and a third civilian has been killed by Israeli shellfire.
+The assassination of Abu Issa could have regional implications, Dr Randa Slim, Program Lead of the Middle East Program at the Stimson Center in Washington DC, told the BBC.
+"Iran has vowed in the past that they would react to any attack on Beirut's southern suburbs, or any attack targeting senior Hezbollah people, with their own on Israel. We don't know if Iran will follow up on this claim, this vow, but we will see," she said.
+The Israeli military also said it had assassinated a Hamas military leader in a separate operation on Saturday. In a joint statement the IDF and ShinBet - Israel's domestic security agency - said a strike near Gaza City had "eliminated" Shakib al-Awiwi, whom they described as the head of Hamas' West Bank headquarters.
+It said al-Awiwi was among 1,000 individuals released in 2011 as part of a prisoner exchange for an Israeli soldier held hostage by Hamas, and had since been involved in "directing Hamas efforts to advance attacks" in the West Bank.
+Hamas acknowledged al-Awiwi's death, according to AFP, saying he was "a member of the movement's West Bank leadership office".
+The Palestinian Civil Defence in Gaza said one other person was killed in the operation against al-Awiwi, and nine more in other Israeli operations on Saturday. Among the reported deaths was a 12-year-old child killed by Israeli gunfire in Jabalia, the civil defence agency said.
+The IDF said it had "eliminated [two] terrorists" in northern Gaza who crossed the Yellow Line - which demarcates the two thirds of the strip that Israeli troops occupy - and told AFP it struck "several terrorists" in Gaza City and Al-Shati refugee camp. It told AFP it was not aware of any incidents in Jabalia, where the child was allegedly killed, or Khan Younis, where another man was also shot, according to the civil defence agency.
+Palestinian health officials have previously said at least 57 Palestinians have been killed in attacks since Eisenkot took office, among them at least seven children and four women. Israel says it has killed at least 24 Hamas and allied Islamic Jihad militants during that time.
+More than 1,700 people in Gaza have been killed in Israeli attacks since the start of the ceasefire on 10 October last year, according to Gaza's Hamas-run health ministry, whose figures are considered reliable by the UN.
+- Published6 hours ago
+- Published5 December
+- Published6 August`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-27T05:17:18+00:00",
+    category: "金融政策",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg",
+    readTime: 10,
+  },
+  {
+    id: "scores-injured-as-pro-netanyahu-proteste-75a3868a",
+    title: "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+    titleJa: "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+    summaryJa: "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+    bodyOriginal: `Scores injured as Pro-Netanyahu protesters clash with Israeli police
+- Published
+At least 31 Israeli police officers have been injured in new clashes with anti-government protesters in Tel Aviv, police say.
+Police used stun grenades as hundreds of right-wing demonstrators broke through security perimeters onto the city's main Ayalon Highway on Saturday. The police said 29 "rioters" were arrested.
+Meanwhile, Israel's Magen David Adom (MDA) ambulance service said it treated 123 people, including 37 police.
+Former Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.
+Eisenkot said he supported Israelis' right to protest but warned a clear line must be drawn between legitimate rallies and "dangerous, false incitement".
+"So far, 31 police officers have been injured and 29 rioters arrested," Israeli police wrote on X late on Saturday.
+The police added: "We will continue to allow everyone to make their voices heard and exercise their right to protest, but we will not allow violence, harm to police officers or endangerment of human life."
+The MDA was later quoted by Israeli media as saying its responders had treated 123 people.
+It added that 74 of them - including 23 police officers - required further hospital treatment. The other 49 people - including 14 officers - were treated on site.
+In the past few weeks Israel has seen a number of anti-government street protests, which often turned violent. Last weekend protests in Tel Aviv saw more than 30 people taken to hospital, including 13 police officers, and dozens of protesters arrested.
+Netanyahu has described such rallies against Eisenkot's coalition government - formed last month with the support of Arab parties - as a "fight" for their home and identity, adding that the government should have a "solid Jewish majority".
+Eisenkot called for calm after recent violence against Arab people and asked his opposition to "act responsibly".
+Netanyahu, Israel's longest serving prime minister who still commands wide support in the country, has become an increasingly divisive figure among Israelis over the past four years.
+Eisenkot's election is seen by many - both inside Israel and outside it - as a moment of significant change.
+Related topics
+- Published11 December`,
+    bodyJa: `Scores injured as Pro-Netanyahu protesters clash with Israeli police
+- Published
+At least 31 Israeli police officers have been injured in new clashes with anti-government protesters in Tel Aviv, police say.
+Police used stun grenades as hundreds of right-wing demonstrators broke through security perimeters onto the city's main Ayalon Highway on Saturday. The police said 29 "rioters" were arrested.
+Meanwhile, Israel's Magen David Adom (MDA) ambulance service said it treated 123 people, including 37 police.
+Former Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.
+Eisenkot said he supported Israelis' right to protest but warned a clear line must be drawn between legitimate rallies and "dangerous, false incitement".
+"So far, 31 police officers have been injured and 29 rioters arrested," Israeli police wrote on X late on Saturday.
+The police added: "We will continue to allow everyone to make their voices heard and exercise their right to protest, but we will not allow violence, harm to police officers or endangerment of human life."
+The MDA was later quoted by Israeli media as saying its responders had treated 123 people.
+It added that 74 of them - including 23 police officers - required further hospital treatment. The other 49 people - including 14 officers - were treated on site.
+In the past few weeks Israel has seen a number of anti-government street protests, which often turned violent. Last weekend protests in Tel Aviv saw more than 30 people taken to hospital, including 13 police officers, and dozens of protesters arrested.
+Netanyahu has described such rallies against Eisenkot's coalition government - formed last month with the support of Arab parties - as a "fight" for their home and identity, adding that the government should have a "solid Jewish majority".
+Eisenkot called for calm after recent violence against Arab people and asked his opposition to "act responsibly".
+Netanyahu, Israel's longest serving prime minister who still commands wide support in the country, has become an increasingly divisive figure among Israelis over the past four years.
+Eisenkot's election is seen by many - both inside Israel and outside it - as a moment of significant change.
+Related topics
+- Published11 December`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-27T00:40:13+00:00",
+    category: "貿易",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
+    readTime: 6,
+  },
+  {
+    id: "beirut-suspends-all-flights-as-protests-63104632",
+    title: "Beirut suspends all flights as protests block roads again after Christmas pause",
+    titleJa: "Beirut suspends all flights as protests block roads again after Christmas pause",
+    summaryJa: "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+    bodyOriginal: `Beirut suspends all flights as protests block roads again after Christmas pause
+- Published
+Beirut authorities suspended all flights on Sunday after anti-government protests by Hezbollah supporters resumed, blocking roads leading to the city's airport again.
+The showdown between the Iran-backed group and the government was triggered by a move by the authorities to disarm it, which Hezbollah has rejected.
+The disruption coincided with the busy holiday season, and passengers were forced to walk the last stretch to and from Beirut airport, dragging their luggage with them. Burning tyres and mounds of dirt and rubble dumped on the main road blocked the way.
+On Saturday airport authorities said all flights to and from Beirut would be suspended from 06:00 (04:00 GMT) until midday on Monday.
+"The decision comes because flight crews, airline staff and airport workers are unable to reach their workplaces due to protesters blocking the roads leading to the airport," the announcement said.
+The protests had paused for two days over Christmas but resumed on Saturday. Such scenes have become familiar during more than three weeks of protest mobilised by Hezbollah.
+There have also been heightened tensions in the town of Khaldeh, just to the south of Beirut, where Hezbollah supporters tried to block roads. Security forces intervened to try to restore calm after heavy gunfire was reported.
+The standoff was triggered by the government's decision to refer the seizure of half a tonne of Hezbollah explosives to a national security court several weeks ago.
+Hezbollah, which has been seriously weakened by Israel's war against it this year and in 2024, has portrayed the move as both an existential threat and a sign that the government is caving in to foreign pressure, especially from the US.
+On Saturday the Israeli military said it had targeted Hezbollah's chief of staff, Bilal Abu Issa, with an air strike on a residential apartment block south of Beirut. If confirmed, Abu Issa would be the third Hezbollah military leader Israel has assassinated since October 2023.
+Hezbollah insists, as it has done for decades - that it has the right to bear weapons on the grounds that it remains the only effective resistance force in Lebanon against Israel.
+Many Lebanese - and not just from the Shia community to which Hezbollah belongs - believe this.
+But many others have increasingly had enough and blame the group for dragging Lebanon back into conflict with Israel. Many also see Hezbollah itself as serving the interests of a foreign entity, Iran - its key backer.
+Earlier this week, the burning down of a Christmas tree in central Beirut caused widespread outrage in Lebanon.
+It became a symbol for those in the country who think Hezbollah has increasingly put its interests ahead of those of the country - as well as contradicting the image of Lebanon as a state that embraces the many religious groups within it.
+Hezbollah denied any involvement in the incident but subsequently stepped back from confrontation in the streets on Christmas Eve and Christmas Day.
+On Friday, the most powerful Christian religious figure in Lebanon - the Maronite Patriarch, Bechara Rai - said he doubted Hezbollah's "Lebanese identity".
+Lebanese President Joseph Aoun has called on Hezbollah to "resolve the problem through dialogue". But he said this must be done without preconditions and within the framework of the constitution.
+For now, there is no sign of any such resolution. For Hezbollah, the goal may be to try to redraw the political framework in Lebanon, established after the 1975-1990 civil war, to ensure what it sees as a more equitable share of power between the three dominant communities - Christian, Sunni and Shia.
+To achieve this, both sides would need to compromise - and the fear is that before then the unrest might escalate beyond the point of return.
+- Published3 days ago
+- Published16 December`,
+    bodyJa: `Beirut suspends all flights as protests block roads again after Christmas pause
+- Published
+Beirut authorities suspended all flights on Sunday after anti-government protests by Hezbollah supporters resumed, blocking roads leading to the city's airport again.
+The showdown between the Iran-backed group and the government was triggered by a move by the authorities to disarm it, which Hezbollah has rejected.
+The disruption coincided with the busy holiday season, and passengers were forced to walk the last stretch to and from Beirut airport, dragging their luggage with them. Burning tyres and mounds of dirt and rubble dumped on the main road blocked the way.
+On Saturday airport authorities said all flights to and from Beirut would be suspended from 06:00 (04:00 GMT) until midday on Monday.
+"The decision comes because flight crews, airline staff and airport workers are unable to reach their workplaces due to protesters blocking the roads leading to the airport," the announcement said.
+The protests had paused for two days over Christmas but resumed on Saturday. Such scenes have become familiar during more than three weeks of protest mobilised by Hezbollah.
+There have also been heightened tensions in the town of Khaldeh, just to the south of Beirut, where Hezbollah supporters tried to block roads. Security forces intervened to try to restore calm after heavy gunfire was reported.
+The standoff was triggered by the government's decision to refer the seizure of half a tonne of Hezbollah explosives to a national security court several weeks ago.
+Hezbollah, which has been seriously weakened by Israel's war against it this year and in 2024, has portrayed the move as both an existential threat and a sign that the government is caving in to foreign pressure, especially from the US.
+On Saturday the Israeli military said it had targeted Hezbollah's chief of staff, Bilal Abu Issa, with an air strike on a residential apartment block south of Beirut. If confirmed, Abu Issa would be the third Hezbollah military leader Israel has assassinated since October 2023.
+Hezbollah insists, as it has done for decades - that it has the right to bear weapons on the grounds that it remains the only effective resistance force in Lebanon against Israel.
+Many Lebanese - and not just from the Shia community to which Hezbollah belongs - believe this.
+But many others have increasingly had enough and blame the group for dragging Lebanon back into conflict with Israel. Many also see Hezbollah itself as serving the interests of a foreign entity, Iran - its key backer.
+Earlier this week, the burning down of a Christmas tree in central Beirut caused widespread outrage in Lebanon.
+It became a symbol for those in the country who think Hezbollah has increasingly put its interests ahead of those of the country - as well as contradicting the image of Lebanon as a state that embraces the many religious groups within it.
+Hezbollah denied any involvement in the incident but subsequently stepped back from confrontation in the streets on Christmas Eve and Christmas Day.
+On Friday, the most powerful Christian religious figure in Lebanon - the Maronite Patriarch, Bechara Rai - said he doubted Hezbollah's "Lebanese identity".
+Lebanese President Joseph Aoun has called on Hezbollah to "resolve the problem through dialogue". But he said this must be done without preconditions and within the framework of the constitution.
+For now, there is no sign of any such resolution. For Hezbollah, the goal may be to try to redraw the political framework in Lebanon, established after the 1975-1990 civil war, to ensure what it sees as a more equitable share of power between the three dominant communities - Christian, Sunni and Shia.
+To achieve this, both sides would need to compromise - and the fear is that before then the unrest might escalate beyond the point of return.
+- Published3 days ago
+- Published16 December`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-26T23:03:13+00:00",
+    category: "貿易",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
+    readTime: 10,
+  },
+  {
     id: "u-s-navy-warship-spotted-off-cuba-as-fea-0183efce",
     title: "U.S. Navy warship spotted off Cuba as fears of a strike grow",
     titleJa: "U.S. Navy warship spotted off Cuba as fears of a strike grow",
@@ -1789,6 +1965,80 @@ During that period, while the two main political parties fought over policy issu
     readTime: 7,
   },
   {
+    id: "sale-of-meta-smart-glasses-banned-in-net-06d7cab0",
+    title: "Sale of Meta smart glasses banned in Netherlands",
+    titleJa: "Sale of Meta smart glasses banned in Netherlands",
+    summaryJa: "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+    bodyOriginal: `Sale of Meta smart glasses banned in Netherlands
+- Published
+Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.
+The tech giant was "responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others," Amsterdam District Court said.
+The AI-powered glasses, which have a camera in them, have been at the centre of privacy concerns from consumer groups around the world, but this is one of the toughest restrictions imposed on the product yet.
+Meta said it would appeal against the interim decision, which it said was "based on an incorrect assessment of how our products and privacy protections work".
+The ruling also bans Meta from using videos of people who live in the Netherlands to train AI.
+In a statement, Meta added: "Our glasses were built with privacy safeguards that go way beyond what any smartphone offers and comply with applicable regulations, including GDPR."
+GDPR is the privacy law which governs how companies can use people's data in the EU.
+The case was brought to the court by consumer association Consumentenbond and rights groups Offlimits and The Firewall.
+Consumentenbond spokeswoman Mirjam de Witte called the ruling "fantastic news" for the Netherlands.
+"It tells us that the camera glasses are a threat to society, to the privacy of everybody," she told Reuters.
+Reuters reported that from 18 January, Meta could face fines of €100,000 (£83,653) per day for non-compliance, up to a cap of €10m.
+While the sale of the glasses has been stopped, it is not thought that usage of previously purchased pairs has been made illegal.
+The ruling "represents an upswell in public sentiment against smart glasses from a privacy standpoint," said Tom Ffiske, editor of The Immersive Wire, a newsletter on smart glasses and other wearables.
+"That feeling has grown all year, and in the second half of 2026 we saw more glasses arrive with privacy features, which is quick going for hardware," he added.
+"By banning sales, the court has clearly put a high value on privacy, and I am curious to see how this affects places beyond the Netherlands."
+In November, the Dutch privacy watchdog told people not to buy smart glasses, but did not specifically name Meta and did not call for a ban.
+It said in its tests of six glasses available on the Dutch market, the devices advised a user on how to date a child, misread medicine instructions, and claimed to have called an ambulance when they had not.
+Meta's smart glasses, made with the Ray-Ban and Oakley brands, have been advertised by the likes of Kris and Kendall Jenner, Chris Pratt and Chris Hemsworth.
+But they have been at the centre of privacy concerns - in particular the misuse of the tech to film women without consent, or to record in places where filming is usually prohibited such as healthcare settings, have been highlighted.
+Meta recently released a version without a camera, with some commentators suggesting this was a response to the privacy backlash.
+But some people, especially those with visual impairment, say they find the glasses to be useful as its camera and AI can describe things in the wearer's environment or to read text.
+Snap and Google also released their own smart glasses this year, while Apple is rumoured to be working on a product to be released in 2027.
+Dutch watchdog tells people not to buy AI smart glasses
+- Published19 November
+They were labelled 'pervert glasses'. Will a camera-free version transform their image?
+- Published24 September
+'I was secretly filmed with smart glasses and then trolled online'
+- Published8 January
+Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.`,
+    bodyJa: `Sale of Meta smart glasses banned in Netherlands
+- Published
+Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.
+The tech giant was "responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others," Amsterdam District Court said.
+The AI-powered glasses, which have a camera in them, have been at the centre of privacy concerns from consumer groups around the world, but this is one of the toughest restrictions imposed on the product yet.
+Meta said it would appeal against the interim decision, which it said was "based on an incorrect assessment of how our products and privacy protections work".
+The ruling also bans Meta from using videos of people who live in the Netherlands to train AI.
+In a statement, Meta added: "Our glasses were built with privacy safeguards that go way beyond what any smartphone offers and comply with applicable regulations, including GDPR."
+GDPR is the privacy law which governs how companies can use people's data in the EU.
+The case was brought to the court by consumer association Consumentenbond and rights groups Offlimits and The Firewall.
+Consumentenbond spokeswoman Mirjam de Witte called the ruling "fantastic news" for the Netherlands.
+"It tells us that the camera glasses are a threat to society, to the privacy of everybody," she told Reuters.
+Reuters reported that from 18 January, Meta could face fines of €100,000 (£83,653) per day for non-compliance, up to a cap of €10m.
+While the sale of the glasses has been stopped, it is not thought that usage of previously purchased pairs has been made illegal.
+The ruling "represents an upswell in public sentiment against smart glasses from a privacy standpoint," said Tom Ffiske, editor of The Immersive Wire, a newsletter on smart glasses and other wearables.
+"That feeling has grown all year, and in the second half of 2026 we saw more glasses arrive with privacy features, which is quick going for hardware," he added.
+"By banning sales, the court has clearly put a high value on privacy, and I am curious to see how this affects places beyond the Netherlands."
+In November, the Dutch privacy watchdog told people not to buy smart glasses, but did not specifically name Meta and did not call for a ban.
+It said in its tests of six glasses available on the Dutch market, the devices advised a user on how to date a child, misread medicine instructions, and claimed to have called an ambulance when they had not.
+Meta's smart glasses, made with the Ray-Ban and Oakley brands, have been advertised by the likes of Kris and Kendall Jenner, Chris Pratt and Chris Hemsworth.
+But they have been at the centre of privacy concerns - in particular the misuse of the tech to film women without consent, or to record in places where filming is usually prohibited such as healthcare settings, have been highlighted.
+Meta recently released a version without a camera, with some commentators suggesting this was a response to the privacy backlash.
+But some people, especially those with visual impairment, say they find the glasses to be useful as its camera and AI can describe things in the wearer's environment or to read text.
+Snap and Google also released their own smart glasses this year, while Apple is rumoured to be working on a product to be released in 2027.
+Dutch watchdog tells people not to buy AI smart glasses
+- Published19 November
+They were labelled 'pervert glasses'. Will a camera-free version transform their image?
+- Published24 September
+'I was secretly filmed with smart glasses and then trolled online'
+- Published8 January
+Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-24T16:40:54+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
+    readTime: 9,
+  },
+  {
     id: "weaponized-ai-makes-cybersecurity-my-top-59c88db7",
     title: "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
     titleJa: "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
@@ -1875,282 +2125,6 @@ Related topics
     category: "貿易",
     imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg",
     readTime: 5,
-  },
-  {
-    id: "12-anonymous-executives-predict-the-even-577ce970",
-    title: "12 anonymous executives predict the events that will shake up sports and media in 2027",
-    titleJa: "12 anonymous executives predict the events that will shake up sports and media in 2027",
-    summaryJa: "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
-    bodyOriginal: `A version of this article first appeared in the CNBC Sport newsletter with Alex Sherman. CNBC Sport brings you the biggest news and exclusive interviews from the worlds of sports business and media, delivered weekly to your inbox. Sign up to receive future editions, straight to your inbox.
-It's the most wonderful time of the year — the moment when 12 anonymous media and sports executives each make one bold industry prediction for the new year!
-Yes, this is a CNBC annual tradition we've been doing since 2021. You can look back at the first one here.
-And, as always, before we begin, CNBC Sport will take a brief look at how our nameless executives did in their previous forecasts. The full list of their picks from last year is here.
-As is the case with most years, there were hits and misses.
-Paramount did buy all of Warner Bros. Discovery, beating out Netflix in a heated bidding war that led to daily headlines in the first few months of 2026.
-Both March Madness and the College Football Playoff did announce expansions this year, with basketball expanding from 68 to 76 teams and the CFP jumping from 12 to 24 teams next season.
-Disney did choose Josh D'Amaro to replace Bob Iger as CEO.
-There were a couple of forecasts that deserve partial credit. Roku didn't sell to Comcast but did sell to Fox. The WNBA got its collective bargaining agreement done without a lockout, but MLB locked out its players earlier this month.
-And there were some strikeouts. Neither Apple, Amazon, YouTube nor Paramount bought NBCUniversal. But Comcast CEO Brian Roberts did announce NBCU will be spun off next year.
-Which means it's the perfect time to predict NBCUniversal will be sold next year!
-Here are the 2027 predictions. Once again, these are anonymous predictions from 12 of the most important decision makers in the world of sports and media.
-We're separating them into two categories: sports and general media/entertainment.
-Sports predictions
-Executive 1: TKO will acquire Formula 1
-TKO, the corporate parent of WWE and UFC, has denied it has held any discussions to buy Formula 1, but this executive thinks it's only a matter of time before it procures the racing league. The whole premise of TKO's existence is to acquire sports leagues and not that many are for sale.
-Executive 2: MLB and the MLBPA reach a deal with a creative solution on the salary cap before losing 60 games from the regular season
-Baseball's lockout is one of the big question marks for 2027. This executive is optimistic the owners and players will reach a deal within the first two months of the season. That 60-day mark is significant for the league because it allows its 2028 media rights deal to expire instead of automatically carrying over to 2029 (as per the league's contracts). That would give the league a chance to redo its current deals — which is a pivotal part of making sure the league is set up for financial success in the next decade.
-Executive 3: MLB media partners will include contract provisions requiring each owner to spend 60% to 75% of their media rights fees on player talent.
-This person predicted MLB will convince owners to pay for player talent by tying spending to the league's national media rights deal. This way, media companies can be assured their money will be rewarded with a more competitive and balanced league — leading to more money (higher fees, better TV ratings) for the league and teams.
-Executive 4: Bob Myers, currently president of Harris Blitzer Sports & Entertainment, joins the Los Angeles Lakers to run basketball operations, replacing Rob Pelinka.
-Now we're getting spicy (and specific). Soon-to-be Lakers owners Bob Iger and Joshua Kushner make their first big basketball move by bringing in Myers, who was the general manager for the Golden State Warriors during their dynasty run from 2012 to 2023.
-Executive 5: ESPN and the big broadcast networks cut big-name broadcasting and studio talent in an effort to save costs
-Media companies are looking to save money wherever they can for the seemingly ever-increasing rights to live sports. This executive believes cutting top talent will be on the agenda for 2027. We wrote about this subject last week. If sports networks do decide to stop paying millions to their studio and broadcast booth analysts, there's a bench of replacements currently playing who are waiting for their shot as soon as they retire.
-Executive 6: The NHL will accept a TV rights deal with no increase from its current deal.
-Well, maybe pump the brakes on the "ever-increasing rights" deals. This executive believes the NHL will have to accept a renewed deal in 2027 with no increase over its current one because media networks need to save money for the NFL next year. CNBC Sport reported last month the league wants an increase in overall rights fees between 50% and 100% over its current deal, according to sources familiar with the matter. This executive believes the league will be forced to take 0%.
-Executive 7: The NFL exercises its change-of-control provision on Skydance and increases its rights fee to $3 billion per year, setting the market for other broadcasters during their renewal talks in 2028.
-As we were saying about saving money for the NFL … Roger Goodell's league has a change of control provision from Skydance's merger with Paramount that allows the league to renegotiate its current deal early. The clause has a two-year expiration period from Aug. 7, 2025, when Skydance closed its deal with Paramount.
-Media/entertainment predictions:
-Executive 8: Netflix buys NBCUniversal (except the owned-and-operated broadcast stations)
-If at first you don't succeed … this executive predicts Netflix will lick its wounds after failing to close a deal for Warner Bros. Discovery this year and instead acquire NBCUniversal in 2027. That includes the Universal theme parks, by the way. Netflix IP-rides, here we come!
-Executive 9: Skydance will sell most of its cable networks, except news and sports, to bring down debt
-After acquiring WBD, Skydance now owns a lot of cable networks — TNT, TBS, truTV, MTV, Comedy Central, Nickelodeon, CNN, Discovery Channel, Food Network, HGTV, BET, Adult Swim, Cartoon Network … that's just the start of it!
-This executive expects most of them to be jettisoned in 2027, using the cash to help the company bring down its debt, which currently stands at more than $86 billion.
-Executive 10: SpaceX's Starlink will buy Dish Network and start its own nationwide video service
-Here's an interesting one: this executive predicts Elon Musk's Starlink will acquire pay TV service Dish Network (which also owns Sling TV) to pair a video service with its satellite broadband product.
-Executive 11: Versant will do a major transaction to acquire digital assets to increase its trading multiple.
-Whoa, we're getting close to home here! This executive (not Versant CEO Mark Lazarus) predicts CNBC's parent company will do a major transaction in 2027 to acquire digital assets and diversify away from a company whose revenue stems predominantly from traditional linear TV.
-Executive 12: Netflix will have its first film gross $100 million at the box office in the U.S.
-Any media follower knows that today's Netflix ain't your great-grandfather's Netflix of 2022. Earlier this month, Netflix paid $3.75 billion to air men's World Cup in the U.S. in 2030 and 2034 after previously saying it saw no profitable way into major live sports.
-This executive predicts Netflix will have a box office hit after shying away from theater blockbusters in favor of streaming throughout its existence. The company scored a No. 1 hit with "KPop Demon Hunters" in 2025, but only gave the movie a limited run in theaters. Director Greta Gerwig's "Narnia: The Magician's Nephew" will be Netflix's next big crack at box office glory, debuting in theaters in February.
-Of course, Netflix changed its own rules here to make this much more likely to happen than previous films. "Narnia" will get a 45-day exclusive wide-release theatrical run before it begins streaming on Netflix on April 2.
-Disclosure: Versant Media is the parent company of CNBC.`,
-    bodyJa: `A version of this article first appeared in the CNBC Sport newsletter with Alex Sherman. CNBC Sport brings you the biggest news and exclusive interviews from the worlds of sports business and media, delivered weekly to your inbox. Sign up to receive future editions, straight to your inbox.
-It's the most wonderful time of the year — the moment when 12 anonymous media and sports executives each make one bold industry prediction for the new year!
-Yes, this is a CNBC annual tradition we've been doing since 2021. You can look back at the first one here.
-And, as always, before we begin, CNBC Sport will take a brief look at how our nameless executives did in their previous forecasts. The full list of their picks from last year is here.
-As is the case with most years, there were hits and misses.
-Paramount did buy all of Warner Bros. Discovery, beating out Netflix in a heated bidding war that led to daily headlines in the first few months of 2026.
-Both March Madness and the College Football Playoff did announce expansions this year, with basketball expanding from 68 to 76 teams and the CFP jumping from 12 to 24 teams next season.
-Disney did choose Josh D'Amaro to replace Bob Iger as CEO.
-There were a couple of forecasts that deserve partial credit. Roku didn't sell to Comcast but did sell to Fox. The WNBA got its collective bargaining agreement done without a lockout, but MLB locked out its players earlier this month.
-And there were some strikeouts. Neither Apple, Amazon, YouTube nor Paramount bought NBCUniversal. But Comcast CEO Brian Roberts did announce NBCU will be spun off next year.
-Which means it's the perfect time to predict NBCUniversal will be sold next year!
-Here are the 2027 predictions. Once again, these are anonymous predictions from 12 of the most important decision makers in the world of sports and media.
-We're separating them into two categories: sports and general media/entertainment.
-Sports predictions
-Executive 1: TKO will acquire Formula 1
-TKO, the corporate parent of WWE and UFC, has denied it has held any discussions to buy Formula 1, but this executive thinks it's only a matter of time before it procures the racing league. The whole premise of TKO's existence is to acquire sports leagues and not that many are for sale.
-Executive 2: MLB and the MLBPA reach a deal with a creative solution on the salary cap before losing 60 games from the regular season
-Baseball's lockout is one of the big question marks for 2027. This executive is optimistic the owners and players will reach a deal within the first two months of the season. That 60-day mark is significant for the league because it allows its 2028 media rights deal to expire instead of automatically carrying over to 2029 (as per the league's contracts). That would give the league a chance to redo its current deals — which is a pivotal part of making sure the league is set up for financial success in the next decade.
-Executive 3: MLB media partners will include contract provisions requiring each owner to spend 60% to 75% of their media rights fees on player talent.
-This person predicted MLB will convince owners to pay for player talent by tying spending to the league's national media rights deal. This way, media companies can be assured their money will be rewarded with a more competitive and balanced league — leading to more money (higher fees, better TV ratings) for the league and teams.
-Executive 4: Bob Myers, currently president of Harris Blitzer Sports & Entertainment, joins the Los Angeles Lakers to run basketball operations, replacing Rob Pelinka.
-Now we're getting spicy (and specific). Soon-to-be Lakers owners Bob Iger and Joshua Kushner make their first big basketball move by bringing in Myers, who was the general manager for the Golden State Warriors during their dynasty run from 2012 to 2023.
-Executive 5: ESPN and the big broadcast networks cut big-name broadcasting and studio talent in an effort to save costs
-Media companies are looking to save money wherever they can for the seemingly ever-increasing rights to live sports. This executive believes cutting top talent will be on the agenda for 2027. We wrote about this subject last week. If sports networks do decide to stop paying millions to their studio and broadcast booth analysts, there's a bench of replacements currently playing who are waiting for their shot as soon as they retire.
-Executive 6: The NHL will accept a TV rights deal with no increase from its current deal.
-Well, maybe pump the brakes on the "ever-increasing rights" deals. This executive believes the NHL will have to accept a renewed deal in 2027 with no increase over its current one because media networks need to save money for the NFL next year. CNBC Sport reported last month the league wants an increase in overall rights fees between 50% and 100% over its current deal, according to sources familiar with the matter. This executive believes the league will be forced to take 0%.
-Executive 7: The NFL exercises its change-of-control provision on Skydance and increases its rights fee to $3 billion per year, setting the market for other broadcasters during their renewal talks in 2028.
-As we were saying about saving money for the NFL … Roger Goodell's league has a change of control provision from Skydance's merger with Paramount that allows the league to renegotiate its current deal early. The clause has a two-year expiration period from Aug. 7, 2025, when Skydance closed its deal with Paramount.
-Media/entertainment predictions:
-Executive 8: Netflix buys NBCUniversal (except the owned-and-operated broadcast stations)
-If at first you don't succeed … this executive predicts Netflix will lick its wounds after failing to close a deal for Warner Bros. Discovery this year and instead acquire NBCUniversal in 2027. That includes the Universal theme parks, by the way. Netflix IP-rides, here we come!
-Executive 9: Skydance will sell most of its cable networks, except news and sports, to bring down debt
-After acquiring WBD, Skydance now owns a lot of cable networks — TNT, TBS, truTV, MTV, Comedy Central, Nickelodeon, CNN, Discovery Channel, Food Network, HGTV, BET, Adult Swim, Cartoon Network … that's just the start of it!
-This executive expects most of them to be jettisoned in 2027, using the cash to help the company bring down its debt, which currently stands at more than $86 billion.
-Executive 10: SpaceX's Starlink will buy Dish Network and start its own nationwide video service
-Here's an interesting one: this executive predicts Elon Musk's Starlink will acquire pay TV service Dish Network (which also owns Sling TV) to pair a video service with its satellite broadband product.
-Executive 11: Versant will do a major transaction to acquire digital assets to increase its trading multiple.
-Whoa, we're getting close to home here! This executive (not Versant CEO Mark Lazarus) predicts CNBC's parent company will do a major transaction in 2027 to acquire digital assets and diversify away from a company whose revenue stems predominantly from traditional linear TV.
-Executive 12: Netflix will have its first film gross $100 million at the box office in the U.S.
-Any media follower knows that today's Netflix ain't your great-grandfather's Netflix of 2022. Earlier this month, Netflix paid $3.75 billion to air men's World Cup in the U.S. in 2030 and 2034 after previously saying it saw no profitable way into major live sports.
-This executive predicts Netflix will have a box office hit after shying away from theater blockbusters in favor of streaming throughout its existence. The company scored a No. 1 hit with "KPop Demon Hunters" in 2025, but only gave the movie a limited run in theaters. Director Greta Gerwig's "Narnia: The Magician's Nephew" will be Netflix's next big crack at box office glory, debuting in theaters in February.
-Of course, Netflix changed its own rules here to make this much more likely to happen than previous films. "Narnia" will get a 45-day exclusive wide-release theatrical run before it begins streaming on Netflix on April 2.
-Disclosure: Versant Media is the parent company of CNBC.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-    publishedAt: "2026-12-24T13:37:52+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "giant-airship-company-goes-into-administ-83cf71cc",
-    title: "Giant airship company goes into administration",
-    titleJa: "Giant airship company goes into administration",
-    summaryJa: "The company says it has been unable to secure the necessary funding to take it into production.",
-    bodyOriginal: `Giant airship company goes into administration
-- Published
-The company behind the world's largest hybrid aircraft has gone into administration nearly 20 years after it was founded.
-Hybrid Air Vehicles (HAV), which has its headquarters in Bedford, made the announcement on social media earlier.
-It said that "despite significant progress in the development of Airlander" it had been "unable to secure the necessary investment" to take it into production.
-Jeremy Karr and Simon Killick, from insolvency specialist Begbies Traynor, were appointed as joint administrators on Wednesday.
-The Airlander was first developed for the US government as a surveillance aircraft, but the project was later shelved amid defence cutbacks.
-HAV launched a campaign in May 2015 to return the Airlander 10 to the skies.
-The company claimed the aircraft could stay airborne for up to five days without needing to be refuelled and could be used to deliver aid or carry passengers.
-The 302ft (92m) long Airlander, which is part plane and part airship, was damaged during a landing incident following its second test flight in August 2016 at Cardington Airfield in Bedfordshire.
-The following year, the Airlander deflated at the airfield after a safety system was triggered when it broke free from its mooring mast.
-In December 2024, work began on a site in Doncaster in South Yorkshire where the giant airships were expected to be built and tested.
-In October 2025, HAV secured the aircraft's first reservations for use in the military.
-HAV said it recognised the news of it going into administration was "difficult for our team, shareholders, customers, partners and all those who have supported us on our journey".
-"Over the years, Hybrid Air Vehicles has brought together an exceptional team of people united by a vision to 'Rethink the Skies'.
-"From the successful development and flight testing of a full-scale prototype to establishing commercial partnerships and progressing the development of Airlander 10, the team has achieved significant milestones in bringing a new form of aviation closer to reality.
-"We remain immensely proud of these achievements and the dedication, expertise and determination of the people behind them."
-It added that the administrators were now assessing the options available for the business and its assets, including opportunities to secure a future for Airlander and its technology.
-Do you have a story suggestion for Beds, Herts or Bucks? Contact us below.
-Get in touch
-Your Voice
-Follow Beds, Herts and Bucks news on BBC Sounds, Facebook, external, Instagram, external and X, external.
-Related topics
-- Published24 October 2025
-- Published4 December 2024
-- Published18 November 2017`,
-    bodyJa: `Giant airship company goes into administration
-- Published
-The company behind the world's largest hybrid aircraft has gone into administration nearly 20 years after it was founded.
-Hybrid Air Vehicles (HAV), which has its headquarters in Bedford, made the announcement on social media earlier.
-It said that "despite significant progress in the development of Airlander" it had been "unable to secure the necessary investment" to take it into production.
-Jeremy Karr and Simon Killick, from insolvency specialist Begbies Traynor, were appointed as joint administrators on Wednesday.
-The Airlander was first developed for the US government as a surveillance aircraft, but the project was later shelved amid defence cutbacks.
-HAV launched a campaign in May 2015 to return the Airlander 10 to the skies.
-The company claimed the aircraft could stay airborne for up to five days without needing to be refuelled and could be used to deliver aid or carry passengers.
-The 302ft (92m) long Airlander, which is part plane and part airship, was damaged during a landing incident following its second test flight in August 2016 at Cardington Airfield in Bedfordshire.
-The following year, the Airlander deflated at the airfield after a safety system was triggered when it broke free from its mooring mast.
-In December 2024, work began on a site in Doncaster in South Yorkshire where the giant airships were expected to be built and tested.
-In October 2025, HAV secured the aircraft's first reservations for use in the military.
-HAV said it recognised the news of it going into administration was "difficult for our team, shareholders, customers, partners and all those who have supported us on our journey".
-"Over the years, Hybrid Air Vehicles has brought together an exceptional team of people united by a vision to 'Rethink the Skies'.
-"From the successful development and flight testing of a full-scale prototype to establishing commercial partnerships and progressing the development of Airlander 10, the team has achieved significant milestones in bringing a new form of aviation closer to reality.
-"We remain immensely proud of these achievements and the dedication, expertise and determination of the people behind them."
-It added that the administrators were now assessing the options available for the business and its assets, including opportunities to secure a future for Airlander and its technology.
-Do you have a story suggestion for Beds, Herts or Bucks? Contact us below.
-Get in touch
-Your Voice
-Follow Beds, Herts and Bucks news on BBC Sounds, Facebook, external, Instagram, external and X, external.
-Related topics
-- Published24 October 2025
-- Published4 December 2024
-- Published18 November 2017`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-24T13:34:28+00:00",
-    category: "マクロ経済",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d17/live/d0ee0ae0-ff94-11f1-b462-6bbda1ac84cb.jpg",
-    readTime: 7,
-  },
-  {
-    id: "from-home-alone-to-the-santa-clause-what-8d2c65bb",
-    title: "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
-    titleJa: "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
-    summaryJa: "Characters in popular Christmas movies endure several accidents and near misses — a seasonal reminder of the importance of disability coverage.",
-    bodyOriginal: `Christmas is a season of gifts, time with family ... and watching Marv, one of the bumbling burglars in "Home Alone 2," get repeatedly pummeled with bricks.
-Many popular Yuletide movies are rife with slapstick comedy involving serious injury — or the threat of one.
-Scott Calvin unwittingly causes Santa to fall off the roof — leading to Father Christmas' disappearance (or perhaps his likely death?) — in the 1994 classic "The Santa Clause."
-Clark Griswold, the do-it-all dad in "National Lampoon's Christmas Vacation," survives several near misses: almost getting crushed by a logging truck while driving to the tree farm, falling from the roof while hanging Christmas lights, tumbling from the attic and crashing during a supersonic sled ride.
-Between getting scorched, shocked and knocked in the head any number of ways, Marv and Harry — the so-called Wet Bandits or Sticky Bandits — from the "Home Alone" franchise suffer almost too many maladies to count.
-The pratfalls are part of the fun of rewatching these holiday movies. But experts say they could also nudge you to think about how you'd cover medical bills or make ends meet if an injury kept you out of work.
-"It seems like everyone is doing something risky in these movies," said Cody Garrett, a certified financial planner and owner of Measure Twice Financial, based near Houston.
-"We just laugh at how dumb these people are and their injuries and the risk they're taking," Garrett said. "Certainly the same types of things can happen to us."
-What Christmas movies can teach us about insurance
-When it comes to financial planning, there's often an insurance gap associated with such physical ailments, said Garrett, who publishes an annual financial planning analysis related to holiday movies.
-Specifically, many households don't have adequate long-term disability insurance coverage, he said.
-Long-term disability insurance replaces part of a worker's paycheck if an accidental injury, illness or medical condition — including those outside of work — prevents them from doing their job and earning an income for an extended period of time.
-Workers who turned age 20 in 2025 have a 24% probability of becoming disabled for at least one year by age 67, according to the Social Security Administration.
-While it's fairly common for employers to provide workers with short-term disability coverage, long-term coverage is often voluntary, Garrett said.
-Just 21% of workers at small employers participate in a long-term policy; 63% do so at large employers, according to the Bureau of Labor Statistics. People can also buy disability policies outside of work.
-"It's so undervalued," Garrett said of long-term disability insurance. "People often think, 'It won't happen to me.'"
-What if Scott Calvin, upon becoming Santa, fell off a roof and injured himself to the point of not returning as a full-time B&R Toys executive for at least six months? Calvin is single without the ability to lean on a second income — potentially compounding his financial woes in such a scenario, Garrett said.
-Likewise for Clark Griswold: Any one of his mishaps could have sidelined him from developing the "non-nutritive cereal varnish" at his food preservatives company. In that case, he might not be able to provide for his family — let alone put in the pool he so covets.
-For the Wet Bandits, it almost goes without saying that burglary isn't a reputable profession — but the principle still stands. Injuries like fractures, sprains and muscle or ligament strains are the third-most common reason for a long-term disability claim, according to data cited by the Council for Disability Income Awareness. Cancer is No. 2 and musculoskeletal disorders are No. 1, it said.
-When it comes to long-term disability insurance, Garrett said he recommends it to "almost anybody who's relying on their income to meet their living expenses."
-Aside from lost income, disability can also bring additional costs for healthcare, assistance with daily activities or home modifications, according to the National Association of Insurance Commissioners.
-Why many people may be underinsured
-Long-term disability coverage usually kicks in after short-term disability coverage, which replaces a portion of income for maybe three to six months, depending on the policy, according to Charles Schwab.
-The typical long-term disability policy has benefit periods that last through around retirement age, if the disability lasts that long, Garrett said. Most group disability policies — those provided by employers — offer monthly benefits between 50% and roughly 70% of pre-disability income, but also come with a monthly maximum benefit that's often up to $10,000 per month, he said.
-However, there's some commonly overlooked fine print that might leave a policyholder underinsured, Garrett said.
-Policies acquired through an employer will typically pay benefits for up to two years if a policyholder is unable to do their "own occupation." After that period, it will typically only continue to pay benefits if a disability prevents the policyholder from doing "any occupation" — a "much stricter" and broader definition, Garrett said.
-Workers whose policy is set up to switch from "own" to "any occupation" language after two years may want to consider getting a separate policy outside of work to cover a longer period, perhaps up to age 65, he said.
-"Just because you see the word 'disability insurance' in your employee benefits statements doesn't mean you have what you need, or think you have," he said.
-Consumers who need additional coverage can reach out to an independent insurance brokerage such as Policygenius.com or MeetBreeze.com, he said.
-Other considerations
-Here's a checklist consumers can consider, Garrett said:
-- Do I already have short-term or long-term disability coverage?
-- How much would I actually receive each month?
-- Are my bonuses, commissions or other variable compensation included?
-- Would my benefits be taxable?
-- How long would I wait before receiving benefits?
-- How long could benefits continue?
-- How does my policy define disability?
-- What exclusions, limitations and benefit offsets apply?
-- Could I receive benefits if I returned to work part time?
-- What happens to my coverage if I leave my employer?
-- How much of a financial shortfall could my household absorb without insurance?
-Policies also generally come with exclusions, including disability for self-inflicted injuries and acts of war.
-They also generally exclude injuries that happen while committing a felony or misdemeanor — which would almost certainly disqualify the Wet Bandits.`,
-    bodyJa: `Christmas is a season of gifts, time with family ... and watching Marv, one of the bumbling burglars in "Home Alone 2," get repeatedly pummeled with bricks.
-Many popular Yuletide movies are rife with slapstick comedy involving serious injury — or the threat of one.
-Scott Calvin unwittingly causes Santa to fall off the roof — leading to Father Christmas' disappearance (or perhaps his likely death?) — in the 1994 classic "The Santa Clause."
-Clark Griswold, the do-it-all dad in "National Lampoon's Christmas Vacation," survives several near misses: almost getting crushed by a logging truck while driving to the tree farm, falling from the roof while hanging Christmas lights, tumbling from the attic and crashing during a supersonic sled ride.
-Between getting scorched, shocked and knocked in the head any number of ways, Marv and Harry — the so-called Wet Bandits or Sticky Bandits — from the "Home Alone" franchise suffer almost too many maladies to count.
-The pratfalls are part of the fun of rewatching these holiday movies. But experts say they could also nudge you to think about how you'd cover medical bills or make ends meet if an injury kept you out of work.
-"It seems like everyone is doing something risky in these movies," said Cody Garrett, a certified financial planner and owner of Measure Twice Financial, based near Houston.
-"We just laugh at how dumb these people are and their injuries and the risk they're taking," Garrett said. "Certainly the same types of things can happen to us."
-What Christmas movies can teach us about insurance
-When it comes to financial planning, there's often an insurance gap associated with such physical ailments, said Garrett, who publishes an annual financial planning analysis related to holiday movies.
-Specifically, many households don't have adequate long-term disability insurance coverage, he said.
-Long-term disability insurance replaces part of a worker's paycheck if an accidental injury, illness or medical condition — including those outside of work — prevents them from doing their job and earning an income for an extended period of time.
-Workers who turned age 20 in 2025 have a 24% probability of becoming disabled for at least one year by age 67, according to the Social Security Administration.
-While it's fairly common for employers to provide workers with short-term disability coverage, long-term coverage is often voluntary, Garrett said.
-Just 21% of workers at small employers participate in a long-term policy; 63% do so at large employers, according to the Bureau of Labor Statistics. People can also buy disability policies outside of work.
-"It's so undervalued," Garrett said of long-term disability insurance. "People often think, 'It won't happen to me.'"
-What if Scott Calvin, upon becoming Santa, fell off a roof and injured himself to the point of not returning as a full-time B&R Toys executive for at least six months? Calvin is single without the ability to lean on a second income — potentially compounding his financial woes in such a scenario, Garrett said.
-Likewise for Clark Griswold: Any one of his mishaps could have sidelined him from developing the "non-nutritive cereal varnish" at his food preservatives company. In that case, he might not be able to provide for his family — let alone put in the pool he so covets.
-For the Wet Bandits, it almost goes without saying that burglary isn't a reputable profession — but the principle still stands. Injuries like fractures, sprains and muscle or ligament strains are the third-most common reason for a long-term disability claim, according to data cited by the Council for Disability Income Awareness. Cancer is No. 2 and musculoskeletal disorders are No. 1, it said.
-When it comes to long-term disability insurance, Garrett said he recommends it to "almost anybody who's relying on their income to meet their living expenses."
-Aside from lost income, disability can also bring additional costs for healthcare, assistance with daily activities or home modifications, according to the National Association of Insurance Commissioners.
-Why many people may be underinsured
-Long-term disability coverage usually kicks in after short-term disability coverage, which replaces a portion of income for maybe three to six months, depending on the policy, according to Charles Schwab.
-The typical long-term disability policy has benefit periods that last through around retirement age, if the disability lasts that long, Garrett said. Most group disability policies — those provided by employers — offer monthly benefits between 50% and roughly 70% of pre-disability income, but also come with a monthly maximum benefit that's often up to $10,000 per month, he said.
-However, there's some commonly overlooked fine print that might leave a policyholder underinsured, Garrett said.
-Policies acquired through an employer will typically pay benefits for up to two years if a policyholder is unable to do their "own occupation." After that period, it will typically only continue to pay benefits if a disability prevents the policyholder from doing "any occupation" — a "much stricter" and broader definition, Garrett said.
-Workers whose policy is set up to switch from "own" to "any occupation" language after two years may want to consider getting a separate policy outside of work to cover a longer period, perhaps up to age 65, he said.
-"Just because you see the word 'disability insurance' in your employee benefits statements doesn't mean you have what you need, or think you have," he said.
-Consumers who need additional coverage can reach out to an independent insurance brokerage such as Policygenius.com or MeetBreeze.com, he said.
-Other considerations
-Here's a checklist consumers can consider, Garrett said:
-- Do I already have short-term or long-term disability coverage?
-- How much would I actually receive each month?
-- Are my bonuses, commissions or other variable compensation included?
-- Would my benefits be taxable?
-- How long would I wait before receiving benefits?
-- How long could benefits continue?
-- How does my policy define disability?
-- What exclusions, limitations and benefit offsets apply?
-- Could I receive benefits if I returned to work part time?
-- What happens to my coverage if I leave my employer?
-- How much of a financial shortfall could my household absorb without insurance?
-Policies also generally come with exclusions, including disability for self-inflicted injuries and acts of war.
-They also generally exclude injuries that happen while committing a felony or misdemeanor — which would almost certainly disqualify the Wet Bandits.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
-    publishedAt: "2026-12-24T13:15:01+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "the-stock-market-hasn-t-bottomed-yet-her-eac27bb1",
-    title: "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
-    titleJa: "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
-    summaryJa: "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
-    bodyOriginal: `Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead`,
-    bodyJa: `Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead`,
-    source: "MarketWatch",
-    sourceUrl: "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
-    publishedAt: "2026-12-24T13:15:00+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.mktw.net/im-70688151",
-    readTime: 2,
   },
 ];
 
