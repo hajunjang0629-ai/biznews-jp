@@ -15,6 +15,210 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: "two-women-killed-by-intercepted-houthi-m-444fcb21",
+    title: "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+    titleJa: "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+    summaryJa: "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+    bodyOriginal: `Two women killed by intercepted Houthi missile debris in Riyadh, officials say
+- Published
+Two women have been killed by falling debris from an intercepted Houthi missile in Riyadh, Saudi Arabia's civil defence agency has said.
+One was Egyptian and the other Syrian, it said, adding that 24 others were injured by the shrapnel, including eight Saudi citizens. Civilian infrastructure suffered "limited" damage, authorities said.
+The deaths, which occurred on Saturday, are the first reported in the Saudi capital since October related to ongoing fighting between the country and Iran-backed Yemeni militant group.
+Houthi spokesman Yahya Sarea claimed that it successfully hit two power stations in the city, as well as a target in Khamis Mushait, which has not been officially confirmed.
+The Saudi civil defence agency said that among the injured were people of Yemeni, Syrian, Egyptian, Bangladeshi, Filipino, Indian and Ethiopian nationality.
+"Authorities responded to the incident immediately," it added.
+The Houthis have been launching attacks on targets across Saudi Arabia as part of a fresh wave of fighting with a Saudi-led coalition tasked with defeating the separatist group, which controls most of Yemen's north-west.
+While shrapnel from two intercepted ballistic missiles damaged Riyadh's Kingdom Tower and injured 13 earlier this month, the last deadly attack on the Saudi capital was on 8 October, when three Saudi nationals were killed in strikes on its airport.
+Earlier that week, three more people were killed in two separate attacks on two different airports.
+The Houthis say they are retaliating for what they call a Saudi blockade of their territory, as well as strikes on the Yemeni capital, Sanaa.
+Sarea said on Saturday that Saudi warplanes had launched 197 air strikes on Sanaa in the prior 24 hours, killing and injuring "dozens".
+A Saudi-led coalition has been fighting the Houthis for more than a decade in support of Yemen's internationally recognised government.
+Although the conflict had largely been dormant in recent years, fighting has intensified following the outbreak of the Iran war.
+An informal ceasefire unravelled in July after the Tehran-backed Houthis announced a "maritime embargo" against Saudi Arabia and began missile and drone attacks on Saudi airports, oil facilities and tankers in the Red Sea.
+Related topics
+- Published13 October`,
+    bodyJa: `Two women killed by intercepted Houthi missile debris in Riyadh, officials say
+- Published
+Two women have been killed by falling debris from an intercepted Houthi missile in Riyadh, Saudi Arabia's civil defence agency has said.
+One was Egyptian and the other Syrian, it said, adding that 24 others were injured by the shrapnel, including eight Saudi citizens. Civilian infrastructure suffered "limited" damage, authorities said.
+The deaths, which occurred on Saturday, are the first reported in the Saudi capital since October related to ongoing fighting between the country and Iran-backed Yemeni militant group.
+Houthi spokesman Yahya Sarea claimed that it successfully hit two power stations in the city, as well as a target in Khamis Mushait, which has not been officially confirmed.
+The Saudi civil defence agency said that among the injured were people of Yemeni, Syrian, Egyptian, Bangladeshi, Filipino, Indian and Ethiopian nationality.
+"Authorities responded to the incident immediately," it added.
+The Houthis have been launching attacks on targets across Saudi Arabia as part of a fresh wave of fighting with a Saudi-led coalition tasked with defeating the separatist group, which controls most of Yemen's north-west.
+While shrapnel from two intercepted ballistic missiles damaged Riyadh's Kingdom Tower and injured 13 earlier this month, the last deadly attack on the Saudi capital was on 8 October, when three Saudi nationals were killed in strikes on its airport.
+Earlier that week, three more people were killed in two separate attacks on two different airports.
+The Houthis say they are retaliating for what they call a Saudi blockade of their territory, as well as strikes on the Yemeni capital, Sanaa.
+Sarea said on Saturday that Saudi warplanes had launched 197 air strikes on Sanaa in the prior 24 hours, killing and injuring "dozens".
+A Saudi-led coalition has been fighting the Houthis for more than a decade in support of Yemen's internationally recognised government.
+Although the conflict had largely been dormant in recent years, fighting has intensified following the outbreak of the Iran war.
+An informal ceasefire unravelled in July after the Tehran-backed Houthis announced a "maritime embargo" against Saudi Arabia and began missile and drone attacks on Saudi airports, oil facilities and tankers in the Red Sea.
+Related topics
+- Published13 October`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-27T12:01:12+00:00",
+    category: "エネルギー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg",
+    readTime: 6,
+  },
+  {
+    id: "us-ambassador-says-cuba-s-regime-is-shak-549102a5",
+    title: "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+    titleJa: "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+    summaryJa: "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+    bodyOriginal: `US ambassador says Cuba's regime is 'shaky' as military activity draws attention
+- Published
+The US ambassador to the UN has said Cuba's regime is "shaky" and "losing its footing".
+Mike Waltz said on Saturday the country was "the most diplomatically isolated that it has ever been", as speculation grows that US President Donald Trump's administration is considering taking military action to topple the communist government there.
+The US military said it was conducting "maritime and amphibious training events" in the Caribbean, including near Guantanamo Bay. A US Navy warship was also spotted off the coast of Cuba this week.
+Cuban President Miguel Díaz-Canel said his country would not surrender in the face of "the latent danger of aggression".
+Footage verified by Reuters shows the USS Hershel "Woody" Williams about 7.5 miles (12km) off the coast of the eastern tip of Cuba as of Thursday morning. It was filmed by a cruise ship passenger.
+The BBC confirmed via satellite firm Kpler that a vessel matching the warship's description was at that location at that time. It said the ship was last seen just after 23:00 on Friday to the south-east of Guantanamo Bay.
+A spokesperson for US Southern Command told the BBC that activity in the region was part of ongoing training events.
+This included "maritime interdiction, personnel recovery, casualty evacuation, among other activities that strengthen the ability of US forces to operate across a range of maritime and amphibious operations against all hemispheric threats", it said.
+The Miami Herald also reported that more than a dozen US Air Force aerial refuelling tankers flew to Florida on Friday and Saturday.
+Why are tensions high between the US and Cuba right now?
+- Published19 hours ago
+Trump has repeatedly suggested possible military action in Cuba since returning to office and the successful capture of Venezuelan President Nicolás Maduro in a raid in January.
+However, his rhetoric on the Communist island state has ramped up of late.
+Earlier this week, he said he would review whether military action was required and make a decision "over the next couple of weeks".
+The Trump administration argues the Caribbean nation - just 90 miles (145km) south of Florida - is a national security threat to the US.
+Cuba's economy woes have been exacerbated by a US "maximum pressure" campaign that has included sanctions and an effective oil blockade since January.
+Much of Cuba's energy relied heavily on Venezuelan imports that have dried up since Maduro's capture, with many other shipments blocked by the US. This has caused nationwide rolling blackouts and worsened food and medicine shortages.
+On Saturday, the Dominican Republic announced that it had seized 70,000 gallons of diesel that had been headed to Cuba with the help of US inspectors.
+Earlier this week, Trinidad and Tobago withdrew its diplomats from Havana.
+"The mythology, the fake propaganda on which it's sustained itself for nearly seven decades is crumbling and falling apart before the eyes of the world," Waltz, the incoming White House press secretary, said in the video posted on social media on Saturday.
+Cuban President Díaz-Canel was quoted by state-owned news outlet Granma the same day as saying: "We are fully aware of the challenges we are facing and the latent danger of aggression against the country - a scenario for which we have been preparing - because there will be no surrender and no surprises here."
+Cuba's ambassador to the UN, Ernesto Soberón Guzmán, told CBS News, the BBC's US news partner, on Thursday that his country was prepared for potential US military action.
+"The US government needs to understand that Cuba is an independent country and sovereign country, and they don't have the right to tell us what we have to do," he said.
+Relations between Cuba and the US showed signs of thawing earlier in the year, with the two engaging in several rounds of talks and the CIA director visiting Havana to discuss security concerns.
+However, public rhetoric has remained combative.
+Trump said last week: "I don't want to be talking about toppling a regime or anybody else right now, but there are some that are going to topple. They're not going to have a choice but to topple."
+US Secretary of State Marco Rubio, a Cuban-American, called Havana a "failed state" that "has to change".
+While other Cuban-Americans have welcomed the prospect of regime change, some US lawmakers have cautioned against potential military action.
+Senator Bill Cassidy, a Republican from Louisiana, argued that the Trump administration had made "zero effort" to prove Cuba was a risk to national security and said he wanted any pre-emptive attack to be approved by Congress.
+Senator-elect Abdul El-Sayed, a Democrat from Michigan, called potential US military action "unethical, immoral, unjustifiable and illegal".
+Any such action would be "completely in opposition to what the American public told us that they wanted", he said on Saturday.
+Additional reporting by the BBC Verify team
+Related topics
+- Published4 days ago
+- Published4 December
+- Published21 August`,
+    bodyJa: `US ambassador says Cuba's regime is 'shaky' as military activity draws attention
+- Published
+The US ambassador to the UN has said Cuba's regime is "shaky" and "losing its footing".
+Mike Waltz said on Saturday the country was "the most diplomatically isolated that it has ever been", as speculation grows that US President Donald Trump's administration is considering taking military action to topple the communist government there.
+The US military said it was conducting "maritime and amphibious training events" in the Caribbean, including near Guantanamo Bay. A US Navy warship was also spotted off the coast of Cuba this week.
+Cuban President Miguel Díaz-Canel said his country would not surrender in the face of "the latent danger of aggression".
+Footage verified by Reuters shows the USS Hershel "Woody" Williams about 7.5 miles (12km) off the coast of the eastern tip of Cuba as of Thursday morning. It was filmed by a cruise ship passenger.
+The BBC confirmed via satellite firm Kpler that a vessel matching the warship's description was at that location at that time. It said the ship was last seen just after 23:00 on Friday to the south-east of Guantanamo Bay.
+A spokesperson for US Southern Command told the BBC that activity in the region was part of ongoing training events.
+This included "maritime interdiction, personnel recovery, casualty evacuation, among other activities that strengthen the ability of US forces to operate across a range of maritime and amphibious operations against all hemispheric threats", it said.
+The Miami Herald also reported that more than a dozen US Air Force aerial refuelling tankers flew to Florida on Friday and Saturday.
+Why are tensions high between the US and Cuba right now?
+- Published19 hours ago
+Trump has repeatedly suggested possible military action in Cuba since returning to office and the successful capture of Venezuelan President Nicolás Maduro in a raid in January.
+However, his rhetoric on the Communist island state has ramped up of late.
+Earlier this week, he said he would review whether military action was required and make a decision "over the next couple of weeks".
+The Trump administration argues the Caribbean nation - just 90 miles (145km) south of Florida - is a national security threat to the US.
+Cuba's economy woes have been exacerbated by a US "maximum pressure" campaign that has included sanctions and an effective oil blockade since January.
+Much of Cuba's energy relied heavily on Venezuelan imports that have dried up since Maduro's capture, with many other shipments blocked by the US. This has caused nationwide rolling blackouts and worsened food and medicine shortages.
+On Saturday, the Dominican Republic announced that it had seized 70,000 gallons of diesel that had been headed to Cuba with the help of US inspectors.
+Earlier this week, Trinidad and Tobago withdrew its diplomats from Havana.
+"The mythology, the fake propaganda on which it's sustained itself for nearly seven decades is crumbling and falling apart before the eyes of the world," Waltz, the incoming White House press secretary, said in the video posted on social media on Saturday.
+Cuban President Díaz-Canel was quoted by state-owned news outlet Granma the same day as saying: "We are fully aware of the challenges we are facing and the latent danger of aggression against the country - a scenario for which we have been preparing - because there will be no surrender and no surprises here."
+Cuba's ambassador to the UN, Ernesto Soberón Guzmán, told CBS News, the BBC's US news partner, on Thursday that his country was prepared for potential US military action.
+"The US government needs to understand that Cuba is an independent country and sovereign country, and they don't have the right to tell us what we have to do," he said.
+Relations between Cuba and the US showed signs of thawing earlier in the year, with the two engaging in several rounds of talks and the CIA director visiting Havana to discuss security concerns.
+However, public rhetoric has remained combative.
+Trump said last week: "I don't want to be talking about toppling a regime or anybody else right now, but there are some that are going to topple. They're not going to have a choice but to topple."
+US Secretary of State Marco Rubio, a Cuban-American, called Havana a "failed state" that "has to change".
+While other Cuban-Americans have welcomed the prospect of regime change, some US lawmakers have cautioned against potential military action.
+Senator Bill Cassidy, a Republican from Louisiana, argued that the Trump administration had made "zero effort" to prove Cuba was a risk to national security and said he wanted any pre-emptive attack to be approved by Congress.
+Senator-elect Abdul El-Sayed, a Democrat from Michigan, called potential US military action "unethical, immoral, unjustifiable and illegal".
+Any such action would be "completely in opposition to what the American public told us that they wanted", he said on Saturday.
+Additional reporting by the BBC Verify team
+Related topics
+- Published4 days ago
+- Published4 December
+- Published21 August`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-27T08:33:11+00:00",
+    category: "エネルギー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
+    readTime: 10,
+  },
+  {
+    id: "i-m-no-warren-buffett-i-just-sold-a-pro-4cea01d5",
+    title: "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+    titleJa: "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+    summaryJa: "“I have no other income beyond Social Security, which I started receiving at 62.”",
+    bodyOriginal: `“I have no other income beyond Social Security, which I started receiving at 62.”`,
+    bodyJa: `“I have no other income beyond Social Security, which I started receiving at 62.”`,
+    source: "MarketWatch",
+    sourceUrl: "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+    publishedAt: "2026-12-27T06:27:00+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.mktw.net/im-81259084",
+    readTime: 2,
+  },
+  {
+    id: "china-s-lookalike-cars-are-forcing-weste-fe13ab78",
+    title: "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+    titleJa: "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+    summaryJa: "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
+    bodyOriginal: `First, Western automakers had to defend their market share from Chinese rivals. Now, they're having to defend their intellectual property rights.
+China's rapid auto sector growth has invited regulatory scrutiny in Western markets amid allegations of anti-competitive practices, with both the U.S. and European Union imposing duties on Chinese-made EVs to protect traditionally dominant American and European brands.
+A dispute between China's BYD and Britain's Jaguar Land Rover has thrust the trend of so-called copycat cars back into the spotlight.
+BYD filed a case in the High Court in London earlier this month seeking to invalidate design rights protecting JLR's Defender sport utility vehicle. The challenge came shortly after a Dutch court issued a preliminary injunction provisionally banning BYD from selling the hybrid version of its seven-seater Ti 7 SUV in the EU after finding it infringed on JLR's design rights for the Land Rover Defender.
+BYD has said it "categorically rejects" any suggestion that its Ti 7 infringes upon JLR's intellectual property rights, according to Reuters, while JLR has said it will protect its design rights and take legal action when necessary. JLR told CNBC that a spokesperson could not comment further as legal proceedings were ongoing.
+A spokesperson for BYD has not responded to a CNBC request for comment. The European Commission, the EU's executive arm, declined to comment.
+Even heritage luxury marques aren't immune, as we saw when Ferrari's recent Luce launch drew unexpected visual comparisons to a Nissan Leaf from diehard purists.Ian PlummerChief customer officer of Autotrader
+Industry experts have noted several other examples of Chinese lookalike vehicles, ranging from similarities between the Jaecoo 7 and JLR's Range Rover Evoque to Shuanghuan SCEO's likeness to the BMW X5.
+In BMW's case, the German carmaker secured a sales ban against the SCEO's local importer in 2008 after a Munich court found that the SUV infringed on the first-generation's X5 registered designs. An Italian court rejected BMW's challenge later that same year, however, allowing sales in the country to continue.
+"There may be more coming in because product portfolios are now building up … so we can expect some more cases like this I'm afraid," Rico Luman, senior sector economist for transport and logistics at Dutch bank ING, told CNBC in a video interview.
+Made by China's Chery, Jaecoo has grown rapidly since entering the U.K. market at the start of 2025.
+The Jaecoo 7, a mid-sized model nicknamed the "Temu Range Rover," boasts a significant price advantage over the Range Rover Evoque and has repeatedly ranked among the country's best-selling cars in recent months.
+"This is a copycat car ... and it is doing pretty well, which is scary," Luman said.
+A 100% tariff has effectively shut China's EV juggernaut out of the U.S. But the U.K. opened its door with just a standard 10% import duty on all foreign cars — although ministers are reportedly weighing an increase to bring U.K. tariffs closer to EU levels, where Chinese-made battery EVs face additional duties of up to 35.3%, depending on the manufacturer.
+A U.K. government spokesperson told CNBC in October that it continues to "engage closely with industry so that our approach reflects the sector's and UK's national interests."
+An industry-wide reality
+The phenomenon of copycat cars goes beyond Chinese models resembling designs of Western rivals. Analysts describe design convergence as an industry-wide reality.
+"There are only so many ways to package a modern passenger car, so some visual overlap is inevitable," Ian Plummer, chief customer officer of Autotrader, a U.K. car marketplace, told CNBC by email.
+"Once you get under the bonnet and look at the onboard technology and cabin architecture as well as how a car actually behaves when you're behind the wheel, distinct brand identities quickly emerge," he added.
+Reflecting on global vehicle trends, Plummer said that aerodynamic demands and battery packaging have produced a wave of mid-sized EVs and hybrid SUVs with "remarkably similar" profiles across Western volume and premium brands alike.
+"Even heritage luxury marques aren't immune, as we saw when Ferrari's recent Luce launch drew unexpected visual comparisons to a Nissan Leaf from diehard purists," he added.`,
+    bodyJa: `First, Western automakers had to defend their market share from Chinese rivals. Now, they're having to defend their intellectual property rights.
+China's rapid auto sector growth has invited regulatory scrutiny in Western markets amid allegations of anti-competitive practices, with both the U.S. and European Union imposing duties on Chinese-made EVs to protect traditionally dominant American and European brands.
+A dispute between China's BYD and Britain's Jaguar Land Rover has thrust the trend of so-called copycat cars back into the spotlight.
+BYD filed a case in the High Court in London earlier this month seeking to invalidate design rights protecting JLR's Defender sport utility vehicle. The challenge came shortly after a Dutch court issued a preliminary injunction provisionally banning BYD from selling the hybrid version of its seven-seater Ti 7 SUV in the EU after finding it infringed on JLR's design rights for the Land Rover Defender.
+BYD has said it "categorically rejects" any suggestion that its Ti 7 infringes upon JLR's intellectual property rights, according to Reuters, while JLR has said it will protect its design rights and take legal action when necessary. JLR told CNBC that a spokesperson could not comment further as legal proceedings were ongoing.
+A spokesperson for BYD has not responded to a CNBC request for comment. The European Commission, the EU's executive arm, declined to comment.
+Even heritage luxury marques aren't immune, as we saw when Ferrari's recent Luce launch drew unexpected visual comparisons to a Nissan Leaf from diehard purists.Ian PlummerChief customer officer of Autotrader
+Industry experts have noted several other examples of Chinese lookalike vehicles, ranging from similarities between the Jaecoo 7 and JLR's Range Rover Evoque to Shuanghuan SCEO's likeness to the BMW X5.
+In BMW's case, the German carmaker secured a sales ban against the SCEO's local importer in 2008 after a Munich court found that the SUV infringed on the first-generation's X5 registered designs. An Italian court rejected BMW's challenge later that same year, however, allowing sales in the country to continue.
+"There may be more coming in because product portfolios are now building up … so we can expect some more cases like this I'm afraid," Rico Luman, senior sector economist for transport and logistics at Dutch bank ING, told CNBC in a video interview.
+Made by China's Chery, Jaecoo has grown rapidly since entering the U.K. market at the start of 2025.
+The Jaecoo 7, a mid-sized model nicknamed the "Temu Range Rover," boasts a significant price advantage over the Range Rover Evoque and has repeatedly ranked among the country's best-selling cars in recent months.
+"This is a copycat car ... and it is doing pretty well, which is scary," Luman said.
+A 100% tariff has effectively shut China's EV juggernaut out of the U.S. But the U.K. opened its door with just a standard 10% import duty on all foreign cars — although ministers are reportedly weighing an increase to bring U.K. tariffs closer to EU levels, where Chinese-made battery EVs face additional duties of up to 35.3%, depending on the manufacturer.
+A U.K. government spokesperson told CNBC in October that it continues to "engage closely with industry so that our approach reflects the sector's and UK's national interests."
+An industry-wide reality
+The phenomenon of copycat cars goes beyond Chinese models resembling designs of Western rivals. Analysts describe design convergence as an industry-wide reality.
+"There are only so many ways to package a modern passenger car, so some visual overlap is inevitable," Ian Plummer, chief customer officer of Autotrader, a U.K. car marketplace, told CNBC by email.
+"Once you get under the bonnet and look at the onboard technology and cabin architecture as well as how a car actually behaves when you're behind the wheel, distinct brand identities quickly emerge," he added.
+Reflecting on global vehicle trends, Plummer said that aerodynamic demands and battery packaging have produced a wave of mid-sized EVs and hybrid SUVs with "remarkably similar" profiles across Western volume and premium brands alike.
+"Even heritage luxury marques aren't immune, as we saw when Ferrari's recent Luce launch drew unexpected visual comparisons to a Nissan Leaf from diehard purists," he added.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+    publishedAt: "2026-12-27T06:00:01+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
+    readTime: 10,
+  },
+  {
     id: "hezbollah-s-top-military-commander-kille-0e82ace4",
     title: "Hezbollah's top military commander killed in Israeli air strike",
     titleJa: "Hezbollah's top military commander killed in Israeli air strike",
@@ -1913,218 +2117,6 @@ Additional reporting by Paul Adams in Sumy, and Abdujalil Abdurasulov in Kyiv.`,
     category: "エネルギー",
     imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
     readTime: 10,
-  },
-  {
-    id: "belgium-s-king-uses-christmas-message-to-d7a31c71",
-    title: "Belgium's king uses Christmas message to call for end to political crisis",
-    titleJa: "Belgium's king uses Christmas message to call for end to political crisis",
-    summaryJa: "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
-    bodyOriginal: `Belgium's king uses Christmas message to call for end to political crisis
-- Published
-Belgium's King Philippe has called for a swift end to the country's political crisis in his Christmas Eve address.
-It comes after Bart De Wever resigned as prime minister 12 days ago over his five-party coalition's failure to agree on an austerity budget. He remains in charge in a caretaker capacity.
-"I deeply regret that we have reached this point," Philippe said on Thursday, adding that "partisan interests, personal antagonisms and ill-timed statements" had prevailed over "the common good and a willingness to compromise".
-He said that if a fresh election was needed, he hoped it would lead to a fully functioning government with "an ambitious, unifying vision".
-King Philippe, who has no independent political powers in Belgium's parliamentary monarchy, rarely comments on current affairs.
-He said in his address that the country "cannot afford a prolonged crisis", given the "conflictual, unstable and unpredictable" international context.
-He also said that people in Belgium were worried about a range of issues, from the cost of living to AI's impact on employment and "even the fear of war".
-Faced with these concerns, the king said people in Belgium expect "a clear commitment" from their leaders.
-De Wever, a Flemish conservative, resigned after repeatedly failing to secure the support of one party in his coalition for his budget plans.
-His austerity budget, aimed at finding €10bn (£8.34bn) in savings, was agreed by four parties in his centre-right coalition, but one member, the socialist Vooruit party, refused to endorse the cuts.
-Vooruit wanted to raise taxes on the rich and make fewer cuts to pensions and the health sector.
-King Philippe met De Wever a number of times during the crisis and rejected his initial offer to resign in November. He eventually accepted it on 12 December, but asked the government to continue handling day-to-day affairs.
-Encouraging the country to overcome the political crisis, the king said in his address: "Our democratic model allows us, through dialogue, to develop balanced solutions capable of winning the support of the greatest possible number of people."
-"However difficult it may be, our challenges are not insurmountable," he added.
-Belgium is no stranger to protracted political negotiations. The country holds the record for the longest period without an elected government in a peacetime democracy, going 541 days without a government in 2010-11.
-During that period, while the two main political parties fought over policy issues, the country was run by a temporary government led by a former prime minister.
-- Published12 December`,
-    bodyJa: `Belgium's king uses Christmas message to call for end to political crisis
-- Published
-Belgium's King Philippe has called for a swift end to the country's political crisis in his Christmas Eve address.
-It comes after Bart De Wever resigned as prime minister 12 days ago over his five-party coalition's failure to agree on an austerity budget. He remains in charge in a caretaker capacity.
-"I deeply regret that we have reached this point," Philippe said on Thursday, adding that "partisan interests, personal antagonisms and ill-timed statements" had prevailed over "the common good and a willingness to compromise".
-He said that if a fresh election was needed, he hoped it would lead to a fully functioning government with "an ambitious, unifying vision".
-King Philippe, who has no independent political powers in Belgium's parliamentary monarchy, rarely comments on current affairs.
-He said in his address that the country "cannot afford a prolonged crisis", given the "conflictual, unstable and unpredictable" international context.
-He also said that people in Belgium were worried about a range of issues, from the cost of living to AI's impact on employment and "even the fear of war".
-Faced with these concerns, the king said people in Belgium expect "a clear commitment" from their leaders.
-De Wever, a Flemish conservative, resigned after repeatedly failing to secure the support of one party in his coalition for his budget plans.
-His austerity budget, aimed at finding €10bn (£8.34bn) in savings, was agreed by four parties in his centre-right coalition, but one member, the socialist Vooruit party, refused to endorse the cuts.
-Vooruit wanted to raise taxes on the rich and make fewer cuts to pensions and the health sector.
-King Philippe met De Wever a number of times during the crisis and rejected his initial offer to resign in November. He eventually accepted it on 12 December, but asked the government to continue handling day-to-day affairs.
-Encouraging the country to overcome the political crisis, the king said in his address: "Our democratic model allows us, through dialogue, to develop balanced solutions capable of winning the support of the greatest possible number of people."
-"However difficult it may be, our challenges are not insurmountable," he added.
-Belgium is no stranger to protracted political negotiations. The country holds the record for the longest period without an elected government in a peacetime democracy, going 541 days without a government in 2010-11.
-During that period, while the two main political parties fought over policy issues, the country was run by a temporary government led by a former prime minister.
-- Published12 December`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-24T16:58:08+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1155/live/9e1df120-ffb2-11f1-8339-b1ccc0a8b0b9.jpg",
-    readTime: 7,
-  },
-  {
-    id: "sale-of-meta-smart-glasses-banned-in-net-06d7cab0",
-    title: "Sale of Meta smart glasses banned in Netherlands",
-    titleJa: "Sale of Meta smart glasses banned in Netherlands",
-    summaryJa: "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-    bodyOriginal: `Sale of Meta smart glasses banned in Netherlands
-- Published
-Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.
-The tech giant was "responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others," Amsterdam District Court said.
-The AI-powered glasses, which have a camera in them, have been at the centre of privacy concerns from consumer groups around the world, but this is one of the toughest restrictions imposed on the product yet.
-Meta said it would appeal against the interim decision, which it said was "based on an incorrect assessment of how our products and privacy protections work".
-The ruling also bans Meta from using videos of people who live in the Netherlands to train AI.
-In a statement, Meta added: "Our glasses were built with privacy safeguards that go way beyond what any smartphone offers and comply with applicable regulations, including GDPR."
-GDPR is the privacy law which governs how companies can use people's data in the EU.
-The case was brought to the court by consumer association Consumentenbond and rights groups Offlimits and The Firewall.
-Consumentenbond spokeswoman Mirjam de Witte called the ruling "fantastic news" for the Netherlands.
-"It tells us that the camera glasses are a threat to society, to the privacy of everybody," she told Reuters.
-Reuters reported that from 18 January, Meta could face fines of €100,000 (£83,653) per day for non-compliance, up to a cap of €10m.
-While the sale of the glasses has been stopped, it is not thought that usage of previously purchased pairs has been made illegal.
-The ruling "represents an upswell in public sentiment against smart glasses from a privacy standpoint," said Tom Ffiske, editor of The Immersive Wire, a newsletter on smart glasses and other wearables.
-"That feeling has grown all year, and in the second half of 2026 we saw more glasses arrive with privacy features, which is quick going for hardware," he added.
-"By banning sales, the court has clearly put a high value on privacy, and I am curious to see how this affects places beyond the Netherlands."
-In November, the Dutch privacy watchdog told people not to buy smart glasses, but did not specifically name Meta and did not call for a ban.
-It said in its tests of six glasses available on the Dutch market, the devices advised a user on how to date a child, misread medicine instructions, and claimed to have called an ambulance when they had not.
-Meta's smart glasses, made with the Ray-Ban and Oakley brands, have been advertised by the likes of Kris and Kendall Jenner, Chris Pratt and Chris Hemsworth.
-But they have been at the centre of privacy concerns - in particular the misuse of the tech to film women without consent, or to record in places where filming is usually prohibited such as healthcare settings, have been highlighted.
-Meta recently released a version without a camera, with some commentators suggesting this was a response to the privacy backlash.
-But some people, especially those with visual impairment, say they find the glasses to be useful as its camera and AI can describe things in the wearer's environment or to read text.
-Snap and Google also released their own smart glasses this year, while Apple is rumoured to be working on a product to be released in 2027.
-Dutch watchdog tells people not to buy AI smart glasses
-- Published19 November
-They were labelled 'pervert glasses'. Will a camera-free version transform their image?
-- Published24 September
-'I was secretly filmed with smart glasses and then trolled online'
-- Published8 January
-Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.`,
-    bodyJa: `Sale of Meta smart glasses banned in Netherlands
-- Published
-Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.
-The tech giant was "responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others," Amsterdam District Court said.
-The AI-powered glasses, which have a camera in them, have been at the centre of privacy concerns from consumer groups around the world, but this is one of the toughest restrictions imposed on the product yet.
-Meta said it would appeal against the interim decision, which it said was "based on an incorrect assessment of how our products and privacy protections work".
-The ruling also bans Meta from using videos of people who live in the Netherlands to train AI.
-In a statement, Meta added: "Our glasses were built with privacy safeguards that go way beyond what any smartphone offers and comply with applicable regulations, including GDPR."
-GDPR is the privacy law which governs how companies can use people's data in the EU.
-The case was brought to the court by consumer association Consumentenbond and rights groups Offlimits and The Firewall.
-Consumentenbond spokeswoman Mirjam de Witte called the ruling "fantastic news" for the Netherlands.
-"It tells us that the camera glasses are a threat to society, to the privacy of everybody," she told Reuters.
-Reuters reported that from 18 January, Meta could face fines of €100,000 (£83,653) per day for non-compliance, up to a cap of €10m.
-While the sale of the glasses has been stopped, it is not thought that usage of previously purchased pairs has been made illegal.
-The ruling "represents an upswell in public sentiment against smart glasses from a privacy standpoint," said Tom Ffiske, editor of The Immersive Wire, a newsletter on smart glasses and other wearables.
-"That feeling has grown all year, and in the second half of 2026 we saw more glasses arrive with privacy features, which is quick going for hardware," he added.
-"By banning sales, the court has clearly put a high value on privacy, and I am curious to see how this affects places beyond the Netherlands."
-In November, the Dutch privacy watchdog told people not to buy smart glasses, but did not specifically name Meta and did not call for a ban.
-It said in its tests of six glasses available on the Dutch market, the devices advised a user on how to date a child, misread medicine instructions, and claimed to have called an ambulance when they had not.
-Meta's smart glasses, made with the Ray-Ban and Oakley brands, have been advertised by the likes of Kris and Kendall Jenner, Chris Pratt and Chris Hemsworth.
-But they have been at the centre of privacy concerns - in particular the misuse of the tech to film women without consent, or to record in places where filming is usually prohibited such as healthcare settings, have been highlighted.
-Meta recently released a version without a camera, with some commentators suggesting this was a response to the privacy backlash.
-But some people, especially those with visual impairment, say they find the glasses to be useful as its camera and AI can describe things in the wearer's environment or to read text.
-Snap and Google also released their own smart glasses this year, while Apple is rumoured to be working on a product to be released in 2027.
-Dutch watchdog tells people not to buy AI smart glasses
-- Published19 November
-They were labelled 'pervert glasses'. Will a camera-free version transform their image?
-- Published24 September
-'I was secretly filmed with smart glasses and then trolled online'
-- Published8 January
-Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-24T16:40:54+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
-    readTime: 9,
-  },
-  {
-    id: "weaponized-ai-makes-cybersecurity-my-top-59c88db7",
-    title: "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-    titleJa: "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-    summaryJa: "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
-    bodyOriginal: `A tech investor known for his early stakes in Airbnb and Shopify lists cybersecurity as his top play going into the new year.
-FirstMark Capital founder and partner Rick Heitzmann has aggressive investments across the space because advancements in artificial intelligence are making it easier and cheaper to stage cyberattacks.
-"AI is not only going to empower people, but it's going to empower the bad guys also. And so, it's going to be spy versus spy especially if you have the old systems," he told CNBC's "Fast Money" on Tuesday. "Old systems of record are going to be constantly under attack, and even our newer companies have seen the number of attacks increase."
-The Global X Cybersecurity exchange-traded fund hit an all-time high on Thursday and has returned more than 100% so far this year — with more than one-third of those gains happening this quarter. The upside coincides with the growing demand for cybersecurity solutions as AI development accelerates.
-As businesses work to shore up vulnerabilities in their networks and cybersecurity firms look to bolster their AI defenses, Heitzmann expects further M&A across the sector.
-"Everyone's going to need to participate ... I think you're starting to see consolidations in the smaller public companies. Companies like Okta are going to be on the table in the medium term over the course of '27. And then you've obviously seen Palo Alto [Networks] be incredibly aggressive even in the private markets."
-Heitzmann's take follows Microsoft CEO Satya Nadella's warning last weekend that AI-powered cyberattacks could impose a "permanent tax" on businesses. Heitzman sees that growing security burden as a long-term tailwind for the group.
-"If you're using legacy software, you're going to have to pay this tax. The more humans write your code, the more problems there's going to be in that code, and the more vulnerabilities there's going to be in the code. Therefore, the more you need security," said Heitzmann.
-'It's not going to be pretty' for data centers
-While Heitzmann sees cybersecurity as a beneficiary of the AI boom, he's less optimistic about the outlook for data centers.
-"You're seeing the cost of capital increase as yields go up. As the cost of capital increases, the return threshold is therefore under pressure … people are not going to want to go to the hundredth data center which might have security issues. They're going to want to consolidate into the most secure places," he said.
-Heitzmann, who's also known for his early investments in Pinterest and DraftKings, predicts the scenario will spark consolidation among data centers.
-"It's not going to be pretty for the bottom end of that rung," said Heitzmann.
-Join us in person for a special 20th anniversary Fast Money LIVE event on Thursday, March 4, 2027, at the Nasdaq MarketSite in Times Square! Purchase tickets here.`,
-    bodyJa: `A tech investor known for his early stakes in Airbnb and Shopify lists cybersecurity as his top play going into the new year.
-FirstMark Capital founder and partner Rick Heitzmann has aggressive investments across the space because advancements in artificial intelligence are making it easier and cheaper to stage cyberattacks.
-"AI is not only going to empower people, but it's going to empower the bad guys also. And so, it's going to be spy versus spy especially if you have the old systems," he told CNBC's "Fast Money" on Tuesday. "Old systems of record are going to be constantly under attack, and even our newer companies have seen the number of attacks increase."
-The Global X Cybersecurity exchange-traded fund hit an all-time high on Thursday and has returned more than 100% so far this year — with more than one-third of those gains happening this quarter. The upside coincides with the growing demand for cybersecurity solutions as AI development accelerates.
-As businesses work to shore up vulnerabilities in their networks and cybersecurity firms look to bolster their AI defenses, Heitzmann expects further M&A across the sector.
-"Everyone's going to need to participate ... I think you're starting to see consolidations in the smaller public companies. Companies like Okta are going to be on the table in the medium term over the course of '27. And then you've obviously seen Palo Alto [Networks] be incredibly aggressive even in the private markets."
-Heitzmann's take follows Microsoft CEO Satya Nadella's warning last weekend that AI-powered cyberattacks could impose a "permanent tax" on businesses. Heitzman sees that growing security burden as a long-term tailwind for the group.
-"If you're using legacy software, you're going to have to pay this tax. The more humans write your code, the more problems there's going to be in that code, and the more vulnerabilities there's going to be in the code. Therefore, the more you need security," said Heitzmann.
-'It's not going to be pretty' for data centers
-While Heitzmann sees cybersecurity as a beneficiary of the AI boom, he's less optimistic about the outlook for data centers.
-"You're seeing the cost of capital increase as yields go up. As the cost of capital increases, the return threshold is therefore under pressure … people are not going to want to go to the hundredth data center which might have security issues. They're going to want to consolidate into the most secure places," he said.
-Heitzmann, who's also known for his early investments in Pinterest and DraftKings, predicts the scenario will spark consolidation among data centers.
-"It's not going to be pretty for the bottom end of that rung," said Heitzmann.
-Join us in person for a special 20th anniversary Fast Money LIVE event on Thursday, March 4, 2027, at the Nasdaq MarketSite in Times Square! Purchase tickets here.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-    publishedAt: "2026-12-24T16:34:28+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 7,
-  },
-  {
-    id: "at-least-19-people-killed-in-suicide-bom-34ca7422",
-    title: "At least 19 people killed in suicide bombing at Pakistan funeral",
-    titleJa: "At least 19 people killed in suicide bombing at Pakistan funeral",
-    summaryJa: "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
-    bodyOriginal: `At least 19 people killed in suicide bombing at Pakistan funeral
-- Published
-A suicide bombing at a funeral in northwest Pakistan has killed at least 19 people and wounded more than 50 others, officials say.
-Thursday's funeral in the Bara area of Khyber Pakhtunkhwa province was being held for two people who had been shot the previous day.
-"Just as we finished the funeral prayer... there was a sudden explosion, causing widespread devastation," a witness told AFP. Reports suggest the death toll from the bombing could rise further.
-No group has claimed responsibility. Local police blamed the attack on Fitna al Khawarij - a term the authorities use to describe the Pakistani Taliban. It has denied any involvement.
-The witness told AFP attendees were "in a state of severe distress and grief" while searching for loved ones: "Bodies and injured people lay everywhere."
-A search operation was launched at the scene, with a bomb disposal squad working to determine the nature of the explosive material.
-An emergency was declared at local health facilities, a regional adviser was quoted by local media as saying.
-Pakistan President Asif Ali Zardari condemned the attack in a statement on Thursday, offering his condolences to the families of those killed and wishing a speedy recovering to the injured.
-He said those who target civilians and people attending funerals do not deserve any leniency.
-Khyber Pakhtunkhwa Governor Faisal Karim Kundi, meanwhile, said the attack would not shake the resolve of the people of the province.
-Prime Minister Shehbaz Sharif was reported by the state-run Radio Pakistan as directing authorities to ensure the best possible medical treatment was provided to the injured, as well as ordering for a detailed probe into the incident.
-Khyber Pakhtunkhwa province sits near Pakistan's border with Afghanistan, with the former country repeatedly accusing the latter's Taliban of harbouring militant groups.
-Pakistan says these groups carry out and plan attacks on it from inside Afghanistan's territory, while the Afghan Taliban deny this and say Pakistan's militancy is an internal problem.
-Related topics
-- Published1 October
-- Published10 May`,
-    bodyJa: `At least 19 people killed in suicide bombing at Pakistan funeral
-- Published
-A suicide bombing at a funeral in northwest Pakistan has killed at least 19 people and wounded more than 50 others, officials say.
-Thursday's funeral in the Bara area of Khyber Pakhtunkhwa province was being held for two people who had been shot the previous day.
-"Just as we finished the funeral prayer... there was a sudden explosion, causing widespread devastation," a witness told AFP. Reports suggest the death toll from the bombing could rise further.
-No group has claimed responsibility. Local police blamed the attack on Fitna al Khawarij - a term the authorities use to describe the Pakistani Taliban. It has denied any involvement.
-The witness told AFP attendees were "in a state of severe distress and grief" while searching for loved ones: "Bodies and injured people lay everywhere."
-A search operation was launched at the scene, with a bomb disposal squad working to determine the nature of the explosive material.
-An emergency was declared at local health facilities, a regional adviser was quoted by local media as saying.
-Pakistan President Asif Ali Zardari condemned the attack in a statement on Thursday, offering his condolences to the families of those killed and wishing a speedy recovering to the injured.
-He said those who target civilians and people attending funerals do not deserve any leniency.
-Khyber Pakhtunkhwa Governor Faisal Karim Kundi, meanwhile, said the attack would not shake the resolve of the people of the province.
-Prime Minister Shehbaz Sharif was reported by the state-run Radio Pakistan as directing authorities to ensure the best possible medical treatment was provided to the injured, as well as ordering for a detailed probe into the incident.
-Khyber Pakhtunkhwa province sits near Pakistan's border with Afghanistan, with the former country repeatedly accusing the latter's Taliban of harbouring militant groups.
-Pakistan says these groups carry out and plan attacks on it from inside Afghanistan's territory, while the Afghan Taliban deny this and say Pakistan's militancy is an internal problem.
-Related topics
-- Published1 October
-- Published10 May`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-24T15:31:12+00:00",
-    category: "貿易",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg",
-    readTime: 5,
   },
 ];
 
