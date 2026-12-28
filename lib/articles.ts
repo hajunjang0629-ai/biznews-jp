@@ -15,6 +15,416 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: "trump-says-he-will-not-sign-bill-that-pu-9e6c0f3e",
+    title: "Trump says he will not sign bill that puts tight limits on AI chip exports",
+    titleJa: "Trump says he will not sign bill that puts tight limits on AI chip exports",
+    summaryJa: "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+    bodyOriginal: `Trump says he will not sign bill that puts tight limits on AI chip exports
+- Published
+US President Donald Trump has said he will not sign a bill that would put tighter limits on AI chip exports, calling it "not necessary" and arguing that it would do "serious damage" to the US-China relationship.
+He added that he would allow the legislation to move forward without his signature.
+Trump's Sunday announcement marks a reversal from his position earlier this week, when he said he would sign the legislation Congress passed in December.
+The Export Controls Modernization Act was passed unanimously by Congress, with lawmakers saying it would help protect national security and the US technology sector.
+The legislation consolidates five separate bills into one aimed at restricting the sale of semiconductor chip manufacturing equipment to China and other countries considered American adversaries.
+It also asks allies to match US action and limit their own exports.
+The legislation has been criticised by China as "egregious in nature", with Beijing warning that it would lead to "massive disruption and chaos in international supply chains".
+China added that it "will resolutely take countermeasures" to protect its interests.
+The president described the bill as "hostile and insulting" to China on Sunday in his Truth Social post, in which he also referred to Taiwan as part of China.
+"Remember, almost all Chips are made in China (Taiwan!)," Trump said, appearing to refer to Taiwan as part of China, despite Washington's longstanding policy of not formally recognising Beijing's sovereignty claims over the island.
+China has long contended that Taiwan is part of its territory. Democratically governed Taiwan has rejected the claim, saying only the Taiwanese people can decide their future.
+Trump argued that the bill would push China to accelerate its own chip-making capabilities to the detriment of the US and would do harm to American workers.
+"I will allow this misguided Legislation to move forward, but will not sign it, because it is so bad and dangerous for our Country, and its National Security," Trump wrote.
+The president also said the law could risk sparking a broader trade war with China, using Beijing ending a pledge to buy American agriculture exports like soybeans and corn as an example.
+"Farmers, and everyone else, will be forced to pay a very Big Price," he wrote.
+Trump also privately warned lawmakers in a text message that restricting chip exports could make a Chinese attack on Taiwan "inevitable", according to reports in the Wall Street Journal and Axios.
+"Why do we want to pick a fight with China, a fight that could end up, literally, in World War III?", a message sent on behalf of the president said, according to the reports.
+The BBC has not verified the authenticity of the messages, but contacted the White House for a response.
+The European Union (EU) and Japan have also criticised the law.
+European Council President António Costa said it would intrude on "autonomous decisions regarding export controls and national security".
+The EU Chamber of Commerce in China said the legislation could leave its members facing US penalties for failing to comply and Chinese retaliation for complying.
+The legislation will have a particular impact on ASML, Europe's most valuable company and maker of the most advanced chip-making machines in the world.
+ASML said it could "further disrupt" global supply chains for chips, exacerbate shortages and negatively impact the US, Europe and other economies.
+The most advanced of its machines have never been sold to China, but the law will impose restrictions on older machines and their servicing.
+China warns of global economic chaos over US chip law
+- Published2 days ago
+Why new US chip controls will be all but impossible to enforce
+- Published4 days ago
+Tokyo, meanwhile, is concerned that the legislation risks "undermining the premise that each country conducts export controls while exercising its own sovereignty," said Japan's trade minister Ryosei Akazawa.
+In addition to restricting AI chip exports, the legislation requires firms to track products to stop chips being smuggled to restricted countries.
+It was passed following concerns by US lawmakers that chips are being illegally diverted to China after Nvidia boss, Jensen Huang, revealed he had an affair with a businesswoman suspected of being a Chinese spy.
+Lawmakers have become increasingly worried in recent weeks about whether America can maintain its edge over China in the rollout of AI.
+The House of Representatives passed the legislation on 21 December in a 331-0 vote, a day after the Senate unanimously passed the package. This is considered to be a veto-proof majority.`,
+    bodyJa: `Trump says he will not sign bill that puts tight limits on AI chip exports
+- Published
+US President Donald Trump has said he will not sign a bill that would put tighter limits on AI chip exports, calling it "not necessary" and arguing that it would do "serious damage" to the US-China relationship.
+He added that he would allow the legislation to move forward without his signature.
+Trump's Sunday announcement marks a reversal from his position earlier this week, when he said he would sign the legislation Congress passed in December.
+The Export Controls Modernization Act was passed unanimously by Congress, with lawmakers saying it would help protect national security and the US technology sector.
+The legislation consolidates five separate bills into one aimed at restricting the sale of semiconductor chip manufacturing equipment to China and other countries considered American adversaries.
+It also asks allies to match US action and limit their own exports.
+The legislation has been criticised by China as "egregious in nature", with Beijing warning that it would lead to "massive disruption and chaos in international supply chains".
+China added that it "will resolutely take countermeasures" to protect its interests.
+The president described the bill as "hostile and insulting" to China on Sunday in his Truth Social post, in which he also referred to Taiwan as part of China.
+"Remember, almost all Chips are made in China (Taiwan!)," Trump said, appearing to refer to Taiwan as part of China, despite Washington's longstanding policy of not formally recognising Beijing's sovereignty claims over the island.
+China has long contended that Taiwan is part of its territory. Democratically governed Taiwan has rejected the claim, saying only the Taiwanese people can decide their future.
+Trump argued that the bill would push China to accelerate its own chip-making capabilities to the detriment of the US and would do harm to American workers.
+"I will allow this misguided Legislation to move forward, but will not sign it, because it is so bad and dangerous for our Country, and its National Security," Trump wrote.
+The president also said the law could risk sparking a broader trade war with China, using Beijing ending a pledge to buy American agriculture exports like soybeans and corn as an example.
+"Farmers, and everyone else, will be forced to pay a very Big Price," he wrote.
+Trump also privately warned lawmakers in a text message that restricting chip exports could make a Chinese attack on Taiwan "inevitable", according to reports in the Wall Street Journal and Axios.
+"Why do we want to pick a fight with China, a fight that could end up, literally, in World War III?", a message sent on behalf of the president said, according to the reports.
+The BBC has not verified the authenticity of the messages, but contacted the White House for a response.
+The European Union (EU) and Japan have also criticised the law.
+European Council President António Costa said it would intrude on "autonomous decisions regarding export controls and national security".
+The EU Chamber of Commerce in China said the legislation could leave its members facing US penalties for failing to comply and Chinese retaliation for complying.
+The legislation will have a particular impact on ASML, Europe's most valuable company and maker of the most advanced chip-making machines in the world.
+ASML said it could "further disrupt" global supply chains for chips, exacerbate shortages and negatively impact the US, Europe and other economies.
+The most advanced of its machines have never been sold to China, but the law will impose restrictions on older machines and their servicing.
+China warns of global economic chaos over US chip law
+- Published2 days ago
+Why new US chip controls will be all but impossible to enforce
+- Published4 days ago
+Tokyo, meanwhile, is concerned that the legislation risks "undermining the premise that each country conducts export controls while exercising its own sovereignty," said Japan's trade minister Ryosei Akazawa.
+In addition to restricting AI chip exports, the legislation requires firms to track products to stop chips being smuggled to restricted countries.
+It was passed following concerns by US lawmakers that chips are being illegally diverted to China after Nvidia boss, Jensen Huang, revealed he had an affair with a businesswoman suspected of being a Chinese spy.
+Lawmakers have become increasingly worried in recent weeks about whether America can maintain its edge over China in the rollout of AI.
+The House of Representatives passed the legislation on 21 December in a 331-0 vote, a day after the Senate unanimously passed the package. This is considered to be a veto-proof majority.`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-28T04:52:41+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+    readTime: 10,
+  },
+  {
+    id: "singapore-charges-former-nvidia-customer-609f3b44",
+    title: "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+    titleJa: "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+    summaryJa: "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
+    bodyOriginal: `Singapore charged former Nvidia customer Megaspeed on Monday with conspiring to transfer 576 servers worth $161.84 million that authorities allege were proceeds of fraud.
+Megaspeed faces two charges under Singapore's Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act. Prosecutors allege the company conspired with Aperia International in 2024 to transfer servers that Aperia International then sold to Superphi, according to the charge sheets.
+The first charge covers 512 Dell H800 servers valued at $142.8 million that authorities allege were proceeds of criminal conduct by Aperia International.
+The second charge covers 64 Asus H800 servers valued at $19.04 million. Prosecutors allege there were reasonable grounds to believe those servers represented proceeds of criminal conduct by Aperia Cloud Services.
+The charges are typically brought in money laundering cases, according to local news outlet CNA. If convicted, Megaspeed faces a standard maximum fine on each charge of S$1 million or twice the value of the criminal proceeds involved, whichever is higher.
+Singapore authorities have been investigating Megaspeed since February 2025 over suspected false declarations involving server purchases.
+Senior Minister K. Shanmugam, who is also the coordinating minister for national security and the home affairs minister, told CNA last week that authorities had examined whether Megaspeed was involved in declarations made by companies that have already been charged.
+Separately, Singapore's finance ministry said Dec. 21 that it had appointed an inspector to examine the affairs of Megaspeed and three other companies: Monster Investment, Aurica and Luxuriate Your Life.
+Megaspeed CEO and Chairman James Tan is Monster Investment's sole director and owns Megaspeed's parent company, Swiftdata.
+The company drew wider scrutiny in November after Nvidia CEO Jensen Huang acknowledged an affair with former executive Alice Huang. The New York Times reported that U.S. intelligence officials had concluded she was working for Chinese intelligence, an allegation Beijing denied.
+In a separate U.S. case, federal prosecutors said in an indictment unsealed Dec. 8 that Chinese executive Shuwei "Sam" Shao, who allegedly worked on behalf of Megaspeed, conspired with two co-defendants and others to divert servers containing advanced Nvidia chips to China, including on behalf of Megaspeed and its customers.
+Megaspeed has denied the diversion allegations and said it never authorized Shao to act on its behalf.`,
+    bodyJa: `Singapore charged former Nvidia customer Megaspeed on Monday with conspiring to transfer 576 servers worth $161.84 million that authorities allege were proceeds of fraud.
+Megaspeed faces two charges under Singapore's Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act. Prosecutors allege the company conspired with Aperia International in 2024 to transfer servers that Aperia International then sold to Superphi, according to the charge sheets.
+The first charge covers 512 Dell H800 servers valued at $142.8 million that authorities allege were proceeds of criminal conduct by Aperia International.
+The second charge covers 64 Asus H800 servers valued at $19.04 million. Prosecutors allege there were reasonable grounds to believe those servers represented proceeds of criminal conduct by Aperia Cloud Services.
+The charges are typically brought in money laundering cases, according to local news outlet CNA. If convicted, Megaspeed faces a standard maximum fine on each charge of S$1 million or twice the value of the criminal proceeds involved, whichever is higher.
+Singapore authorities have been investigating Megaspeed since February 2025 over suspected false declarations involving server purchases.
+Senior Minister K. Shanmugam, who is also the coordinating minister for national security and the home affairs minister, told CNA last week that authorities had examined whether Megaspeed was involved in declarations made by companies that have already been charged.
+Separately, Singapore's finance ministry said Dec. 21 that it had appointed an inspector to examine the affairs of Megaspeed and three other companies: Monster Investment, Aurica and Luxuriate Your Life.
+Megaspeed CEO and Chairman James Tan is Monster Investment's sole director and owns Megaspeed's parent company, Swiftdata.
+The company drew wider scrutiny in November after Nvidia CEO Jensen Huang acknowledged an affair with former executive Alice Huang. The New York Times reported that U.S. intelligence officials had concluded she was working for Chinese intelligence, an allegation Beijing denied.
+In a separate U.S. case, federal prosecutors said in an indictment unsealed Dec. 8 that Chinese executive Shuwei "Sam" Shao, who allegedly worked on behalf of Megaspeed, conspired with two co-defendants and others to divert servers containing advanced Nvidia chips to China, including on behalf of Megaspeed and its customers.
+Megaspeed has denied the diversion allegations and said it never authorized Shao to act on its behalf.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+    publishedAt: "2026-12-28T04:04:59+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 6,
+  },
+  {
+    id: "singapore-becomes-first-country-to-charg-a217e26e",
+    title: "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+    titleJa: "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+    summaryJa: "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+    bodyOriginal: `Singapore becomes first country to charge Megaspeed in Nvidia chip scandal
+- Published
+Singapore has brought criminal charges against Megaspeed, the technology firm at the centre of Nvidia's unfolding scandal.
+Megaspeed was a little-known firm based in Singapore until October, when it emerged that Nvidia's chief executive Jensen Huang had an affair with a former Megaspeed executive, a suspected Chinese government spy.
+On Monday, Megaspeed was handed two charges related to the movement of Nvidia chips under an anti-corruption law - making it the first country in the world to bring charges against the company.
+The US is currently also investigating Megaspeed, suspecting it of violating US export controls by helping to ship Nvidia's chips to China.
+Megaspeed has been under investigation in Singapore since early 2025 over allegations that they had falsely declared purchases of computing servers and other related offences.
+Monday's charges relate to laws regarding the movement of criminal proceeds from Singapore's jurisdiction.
+Megaspeed and a firm called Aperia International allegedly conspired in 2024 to transfer computer servers that had been attained through criminal conduct, according to court documents.
+Aperia, a technology company headquartered in Singapore, is accused by the US government of diverting chips to China.
+The alleged conspiracy involves the illegal transfer of 576 servers containing Nvidia chips worth around $162m (£126m) to another Singapore-registered firm called Superphi, which had been charged in November, Singapore police said in a statement on Monday.
+How the Jensen Huang scandal created a headache for business-friendly Singapore
+- Published13 November
+Singapore prosecutors agreed in court on Monday to an eight-week adjournment of court hearings after Megaspeed's lawyers said they had a "short period of time" to understand the charges they face.
+The public prosecutors told the court that they had informed Megaspeed on 23 December of their intention to serve charges to them.
+Speaking to reporters outside the court, Megaspeed's lawyer Sreenivasan Narayanan said that no charges were attached to a summons that was served to them.
+A convicted company can face a fine of up to 1m Singapore dollars (£602,000; $770,000) or twice the value of the criminal proceeds if that figure is higher.
+Once the biggest buyer of Nvidia chips in South East Asia, Megaspeed is suspected of helping divert advanced chips to China. The company had earlier this year said it had launched an internal investigation into its business.
+The BBC has contacted Megaspeed and Nvidia for comment.
+The Singapore police said that Megaspeed is the seventh company to be charged in the country as part of its probe involving Nvidia chips. It added that five individuals have also been charged in connection with this case.
+"The cases relating to these companies are complex and transnational, involving multiple individuals and companies across several jurisdictions," the police said, adding that investigations are ongoing.
+Former Megaspeed CEO Alice Huang, who is not related to the Nvidia chief executive, has been suspected by US officials of being a Chinese spy - a claim Beijing has denied. Megaspeed said Huang left the firm in 2025.
+Nvidia boss Jensen Huang has sat through rounds of public and private testimony with lawmakers over his relationship with the former Megaspeed executive, saying he knew little about her role in the company.
+Huang has said that he believes chips are being smuggled into China but that his firm has found no evidence that Megaspeed has been involved - an assessment that US attorneys have disagreed with.
+Semiconductors sit at the heart of the US and China's AI race as chips are essential to powering the technology.
+Related topics
+- Published3 December
+- Published4 days ago`,
+    bodyJa: `Singapore becomes first country to charge Megaspeed in Nvidia chip scandal
+- Published
+Singapore has brought criminal charges against Megaspeed, the technology firm at the centre of Nvidia's unfolding scandal.
+Megaspeed was a little-known firm based in Singapore until October, when it emerged that Nvidia's chief executive Jensen Huang had an affair with a former Megaspeed executive, a suspected Chinese government spy.
+On Monday, Megaspeed was handed two charges related to the movement of Nvidia chips under an anti-corruption law - making it the first country in the world to bring charges against the company.
+The US is currently also investigating Megaspeed, suspecting it of violating US export controls by helping to ship Nvidia's chips to China.
+Megaspeed has been under investigation in Singapore since early 2025 over allegations that they had falsely declared purchases of computing servers and other related offences.
+Monday's charges relate to laws regarding the movement of criminal proceeds from Singapore's jurisdiction.
+Megaspeed and a firm called Aperia International allegedly conspired in 2024 to transfer computer servers that had been attained through criminal conduct, according to court documents.
+Aperia, a technology company headquartered in Singapore, is accused by the US government of diverting chips to China.
+The alleged conspiracy involves the illegal transfer of 576 servers containing Nvidia chips worth around $162m (£126m) to another Singapore-registered firm called Superphi, which had been charged in November, Singapore police said in a statement on Monday.
+How the Jensen Huang scandal created a headache for business-friendly Singapore
+- Published13 November
+Singapore prosecutors agreed in court on Monday to an eight-week adjournment of court hearings after Megaspeed's lawyers said they had a "short period of time" to understand the charges they face.
+The public prosecutors told the court that they had informed Megaspeed on 23 December of their intention to serve charges to them.
+Speaking to reporters outside the court, Megaspeed's lawyer Sreenivasan Narayanan said that no charges were attached to a summons that was served to them.
+A convicted company can face a fine of up to 1m Singapore dollars (£602,000; $770,000) or twice the value of the criminal proceeds if that figure is higher.
+Once the biggest buyer of Nvidia chips in South East Asia, Megaspeed is suspected of helping divert advanced chips to China. The company had earlier this year said it had launched an internal investigation into its business.
+The BBC has contacted Megaspeed and Nvidia for comment.
+The Singapore police said that Megaspeed is the seventh company to be charged in the country as part of its probe involving Nvidia chips. It added that five individuals have also been charged in connection with this case.
+"The cases relating to these companies are complex and transnational, involving multiple individuals and companies across several jurisdictions," the police said, adding that investigations are ongoing.
+Former Megaspeed CEO Alice Huang, who is not related to the Nvidia chief executive, has been suspected by US officials of being a Chinese spy - a claim Beijing has denied. Megaspeed said Huang left the firm in 2025.
+Nvidia boss Jensen Huang has sat through rounds of public and private testimony with lawmakers over his relationship with the former Megaspeed executive, saying he knew little about her role in the company.
+Huang has said that he believes chips are being smuggled into China but that his firm has found no evidence that Megaspeed has been involved - an assessment that US attorneys have disagreed with.
+Semiconductors sit at the heart of the US and China's AI race as chips are essential to powering the technology.
+Related topics
+- Published3 December
+- Published4 days ago`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-28T03:37:58+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
+    readTime: 10,
+  },
+  {
+    id: "the-federal-reserve-is-the-most-dangerou-e8bfb630",
+    title: "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+    titleJa: "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+    summaryJa: "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+    bodyOriginal: `U.S. President Donald Trump has called the Federal Reserve the country's "most dangerous enemy," as he renewed his calls for lower interest rates.
+On Sunday night stateside, Trump said on Truth Social that "The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy."
+He accused the central bank of destroying American wealth and refusing to "allow the Great Economic Engine, that over the last two years has been built, to not do the job for which it was intended."
+The U.S. president highlighted policy rates of economies, including Switzerland, Japan and the Euro Zone, and reiterated that the U.S. should "pay the lowest Interest Rates in the World." Some of the data was outdated, showing the Bank of Japan's rates at 1.25%, instead 1.5%, and the European Central Bank's at 2.5%, instead of 2.75%.
+"Almost all of these countries that are paying a lower Interest Rate than us, are being substantially subsidized by the United States, and they are far less credit worthy," he alleged.
+Switzerland has a higher credit rating than the U.S. across all the three major rating agencies, and Canada has a higher credit rating than the U.S. from Moody's, as well as S&P Global Ratings.
+Trump's comments come as the Fed raised rates by 25 basis points in its last meeting of 2026 on Dec. 9, bringing the Federal Funds rate to 4.00%–4.25%.
+Back then, Fed Chairman Kevin Warsh had defended the decision, saying that inflation was still too high, while adding that he did not believe the situation was deteriorating. Inflation in the U.S. stood at 3.7% in November, sharply above the Fed's 2% target.
+The Fed's decision in December also came amid intensifying pressure from Trump to lower rates, with his aide Natalie Harp demanding rate cuts in an email to the Fed's board members.
+Trump in his post Sunday claimed that interest costs were the country's "Number One cost, higher than the Military, or anything else!"
+Interest costs for the financial year ending September 2026 came in at $1.05 trillion, making them the third largest outlay of the U.S. government, behind Social Security and Medicare costs. Spending for national defense came in at $965 billion, the fifth largest fiscal burden on the government.
+Trump has accused the Fed of "doing everything possible to kill the potentially Greatest Economy in the History of America."
+"Rather than raising Rates, they should lower them," he said.`,
+    bodyJa: `U.S. President Donald Trump has called the Federal Reserve the country's "most dangerous enemy," as he renewed his calls for lower interest rates.
+On Sunday night stateside, Trump said on Truth Social that "The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy."
+He accused the central bank of destroying American wealth and refusing to "allow the Great Economic Engine, that over the last two years has been built, to not do the job for which it was intended."
+The U.S. president highlighted policy rates of economies, including Switzerland, Japan and the Euro Zone, and reiterated that the U.S. should "pay the lowest Interest Rates in the World." Some of the data was outdated, showing the Bank of Japan's rates at 1.25%, instead 1.5%, and the European Central Bank's at 2.5%, instead of 2.75%.
+"Almost all of these countries that are paying a lower Interest Rate than us, are being substantially subsidized by the United States, and they are far less credit worthy," he alleged.
+Switzerland has a higher credit rating than the U.S. across all the three major rating agencies, and Canada has a higher credit rating than the U.S. from Moody's, as well as S&P Global Ratings.
+Trump's comments come as the Fed raised rates by 25 basis points in its last meeting of 2026 on Dec. 9, bringing the Federal Funds rate to 4.00%–4.25%.
+Back then, Fed Chairman Kevin Warsh had defended the decision, saying that inflation was still too high, while adding that he did not believe the situation was deteriorating. Inflation in the U.S. stood at 3.7% in November, sharply above the Fed's 2% target.
+The Fed's decision in December also came amid intensifying pressure from Trump to lower rates, with his aide Natalie Harp demanding rate cuts in an email to the Fed's board members.
+Trump in his post Sunday claimed that interest costs were the country's "Number One cost, higher than the Military, or anything else!"
+Interest costs for the financial year ending September 2026 came in at $1.05 trillion, making them the third largest outlay of the U.S. government, behind Social Security and Medicare costs. Spending for national defense came in at $965 billion, the fifth largest fiscal burden on the government.
+Trump has accused the Fed of "doing everything possible to kill the potentially Greatest Economy in the History of America."
+"Rather than raising Rates, they should lower them," he said.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+    publishedAt: "2026-12-28T02:29:02+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
+    readTime: 6,
+  },
+  {
+    id: "asia-s-year-in-review-who-had-it-best-an-4a84cfad",
+    title: "Asia’s year in review: Who had it best — and who had it worst — in 2026",
+    titleJa: "Asia’s year in review: Who had it best — and who had it worst — in 2026",
+    summaryJa: "From a bruising year for farmers to a banner one for K-pop superstar Lisa, we look back at who had it best and worst in Asia in 2026.",
+    bodyOriginal: `If 2025 seemed like a tough year, the present one for all too many across the region did not seem much better.
+Asia's resilient soft power — including the return of K-pop superstars BTS on a record-breaking concert tour in Southeast Asia — proved one bright spot culturally and economically. U.S.-China relations stabilized.
+Southeast Asia also saw Vietnam and the Philippines upgraded to the World Bank's "upper-middle-income" country status, and Laos graduate from the United Nations' "least-developed-country" category by the end of 2026.
+Yet for consumers hammered by inflation, businesses struggling with tariffs and supply chain disruptions, and people out of a job — from everyday workers to the vice presidents of Indonesia and the Philippines — the year could not be over soon enough.
+As 2026 comes to a close, we look back and see who had it bad and who had it good.
+Worst year: Asia's beleaguered farmers
+Asia and the Pacific is home to 70 percent of the world's family farmers, according to the U.N. Food and Agriculture Organization. But limited access to capital, finance, irrigation, markets and insurance, as well as often fragmented landholdings and the enduring threat of floods have often put their livelihoods at risk.
+In 2026, it was even worse, from Bangladesh to Thailand to the Philippines.
+The 2026/2027 El Niño is already costing millions to farmers in Southeast Asia — the heart of global rice production — according to a new FAO report. 2026, though, also brought the impact of war in the Middle East with the region's farmers facing rising fuel and, most critically, skyrocketing fertilizer costs.
+Large parts of South and Southeast Asia rely heavily on fertilizer-intensive farming to produce staple crops such as wheat and rice. About 28% of Southeast Asia's workforce was employed in agriculture, forestry, and fishing in 2022.
+In South Asia, the share was roughly 40% according to FAO estimates, with the agriculture sector now employing about 46 percent of the workforce in India, about 38 percent in Pakistan, nearly 40 percent in Bangladesh and more than 60 percent in Nepal.
+As continued high fuel and fertilizer costs disrupt the path from farm to market, and make life on the margins even more difficult, Asia's beleaguered farmers earn the distinction of having the worst year in Asia.
+Bad year: Cross-border climate casualties
+It was a bad year for cross-border climate victims. The comparison to a fictitious Japanese "monster movie" could be understood.
+Yet the images were all too real of a massive flash flood sweeping down on Aug. 26 from Tibet into Nepal, obliterating small towns, bridges, roads and buildings — including a China-Nepal border crossing — and killing thousands.
+Ultimately, the total number of those killed on the Nepal side of the Himalayan border alone topped 4,000, with around 33,000 people affected and nearly 7,500 houses destroyed, according to the Nepal government. The cost of recovery and reconstruction in Nepal is estimated at around $4.8 billion.
+Further south, the images were of haze-cloaked Southeast Asian streets and skyscrapers.
+August also saw the return of a "trans-boundary haze crisis" in Southeast Asia, as cross-border air pollution stemming from Indonesian wildfires led to school closures, flight cancellations, work-from-home orders and hundreds of thousands of respiratory illness cases across the region.
+Beyond Indonesia, impacted countries included Brunei, Malaysia, the Philippines, Thailand, Timor-Leste and Singapore. From China-Nepal to across Southeast Asia, hope rises that a deadly year of cross-border disasters may spur future cooperation.
+Mixed Year: Asia's 'K-shaped' Economies
+No, not the "K" powering "everything K," as in "Korea" from K-pop and K-drama to K-beauty, but the shape of growing divergence in Asia's prospects. For Asia's overall economy and individual economies, 2026 was decidedly mixed and increasingly unequal.
+"We have a world economy that is like on one leg," said IMF Managing Director Kristalina Georgieva at the 2026 IMF-World Bank fall meetings in Bangkok, while also describing the global economy as increasingly "K-shaped."
+Economies tied to the artificial intelligence boom and energy exports are pulling ahead, while many others face rising debt, inflation and high energy costs. Headline growth projections mask this widening divide, as this phenomenon is increasingly being experienced within countries too.
+Even as the Asian Development Bank projects 5% growth for developing Asia and the Pacific in 2026, the region has seen this growing K-shaped divergence.
+India, Japan, South Korea, Taiwan, mainland China, and parts of Southeast Asia benefit from investments in AI, semiconductors, electronics and advanced manufacturing.
+The downward leg, consisting of the agriculture, textile manufacturing, construction and tourism sectors, has been especially hit by energy prices, trader barriers and inflation. Cambodia, Nepal and Indonesia are some of the countries struggling against these headwinds.
+The result remains a year of uneven economic growth in Asia — a stark divide between a growing tech economy and a shrinking traditional one, with even mixed prospects emerging for the once all-powerful tech drivers of growth as the fallout over an unfolding NVIDIA scandal continues.
+It's a challenge with no easy solution in sight.
+Good Year: Asia's Tigers Back from the Brink
+Asia is known for the success of its economic tigers, but it was also a good year for the growth of its feline kind as science offered up a bit of hope in 2026.
+After decades of decline, wild tigers are returning in parts of Asia in one of conservation's most encouraging success stories. The wild tiger population has risen from around 3,200 in 2010 to roughly 5,700 today—a more than 70% increase, according to the World Wildlife Fund.
+India has been at the center of this recovery with its tigers increasing from 121 in 2009 to 429 in 2026. Nepal's tigers increased from just 121 in 2009 to 429 in 2026. That's a threefold increase across both countries.
+Thailand is another success story. In 2026, the country reported an estimated 210 wild tigers, up from 148 to 189 in 2022, making it the first Southeast Asian country to demonstrate an increase.
+Tigers are expanding into areas where they mostly disappeared, including parts of China and Central Asia, though most Southeast Asian countries still have dangerously low tiger populations.
+The comeback is driven by protected nature reserves and, most importantly, an emphasis on "people-and-tiger" coexistence where communities become a key part of the conservation efforts. Let's hope this good year and the ongoing comeback continue for Asia's apex predator.
+Best Year: Beyond the K—Lisa's Stardom Goes Supernova
+While BTS, as expected, continues to dominate concert ticket sales and music charts, 2026 also saw the continued rise of non-Korean stars across the region and, in at least one case, the world.
+There are breakout years — and then there is a year that redefines an artist. For Thai rapper, singer, dancer and actress Lalisa Manobal, known mononymously as Lisa, 2026 was the latter.
+Lisa debuted with the South Korean girl group Blackpink in 2016. But this year, her solo career turned into a global phenomenon on some of the world's biggest stages, including the FIFA World Cup opening ceremony.
+She became the first Asian solo artist to win the MTV Video Music Awards for Best Pop recording for "Dream" featuring Kentaro Sakaguchi — beating Taylor Swift.
+Her 2026 single "SaWaDiKa" landed on the Billboard Hot 100, and her documentary, "Always Lalisa," premiered at the Toronto International Film Festival. Partnerships with Nike, Bulgari and Louis Vuitton underscored her role as a fashion trendsetter and style icon.
+In Las Vegas, she made history again with her show "VIVA LA LISA," becoming the first K-pop artist to headline a residency at Caesars Palace.
+Lisa's accomplishments moved her well past her K-pop origins and placed her among pop culture's global elite. Not bad for a girl from Buriram, Thailand. For all these reasons and more, best year in Asia goes to Lalisa Manobal as she continues to chart her own destiny.
+Here's to a happy, meaningful, joy-filled and prosperous year for all in 2027.
+Curtis S. Chin, a former U.S. ambassador to the Asian Development Bank, is managing director of advisory firm RiverPeak Group and chair, senior fellows at Milken Institute. Jose B. Collazo is an analyst focusing on the Indo-Pacific region. Follow them on X at @CurtisSChin and @JoseBCollazo.`,
+    bodyJa: `If 2025 seemed like a tough year, the present one for all too many across the region did not seem much better.
+Asia's resilient soft power — including the return of K-pop superstars BTS on a record-breaking concert tour in Southeast Asia — proved one bright spot culturally and economically. U.S.-China relations stabilized.
+Southeast Asia also saw Vietnam and the Philippines upgraded to the World Bank's "upper-middle-income" country status, and Laos graduate from the United Nations' "least-developed-country" category by the end of 2026.
+Yet for consumers hammered by inflation, businesses struggling with tariffs and supply chain disruptions, and people out of a job — from everyday workers to the vice presidents of Indonesia and the Philippines — the year could not be over soon enough.
+As 2026 comes to a close, we look back and see who had it bad and who had it good.
+Worst year: Asia's beleaguered farmers
+Asia and the Pacific is home to 70 percent of the world's family farmers, according to the U.N. Food and Agriculture Organization. But limited access to capital, finance, irrigation, markets and insurance, as well as often fragmented landholdings and the enduring threat of floods have often put their livelihoods at risk.
+In 2026, it was even worse, from Bangladesh to Thailand to the Philippines.
+The 2026/2027 El Niño is already costing millions to farmers in Southeast Asia — the heart of global rice production — according to a new FAO report. 2026, though, also brought the impact of war in the Middle East with the region's farmers facing rising fuel and, most critically, skyrocketing fertilizer costs.
+Large parts of South and Southeast Asia rely heavily on fertilizer-intensive farming to produce staple crops such as wheat and rice. About 28% of Southeast Asia's workforce was employed in agriculture, forestry, and fishing in 2022.
+In South Asia, the share was roughly 40% according to FAO estimates, with the agriculture sector now employing about 46 percent of the workforce in India, about 38 percent in Pakistan, nearly 40 percent in Bangladesh and more than 60 percent in Nepal.
+As continued high fuel and fertilizer costs disrupt the path from farm to market, and make life on the margins even more difficult, Asia's beleaguered farmers earn the distinction of having the worst year in Asia.
+Bad year: Cross-border climate casualties
+It was a bad year for cross-border climate victims. The comparison to a fictitious Japanese "monster movie" could be understood.
+Yet the images were all too real of a massive flash flood sweeping down on Aug. 26 from Tibet into Nepal, obliterating small towns, bridges, roads and buildings — including a China-Nepal border crossing — and killing thousands.
+Ultimately, the total number of those killed on the Nepal side of the Himalayan border alone topped 4,000, with around 33,000 people affected and nearly 7,500 houses destroyed, according to the Nepal government. The cost of recovery and reconstruction in Nepal is estimated at around $4.8 billion.
+Further south, the images were of haze-cloaked Southeast Asian streets and skyscrapers.
+August also saw the return of a "trans-boundary haze crisis" in Southeast Asia, as cross-border air pollution stemming from Indonesian wildfires led to school closures, flight cancellations, work-from-home orders and hundreds of thousands of respiratory illness cases across the region.
+Beyond Indonesia, impacted countries included Brunei, Malaysia, the Philippines, Thailand, Timor-Leste and Singapore. From China-Nepal to across Southeast Asia, hope rises that a deadly year of cross-border disasters may spur future cooperation.
+Mixed Year: Asia's 'K-shaped' Economies
+No, not the "K" powering "everything K," as in "Korea" from K-pop and K-drama to K-beauty, but the shape of growing divergence in Asia's prospects. For Asia's overall economy and individual economies, 2026 was decidedly mixed and increasingly unequal.
+"We have a world economy that is like on one leg," said IMF Managing Director Kristalina Georgieva at the 2026 IMF-World Bank fall meetings in Bangkok, while also describing the global economy as increasingly "K-shaped."
+Economies tied to the artificial intelligence boom and energy exports are pulling ahead, while many others face rising debt, inflation and high energy costs. Headline growth projections mask this widening divide, as this phenomenon is increasingly being experienced within countries too.
+Even as the Asian Development Bank projects 5% growth for developing Asia and the Pacific in 2026, the region has seen this growing K-shaped divergence.
+India, Japan, South Korea, Taiwan, mainland China, and parts of Southeast Asia benefit from investments in AI, semiconductors, electronics and advanced manufacturing.
+The downward leg, consisting of the agriculture, textile manufacturing, construction and tourism sectors, has been especially hit by energy prices, trader barriers and inflation. Cambodia, Nepal and Indonesia are some of the countries struggling against these headwinds.
+The result remains a year of uneven economic growth in Asia — a stark divide between a growing tech economy and a shrinking traditional one, with even mixed prospects emerging for the once all-powerful tech drivers of growth as the fallout over an unfolding NVIDIA scandal continues.
+It's a challenge with no easy solution in sight.
+Good Year: Asia's Tigers Back from the Brink
+Asia is known for the success of its economic tigers, but it was also a good year for the growth of its feline kind as science offered up a bit of hope in 2026.
+After decades of decline, wild tigers are returning in parts of Asia in one of conservation's most encouraging success stories. The wild tiger population has risen from around 3,200 in 2010 to roughly 5,700 today—a more than 70% increase, according to the World Wildlife Fund.
+India has been at the center of this recovery with its tigers increasing from 121 in 2009 to 429 in 2026. Nepal's tigers increased from just 121 in 2009 to 429 in 2026. That's a threefold increase across both countries.
+Thailand is another success story. In 2026, the country reported an estimated 210 wild tigers, up from 148 to 189 in 2022, making it the first Southeast Asian country to demonstrate an increase.
+Tigers are expanding into areas where they mostly disappeared, including parts of China and Central Asia, though most Southeast Asian countries still have dangerously low tiger populations.
+The comeback is driven by protected nature reserves and, most importantly, an emphasis on "people-and-tiger" coexistence where communities become a key part of the conservation efforts. Let's hope this good year and the ongoing comeback continue for Asia's apex predator.
+Best Year: Beyond the K—Lisa's Stardom Goes Supernova
+While BTS, as expected, continues to dominate concert ticket sales and music charts, 2026 also saw the continued rise of non-Korean stars across the region and, in at least one case, the world.
+There are breakout years — and then there is a year that redefines an artist. For Thai rapper, singer, dancer and actress Lalisa Manobal, known mononymously as Lisa, 2026 was the latter.
+Lisa debuted with the South Korean girl group Blackpink in 2016. But this year, her solo career turned into a global phenomenon on some of the world's biggest stages, including the FIFA World Cup opening ceremony.
+She became the first Asian solo artist to win the MTV Video Music Awards for Best Pop recording for "Dream" featuring Kentaro Sakaguchi — beating Taylor Swift.
+Her 2026 single "SaWaDiKa" landed on the Billboard Hot 100, and her documentary, "Always Lalisa," premiered at the Toronto International Film Festival. Partnerships with Nike, Bulgari and Louis Vuitton underscored her role as a fashion trendsetter and style icon.
+In Las Vegas, she made history again with her show "VIVA LA LISA," becoming the first K-pop artist to headline a residency at Caesars Palace.
+Lisa's accomplishments moved her well past her K-pop origins and placed her among pop culture's global elite. Not bad for a girl from Buriram, Thailand. For all these reasons and more, best year in Asia goes to Lalisa Manobal as she continues to chart her own destiny.
+Here's to a happy, meaningful, joy-filled and prosperous year for all in 2027.
+Curtis S. Chin, a former U.S. ambassador to the Asian Development Bank, is managing director of advisory firm RiverPeak Group and chair, senior fellows at Milken Institute. Jose B. Collazo is an analyst focusing on the Indo-Pacific region. Follow them on X at @CurtisSChin and @JoseBCollazo.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
+    publishedAt: "2026-12-28T01:54:58+00:00",
+    category: "エネルギー",
+    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "i-m-tired-of-being-gouged-buying-an-suv-a08d5a3f",
+    title: "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+    titleJa: "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+    summaryJa: "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
+    bodyOriginal: `“We have been under a rate lock with a major car-insurance company for a couple of years.”`,
+    bodyJa: `“We have been under a rate lock with a major car-insurance company for a couple of years.”`,
+    source: "MarketWatch",
+    sourceUrl: "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+    publishedAt: "2026-12-28T00:15:00+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.mktw.net/im-56326553",
+    readTime: 2,
+  },
+  {
+    id: "trump-says-he-will-let-export-control-bi-f141d5b2",
+    title: "Trump says he will let export-control bill become law without his signature",
+    titleJa: "Trump says he will let export-control bill become law without his signature",
+    summaryJa: "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
+    bodyOriginal: `President Donald Trump said Sunday that he will not sign the U.S. export control bill on advanced artificial intelligence chips, which has drawn threats of retaliation from China.
+Trump said in a post on Truth Social that he is refusing to sign the bipartisan legislation tightening export controls "because it is not necessary, and does serious damage to our relationship with China." The president also called the bill "bad and dangerous for our Country, and its National Security."
+He added, however, that he would allow the Export Controls Modernization Act of 2026 to become law without his signature. If the president neither signs the bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.
+The bill moved swiftly through Congress, fueled by bipartisan fury over the Nvidia scandal involving CEO Jensen Huang, as well as Commerce Secretary Howard Lutnick's handling of how the chip giant's technology made its way to China.
+The bill requires exported chips to include location verification technology, or other methods to ensure they are not improperly diverted. Those tougher controls come despite Lutnick's saying the Trump administration is working on a rule that would enhance chip tracking.
+The measure also increases penalties for export-control violations and requires federal agencies to work more closely with U.S. allies to ensure semiconductor manufacturing equipment and other hardware are not exported to certain countries.
+It also requires the administration to notify Congress whenever certain chips are approved for sale to China, while banning the sale of Nvidia's more advanced Blackwell chips to China.
+Trump on Tuesday declined to commit to signing the bill, which passed both chambers of Congress. The bill would limit his administration's authority to approve advanced AI chip sales to China and press U.S. allies to restrict exports of chipmaking equipment.
+Then, a day later, he warned in a text message to The Wall Street Journal that the bill could "likely cause a large-scale trade war."
+China's Commerce Ministry last week threatened retaliation, warning that it would disrupt global semiconductor supply chains. Beijing was reportedly weighing broader restrictions on rare-earth exports, including a possible outright ban.
+— CNBC's Luke Fountain and The Associated Press contributed to this report.`,
+    bodyJa: `President Donald Trump said Sunday that he will not sign the U.S. export control bill on advanced artificial intelligence chips, which has drawn threats of retaliation from China.
+Trump said in a post on Truth Social that he is refusing to sign the bipartisan legislation tightening export controls "because it is not necessary, and does serious damage to our relationship with China." The president also called the bill "bad and dangerous for our Country, and its National Security."
+He added, however, that he would allow the Export Controls Modernization Act of 2026 to become law without his signature. If the president neither signs the bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.
+The bill moved swiftly through Congress, fueled by bipartisan fury over the Nvidia scandal involving CEO Jensen Huang, as well as Commerce Secretary Howard Lutnick's handling of how the chip giant's technology made its way to China.
+The bill requires exported chips to include location verification technology, or other methods to ensure they are not improperly diverted. Those tougher controls come despite Lutnick's saying the Trump administration is working on a rule that would enhance chip tracking.
+The measure also increases penalties for export-control violations and requires federal agencies to work more closely with U.S. allies to ensure semiconductor manufacturing equipment and other hardware are not exported to certain countries.
+It also requires the administration to notify Congress whenever certain chips are approved for sale to China, while banning the sale of Nvidia's more advanced Blackwell chips to China.
+Trump on Tuesday declined to commit to signing the bill, which passed both chambers of Congress. The bill would limit his administration's authority to approve advanced AI chip sales to China and press U.S. allies to restrict exports of chipmaking equipment.
+Then, a day later, he warned in a text message to The Wall Street Journal that the bill could "likely cause a large-scale trade war."
+China's Commerce Ministry last week threatened retaliation, warning that it would disrupt global semiconductor supply chains. Beijing was reportedly weighing broader restrictions on rare-earth exports, including a possible outright ban.
+— CNBC's Luke Fountain and The Associated Press contributed to this report.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+    publishedAt: "2026-12-27T22:58:31+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 6,
+  },
+  {
+    id: "lawmakers-recoil-from-potential-war-with-5157c770",
+    title: "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+    titleJa: "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+    summaryJa: "Democrats, who will assume power in the House and Senate next week, would forcefully push back on any new military conflicts.",
+    bodyOriginal: `Bipartisan lawmakers are recoiling from a potential war with Cuba, as President Donald Trump continues to escalate threats against the Caribbean nation.
+Trump has dangled the prospect of military action against Cuba, a longtime U.S. adversary, for months. Recent aircraft and warship movements to the Caribbean have sparked speculation that the president could soon order an assault.
+Trump on Sunday escalated his rhetoric further, suggesting that an action could be imminent.
+"We have a chance to free Cuba," Trump said in an interview with Fox News. The president also reportedly said its communist-led government is building more drones and missiles across the country.
+The potential military action comes a week before Democrats assume control of the House and Senate. Democrats ran opposed to the Iran war, which Trump started last February.
+"Wars of choice have consequences even ones against small countries like Cuba. Men and women in uniform will die. Innocent civilians will die," said Sen. Ruben Gallego, D-Ariz., in a social media post. "There are lot of key board warriors that haven't seen or felt it first hand. It is not worth it for a war of choice."
+Gallego is a combat veteran of the Iraq War.
+"Cuba's communist regime jails critics, silences the press, and lets its people go hungry. It must end," said Democratic Rep. Josh Gottheimer of New Jersey, a moderate. "But with no imminent threat to Americans, the answer is economic and diplomatic pressure, not military force."
+Some Republicans, too, have demanded more from the administration if it is going to launch military action against Cuba.
+"A preemptive attack on Cuba should be approved by Congress unless there is an imminent threat to the United States," said Sen. Bill Cassidy, R-La., who will leave office in January after losing his primary to a Trump-backed challenger. "There has been zero effort to make the case that Cuba represents a significant national security risk to the U.S."
+Sen. Rand Paul, R-Ky., who has opposed the Iran war, said on social media: "Can we not start a new war please, some of us are still trying to stop the last one."
+The Wall Street Journal reported on Wednesday that Trump is considering options, including proposals that involve killing or capturing senior political leaders in Cuba or an assault on some of its military defenses.`,
+    bodyJa: `Bipartisan lawmakers are recoiling from a potential war with Cuba, as President Donald Trump continues to escalate threats against the Caribbean nation.
+Trump has dangled the prospect of military action against Cuba, a longtime U.S. adversary, for months. Recent aircraft and warship movements to the Caribbean have sparked speculation that the president could soon order an assault.
+Trump on Sunday escalated his rhetoric further, suggesting that an action could be imminent.
+"We have a chance to free Cuba," Trump said in an interview with Fox News. The president also reportedly said its communist-led government is building more drones and missiles across the country.
+The potential military action comes a week before Democrats assume control of the House and Senate. Democrats ran opposed to the Iran war, which Trump started last February.
+"Wars of choice have consequences even ones against small countries like Cuba. Men and women in uniform will die. Innocent civilians will die," said Sen. Ruben Gallego, D-Ariz., in a social media post. "There are lot of key board warriors that haven't seen or felt it first hand. It is not worth it for a war of choice."
+Gallego is a combat veteran of the Iraq War.
+"Cuba's communist regime jails critics, silences the press, and lets its people go hungry. It must end," said Democratic Rep. Josh Gottheimer of New Jersey, a moderate. "But with no imminent threat to Americans, the answer is economic and diplomatic pressure, not military force."
+Some Republicans, too, have demanded more from the administration if it is going to launch military action against Cuba.
+"A preemptive attack on Cuba should be approved by Congress unless there is an imminent threat to the United States," said Sen. Bill Cassidy, R-La., who will leave office in January after losing his primary to a Trump-backed challenger. "There has been zero effort to make the case that Cuba represents a significant national security risk to the U.S."
+Sen. Rand Paul, R-Ky., who has opposed the Iran war, said on social media: "Can we not start a new war please, some of us are still trying to stop the last one."
+The Wall Street Journal reported on Wednesday that Trump is considering options, including proposals that involve killing or capturing senior political leaders in Cuba or an assault on some of its military defenses.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
+    publishedAt: "2026-12-27T22:45:36+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 6,
+  },
+  {
     id: "serbia-s-student-led-movement-declares-v-a6be9054",
     title: "Serbia's student-led movement declares victory in presidential election",
     titleJa: "Serbia's student-led movement declares victory in presidential election",
@@ -1653,468 +2063,6 @@ Correction, 25th December 2026: An earlier version of this story used a picture 
     category: "自動車",
     imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg",
     readTime: 4,
-  },
-  {
-    id: "pope-leo-prays-for-children-in-ukraine-g-98bdc775",
-    title: "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-    titleJa: "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-    summaryJa: "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
-    bodyOriginal: `Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing
-- Published
-Pope Leo XIV has highlighted the suffering of children in Gaza, Ukraine and Sudan in his annual Christmas Day blessing at the Vatican, saying the message of Christ's birth is a "wake-up call" to "act with humanity".
-"The baby Jesus is born in the gloom of the night to illumine the darkness of our world... Yet how resistant the darkness is, how much it still surrounds us," the Pope said.
-He spoke of the darkness of youth violence and "societies driven more by the thirst for profit", as well as that felt by the lonely and homeless.
-"The age in which we live, marked by extraordinary technological advances but also by so many contradictions, demands an awakening of our conscience," he said.
-The Pope told those assembled to hear him at St Peter's Basilica on Friday that "insufficient" humanitarian aid had been delivered to Gaza and that the "plight" of children there "has been made worse by insufficient humanitarian aid and the rains of recent months".
-Most of Gaza's population is displaced and an estimated 1.4 million people are currently living in tents or makeshift shelters that offer little protection from the cold, rain and wind. Flooding has made conditions even worse recently.
-The Israeli defence ministry unit responsible for controlling access to Gaza said on Friday it remained committed to coordinating aid for the territory, in the face of increased international pressure, to boost food, shelter and medical supplies.
-Meanwhile, Israeli attacks on Gaza have continued. At least seven Palestinians were killed earlier this week, according to first responders and health officials. The Israeli military said the strikes were targeting Hamas fighters.
-Gaza's health ministry says more than 74,940 people have been killed in Israeli attacks in the territory since the conflict was triggered by the Hamas-led attack on southern Israel on 7 October 2023, when about 1,200 people were killed and 251 others were taken hostage.
-The Pope also spoke about the war in Ukraine and the "darkness and cold that children are enduring" and "where civilian casualties are becoming even more numerous".
-A 48-hour Christmas ceasefire between Russia and Ukraine is due to expire at 21:01 GMT on Friday, with both sides saying the truce is holding despite mutual accusations of numerous violations.
-On Sudan, which the UN has described the conflict as the world's largest humanitarian crisis, the Pope said: "It is the darkness and hunger experienced by the children of Sudan, a country ravaged by a seemingly endless war and a humanitarian crisis that has left millions of people without food or medicine."
-More than 150,000 people have died in the country, and more than 12 million have been displaced, after civil war broke out in 2023.
-"It is the darkness of the many conflicts being fought around the world at this moment in which grave violations of humanitarian international of war are also taking place," Pope Leo said.
-The pontiff's remarks on technological advances follow a year of international debate over the growing power of artificial intelligence (AI), something he himself has weighed in on.
-Despite much of his speech focusing on darkness, Pope Leo also struck a lighter note, saying: "Yet in the darkness a star shines, inviting us to reawaken, and to look beyond the gloom."
-"We are grateful for the good things we receive. We are grateful to those who bring us comfort, to those who protect our cities, and to those who care for the sick, the poor, the marginalised and migrants," he added.
-"We are grateful to all men and women of goodwill, to those who work for peace, to all who tirelessly strive to foster harmony and heal divisions, to those who believe in the power of law and not in the law of power."
-Related topics
-- Published16 November
-- Published15 November
-- Published15 November`,
-    bodyJa: `Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing
-- Published
-Pope Leo XIV has highlighted the suffering of children in Gaza, Ukraine and Sudan in his annual Christmas Day blessing at the Vatican, saying the message of Christ's birth is a "wake-up call" to "act with humanity".
-"The baby Jesus is born in the gloom of the night to illumine the darkness of our world... Yet how resistant the darkness is, how much it still surrounds us," the Pope said.
-He spoke of the darkness of youth violence and "societies driven more by the thirst for profit", as well as that felt by the lonely and homeless.
-"The age in which we live, marked by extraordinary technological advances but also by so many contradictions, demands an awakening of our conscience," he said.
-The Pope told those assembled to hear him at St Peter's Basilica on Friday that "insufficient" humanitarian aid had been delivered to Gaza and that the "plight" of children there "has been made worse by insufficient humanitarian aid and the rains of recent months".
-Most of Gaza's population is displaced and an estimated 1.4 million people are currently living in tents or makeshift shelters that offer little protection from the cold, rain and wind. Flooding has made conditions even worse recently.
-The Israeli defence ministry unit responsible for controlling access to Gaza said on Friday it remained committed to coordinating aid for the territory, in the face of increased international pressure, to boost food, shelter and medical supplies.
-Meanwhile, Israeli attacks on Gaza have continued. At least seven Palestinians were killed earlier this week, according to first responders and health officials. The Israeli military said the strikes were targeting Hamas fighters.
-Gaza's health ministry says more than 74,940 people have been killed in Israeli attacks in the territory since the conflict was triggered by the Hamas-led attack on southern Israel on 7 October 2023, when about 1,200 people were killed and 251 others were taken hostage.
-The Pope also spoke about the war in Ukraine and the "darkness and cold that children are enduring" and "where civilian casualties are becoming even more numerous".
-A 48-hour Christmas ceasefire between Russia and Ukraine is due to expire at 21:01 GMT on Friday, with both sides saying the truce is holding despite mutual accusations of numerous violations.
-On Sudan, which the UN has described the conflict as the world's largest humanitarian crisis, the Pope said: "It is the darkness and hunger experienced by the children of Sudan, a country ravaged by a seemingly endless war and a humanitarian crisis that has left millions of people without food or medicine."
-More than 150,000 people have died in the country, and more than 12 million have been displaced, after civil war broke out in 2023.
-"It is the darkness of the many conflicts being fought around the world at this moment in which grave violations of humanitarian international of war are also taking place," Pope Leo said.
-The pontiff's remarks on technological advances follow a year of international debate over the growing power of artificial intelligence (AI), something he himself has weighed in on.
-Despite much of his speech focusing on darkness, Pope Leo also struck a lighter note, saying: "Yet in the darkness a star shines, inviting us to reawaken, and to look beyond the gloom."
-"We are grateful for the good things we receive. We are grateful to those who bring us comfort, to those who protect our cities, and to those who care for the sick, the poor, the marginalised and migrants," he added.
-"We are grateful to all men and women of goodwill, to those who work for peace, to all who tirelessly strive to foster harmony and heal divisions, to those who believe in the power of law and not in the law of power."
-Related topics
-- Published16 November
-- Published15 November
-- Published15 November`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-25T16:09:00+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg",
-    readTime: 10,
-  },
-  {
-    id: "china-warns-of-global-economic-chaos-ove-583f584b",
-    title: "China warns of global economic chaos over US chip law",
-    titleJa: "China warns of global economic chaos over US chip law",
-    summaryJa: "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-    bodyOriginal: `China warns of global economic chaos over US chip law
-- Published
-China has warned that new US controls on chip exports will lead to "massive disruption and chaos in international supply chains" if they become law.
-Late on Thursday, President Trump said "I'll sign it" after Congress passed the legislation earlier in the week.
-It means chip exports face tighter licensing conditions, requirements to keep track of their locations and more controls on chipmaking equipment.
-The most advanced technology is crucial to the AI race, and scrutiny over it has increased because of the Nvidia scandal.
-In an unusually strong and direct statement on its website, the Chinese Commerce Ministry said the legislation "seriously interferes with the sovereignty of other countries" and "severely undermines the international economic and trade order".
-It added that "China will definitely take resolute countermeasures" to protect its own interests.
-"If the US legislation is implemented, it will inevitably trigger massive disruption and chaos in international supply chains, and the US should bear full responsibility for this," the statement said.
-Trump acknowledged the potentially serious impact on the global economy Wednesday when he told the Wall Street Journal the new laws would "likely cause a large-scale trade war, and worse".
-The strength of the language used in the Chinese statement calls into question the extension to the trade war truce that the world's two biggest economies announced earlier this week.
-It was intended to remove uncertainty about tariffs and the flow of rare earths from China to the US. The raw materials are crucial to much technology manufacturing, including computer chips.
-Beijing controls global supplies with around 90% of refining capacity and has used them as leverage in trade talks in the past.
-The US government has been working to reduce that dependence and the six-month extension gave it more time to boost domestic production and find alternative sources.
-In a hint that he may try to limit the damage caused by the new chip controls, Trump emphasised that "a lot of the details are up to the president", before adding that "we want to guard our elite chips, but other chips, we want to sell".
-The details of how any US laws are applied are likely to draw close scrutiny from Congress given that issue was at the heart of the combative testimony Commerce Secretary Howard Lutnick gave last week.
-He rejected accusations that he hadn't been strong enough in enforcing the rules but acknowledged that chip "smuggling happens".
-Since 2022, the US has banned the most advanced chips from being sent to China over fears they could aid Beijing's military and technological capabilities.
-The chips have become crucial to the development of AI technology and related tools that both of the world's biggest economies want to dominate.
-When it comes to the chips that make AI possible "the US plus its partners in Taiwan and Korea have a commanding lead" over China, according to Chris Miller of Tufts University, author of Chip War.
-Trade in computer chips and other goods that enable AI reached nearly $4.2tn (£3.3tn) last year and is on course to grow again as the world uses more AI services.
-That growth has offset negative global economic effects from the war in the Middle East, but could now be in jeopardy.
-US allies the European Union (EU) and Japan have criticised the new controls given they have companies that stand to lose out on sales to China.
-Amongst those is Netherlands-based ASML, which is Europe's most valuable company and makes the most advanced chipmaking machines in the world.
-Those are already banned from China, but lower-level machines and maintenance services could be affected by the new laws which the company warned "could further disrupt global semiconductor supply chains, exacerbating existing shortages".
-The EU Chamber of Commerce in China said the legislation could leave its members facing US penalties for failing to comply, and Chinese retaliation for complying.
-US firms have also warned that their sales will be hurt and that could dent the country's economic growth.
-Nvidia is regarded as the world's key producer of AI chips, and according to the tech analyst Dan Ives "in a worst case scenario" 15%-20% of its chip sales could be affected.
-President Trump may feel he has little choice but to sign the new laws into force given the strong support in Washington from both Republicans and Democrats.
-However, he may have to deal with even more retaliation from Beijing in the new year given that Democrats are already talking about trying to impose more export controls when they take control of Congress.
-- Published1 day ago
-- Published10 July 2025`,
-    bodyJa: `China warns of global economic chaos over US chip law
-- Published
-China has warned that new US controls on chip exports will lead to "massive disruption and chaos in international supply chains" if they become law.
-Late on Thursday, President Trump said "I'll sign it" after Congress passed the legislation earlier in the week.
-It means chip exports face tighter licensing conditions, requirements to keep track of their locations and more controls on chipmaking equipment.
-The most advanced technology is crucial to the AI race, and scrutiny over it has increased because of the Nvidia scandal.
-In an unusually strong and direct statement on its website, the Chinese Commerce Ministry said the legislation "seriously interferes with the sovereignty of other countries" and "severely undermines the international economic and trade order".
-It added that "China will definitely take resolute countermeasures" to protect its own interests.
-"If the US legislation is implemented, it will inevitably trigger massive disruption and chaos in international supply chains, and the US should bear full responsibility for this," the statement said.
-Trump acknowledged the potentially serious impact on the global economy Wednesday when he told the Wall Street Journal the new laws would "likely cause a large-scale trade war, and worse".
-The strength of the language used in the Chinese statement calls into question the extension to the trade war truce that the world's two biggest economies announced earlier this week.
-It was intended to remove uncertainty about tariffs and the flow of rare earths from China to the US. The raw materials are crucial to much technology manufacturing, including computer chips.
-Beijing controls global supplies with around 90% of refining capacity and has used them as leverage in trade talks in the past.
-The US government has been working to reduce that dependence and the six-month extension gave it more time to boost domestic production and find alternative sources.
-In a hint that he may try to limit the damage caused by the new chip controls, Trump emphasised that "a lot of the details are up to the president", before adding that "we want to guard our elite chips, but other chips, we want to sell".
-The details of how any US laws are applied are likely to draw close scrutiny from Congress given that issue was at the heart of the combative testimony Commerce Secretary Howard Lutnick gave last week.
-He rejected accusations that he hadn't been strong enough in enforcing the rules but acknowledged that chip "smuggling happens".
-Since 2022, the US has banned the most advanced chips from being sent to China over fears they could aid Beijing's military and technological capabilities.
-The chips have become crucial to the development of AI technology and related tools that both of the world's biggest economies want to dominate.
-When it comes to the chips that make AI possible "the US plus its partners in Taiwan and Korea have a commanding lead" over China, according to Chris Miller of Tufts University, author of Chip War.
-Trade in computer chips and other goods that enable AI reached nearly $4.2tn (£3.3tn) last year and is on course to grow again as the world uses more AI services.
-That growth has offset negative global economic effects from the war in the Middle East, but could now be in jeopardy.
-US allies the European Union (EU) and Japan have criticised the new controls given they have companies that stand to lose out on sales to China.
-Amongst those is Netherlands-based ASML, which is Europe's most valuable company and makes the most advanced chipmaking machines in the world.
-Those are already banned from China, but lower-level machines and maintenance services could be affected by the new laws which the company warned "could further disrupt global semiconductor supply chains, exacerbating existing shortages".
-The EU Chamber of Commerce in China said the legislation could leave its members facing US penalties for failing to comply, and Chinese retaliation for complying.
-US firms have also warned that their sales will be hurt and that could dent the country's economic growth.
-Nvidia is regarded as the world's key producer of AI chips, and according to the tech analyst Dan Ives "in a worst case scenario" 15%-20% of its chip sales could be affected.
-President Trump may feel he has little choice but to sign the new laws into force given the strong support in Washington from both Republicans and Democrats.
-However, he may have to deal with even more retaliation from Beijing in the new year given that Democrats are already talking about trying to impose more export controls when they take control of Congress.
-- Published1 day ago
-- Published10 July 2025`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-25T14:01:20+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
-    readTime: 10,
-  },
-  {
-    id: "ai-is-accelerating-cyberattacks-the-play-9f313e6c",
-    title: "AI is accelerating cyberattacks. The playbook looks familiar",
-    titleJa: "AI is accelerating cyberattacks. The playbook looks familiar",
-    summaryJa: "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
-    bodyOriginal: `Artificial intelligence is supercharging cyberattacks, which are hitting the business world daily, shuttering everything from retirement accounts to assembly lines and refrigerators at a French supermarket chain. But while the number of incidents is multiplying, the tactics being used are very familiar.
-"The attacks are not so sophisticated," said Lior Div, CEO of AI security startup 7AI. "They are just fast and furious."
-Hackers are entering IT systems because humans remain susceptible to age-old mistakes, like phishing emails and weak passwords. Identity protection provider Okta said this month that hackers used stolen credentials to target chipmakers and news organizations. And in a separate incident exposed by Palo Alto Networks' Unit 42 threat intelligence arm, attackers used phishing emails.
-Check Point Software reported in its latest Cyber Threat Landscape update that organizations were hit by 2,332 weekly cyberattacks on average in November, up 16% from a year earlier. A total of 1,123 ransomware attacks were reported, the highest on record and a 54% increase from November 2025.
-Brian Herr, chief information security officer at fintech retirement benefit platform 401GO, said his firm has seen an "exponential" increase in incidents since "Black October," when PHP programming language flaws were exposed by advanced AI models.
-While AI is intensifying the pace of attacks, Herr said the methods being used are no different from what he's observed in his roughly three decades in the industry.
-Herr hosted a webinar last week geared toward informing and helping protect retirement account holders and advisors. He's warning them that the "basics still apply" as hackers harness password leaks and fraudulent emails, taking advantage of human weaknesses. He stresses the importance of using multi-factor authentication and password generators, and keeping software up to date.
-That's not to downplay the new risks presented by the rapid advancements in AI. Earlier this year, AI researchers in China launched Artex as an AI-powered tool that companies could use to help make networks safer. But the tool was quickly exploited by hackers.
-CrowdStrike said in a post this month that in October it observed a "China-nexus espionage adversary" called Vapor Panda "using ARTEX in a global campaign targeting more than 200 organizations, with a single ARTEX controller directed against entities in at least 14 countries over 11 days."
-Still, Div said his team at 7AI has seen a wave of credential theft involving what he called "old tricks" used by human hackers.
-Kerri Shafer-Page, vice president of digital forensics and incident response at Arctic Wolf, said phishing emails remain a key tool for attackers, but AI is making them more convincing.
-"It's like taking an intramural basketball player, and all of a sudden they can play like LeBron James," she said.
-Gaps in cybersecurity training and in tracking who has access to software and IT systems remain among the biggest hurdles facing organizations, Shafer-Page said. She recommends that companies take stock of credentials, regularly rotating and refreshing them.
-Wendi Whitmore, security and intelligence chief at Palo Alto Networks, said there's a silver lining in all the AI-driven activity hitting the cybersecurity world.
-"We're not yet seeing something that we never dreamed of," she said. "So long as we keep using all these technology capabilities to advance defense, hopefully that continues to be the case."
-WATCH: Arctic Wolf CEO Nick Schneider weighs in on containing AI cyber threats, open-weight models`,
-    bodyJa: `Artificial intelligence is supercharging cyberattacks, which are hitting the business world daily, shuttering everything from retirement accounts to assembly lines and refrigerators at a French supermarket chain. But while the number of incidents is multiplying, the tactics being used are very familiar.
-"The attacks are not so sophisticated," said Lior Div, CEO of AI security startup 7AI. "They are just fast and furious."
-Hackers are entering IT systems because humans remain susceptible to age-old mistakes, like phishing emails and weak passwords. Identity protection provider Okta said this month that hackers used stolen credentials to target chipmakers and news organizations. And in a separate incident exposed by Palo Alto Networks' Unit 42 threat intelligence arm, attackers used phishing emails.
-Check Point Software reported in its latest Cyber Threat Landscape update that organizations were hit by 2,332 weekly cyberattacks on average in November, up 16% from a year earlier. A total of 1,123 ransomware attacks were reported, the highest on record and a 54% increase from November 2025.
-Brian Herr, chief information security officer at fintech retirement benefit platform 401GO, said his firm has seen an "exponential" increase in incidents since "Black October," when PHP programming language flaws were exposed by advanced AI models.
-While AI is intensifying the pace of attacks, Herr said the methods being used are no different from what he's observed in his roughly three decades in the industry.
-Herr hosted a webinar last week geared toward informing and helping protect retirement account holders and advisors. He's warning them that the "basics still apply" as hackers harness password leaks and fraudulent emails, taking advantage of human weaknesses. He stresses the importance of using multi-factor authentication and password generators, and keeping software up to date.
-That's not to downplay the new risks presented by the rapid advancements in AI. Earlier this year, AI researchers in China launched Artex as an AI-powered tool that companies could use to help make networks safer. But the tool was quickly exploited by hackers.
-CrowdStrike said in a post this month that in October it observed a "China-nexus espionage adversary" called Vapor Panda "using ARTEX in a global campaign targeting more than 200 organizations, with a single ARTEX controller directed against entities in at least 14 countries over 11 days."
-Still, Div said his team at 7AI has seen a wave of credential theft involving what he called "old tricks" used by human hackers.
-Kerri Shafer-Page, vice president of digital forensics and incident response at Arctic Wolf, said phishing emails remain a key tool for attackers, but AI is making them more convincing.
-"It's like taking an intramural basketball player, and all of a sudden they can play like LeBron James," she said.
-Gaps in cybersecurity training and in tracking who has access to software and IT systems remain among the biggest hurdles facing organizations, Shafer-Page said. She recommends that companies take stock of credentials, regularly rotating and refreshing them.
-Wendi Whitmore, security and intelligence chief at Palo Alto Networks, said there's a silver lining in all the AI-driven activity hitting the cybersecurity world.
-"We're not yet seeing something that we never dreamed of," she said. "So long as we keep using all these technology capabilities to advance defense, hopefully that continues to be the case."
-WATCH: Arctic Wolf CEO Nick Schneider weighs in on containing AI cyber threats, open-weight models`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
-    publishedAt: "2026-12-25T12:00:01+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 9,
-  },
-  {
-    id: "johnny-depp-s-property-portfolio-from-l-e86da994",
-    title: "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
-    titleJa: "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
-    summaryJa: "Johnny Depp is the latest A-lister to invite cameras into his home for a probing documentary. These are some of his properties.",
-    bodyOriginal: `Johnny Depp is the latest A-lister to invite cameras into his home for a probing documentary. These are some of his properties.`,
-    bodyJa: `Johnny Depp is the latest A-lister to invite cameras into his home for a probing documentary. These are some of his properties.`,
-    source: "MarketWatch",
-    sourceUrl: "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories",
-    publishedAt: "2026-12-25T10:05:00+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.mktw.net/im-09042543",
-    readTime: 2,
-  },
-  {
-    id: "pope-prays-for-peace-of-christmas-as-ukr-73d04986",
-    title: "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-    titleJa: "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-    summaryJa: "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-    bodyOriginal: `Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds
-- Published
-Pope Leo XIV has prayed for the "peace of Christmas" all over the world, as he led a Christmas Eve Mass in the Vatican.
-"May this peace of Christmas grow and spread throughout the world today," the pontiff said on Thursday, without mentioning any current wars and conflicts.
-This comes as a 48-hour Christmas ceasefire between Russia and Ukraine - now in its final day - appears to be largely holding.
-Ukraine's President Volodymyr Zelensky said there had been no major aerial Russian strikes - but there were "dead and injured" from smaller drone attacks, shelling and gunfire. His Russian counterpart Vladimir Putin said there were "some minor violations, but they are of no significant consequence".
-Three short ceasefires, timed to coincide with Christmas, New Year's Eve and Day and the Orthodox Christmas on 7 January, were brokered by the US earlier this month.
-Russia launched a full-scale invasion of Ukraine in February 2022, and Moscow currently controls about 20% of Ukrainian territory.
-In his sermon at St Peter's Basilica, the Pope spoke about "the many moments when humanity has found itself powerless to heal the wounds caused by its own errors, injustices and deceptions".
-The US-born pontiff has repeatedly publicly pleaded for an end to wars in Ukraine, Gaza and Iran.
-On Friday, he is due to celebrate a Christmas Day Mass with a traditional Urbi et Orbi (to the city and the world) message.
-The current ceasefire between Russia and Ukraine began at 21:00 GMT on Wednesday and is due to expire at 21:01 GMT on Friday.
-Zelensky on Thursday thanked the US for the truce agreement "that makes a period of silence possible over Christmas and the New Year holidays".
-He described the situation on the front line as largely "calm", but also said there were Russian "drone strikes, shelling and the use of small arms".
-In its latest update on Thursday evening, Ukraine's military reported 99 Russian attacks in the past 24 hours.
-Meanwhile, Putin told Russia's state-run media on Thursday that "there are no artillery strikes, missile attacks, or airstrikes being carried out - neither deep into Russian territory nor deep into Ukrainian territory."
-"We shall see what happens next," he added.
-The Russian defence ministry said late on Thursday that the country's armed forces were "strictly observing" the ceasefire.
-Earlier in the day, the governor of Russia's Rostov region said two people were killed in overnight Ukrainian drone attacks, while his counterpart in the Bryansk region reported one fatality.
-It is unclear whether the reported attacks in the two regions bordering Ukraine occurred before or after the ceasefire came into effect.
-Moscow earlier accused Ukraine of breaking the truce, claiming to have recorded 346 violations overnight into Thursday.
-Ukraine's allies in Europe - including the UK, France, Germany, Italy and Poland - called for a "full and continuous ceasefire, on land, in the sky and at sea" between the Christmases.
-In Thursday's joint statement, they said they hoped the individual breaks in fighting "bring an end to the appalling Russian strikes which have yet again, yesterday, killed civilians and targeted energy and water infrastructure in Ukraine".
-The statement added that this moment "represents a unique opportunity to move towards a more permanent peace".
-The Kremlin said it had not discussed extending the current ceasefire.
-Ukrainians greeted the start of the first ceasefire with a mixture of relief and scepticism.
-Victoria, who lives in the capital Kyiv, told the BBC on Thursday the truce would allow people to "have some rest" and celebrate "peacefully".
-"We wish it would last longer than just two days," she said, adding that she hoped it would not be violated.
-Olha, another Kyiv resident, told the BBC she planned to spend the day with friends and catching up on sleep - but remained unconvinced the short reprieve would usher in a longer period of peace.
-"I don't believe the war will finish soon, honestly - and I don't have any friends who believe it will either."
-Ukraine said at least 16 people were killed in Russian missile and drone attacks in the lead-up to the ceasefire: nine, including a mother and her two daughters, in the southern city of Zaporizhzhia and six in Kyiv, where the offices of the International Committee of the Red Cross (ICRC) were set on fire.
-In the central city of Dnipro, a 58-year-old woman was killed.`,
-    bodyJa: `Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds
-- Published
-Pope Leo XIV has prayed for the "peace of Christmas" all over the world, as he led a Christmas Eve Mass in the Vatican.
-"May this peace of Christmas grow and spread throughout the world today," the pontiff said on Thursday, without mentioning any current wars and conflicts.
-This comes as a 48-hour Christmas ceasefire between Russia and Ukraine - now in its final day - appears to be largely holding.
-Ukraine's President Volodymyr Zelensky said there had been no major aerial Russian strikes - but there were "dead and injured" from smaller drone attacks, shelling and gunfire. His Russian counterpart Vladimir Putin said there were "some minor violations, but they are of no significant consequence".
-Three short ceasefires, timed to coincide with Christmas, New Year's Eve and Day and the Orthodox Christmas on 7 January, were brokered by the US earlier this month.
-Russia launched a full-scale invasion of Ukraine in February 2022, and Moscow currently controls about 20% of Ukrainian territory.
-In his sermon at St Peter's Basilica, the Pope spoke about "the many moments when humanity has found itself powerless to heal the wounds caused by its own errors, injustices and deceptions".
-The US-born pontiff has repeatedly publicly pleaded for an end to wars in Ukraine, Gaza and Iran.
-On Friday, he is due to celebrate a Christmas Day Mass with a traditional Urbi et Orbi (to the city and the world) message.
-The current ceasefire between Russia and Ukraine began at 21:00 GMT on Wednesday and is due to expire at 21:01 GMT on Friday.
-Zelensky on Thursday thanked the US for the truce agreement "that makes a period of silence possible over Christmas and the New Year holidays".
-He described the situation on the front line as largely "calm", but also said there were Russian "drone strikes, shelling and the use of small arms".
-In its latest update on Thursday evening, Ukraine's military reported 99 Russian attacks in the past 24 hours.
-Meanwhile, Putin told Russia's state-run media on Thursday that "there are no artillery strikes, missile attacks, or airstrikes being carried out - neither deep into Russian territory nor deep into Ukrainian territory."
-"We shall see what happens next," he added.
-The Russian defence ministry said late on Thursday that the country's armed forces were "strictly observing" the ceasefire.
-Earlier in the day, the governor of Russia's Rostov region said two people were killed in overnight Ukrainian drone attacks, while his counterpart in the Bryansk region reported one fatality.
-It is unclear whether the reported attacks in the two regions bordering Ukraine occurred before or after the ceasefire came into effect.
-Moscow earlier accused Ukraine of breaking the truce, claiming to have recorded 346 violations overnight into Thursday.
-Ukraine's allies in Europe - including the UK, France, Germany, Italy and Poland - called for a "full and continuous ceasefire, on land, in the sky and at sea" between the Christmases.
-In Thursday's joint statement, they said they hoped the individual breaks in fighting "bring an end to the appalling Russian strikes which have yet again, yesterday, killed civilians and targeted energy and water infrastructure in Ukraine".
-The statement added that this moment "represents a unique opportunity to move towards a more permanent peace".
-The Kremlin said it had not discussed extending the current ceasefire.
-Ukrainians greeted the start of the first ceasefire with a mixture of relief and scepticism.
-Victoria, who lives in the capital Kyiv, told the BBC on Thursday the truce would allow people to "have some rest" and celebrate "peacefully".
-"We wish it would last longer than just two days," she said, adding that she hoped it would not be violated.
-Olha, another Kyiv resident, told the BBC she planned to spend the day with friends and catching up on sleep - but remained unconvinced the short reprieve would usher in a longer period of peace.
-"I don't believe the war will finish soon, honestly - and I don't have any friends who believe it will either."
-Ukraine said at least 16 people were killed in Russian missile and drone attacks in the lead-up to the ceasefire: nine, including a mother and her two daughters, in the southern city of Zaporizhzhia and six in Kyiv, where the offices of the International Committee of the Red Cross (ICRC) were set on fire.
-In the central city of Dnipro, a 58-year-old woman was killed.`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-25T03:16:22+00:00",
-    category: "エネルギー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
-    readTime: 10,
-  },
-  {
-    id: "copper-faces-a-332-billion-mining-invest-2bc41478",
-    title: "Copper faces a $332 billion mining investment gap even as prices slide",
-    titleJa: "Copper faces a $332 billion mining investment gap even as prices slide",
-    summaryJa: "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
-    bodyOriginal: `Copper fell to a one-year low in December as a stronger dollar, weaker Chinese demand and doubts over the pace of the artificial intelligence buildout weighed on prices.
-But the world is expected to need more copper in the coming years than its mines can currently supply, and bringing new projects into production can take well over a decade.
-Miners are pressing ahead with new projects despite the downturn in copper prices. BHP and Lundin Mining approved the $8.7 billion first stage of the Vicuña project in Argentina after copper's November sell-off.
-In Brazil, Meridian Mining has committed $30.9 million to prepare its Cabaçal project for construction. Its CEO, Gilbert Clark, told CNBC that prospective interest in financing the mine has held up in spite of falling prices.
-What drove the sell-off
-Three-month copper on the London Metal Exchange fell to about $11,500 per metric ton on Dec. 15, according to the London Metal Exchange's copper data, roughly 23% below its intraday record of $14,875 on Sept. 10.
-"The speed of the sell-off looks more like a sharp repricing of investor exposure than a broad weakening in physical markets," Ewa Manthey, a commodities strategist at ING, said in a Nov. 20 note.
-The prospect of U.S. tariffs on refined copper helped fuel a rally earlier in the year. Traders shipped metal to the U.S. ahead of a possible decision, leaving less available elsewhere. That trade is now losing momentum, and the resulting U.S. stockpile could weigh on London prices if more of it flows back into the global market, according to ING.
-Investors also reassessed how quickly data centers would be built and how much copper they would need, although power grids and broader electrification remain important sources of demand.
-"Copper had a love affair with AI for the whole year, but we are now back to fundamentals and a lot of froth has been taken out of the market," Peter Taylor, head of commodity desk strategy at Macquarie Group, told CNBC's "Squawk Box Europe" on Dec. 18. Taylor added that the data center buildout will also face power generation bottlenecks, meaning that demand for higher levels of copper for data centers might not be as immediate as initially expected.
-In China, the world's biggest copper consumer, industrial output grew 4.6% year over year in November, below the 5% expected by economists polled by Reuters, weighing on demand. A stronger dollar added to the pressure by making the metal more expensive for buyers using other currencies.
-Why analysts still see a rebound
-Despite 2026 weakness, TD Securities expects copper to rebound about 10% by mid-2027. The bank says low inventories and tight supplies of copper concentrate — the material smelters turn into refined metal —should support prices even as higher U.S. interest rates weigh on investor appetite.
-ING sees a more gradual recovery, with LME copper averaging about $12,900 a metric ton in the first half of 2027 and $13,400 in the fourth quarter. The bank expects higher U.S. rates, a firm dollar and the potential release of U.S. stockpiles to limit gains early in the year.
-A weaker dollar could help later, though soft Chinese demand and improving mine output could keep a lid on prices, according to ING analysts.
-A $332 billion investment gap
-Even though copper prices have fallen, developing copper mines for future demand remains crucial. BloombergNEF expects a supply deficit to emerge in 2028, estimating that $332 billion of investment in new mines would be needed to close the projected gap by 2050.
-Without that investment, the shortfall could reach 20 million metric tons a year by 2050, equivalent to 44% of projected global demand. New mines take an average of 17 years to bring into production, according to the research.
-Argentina, the Democratic Republic of Congo, Zambia and Saudi Arabia are among the mining industry's targets for its next big copper deposits, according to S&P Global Market Intelligence. Argentina's Vicuña project shows how some of that interest is already turning into investment. And in the DRC and Zambia, advances in mine projects helped the International Energy Agency narrow its projected global copper supply gap for 2035 from around 30% to 25%.
-Some of the extra copper available sooner could come from mines that already exist. ING sees scope for output to rise in Zambia and the DRC in 2027, as well as at Collahuasi in Chile and Oyu Tolgoi in Mongolia. But mines are still facing challenges.
-Ivanhoe Mines expects a slower-than-planned recovery at its Kamoa-Kakula complex in the DRC after flooding. In Panama, First Quantum is processing stockpiled ore at Cobre Panamá, but there's no confirmed date for mining to resume after Panama's Supreme Court struck down the law approving First Quantum's mining concession.
-Mining giant Rio Tinto has earmarked about $4 billion of expected proceeds from asset deals to "turbocharge" copper growth over the next few years. Asked whether the AI sell-off had made him more cautious about copper demand, CEO Simon Trott told CNBC: "We have a long-term business. We invest capital. We get that capital back over many years."`,
-    bodyJa: `Copper fell to a one-year low in December as a stronger dollar, weaker Chinese demand and doubts over the pace of the artificial intelligence buildout weighed on prices.
-But the world is expected to need more copper in the coming years than its mines can currently supply, and bringing new projects into production can take well over a decade.
-Miners are pressing ahead with new projects despite the downturn in copper prices. BHP and Lundin Mining approved the $8.7 billion first stage of the Vicuña project in Argentina after copper's November sell-off.
-In Brazil, Meridian Mining has committed $30.9 million to prepare its Cabaçal project for construction. Its CEO, Gilbert Clark, told CNBC that prospective interest in financing the mine has held up in spite of falling prices.
-What drove the sell-off
-Three-month copper on the London Metal Exchange fell to about $11,500 per metric ton on Dec. 15, according to the London Metal Exchange's copper data, roughly 23% below its intraday record of $14,875 on Sept. 10.
-"The speed of the sell-off looks more like a sharp repricing of investor exposure than a broad weakening in physical markets," Ewa Manthey, a commodities strategist at ING, said in a Nov. 20 note.
-The prospect of U.S. tariffs on refined copper helped fuel a rally earlier in the year. Traders shipped metal to the U.S. ahead of a possible decision, leaving less available elsewhere. That trade is now losing momentum, and the resulting U.S. stockpile could weigh on London prices if more of it flows back into the global market, according to ING.
-Investors also reassessed how quickly data centers would be built and how much copper they would need, although power grids and broader electrification remain important sources of demand.
-"Copper had a love affair with AI for the whole year, but we are now back to fundamentals and a lot of froth has been taken out of the market," Peter Taylor, head of commodity desk strategy at Macquarie Group, told CNBC's "Squawk Box Europe" on Dec. 18. Taylor added that the data center buildout will also face power generation bottlenecks, meaning that demand for higher levels of copper for data centers might not be as immediate as initially expected.
-In China, the world's biggest copper consumer, industrial output grew 4.6% year over year in November, below the 5% expected by economists polled by Reuters, weighing on demand. A stronger dollar added to the pressure by making the metal more expensive for buyers using other currencies.
-Why analysts still see a rebound
-Despite 2026 weakness, TD Securities expects copper to rebound about 10% by mid-2027. The bank says low inventories and tight supplies of copper concentrate — the material smelters turn into refined metal —should support prices even as higher U.S. interest rates weigh on investor appetite.
-ING sees a more gradual recovery, with LME copper averaging about $12,900 a metric ton in the first half of 2027 and $13,400 in the fourth quarter. The bank expects higher U.S. rates, a firm dollar and the potential release of U.S. stockpiles to limit gains early in the year.
-A weaker dollar could help later, though soft Chinese demand and improving mine output could keep a lid on prices, according to ING analysts.
-A $332 billion investment gap
-Even though copper prices have fallen, developing copper mines for future demand remains crucial. BloombergNEF expects a supply deficit to emerge in 2028, estimating that $332 billion of investment in new mines would be needed to close the projected gap by 2050.
-Without that investment, the shortfall could reach 20 million metric tons a year by 2050, equivalent to 44% of projected global demand. New mines take an average of 17 years to bring into production, according to the research.
-Argentina, the Democratic Republic of Congo, Zambia and Saudi Arabia are among the mining industry's targets for its next big copper deposits, according to S&P Global Market Intelligence. Argentina's Vicuña project shows how some of that interest is already turning into investment. And in the DRC and Zambia, advances in mine projects helped the International Energy Agency narrow its projected global copper supply gap for 2035 from around 30% to 25%.
-Some of the extra copper available sooner could come from mines that already exist. ING sees scope for output to rise in Zambia and the DRC in 2027, as well as at Collahuasi in Chile and Oyu Tolgoi in Mongolia. But mines are still facing challenges.
-Ivanhoe Mines expects a slower-than-planned recovery at its Kamoa-Kakula complex in the DRC after flooding. In Panama, First Quantum is processing stockpiled ore at Cobre Panamá, but there's no confirmed date for mining to resume after Panama's Supreme Court struck down the law approving First Quantum's mining concession.
-Mining giant Rio Tinto has earmarked about $4 billion of expected proceeds from asset deals to "turbocharge" copper growth over the next few years. Asked whether the AI sell-off had made him more cautious about copper demand, CEO Simon Trott told CNBC: "We have a long-term business. We invest capital. We get that capital back over many years."`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
-    publishedAt: "2026-12-25T02:26:05+00:00",
-    category: "エネルギー",
-    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "christmas-eve-storms-bring-flight-chaos-b46ab41f",
-    title: "Christmas Eve storms bring flight chaos and flood warnings to US",
-    titleJa: "Christmas Eve storms bring flight chaos and flood warnings to US",
-    summaryJa: "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-    bodyOriginal: `Christmas Eve storms bring flight chaos and flood warnings to US
-- Published
-Winter storms across the US are wreaking havoc on holiday travel as thousands of travellers face delays, cancellations, and ground stops due to inclement weather.
-More than 1,200 flights within, into, or out of the US were cancelled on Thursday and more than 6,800 were delayed, according to the aviation tracking service FlightAware.
-Some of the busiest airports on the East Coast, including John F Kennedy International Airport in New York and Newark Liberty International in New Jersey, had ground stops due to high winds.
-The National Weather Service (NWS) also issued flood advisories for parts of the eastern US, and drivers faced flooded streets in parts of Connecticut on Thursday afternoon.
-The NWS issued a flash flood warning for southwestern Connecticut, as well as coastal parts of the state.
-About 185,000 customers across the US had lost power as of 20:00 EST (01:00 GMT), according to Poweroutage.us. More than 39,000 customers in Connecticut were experiencing outages along with almost 29,000 in Maine and 12,000 in New York state.
-Power companies Con Edison and PSEG said they brought in extra crews to respond to thousands of outages in across New York and New Jersey.
-Dozens of "seasoned pros" were working through the night at the Emergency Operations Center in Albany, said New York Governor Kathy Hochul. Officials recommended that residents keep their phones charged and flashlights handy in case the power went out.
-Zach Taylor, a meteorologist at the NWS, told the BBC that the US was experiencing a two-sided storm system, with a cold side of the system producing snow, high winds and blizzard conditions in parts of the country and a warm side bringing thunderstorms, heavy rain and potential flooding.
-"There's this warm, moist air that's surging from the Gulf up through the East Coast, and then the colder air is racing behind the system," Taylor said. "Those competing air masses are causing all this weather."
-The East Coast endured wet and dreary weather through most of Christmas Eve. New York City's Howard Beach neighourhood, a waterfront neighbourhood in the borough of Queens, saw flooding.
-High winds also downed trees in Queens and the borough of Staten Island.
-"If you live in a basement apartment, move to a higher floor ahead of heavy rain and flooding," the New York City Emergency Management Department wrote on X.
-New Yorkers – and the tourists who visit the city for what is usually a picturesque Christmas – endured gusty wind and relentlessly grey skies for most of the day.
-But the weather's biggest impact was on travel, as Americans travelled home ahead of Christmas Day on Friday.
-A Delta Air Lines plane carrying 190 passengers slid off an icy taxiway at Minneapolis-St Paul Airport, which has seen snow and blizzard conditions this week. Authorities reported no injuries.
-John Welbes, a spokesperson for the airport, told the BBC that police and firefighters responded to the incident and passengers were escorted back to the terminal in buses.
-"The airport and Delta are assessing the removal of the plane and towing it," he said.
-"We have been open and taking flights through the snowfall," he says. "The airport was operating when this happened, it has continued to operate since the incident took place."
-Earlier this month, the American Automobile Association (AAA) forecast 121.46 million Americans would be travelling at least 50 miles (80km) from their home around the festive period.
-Weather warnings also extended north into Canada, which was bracing for heavy snow in parts of the country.
-Environment Canada issued an "orange" level winter storm warning for multiple locations within the provinces of Ontario, British Columbia, Manitoba, New Brunswick, Newfoundland and Labrador, Nunavut and Quebec.
-"Orange" level alerts indicate severe weather that is likely to cause damage or destruction.
-Environment Canada forecast "persistent blizzard conditions" for Churchill, Manitoba, with the potential for up to 4in (10cm) of snowfall and "near-zero visibility."
-There were also warnings of coastal flooding along the BC coast, including in Vancouver, and on the east coast in Nova Scotia.
-Toronto, Ontario, experienced strong winds, with gusts of up to 90km/h in areas near the Great Lakes.
-Sakshi Venkatraman contributed to this report.`,
-    bodyJa: `Christmas Eve storms bring flight chaos and flood warnings to US
-- Published
-Winter storms across the US are wreaking havoc on holiday travel as thousands of travellers face delays, cancellations, and ground stops due to inclement weather.
-More than 1,200 flights within, into, or out of the US were cancelled on Thursday and more than 6,800 were delayed, according to the aviation tracking service FlightAware.
-Some of the busiest airports on the East Coast, including John F Kennedy International Airport in New York and Newark Liberty International in New Jersey, had ground stops due to high winds.
-The National Weather Service (NWS) also issued flood advisories for parts of the eastern US, and drivers faced flooded streets in parts of Connecticut on Thursday afternoon.
-The NWS issued a flash flood warning for southwestern Connecticut, as well as coastal parts of the state.
-About 185,000 customers across the US had lost power as of 20:00 EST (01:00 GMT), according to Poweroutage.us. More than 39,000 customers in Connecticut were experiencing outages along with almost 29,000 in Maine and 12,000 in New York state.
-Power companies Con Edison and PSEG said they brought in extra crews to respond to thousands of outages in across New York and New Jersey.
-Dozens of "seasoned pros" were working through the night at the Emergency Operations Center in Albany, said New York Governor Kathy Hochul. Officials recommended that residents keep their phones charged and flashlights handy in case the power went out.
-Zach Taylor, a meteorologist at the NWS, told the BBC that the US was experiencing a two-sided storm system, with a cold side of the system producing snow, high winds and blizzard conditions in parts of the country and a warm side bringing thunderstorms, heavy rain and potential flooding.
-"There's this warm, moist air that's surging from the Gulf up through the East Coast, and then the colder air is racing behind the system," Taylor said. "Those competing air masses are causing all this weather."
-The East Coast endured wet and dreary weather through most of Christmas Eve. New York City's Howard Beach neighourhood, a waterfront neighbourhood in the borough of Queens, saw flooding.
-High winds also downed trees in Queens and the borough of Staten Island.
-"If you live in a basement apartment, move to a higher floor ahead of heavy rain and flooding," the New York City Emergency Management Department wrote on X.
-New Yorkers – and the tourists who visit the city for what is usually a picturesque Christmas – endured gusty wind and relentlessly grey skies for most of the day.
-But the weather's biggest impact was on travel, as Americans travelled home ahead of Christmas Day on Friday.
-A Delta Air Lines plane carrying 190 passengers slid off an icy taxiway at Minneapolis-St Paul Airport, which has seen snow and blizzard conditions this week. Authorities reported no injuries.
-John Welbes, a spokesperson for the airport, told the BBC that police and firefighters responded to the incident and passengers were escorted back to the terminal in buses.
-"The airport and Delta are assessing the removal of the plane and towing it," he said.
-"We have been open and taking flights through the snowfall," he says. "The airport was operating when this happened, it has continued to operate since the incident took place."
-Earlier this month, the American Automobile Association (AAA) forecast 121.46 million Americans would be travelling at least 50 miles (80km) from their home around the festive period.
-Weather warnings also extended north into Canada, which was bracing for heavy snow in parts of the country.
-Environment Canada issued an "orange" level winter storm warning for multiple locations within the provinces of Ontario, British Columbia, Manitoba, New Brunswick, Newfoundland and Labrador, Nunavut and Quebec.
-"Orange" level alerts indicate severe weather that is likely to cause damage or destruction.
-Environment Canada forecast "persistent blizzard conditions" for Churchill, Manitoba, with the potential for up to 4in (10cm) of snowfall and "near-zero visibility."
-There were also warnings of coastal flooding along the BC coast, including in Vancouver, and on the east coast in Nova Scotia.
-Toronto, Ontario, experienced strong winds, with gusts of up to 90km/h in areas near the Great Lakes.
-Sakshi Venkatraman contributed to this report.`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-25T01:21:15+00:00",
-    category: "貿易",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
-    readTime: 10,
-  },
-  {
-    id: "tech-ceo-s-top-interview-tip-be-ready-to-e986065b",
-    title: "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
-    titleJa: "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
-    summaryJa: "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say.",
-    bodyOriginal: `When tech CEO Paul Stokes conducts job interviews, there's one specific thing he wants to know: how a candidate spotted a mistake made by artificial intelligence.
-The London-based CEO and co-founder of AI data-unification company Prevalent AI believes the ability to question AI-generated answers will be what separates a good employee from a great one.
-"As AI takes on more responsibility for decision-making and driving outcomes, the consequences of getting things wrong become much greater," Stokes told CNBC. "I want people who have the curiosity to investigate where an answer came from, the intuition to recognize when something doesn't add up because of the missing business context, and the confidence to challenge it."
-Skills employers value
-Looking ahead to 2027, leaders say simply knowing how to prompt ChatGPT or Claude won't be enough to stand out. Employers want workers with the critical thinking, creativity and judgment to know how to apply these tools effectively. It'll be the candidates who can combine human and technological skills that will have the biggest advantage, they say.
-The World Economic Forum's Future of Jobs Report 2027 found that employers identified a combination of technological and human capabilities as core skills for their workforces. AI literacy was listed by 53% of employers, followed by AI, automation and data application (52%), agility, flexibility and resilience (46%), analytical and systems thinking (45%), and creative thinking (42%).
-The candidates and employees who stand out will be the ones who are curious, analytical, willing to experiment and committed to continuous development.Alan PriceBrightHR
-It's a similar story at entry level. Research from the Institute of Student Employers (ISE) found that almost 90% of employers expected graduate and apprentice roles to be reshaped by AI over the next three years, with critical thinking, judgment and communication among the skills expected to become more important. But there is already a gap emerging, with more than a third of employers rating graduate recruits below expectations when it came to adapting to workplace demands.
-Alan Price, CEO of British HR software company BrightHR, agrees that critical thinking and adaptability will be among the most valuable skills employers look for.
-"The candidates and employees who stand out will be the ones who are curious, analytical, willing to experiment and committed to continuous development," he told CNBC. "That willingness to learn could prove more valuable for businesses than expertise in any single AI platform."
-AI is giving people in every function access to analysis that once sat with specialists. But employees need to understand how the numbers were reached and whether the conclusions hold up, said Ruth Thomas, U.K.-based chief compensation strategist at Payscale.
-"AI verification and judgment are a must-have," she told CNBC.
-Building confidence with spreadsheets and data visualization tools is a good starting point, she said. Employees should also get into the habit of independently validating patterns identified by AI.
-"Each time AI gives you an answer, test it," Thomas said. "Ask where the information came from and what might be missing. Get into the habit of separating what the evidence shows from what you're assuming. That's the foundation of critical thinking."
-Job interview example
-Zain Masroor, co-founder of London-based AI consultancy Augustova, agreed that candidates should practice checking, not just prompting. Ask AI questions about a subject you already know well, such as your degree or a hobby, he told CNBC, and "you'll quickly learn what a confident wrong answer looks like."
-He also recommended documenting these AI experiments, writing down how you would complete a task, such as tailoring a cover letter, then comparing it to how the AI tackled it.
-"A short log of what you gave the AI, what it got wrong and how you caught it is something you can talk through in an interview," Masroor said. "When I'm hiring, one concrete example like that tells me far more than a certificate."
-Good judgment also means being comfortable making decisions when there isn't an obvious right answer, according to Christine Petersen, CEO of London-based market research company Savanta.
-"Overreliance on AI for decision-making only leads to standardized answers that are likely to work, rather than will work," she told CNBC.
-Developing this ability means working well with ambiguity, Petersen said. Part-time work, volunteering and side projects can all expose people to different perspectives and give them practice making decisions with incomplete information.
-Continuous learning and empathy
-Ultimately, people can't learn AI skills once and check them off. The ability to keep learning as the technology changes will itself become a core employability skill, according to Heather Haseley, chief lifelong learning officer at Imperial Lifelong Learning, the executive training arm of Imperial College London.
-We'll see a shift away from one-off training sessions towards a culture of continuous education.Heather HaseleyImperial Lifelong Learning
-"We'll see a shift away from one-off training sessions towards a culture of continuous education," Haseley told CNBC. "The organizations that get the most value from AI will be those that invest in developing their workforce's skills and confidence, alongside the technology."
-Athena Peppes, a London-based economist, futurist and author, believes employers are increasingly looking for a human in the lead. In 2027, they will prioritize skills that only humans have, she said, seeking out those who understand others' needs and take responsibility for how they're treated — especially in people-facing roles.
-"Empathy is one of those," she told CNBC. "AI can generate sympathetic words, but taking responsibility for how someone is treated still sits with people."`,
-    bodyJa: `When tech CEO Paul Stokes conducts job interviews, there's one specific thing he wants to know: how a candidate spotted a mistake made by artificial intelligence.
-The London-based CEO and co-founder of AI data-unification company Prevalent AI believes the ability to question AI-generated answers will be what separates a good employee from a great one.
-"As AI takes on more responsibility for decision-making and driving outcomes, the consequences of getting things wrong become much greater," Stokes told CNBC. "I want people who have the curiosity to investigate where an answer came from, the intuition to recognize when something doesn't add up because of the missing business context, and the confidence to challenge it."
-Skills employers value
-Looking ahead to 2027, leaders say simply knowing how to prompt ChatGPT or Claude won't be enough to stand out. Employers want workers with the critical thinking, creativity and judgment to know how to apply these tools effectively. It'll be the candidates who can combine human and technological skills that will have the biggest advantage, they say.
-The World Economic Forum's Future of Jobs Report 2027 found that employers identified a combination of technological and human capabilities as core skills for their workforces. AI literacy was listed by 53% of employers, followed by AI, automation and data application (52%), agility, flexibility and resilience (46%), analytical and systems thinking (45%), and creative thinking (42%).
-The candidates and employees who stand out will be the ones who are curious, analytical, willing to experiment and committed to continuous development.Alan PriceBrightHR
-It's a similar story at entry level. Research from the Institute of Student Employers (ISE) found that almost 90% of employers expected graduate and apprentice roles to be reshaped by AI over the next three years, with critical thinking, judgment and communication among the skills expected to become more important. But there is already a gap emerging, with more than a third of employers rating graduate recruits below expectations when it came to adapting to workplace demands.
-Alan Price, CEO of British HR software company BrightHR, agrees that critical thinking and adaptability will be among the most valuable skills employers look for.
-"The candidates and employees who stand out will be the ones who are curious, analytical, willing to experiment and committed to continuous development," he told CNBC. "That willingness to learn could prove more valuable for businesses than expertise in any single AI platform."
-AI is giving people in every function access to analysis that once sat with specialists. But employees need to understand how the numbers were reached and whether the conclusions hold up, said Ruth Thomas, U.K.-based chief compensation strategist at Payscale.
-"AI verification and judgment are a must-have," she told CNBC.
-Building confidence with spreadsheets and data visualization tools is a good starting point, she said. Employees should also get into the habit of independently validating patterns identified by AI.
-"Each time AI gives you an answer, test it," Thomas said. "Ask where the information came from and what might be missing. Get into the habit of separating what the evidence shows from what you're assuming. That's the foundation of critical thinking."
-Job interview example
-Zain Masroor, co-founder of London-based AI consultancy Augustova, agreed that candidates should practice checking, not just prompting. Ask AI questions about a subject you already know well, such as your degree or a hobby, he told CNBC, and "you'll quickly learn what a confident wrong answer looks like."
-He also recommended documenting these AI experiments, writing down how you would complete a task, such as tailoring a cover letter, then comparing it to how the AI tackled it.
-"A short log of what you gave the AI, what it got wrong and how you caught it is something you can talk through in an interview," Masroor said. "When I'm hiring, one concrete example like that tells me far more than a certificate."
-Good judgment also means being comfortable making decisions when there isn't an obvious right answer, according to Christine Petersen, CEO of London-based market research company Savanta.
-"Overreliance on AI for decision-making only leads to standardized answers that are likely to work, rather than will work," she told CNBC.
-Developing this ability means working well with ambiguity, Petersen said. Part-time work, volunteering and side projects can all expose people to different perspectives and give them practice making decisions with incomplete information.
-Continuous learning and empathy
-Ultimately, people can't learn AI skills once and check them off. The ability to keep learning as the technology changes will itself become a core employability skill, according to Heather Haseley, chief lifelong learning officer at Imperial Lifelong Learning, the executive training arm of Imperial College London.
-We'll see a shift away from one-off training sessions towards a culture of continuous education.Heather HaseleyImperial Lifelong Learning
-"We'll see a shift away from one-off training sessions towards a culture of continuous education," Haseley told CNBC. "The organizations that get the most value from AI will be those that invest in developing their workforce's skills and confidence, alongside the technology."
-Athena Peppes, a London-based economist, futurist and author, believes employers are increasingly looking for a human in the lead. In 2027, they will prioritize skills that only humans have, she said, seeking out those who understand others' needs and take responsibility for how they're treated — especially in people-facing roles.
-"Empathy is one of those," she told CNBC. "AI can generate sympathetic words, but taking responsibility for how someone is treated still sits with people."`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
-    publishedAt: "2026-12-25T01:00:01+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 10,
   },
 ];
 
