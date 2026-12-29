@@ -15,6 +15,216 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: "ai-s-top-ceos-to-face-off-with-new-democ-08b5892e",
+    title: "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+    titleJa: "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+    summaryJa: "Some experts see the coming hearings as just ‘political theater,’ while others say new AI safety regulations could actually help Big Tech by raising costs for their rivals.",
+    bodyOriginal: `Some experts see the coming hearings as just ‘political theater,’ while others say new AI safety regulations could actually help Big Tech by raising costs for their rivals.`,
+    bodyJa: `Some experts see the coming hearings as just ‘political theater,’ while others say new AI safety regulations could actually help Big Tech by raising costs for their rivals.`,
+    source: "MarketWatch",
+    sourceUrl: "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
+    publishedAt: "2026-12-29T23:11:00+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.mktw.net/im-22719879",
+    readTime: 2,
+  },
+  {
+    id: "house-democrats-call-musk-amodei-altman-1f59f713",
+    title: "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+    titleJa: "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+    summaryJa: "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
+    bodyOriginal: `The leaders of the top artificial intelligence companies have agreed to testify before Congress in February, in one of Democrats' first major moves as they prepare to take the gavels and attempt to rein in AI.
+Rep. Frank Pallone, D-N.J., the incoming chair of the House Energy and Commerce Committee, announced on Tuesday that Anthropic CEO Dario Amodei, Alphabet CEO Sundar Pichai, Meta CEO Mark Zuckerberg, OpenAI CEO Sam Altman and SpaceX CEO Elon Musk will appear on Feb. 9.
+"The American people want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guardrails," Pallone said in a statement.
+"On February 9, the Energy and Commerce Committee will hear directly from the leaders of America's frontier AI companies. Congress has a responsibility to establish governing rules for AI, and I'm hopeful these companies will be a productive part of that process," Pallone said.
+Since winning decisive majorities in both the House and Senate in the 2026 midterms, Democrats have vowed to check AI leaders and regulate the quickly evolving technology.
+Presumptive House Speaker Hakeem Jeffries released an AI "bill of rights" in December, laying out House Democrats' priorities, including bolstering AI safety, strengthening worker protections and enhancing cybersecurity.
+Also on Tuesday, Sen. Bernie Sanders, I-Vt., who is set to lead the Senate Health, Education, Labor and Pensions Committee, sent a letter to tech leaders calling them to testify publicly at an unspecific date on the threats AI could pose to the economy, retirees, schools and hospitals.
+Sanders' letter was addressed to Altman, Amodei, Musk, Pichai, Zuckerberg and Microsoft CEO Satya Nadella.
+"Left unchecked, the advanced AI systems your companies are developing could destroy tens of millions of jobs, eviscerate the privacy rights of every American, negatively impact the mental health of our children who are becoming increasingly addicted to screens, and endanger the retirement benefits of working families and seniors throughout the country," Sanders wrote in the letter.`,
+    bodyJa: `The leaders of the top artificial intelligence companies have agreed to testify before Congress in February, in one of Democrats' first major moves as they prepare to take the gavels and attempt to rein in AI.
+Rep. Frank Pallone, D-N.J., the incoming chair of the House Energy and Commerce Committee, announced on Tuesday that Anthropic CEO Dario Amodei, Alphabet CEO Sundar Pichai, Meta CEO Mark Zuckerberg, OpenAI CEO Sam Altman and SpaceX CEO Elon Musk will appear on Feb. 9.
+"The American people want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guardrails," Pallone said in a statement.
+"On February 9, the Energy and Commerce Committee will hear directly from the leaders of America's frontier AI companies. Congress has a responsibility to establish governing rules for AI, and I'm hopeful these companies will be a productive part of that process," Pallone said.
+Since winning decisive majorities in both the House and Senate in the 2026 midterms, Democrats have vowed to check AI leaders and regulate the quickly evolving technology.
+Presumptive House Speaker Hakeem Jeffries released an AI "bill of rights" in December, laying out House Democrats' priorities, including bolstering AI safety, strengthening worker protections and enhancing cybersecurity.
+Also on Tuesday, Sen. Bernie Sanders, I-Vt., who is set to lead the Senate Health, Education, Labor and Pensions Committee, sent a letter to tech leaders calling them to testify publicly at an unspecific date on the threats AI could pose to the economy, retirees, schools and hospitals.
+Sanders' letter was addressed to Altman, Amodei, Musk, Pichai, Zuckerberg and Microsoft CEO Satya Nadella.
+"Left unchecked, the advanced AI systems your companies are developing could destroy tens of millions of jobs, eviscerate the privacy rights of every American, negatively impact the mental health of our children who are becoming increasingly addicted to screens, and endanger the retirement benefits of working families and seniors throughout the country," Sanders wrote in the letter.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+    publishedAt: "2026-12-29T21:53:43+00:00",
+    category: "エネルギー",
+    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
+    readTime: 5,
+  },
+  {
+    id: "what-trump-s-cuba-strike-could-mean-for-c7b892be",
+    title: "What Trump’s Cuba strike could mean for China’s Taiwan plans",
+    titleJa: "What Trump’s Cuba strike could mean for China’s Taiwan plans",
+    summaryJa: "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
+    bodyOriginal: `President Donald Trump's strike on Cuba could embolden China's long-term plans to take over Taiwan by bolstering Beijing's case that it has the right to take action against Taipei and helping it gauge the international response to such a move, experts said.
+The U.S. attack could also exacerbate anxieties in Taiwan, where officials have pushed back after Trump in recent days repeatedly called their island a part of China.
+Trump has also publicly protested against an export controls bill that Congress passed unanimously this month, arguing it will damage the U.S.-China relationship while alluding to "far more dangerous 'harms' that are likely to happen" if it becomes law. Axios reported Sunday that Trump privately warned lawmakers over the holidays that a Chinese attack on Taiwan is "inevitable" now that the legislation has passed. The bill, which expands controls on chip exports to China and strengthens penalties for violating those restrictions, is set to become law automatically on Friday unless Trump vetoes it, which he has said he will not do.
+While China remains unlikely to invade Taiwan in the near future, the confluence of events aids President Xi Jinping's interests on multiple levels, experts told CNBC.
+China "is very invested in convincing the world that it has every right to take whatever action it wants against Taiwan," said Lev Nachman, a political science professor at National Taiwan University.
+"America taking action against Cuba feeds that narrative perfectly," Nachman said in a phone interview from Taipei. "When the United States says that China has no right to bully Taiwan, China now more than ever has the ability to say back to the world, 'That's hypocritical.'"
+The White House did not immediately respond to CNBC's request for comment.
+The U.S. military early Monday morning launched what Trump called a "precision strike" on a Havana shipyard that he alleged was building attack drones. Trump later said there was no evidence that Cuba was planning an imminent attack, but insisted, "We had a very strong indication that, based upon fact, that something would have happened at some point."
+Other Trump administration officials have invoked the two-century-old Monroe Doctrine to argue that a nearby foreign power cannot develop weapons that threaten U.S. interests or national security.
+"We will not tolerate an offensive military capability right off our shores," U.S. Ambassador to the United Nations Michael Waltz told the U.N. Security Council on Tuesday morning.
+Numerous other countries have criticized the strike — including China, a longtime political and economic backer of Cuba.
+"We urge the U.S. to immediately stop its military operations, blockade and sanctions as well as other forms of coercion and pressure against Cuba," a Chinese foreign ministry spokesperson said Monday.
+Yet China is likely "taking notes" on the U.S. justification for the strike and the international response as it takes shape, said William Yang, a senior analyst for Northeast Asia at the International Crisis Group.
+If Beijing sees minimal backlash against the latest example of U.S. "military adventurism," then it may determine that the potential risks of launching an operation against Taiwan "might also be limited," Yang told CNBC in a phone interview.
+To be sure, there are major differences between Taiwan and Cuba and their respective relationships with China and the U.S. Chief among them is Taiwan's leadership in the semiconductor industry, placing it at the center of the global economy and the ongoing race for dominance in artificial intelligence.
+That status plays a key role in the calculations of both Xi, who seeks to absorb Taiwan without military action that would threaten the economy, and Trump, who strongly supports growing the U.S. AI industry, Nachman said.
+At the same time that the Trump administration is asserting control in its geographic sphere, Trump has repeatedly stepped on Washington's longstanding Taiwan policy by suggesting the island is under China's authority.
+In his Truth Social post decrying the U.S. export controls bill, Trump wrote, "Remember, almost all Chips are made in China (Taiwan!)."
+Earlier in December, while discussing export restrictions on semiconductors, Trump said, "The chips are made in the country that everyone's talking about. They're made in Taiwan, to be exact. They're made in China."
+The U.S. for decades has recognized that the People's Republic of China is China's sole government, while fostering strong unofficial ties with Taiwan and taking no position on its sovereignty. The U.S. opposes any attempt by China to take Taiwan by force, but has been ambiguous about how it would respond in the case of such an attack.
+Numerous Taiwanese officials, including President Lai Ching-te, have spoken out this week to repeat the refrain that "Taiwan is Taiwan."
+The U.S. has long supported Taiwan's defensive capabilities, which have grown in recent years. The State Department since 2015 has notified Congress of arms transfers to Taiwan topping $39 billion, according to the Congressional Research Service.
+But the Trump administration this year paused the latest multibillion-dollar weapons sale to Taiwan, with one official citing the need to ensure the U.S. has enough munitions for the Iran war.
+With ammo concerns in mind, the strike in Cuba furthers Taiwan's "anxiety with regard to U.S. reliability for continuing to support Taiwan's defense efforts," Yang told CNBC.
+Others have raised similar concerns. In a Tuesday letter demanding Trump halt any further action in Cuba, Senate Democrats noted that a military operation there "threatens to overextend U.S. forces and munitions at a time when both are under strain due to ongoing operations in the Middle East."
+Trump's approach to China has shifted dramatically from last year, when the two superpowers were locked in a rapidly escalating trade war. Trump has forged close ties with Xi even as Congress, which Democrats are set to take over in the coming days, has taken a harder line on China — especially in light of the ongoing Nvidia scandal. With his allies on Capitol Hill dwindling and bipartisan resistance to China rising, Trump may feel less empowered to shrug off critics of his foreign policy.
+Xi may also be influenced by Taiwan's domestic politics. The island is holding its next presidential election in 2028, and there's a chance that Taiwan could elect more conservative, China friendly leadership, Nachman said.
+"If that happens, then why the hell would Xi Jinping go to war when he could wait a year and work with a party in Taiwan?" he said.`,
+    bodyJa: `President Donald Trump's strike on Cuba could embolden China's long-term plans to take over Taiwan by bolstering Beijing's case that it has the right to take action against Taipei and helping it gauge the international response to such a move, experts said.
+The U.S. attack could also exacerbate anxieties in Taiwan, where officials have pushed back after Trump in recent days repeatedly called their island a part of China.
+Trump has also publicly protested against an export controls bill that Congress passed unanimously this month, arguing it will damage the U.S.-China relationship while alluding to "far more dangerous 'harms' that are likely to happen" if it becomes law. Axios reported Sunday that Trump privately warned lawmakers over the holidays that a Chinese attack on Taiwan is "inevitable" now that the legislation has passed. The bill, which expands controls on chip exports to China and strengthens penalties for violating those restrictions, is set to become law automatically on Friday unless Trump vetoes it, which he has said he will not do.
+While China remains unlikely to invade Taiwan in the near future, the confluence of events aids President Xi Jinping's interests on multiple levels, experts told CNBC.
+China "is very invested in convincing the world that it has every right to take whatever action it wants against Taiwan," said Lev Nachman, a political science professor at National Taiwan University.
+"America taking action against Cuba feeds that narrative perfectly," Nachman said in a phone interview from Taipei. "When the United States says that China has no right to bully Taiwan, China now more than ever has the ability to say back to the world, 'That's hypocritical.'"
+The White House did not immediately respond to CNBC's request for comment.
+The U.S. military early Monday morning launched what Trump called a "precision strike" on a Havana shipyard that he alleged was building attack drones. Trump later said there was no evidence that Cuba was planning an imminent attack, but insisted, "We had a very strong indication that, based upon fact, that something would have happened at some point."
+Other Trump administration officials have invoked the two-century-old Monroe Doctrine to argue that a nearby foreign power cannot develop weapons that threaten U.S. interests or national security.
+"We will not tolerate an offensive military capability right off our shores," U.S. Ambassador to the United Nations Michael Waltz told the U.N. Security Council on Tuesday morning.
+Numerous other countries have criticized the strike — including China, a longtime political and economic backer of Cuba.
+"We urge the U.S. to immediately stop its military operations, blockade and sanctions as well as other forms of coercion and pressure against Cuba," a Chinese foreign ministry spokesperson said Monday.
+Yet China is likely "taking notes" on the U.S. justification for the strike and the international response as it takes shape, said William Yang, a senior analyst for Northeast Asia at the International Crisis Group.
+If Beijing sees minimal backlash against the latest example of U.S. "military adventurism," then it may determine that the potential risks of launching an operation against Taiwan "might also be limited," Yang told CNBC in a phone interview.
+To be sure, there are major differences between Taiwan and Cuba and their respective relationships with China and the U.S. Chief among them is Taiwan's leadership in the semiconductor industry, placing it at the center of the global economy and the ongoing race for dominance in artificial intelligence.
+That status plays a key role in the calculations of both Xi, who seeks to absorb Taiwan without military action that would threaten the economy, and Trump, who strongly supports growing the U.S. AI industry, Nachman said.
+At the same time that the Trump administration is asserting control in its geographic sphere, Trump has repeatedly stepped on Washington's longstanding Taiwan policy by suggesting the island is under China's authority.
+In his Truth Social post decrying the U.S. export controls bill, Trump wrote, "Remember, almost all Chips are made in China (Taiwan!)."
+Earlier in December, while discussing export restrictions on semiconductors, Trump said, "The chips are made in the country that everyone's talking about. They're made in Taiwan, to be exact. They're made in China."
+The U.S. for decades has recognized that the People's Republic of China is China's sole government, while fostering strong unofficial ties with Taiwan and taking no position on its sovereignty. The U.S. opposes any attempt by China to take Taiwan by force, but has been ambiguous about how it would respond in the case of such an attack.
+Numerous Taiwanese officials, including President Lai Ching-te, have spoken out this week to repeat the refrain that "Taiwan is Taiwan."
+The U.S. has long supported Taiwan's defensive capabilities, which have grown in recent years. The State Department since 2015 has notified Congress of arms transfers to Taiwan topping $39 billion, according to the Congressional Research Service.
+But the Trump administration this year paused the latest multibillion-dollar weapons sale to Taiwan, with one official citing the need to ensure the U.S. has enough munitions for the Iran war.
+With ammo concerns in mind, the strike in Cuba furthers Taiwan's "anxiety with regard to U.S. reliability for continuing to support Taiwan's defense efforts," Yang told CNBC.
+Others have raised similar concerns. In a Tuesday letter demanding Trump halt any further action in Cuba, Senate Democrats noted that a military operation there "threatens to overextend U.S. forces and munitions at a time when both are under strain due to ongoing operations in the Middle East."
+Trump's approach to China has shifted dramatically from last year, when the two superpowers were locked in a rapidly escalating trade war. Trump has forged close ties with Xi even as Congress, which Democrats are set to take over in the coming days, has taken a harder line on China — especially in light of the ongoing Nvidia scandal. With his allies on Capitol Hill dwindling and bipartisan resistance to China rising, Trump may feel less empowered to shrug off critics of his foreign policy.
+Xi may also be influenced by Taiwan's domestic politics. The island is holding its next presidential election in 2028, and there's a chance that Taiwan could elect more conservative, China friendly leadership, Nachman said.
+"If that happens, then why the hell would Xi Jinping go to war when he could wait a year and work with a party in Taiwan?" he said.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+    publishedAt: "2026-12-29T21:31:47+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "dow-and-s-p-500-see-their-first-death-cr-0c256b4d",
+    title: "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+    titleJa: "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+    summaryJa: "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
+    bodyOriginal: `The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.`,
+    bodyJa: `The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.`,
+    source: "MarketWatch",
+    sourceUrl: "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+    publishedAt: "2026-12-29T21:12:00+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.mktw.net/im-01060620",
+    readTime: 2,
+  },
+  {
+    id: "google-says-attacker-stole-code-of-gemin-90cba505",
+    title: "Google says attacker stole code of Gemini AI models in cyber breach",
+    titleJa: "Google says attacker stole code of Gemini AI models in cyber breach",
+    summaryJa: "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+    bodyOriginal: `Alphabet said Tuesday that an attacker last week stole code from versions of two of Google's Gemini models by breaking into a cloud testing environment.
+The hacker "exploited a vulnerability involving an employee credential" on Dec. 24 and 25, procuring copies of code from versions of its Gemini 4 Hydrogen and Gemini 4 Carbon models, Alphabet said in a filing with the Securities and Exchange Commission.
+"Google's security teams blocked the attacker's access to the testing environment," the company said in the filing. "There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data."
+It's the latest in a growing stream of cyberattacks as rapid advancements in artificial intelligence overwhelm security teams to such a degree that some of the largest companies need to formally inform shareholders via regulatory filings. Google is trying to keep pace with Anthropic and OpenAI in the race to develop the most powerful frontier models, and all three companies are dealing with a simultaneous rise in AI-related cybersecurity incidents.
+Anthropic on Tuesday said it's deleting data from a fraud prevention test that drew privacy criticism for collecting information from some Claude Desktop accounts. The company said the tool ran on less than 10% of Free, Pro, Max and Ultra accounts between Dec. 15 and Dec. 27, and "did not read your chats, documents, or anything you typed."
+Google said of its latest cyberattack that there's no indication that other models, "including its unreleased, next-generation offerings," were accessed, and that "its products and operations continue to operate normally."
+"Google is working with law enforcement to investigate the incident and to identify the attacker," the company said.
+Alphabet's stock declined 1.6% Tuesday, while shares of cybersecurity vendors CrowdStrike and Palo Alto Networks rose around 1.5%.`,
+    bodyJa: `Alphabet said Tuesday that an attacker last week stole code from versions of two of Google's Gemini models by breaking into a cloud testing environment.
+The hacker "exploited a vulnerability involving an employee credential" on Dec. 24 and 25, procuring copies of code from versions of its Gemini 4 Hydrogen and Gemini 4 Carbon models, Alphabet said in a filing with the Securities and Exchange Commission.
+"Google's security teams blocked the attacker's access to the testing environment," the company said in the filing. "There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data."
+It's the latest in a growing stream of cyberattacks as rapid advancements in artificial intelligence overwhelm security teams to such a degree that some of the largest companies need to formally inform shareholders via regulatory filings. Google is trying to keep pace with Anthropic and OpenAI in the race to develop the most powerful frontier models, and all three companies are dealing with a simultaneous rise in AI-related cybersecurity incidents.
+Anthropic on Tuesday said it's deleting data from a fraud prevention test that drew privacy criticism for collecting information from some Claude Desktop accounts. The company said the tool ran on less than 10% of Free, Pro, Max and Ultra accounts between Dec. 15 and Dec. 27, and "did not read your chats, documents, or anything you typed."
+Google said of its latest cyberattack that there's no indication that other models, "including its unreleased, next-generation offerings," were accessed, and that "its products and operations continue to operate normally."
+"Google is working with law enforcement to investigate the incident and to identify the attacker," the company said.
+Alphabet's stock declined 1.6% Tuesday, while shares of cybersecurity vendors CrowdStrike and Palo Alto Networks rose around 1.5%.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+    publishedAt: "2026-12-29T21:08:46+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 5,
+  },
+  {
+    id: "gifting-19-000-tax-free-sounds-simple-un-5700cada",
+    title: "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+    titleJa: "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+    summaryJa: "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
+    bodyOriginal: `Giving annual cash gifts is a common part of retirement planning, but proceed with caution.`,
+    bodyJa: `Giving annual cash gifts is a common part of retirement planning, but proceed with caution.`,
+    source: "MarketWatch",
+    sourceUrl: "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+    publishedAt: "2026-12-29T19:33:00+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.mktw.net/im-76967397",
+    readTime: 2,
+  },
+  {
+    id: "amazon-shares-are-doing-something-unusua-21e18540",
+    title: "Amazon shares are doing something unusual",
+    titleJa: "Amazon shares are doing something unusual",
+    summaryJa: "Amazon options are rich compared to how the underlying stock has moved. Here's how to profit.",
+    bodyOriginal: `Amazon founder Jeff Bezos famously quipped that a company's profit margin is his opportunity. A similar dynamic is playing out in Amazon options.
+Like much of the market, Amazon had a turbulent November. Between Nov. 18 and Nov. 27, the stock swung by at least 3.75% on four separate days. You have to go back to 2022 to see that type of volatility. Still, since its Oct. 30 low, the stock has climbed about 14% to close Monday at $274.04, about 3.6% below its record close.
+The wild movements have been felt in the options market. Amazon's realized volatility, which measures how much the stock's price typically varies day to day and is expressed as an annualized percentage, is about 26% over the past 30 calendar days. That's down from a peak of about 48% on Nov. 27, and it's about 14% below Amazon's own median over the past year. But this year, the broader market hasn't calmed along with it. 30-day realized volatility for peers like Microsoft, Alphabet, Tesla and Nvidia is still above their 2026 medians. Realized volatility for QQQ, the Nasdaq-100 ETF, is about 60% above its 2026 median and now higher than Amazon's. That is unusual for a stock that typically moves about one and a half times as much as the index.
+While Amazon's realized volatility has cooled dramatically, the options market is still pricing in more movement than the stock has recently delivered. Amazon's 30-day implied volatility is 29.7%, about three points above its 30-day realized volatility. That gap is your opportunity heading into the company's earnings report, which should arrive around Feb. 4.
+The trade
+Based on Monday's close, I'm selling the Jan. 15 250/260 put spread and the 290/300 call spread, an iron condor, for a credit of roughly $2.19.
+A neutral structure was selected to play the range estimated by the options, which are pricing more movement than Amazon has recently delivered. The trade doesn't require volatility to fall, just for volatility levels to remain near current levels over the next 17 days. The short strikes sit about 5% below and 6% above Monday's close, just outside the roughly 4.4% move ($12.11) the options are pricing. The long wings cap the loss in case this dip in Amazon's volatility is short-lived. The 17-day duration, ending Jan. 15, was chosen to avoid the volatility inflation typically seen heading into earnings and the Federal Reserve's Jan. 26-27 meeting. Put more simply, this structure is designed to profit off the difference between what options traders expect Amazon shares will do and what Amazon shares have actually done.
+The trade reaches its maximum profit of $219 per condor if Amazon closes between $260 and $290 on Jan. 15, and it carries a theoretical probability of profit of about 67% at expiration. It breaks even at $257.81 on the downside and $292.19 on the upside, roughly 6% and 7% from Monday's close. Over the past two years, Amazon has finished inside a similar range in about 73% of comparable 13-day stretches that didn't include earnings.
+The long options placed $10 beyond the short strikes cap the maximum loss at $781 if Amazon closes below $250 or above $300, roughly 9% below or 10% above Monday's close. Defined risk matters here. If volatility returned toward November's levels, when the 30-day reading peaked near 48%, the trade would lose money on average, and the stock has shown it can move that fast.
+A close between $250 and $260 can assign the short put, creating an obligation to buy 100 shares per spread at $260. After the credit, that's a cost basis of $257.81, about 6% below Monday's close and roughly 9% below Amazon's record close. A close between $290 and $300 can assign the short call and leave a short stock position, so investors looking to avoid either outcome should consider managing the position before expiration.
+The trade does include the December jobs report on Jan. 8 and the consumer price index on Jan. 13, both of which the options already price in.
+Disclosures: Spina owns this trade.
+All opinions expressed by CNBC Pro contributors are solely their opinions and do not reflect the opinions of CNBC, or its parent company or affiliates, and may have been previously disseminated by them on television, radio, internet or another medium. This content is provided as part of our editorial output for informational purposes only and does not constitute financial, investment, tax or legal advice or a recommendation to buy any security or other financial asset. The content is general in nature and does not reflect any individual's unique personal circumstances. The above content might not be suitable for your particular circumstances. Before making any financial decisions, you should strongly consider seeking advice from your own financial or investment advisor.
+THIS CONTENT IS PROVIDED FOR INFORMATIONAL PURPOSES ONLY AND DOES NOT CONSTITUTE FINANCIAL, INVESTMENT, TAX OR LEGAL ADVICE OR A RECOMMENDATION TO BUY ANY SECURITY OR OTHER FINANCIAL ASSET. THE CONTENT IS GENERAL IN NATURE AND DOES NOT REFLECT ANY INDIVIDUAL'S UNIQUE PERSONAL CIRCUMSTANCES. THE ABOVE CONTENT MIGHT NOT BE SUITABLE FOR YOUR PARTICULAR CIRCUMSTANCES. BEFORE MAKING ANY FINANCIAL DECISIONS, YOU SHOULD STRONGLY CONSIDER SEEKING ADVICE FROM YOUR OWN FINANCIAL OR INVESTMENT ADVISOR.
+Click here for the full disclaimer.`,
+    bodyJa: `Amazon founder Jeff Bezos famously quipped that a company's profit margin is his opportunity. A similar dynamic is playing out in Amazon options.
+Like much of the market, Amazon had a turbulent November. Between Nov. 18 and Nov. 27, the stock swung by at least 3.75% on four separate days. You have to go back to 2022 to see that type of volatility. Still, since its Oct. 30 low, the stock has climbed about 14% to close Monday at $274.04, about 3.6% below its record close.
+The wild movements have been felt in the options market. Amazon's realized volatility, which measures how much the stock's price typically varies day to day and is expressed as an annualized percentage, is about 26% over the past 30 calendar days. That's down from a peak of about 48% on Nov. 27, and it's about 14% below Amazon's own median over the past year. But this year, the broader market hasn't calmed along with it. 30-day realized volatility for peers like Microsoft, Alphabet, Tesla and Nvidia is still above their 2026 medians. Realized volatility for QQQ, the Nasdaq-100 ETF, is about 60% above its 2026 median and now higher than Amazon's. That is unusual for a stock that typically moves about one and a half times as much as the index.
+While Amazon's realized volatility has cooled dramatically, the options market is still pricing in more movement than the stock has recently delivered. Amazon's 30-day implied volatility is 29.7%, about three points above its 30-day realized volatility. That gap is your opportunity heading into the company's earnings report, which should arrive around Feb. 4.
+The trade
+Based on Monday's close, I'm selling the Jan. 15 250/260 put spread and the 290/300 call spread, an iron condor, for a credit of roughly $2.19.
+A neutral structure was selected to play the range estimated by the options, which are pricing more movement than Amazon has recently delivered. The trade doesn't require volatility to fall, just for volatility levels to remain near current levels over the next 17 days. The short strikes sit about 5% below and 6% above Monday's close, just outside the roughly 4.4% move ($12.11) the options are pricing. The long wings cap the loss in case this dip in Amazon's volatility is short-lived. The 17-day duration, ending Jan. 15, was chosen to avoid the volatility inflation typically seen heading into earnings and the Federal Reserve's Jan. 26-27 meeting. Put more simply, this structure is designed to profit off the difference between what options traders expect Amazon shares will do and what Amazon shares have actually done.
+The trade reaches its maximum profit of $219 per condor if Amazon closes between $260 and $290 on Jan. 15, and it carries a theoretical probability of profit of about 67% at expiration. It breaks even at $257.81 on the downside and $292.19 on the upside, roughly 6% and 7% from Monday's close. Over the past two years, Amazon has finished inside a similar range in about 73% of comparable 13-day stretches that didn't include earnings.
+The long options placed $10 beyond the short strikes cap the maximum loss at $781 if Amazon closes below $250 or above $300, roughly 9% below or 10% above Monday's close. Defined risk matters here. If volatility returned toward November's levels, when the 30-day reading peaked near 48%, the trade would lose money on average, and the stock has shown it can move that fast.
+A close between $250 and $260 can assign the short put, creating an obligation to buy 100 shares per spread at $260. After the credit, that's a cost basis of $257.81, about 6% below Monday's close and roughly 9% below Amazon's record close. A close between $290 and $300 can assign the short call and leave a short stock position, so investors looking to avoid either outcome should consider managing the position before expiration.
+The trade does include the December jobs report on Jan. 8 and the consumer price index on Jan. 13, both of which the options already price in.
+Disclosures: Spina owns this trade.
+All opinions expressed by CNBC Pro contributors are solely their opinions and do not reflect the opinions of CNBC, or its parent company or affiliates, and may have been previously disseminated by them on television, radio, internet or another medium. This content is provided as part of our editorial output for informational purposes only and does not constitute financial, investment, tax or legal advice or a recommendation to buy any security or other financial asset. The content is general in nature and does not reflect any individual's unique personal circumstances. The above content might not be suitable for your particular circumstances. Before making any financial decisions, you should strongly consider seeking advice from your own financial or investment advisor.
+THIS CONTENT IS PROVIDED FOR INFORMATIONAL PURPOSES ONLY AND DOES NOT CONSTITUTE FINANCIAL, INVESTMENT, TAX OR LEGAL ADVICE OR A RECOMMENDATION TO BUY ANY SECURITY OR OTHER FINANCIAL ASSET. THE CONTENT IS GENERAL IN NATURE AND DOES NOT REFLECT ANY INDIVIDUAL'S UNIQUE PERSONAL CIRCUMSTANCES. THE ABOVE CONTENT MIGHT NOT BE SUITABLE FOR YOUR PARTICULAR CIRCUMSTANCES. BEFORE MAKING ANY FINANCIAL DECISIONS, YOU SHOULD STRONGLY CONSIDER SEEKING ADVICE FROM YOUR OWN FINANCIAL OR INVESTMENT ADVISOR.
+Click here for the full disclaimer.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
+    publishedAt: "2026-12-29T16:55:33+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
+    readTime: 10,
+  },
+  {
     id: "treasury-yields-rise-leaving-10-year-yie-25bb6102",
     title: "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
     titleJa: "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
@@ -1584,318 +1794,6 @@ Are you experiencing disruption? Share your story.
     publishedAt: "2026-12-27T19:16:26+00:00",
     category: "マクロ経済",
     imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
-    readTime: 10,
-  },
-  {
-    id: "the-stock-market-hasn-t-bottomed-yet-her-eac27bb1",
-    title: "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
-    titleJa: "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
-    summaryJa: "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
-    bodyOriginal: `Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead`,
-    bodyJa: `Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead`,
-    source: "MarketWatch",
-    sourceUrl: "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
-    publishedAt: "2026-12-27T18:29:00+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.mktw.net/im-70688151",
-    readTime: 2,
-  },
-  {
-    id: "i-work-full-time-i-have-a-4-000-a-month-beca76c2",
-    title: "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-    titleJa: "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-    summaryJa: "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
-    bodyOriginal: `“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”`,
-    bodyJa: `“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”`,
-    source: "MarketWatch",
-    sourceUrl: "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-    publishedAt: "2026-12-27T16:45:00+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.mktw.net/im-83587290",
-    readTime: 2,
-  },
-  {
-    id: "historic-paris-bhv-department-store-clos-fe43ff05",
-    title: "Historic Paris BHV department store closes after 170 years",
-    titleJa: "Historic Paris BHV department store closes after 170 years",
-    summaryJa: "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
-    bodyOriginal: `Historic Paris BHV department store closes after 170 years
-- Published
-One of the most famous department stores in Paris, the BHV Marais, is closing its doors permanently on Sunday after 170 years in business.
-The flagship store - known for selling a vast range of goods, from luxury pens to practical kitchen utensils - will close at 19:00 local time (18:00 GMT), as will its suburban branch in Le Chesnay-Rocquencourt.
-The company was placed under restructuring proceedings in November, and no takeover bids met the necessary conditions.
-A former regular customer, Marie-Hélène Ferbours, told the AFP news agency that a part of France was disappearing as "these department stores are going up in smoke".
-Farid, 70, has been a BHV customer since childhood, according to Franceinfo.
-He told the media outlet: "People used to say to each other: 'Ah, we have to go to BHV! You're always going to get something because there are a thousand and one things there.'"
-As well as the Marais store, BHV Parly 2 - its suburban branch in Le Chesnay-Rocquencourt - will also close at the same time.
-Other regional stores, which are operated by a different company, Société des Grands Magasins (SGM), remain open.
-BHV (which stands for Bazar de l'Hôtel de Ville or City Hall Bazaar) first opened in 1856. It was founded by Xavier Ruel, a tanner's son and street hawker.
-Branded "the cheapest in all Paris", BHV initially specialised in tools and hardware, but branched out into men's and women's clothing, furniture, lighting, tableware and stationery.
-Ruel's family continued running the business after his death in 1900. In 1991, the store was acquired by the Galeries Lafayette group, which sold the business to SGM in 2023.
-In 2025, BHV was caught up in a controversy over a partnership with Shein, which allowed the Chinese fast-fashion giant to open its first permanent physical store in the world.
-The department store had faced difficulties for some years. After SGM sold the two Paris-area stores at a loss in June 2026 to several of its executives, a turnaround plan intended to rescue the company was announced.
-But this ran into cash-flow problems and ultimately failed to revive the business.
-Unable to pay its debts, the company was placed under restructuring proceedings by a Paris court in November.
-Potential takeover bids were due to be examined at a hearing on 18 December, but none ultimately met the necessary conditions.
-- Published5 November 2025`,
-    bodyJa: `Historic Paris BHV department store closes after 170 years
-- Published
-One of the most famous department stores in Paris, the BHV Marais, is closing its doors permanently on Sunday after 170 years in business.
-The flagship store - known for selling a vast range of goods, from luxury pens to practical kitchen utensils - will close at 19:00 local time (18:00 GMT), as will its suburban branch in Le Chesnay-Rocquencourt.
-The company was placed under restructuring proceedings in November, and no takeover bids met the necessary conditions.
-A former regular customer, Marie-Hélène Ferbours, told the AFP news agency that a part of France was disappearing as "these department stores are going up in smoke".
-Farid, 70, has been a BHV customer since childhood, according to Franceinfo.
-He told the media outlet: "People used to say to each other: 'Ah, we have to go to BHV! You're always going to get something because there are a thousand and one things there.'"
-As well as the Marais store, BHV Parly 2 - its suburban branch in Le Chesnay-Rocquencourt - will also close at the same time.
-Other regional stores, which are operated by a different company, Société des Grands Magasins (SGM), remain open.
-BHV (which stands for Bazar de l'Hôtel de Ville or City Hall Bazaar) first opened in 1856. It was founded by Xavier Ruel, a tanner's son and street hawker.
-Branded "the cheapest in all Paris", BHV initially specialised in tools and hardware, but branched out into men's and women's clothing, furniture, lighting, tableware and stationery.
-Ruel's family continued running the business after his death in 1900. In 1991, the store was acquired by the Galeries Lafayette group, which sold the business to SGM in 2023.
-In 2025, BHV was caught up in a controversy over a partnership with Shein, which allowed the Chinese fast-fashion giant to open its first permanent physical store in the world.
-The department store had faced difficulties for some years. After SGM sold the two Paris-area stores at a loss in June 2026 to several of its executives, a turnaround plan intended to rescue the company was announced.
-But this ran into cash-flow problems and ultimately failed to revive the business.
-Unable to pay its debts, the company was placed under restructuring proceedings by a Paris court in November.
-Potential takeover bids were due to be examined at a hearing on 18 December, but none ultimately met the necessary conditions.
-- Published5 November 2025`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-27T16:09:39+00:00",
-    category: "マクロ経済",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/797d/live/de2d4030-020b-11f2-8513-c3d68b3d46ba.jpg",
-    readTime: 6,
-  },
-  {
-    id: "iran-s-nuclear-activities-are-stronger-t-dd711453",
-    title: "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-    titleJa: "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-    summaryJa: "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
-    bodyOriginal: `Iran's nuclear activities have continued despite U.S.-led attacks, the head of the country's Atomic Energy Organization was quoted as saying Sunday.
-"Without a doubt, the acceleration of the country's nuclear industry activities has not slowed down, and the volume of activities has not decreased," the country's state-backed Islamic Republic News Agency quoted Mohammad Eslami, vice president and head of the Atomic Energy Organization of Iran, as saying.
-"Without any doubt, we are stronger than before and we will continue on our path," Eslami said, according to a Google translation of IRNA's report.
-Iran has long claimed that its nuclear program is for peaceful purposes. But Western countries and Israel have accused it of pursuing nuclear weapons.
-During his first term in office, U.S. President Donald Trump scrapped the Joint Comprehensive Plan of Action, which was agreed to in 2015 under the Obama administration, calling it "an embarrassment" to him as a U.S. citizen.
-Trump said last year that U.S. military strikes in June 2025 had "totally obliterated" Iran's nuclear program.
-Inspections on hold
-Reza Najafi, Iran's ambassador to the U.N.'s nuclear watchdog, the International Atomic Energy Agency (IAEA), said in March that U.S. and Israeli airstrikes had targeted the Natanz nuclear facility at the start of the current war that began on Feb. 28.
-In June, the head of the IAEA, Rafael Grossi, said that an interim peace deal between the U.S. and Iran signed that month gave the organization's inspectors access to Iran's nuclear sites. The June agreement broke down weeks after it was signed.
-Eslami said there are no plans to allow international inspectors into Iranian nuclear facilities.
-"In all inspections, there are written arrangements and the manner of inspection must be approved, determined and agreed upon. In other words, the institution that is visited and inspected must agree on the inspection arrangements," IRNA quoted Eslami as saying.
-"There are no such arrangements for wartime conditions and military attacks."
-Eslami also said Iran and Russia are cooperating to design and build small-scale nuclear reactors to supply electricity to areas facing shortages.
-"Fortunately, Iran-Russia cooperation is a mutual and balanced cooperation; meaning that the Atomic Energy Organization of Iran has achievements that Russia needs, and the relations between the two countries are strategic and expanding," Eslami said.`,
-    bodyJa: `Iran's nuclear activities have continued despite U.S.-led attacks, the head of the country's Atomic Energy Organization was quoted as saying Sunday.
-"Without a doubt, the acceleration of the country's nuclear industry activities has not slowed down, and the volume of activities has not decreased," the country's state-backed Islamic Republic News Agency quoted Mohammad Eslami, vice president and head of the Atomic Energy Organization of Iran, as saying.
-"Without any doubt, we are stronger than before and we will continue on our path," Eslami said, according to a Google translation of IRNA's report.
-Iran has long claimed that its nuclear program is for peaceful purposes. But Western countries and Israel have accused it of pursuing nuclear weapons.
-During his first term in office, U.S. President Donald Trump scrapped the Joint Comprehensive Plan of Action, which was agreed to in 2015 under the Obama administration, calling it "an embarrassment" to him as a U.S. citizen.
-Trump said last year that U.S. military strikes in June 2025 had "totally obliterated" Iran's nuclear program.
-Inspections on hold
-Reza Najafi, Iran's ambassador to the U.N.'s nuclear watchdog, the International Atomic Energy Agency (IAEA), said in March that U.S. and Israeli airstrikes had targeted the Natanz nuclear facility at the start of the current war that began on Feb. 28.
-In June, the head of the IAEA, Rafael Grossi, said that an interim peace deal between the U.S. and Iran signed that month gave the organization's inspectors access to Iran's nuclear sites. The June agreement broke down weeks after it was signed.
-Eslami said there are no plans to allow international inspectors into Iranian nuclear facilities.
-"In all inspections, there are written arrangements and the manner of inspection must be approved, determined and agreed upon. In other words, the institution that is visited and inspected must agree on the inspection arrangements," IRNA quoted Eslami as saying.
-"There are no such arrangements for wartime conditions and military attacks."
-Eslami also said Iran and Russia are cooperating to design and build small-scale nuclear reactors to supply electricity to areas facing shortages.
-"Fortunately, Iran-Russia cooperation is a mutual and balanced cooperation; meaning that the Atomic Energy Organization of Iran has achievements that Russia needs, and the relations between the two countries are strategic and expanding," Eslami said.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
-    publishedAt: "2026-12-27T13:42:06+00:00",
-    category: "エネルギー",
-    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
-    readTime: 6,
-  },
-  {
-    id: "el-ni-o-linked-heatwave-in-bolivia-kills-78d6415c",
-    title: "El Niño-linked heatwave in Bolivia kills 13, president says",
-    titleJa: "El Niño-linked heatwave in Bolivia kills 13, president says",
-    summaryJa: "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-    bodyOriginal: `El Niño-linked heatwave in Bolivia kills 13, president says
-- Published
-Thirteen people have died as a result of a heatwave in southern Bolivia linked to this year's intense El Niño phenomenon, the country's president says.
-President Rodrigo Paz said he was "deeply saddened" by the deaths in the region of Tarija, where temperatures reached 40C in the past week.
-At the same time, heavy rainfall in the Bolivian capital, La Paz, has caused rivers to overflow, resulting in floods that killed nine people, he said.
-The weather extremes in the South American nation, facilitated by its diverse geography, show the varied influence that the same El Niño can have on weather patterns.
-This year's record El Niño - a periodic warming of sea surface temperatures in the Pacific - has already caused flooding and landslides in the mountainous Andes region, while having wider effects on weather systems around the globe.
-Eight of the 13 people killed by extreme heat in southern Bolivia were in Bermejo, including homeless people, according to state news agency ABI. The other five were in Villa Montes, including elderly people with health conditions.
-Temperatures in Tarija are expected to fall this week but are still forecast to reach 30C on 30 December, according to BBC Weather.
-Paz said he was "deeply saddened" by the deaths and offered his "embrace and deepest condolences" to the families.
-The regional health department said it had strengthened medical services at public hospitals and advised residents to stay properly hydrated.
-In the western La Paz region, heavy rainfall has affected about 2,000 families, Governor Luis Revilla said on Saturday. Authorities have declared a state of disaster.
-Rainfall and rising river levels have also damaged homes, crops, infrastructure and transport routes, leaving communities cut off, according to ABI.
-Paz said Bolivia's defence ministry was delivering food supplies to affected communities, while rescuers would continue searching for a three-year-old boy who had gone missing.
-It comes after a flash flood trapped 28 workers in a gold mine near La Paz, killing one person. Another was able to escape and the remaining 26 were rescued.
-Meanwhile, landslides caused by heavy rain in neighbouring Peru have killed dozens in recent weeks.
-The unusually warm surface water that typifies an El Niño pushes more energy and moisture into the atmosphere, affecting and intensifying weather patterns in different ways.
-This causes increased precipitation when that moisture is released from the atmosphere. But the extra heat released into the atmosphere from the warmer waters can also make heatwaves more likely.
-Related topics
-- Published10 December
-- Published3 December
-- Published3 days ago
-- Published18 December`,
-    bodyJa: `El Niño-linked heatwave in Bolivia kills 13, president says
-- Published
-Thirteen people have died as a result of a heatwave in southern Bolivia linked to this year's intense El Niño phenomenon, the country's president says.
-President Rodrigo Paz said he was "deeply saddened" by the deaths in the region of Tarija, where temperatures reached 40C in the past week.
-At the same time, heavy rainfall in the Bolivian capital, La Paz, has caused rivers to overflow, resulting in floods that killed nine people, he said.
-The weather extremes in the South American nation, facilitated by its diverse geography, show the varied influence that the same El Niño can have on weather patterns.
-This year's record El Niño - a periodic warming of sea surface temperatures in the Pacific - has already caused flooding and landslides in the mountainous Andes region, while having wider effects on weather systems around the globe.
-Eight of the 13 people killed by extreme heat in southern Bolivia were in Bermejo, including homeless people, according to state news agency ABI. The other five were in Villa Montes, including elderly people with health conditions.
-Temperatures in Tarija are expected to fall this week but are still forecast to reach 30C on 30 December, according to BBC Weather.
-Paz said he was "deeply saddened" by the deaths and offered his "embrace and deepest condolences" to the families.
-The regional health department said it had strengthened medical services at public hospitals and advised residents to stay properly hydrated.
-In the western La Paz region, heavy rainfall has affected about 2,000 families, Governor Luis Revilla said on Saturday. Authorities have declared a state of disaster.
-Rainfall and rising river levels have also damaged homes, crops, infrastructure and transport routes, leaving communities cut off, according to ABI.
-Paz said Bolivia's defence ministry was delivering food supplies to affected communities, while rescuers would continue searching for a three-year-old boy who had gone missing.
-It comes after a flash flood trapped 28 workers in a gold mine near La Paz, killing one person. Another was able to escape and the remaining 26 were rescued.
-Meanwhile, landslides caused by heavy rain in neighbouring Peru have killed dozens in recent weeks.
-The unusually warm surface water that typifies an El Niño pushes more energy and moisture into the atmosphere, affecting and intensifying weather patterns in different ways.
-This causes increased precipitation when that moisture is released from the atmosphere. But the extra heat released into the atmosphere from the warmer waters can also make heatwaves more likely.
-Related topics
-- Published10 December
-- Published3 December
-- Published3 days ago
-- Published18 December`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-27T13:34:38+00:00",
-    category: "エネルギー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
-    readTime: 7,
-  },
-  {
-    id: "two-women-killed-by-intercepted-houthi-m-444fcb21",
-    title: "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-    titleJa: "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-    summaryJa: "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-    bodyOriginal: `Two women killed by intercepted Houthi missile debris in Riyadh, officials say
-- Published
-Two women have been killed by falling debris from an intercepted Houthi missile in Riyadh, Saudi Arabia's civil defence agency has said.
-One was Egyptian and the other Syrian, it said, adding that 24 others were injured by the shrapnel, including eight Saudi citizens. Civilian infrastructure suffered "limited" damage, authorities said.
-The deaths, which occurred on Saturday, are the first reported in the Saudi capital since October related to ongoing fighting between the country and Iran-backed Yemeni militant group.
-Houthi spokesman Yahya Sarea claimed that it successfully hit two power stations in the city, as well as a target in Khamis Mushait, which has not been officially confirmed.
-The Saudi civil defence agency said that among the injured were people of Yemeni, Syrian, Egyptian, Bangladeshi, Filipino, Indian and Ethiopian nationality.
-"Authorities responded to the incident immediately," it added.
-The Houthis have been launching attacks on targets across Saudi Arabia as part of a fresh wave of fighting with a Saudi-led coalition tasked with defeating the separatist group, which controls most of Yemen's north-west.
-While shrapnel from two intercepted ballistic missiles damaged Riyadh's Kingdom Tower and injured 13 earlier this month, the last deadly attack on the Saudi capital was on 8 October, when three Saudi nationals were killed in strikes on its airport.
-Earlier that week, three more people were killed in two separate attacks on two different airports.
-The Houthis say they are retaliating for what they call a Saudi blockade of their territory, as well as strikes on the Yemeni capital, Sanaa.
-Sarea said on Saturday that Saudi warplanes had launched 197 air strikes on Sanaa in the prior 24 hours, killing and injuring "dozens".
-A Saudi-led coalition has been fighting the Houthis for more than a decade in support of Yemen's internationally recognised government.
-Although the conflict had largely been dormant in recent years, fighting has intensified following the outbreak of the Iran war.
-An informal ceasefire unravelled in July after the Tehran-backed Houthis announced a "maritime embargo" against Saudi Arabia and began missile and drone attacks on Saudi airports, oil facilities and tankers in the Red Sea.
-Related topics
-- Published13 October`,
-    bodyJa: `Two women killed by intercepted Houthi missile debris in Riyadh, officials say
-- Published
-Two women have been killed by falling debris from an intercepted Houthi missile in Riyadh, Saudi Arabia's civil defence agency has said.
-One was Egyptian and the other Syrian, it said, adding that 24 others were injured by the shrapnel, including eight Saudi citizens. Civilian infrastructure suffered "limited" damage, authorities said.
-The deaths, which occurred on Saturday, are the first reported in the Saudi capital since October related to ongoing fighting between the country and Iran-backed Yemeni militant group.
-Houthi spokesman Yahya Sarea claimed that it successfully hit two power stations in the city, as well as a target in Khamis Mushait, which has not been officially confirmed.
-The Saudi civil defence agency said that among the injured were people of Yemeni, Syrian, Egyptian, Bangladeshi, Filipino, Indian and Ethiopian nationality.
-"Authorities responded to the incident immediately," it added.
-The Houthis have been launching attacks on targets across Saudi Arabia as part of a fresh wave of fighting with a Saudi-led coalition tasked with defeating the separatist group, which controls most of Yemen's north-west.
-While shrapnel from two intercepted ballistic missiles damaged Riyadh's Kingdom Tower and injured 13 earlier this month, the last deadly attack on the Saudi capital was on 8 October, when three Saudi nationals were killed in strikes on its airport.
-Earlier that week, three more people were killed in two separate attacks on two different airports.
-The Houthis say they are retaliating for what they call a Saudi blockade of their territory, as well as strikes on the Yemeni capital, Sanaa.
-Sarea said on Saturday that Saudi warplanes had launched 197 air strikes on Sanaa in the prior 24 hours, killing and injuring "dozens".
-A Saudi-led coalition has been fighting the Houthis for more than a decade in support of Yemen's internationally recognised government.
-Although the conflict had largely been dormant in recent years, fighting has intensified following the outbreak of the Iran war.
-An informal ceasefire unravelled in July after the Tehran-backed Houthis announced a "maritime embargo" against Saudi Arabia and began missile and drone attacks on Saudi airports, oil facilities and tankers in the Red Sea.
-Related topics
-- Published13 October`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-27T12:01:12+00:00",
-    category: "エネルギー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg",
-    readTime: 6,
-  },
-  {
-    id: "us-ambassador-says-cuba-s-regime-is-shak-549102a5",
-    title: "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-    titleJa: "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-    summaryJa: "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-    bodyOriginal: `US ambassador says Cuba's regime is 'shaky' as military activity draws attention
-- Published
-The US ambassador to the UN has said Cuba's regime is "shaky" and "losing its footing".
-Mike Waltz said on Saturday the country was "the most diplomatically isolated that it has ever been", as speculation grows that US President Donald Trump's administration is considering taking military action to topple the communist government there.
-The US military said it was conducting "maritime and amphibious training events" in the Caribbean, including near Guantanamo Bay. A US Navy warship was also spotted off the coast of Cuba this week.
-Cuban President Miguel Díaz-Canel said his country would not surrender in the face of "the latent danger of aggression".
-Footage verified by Reuters shows the USS Hershel "Woody" Williams about 7.5 miles (12km) off the coast of the eastern tip of Cuba as of Thursday morning. It was filmed by a cruise ship passenger.
-The BBC confirmed via satellite firm Kpler that a vessel matching the warship's description was at that location at that time. It said the ship was last seen just after 23:00 on Friday to the south-east of Guantanamo Bay.
-A spokesperson for US Southern Command told the BBC that activity in the region was part of ongoing training events.
-This included "maritime interdiction, personnel recovery, casualty evacuation, among other activities that strengthen the ability of US forces to operate across a range of maritime and amphibious operations against all hemispheric threats", it said.
-The Miami Herald also reported that more than a dozen US Air Force aerial refuelling tankers flew to Florida on Friday and Saturday.
-Why are tensions high between the US and Cuba right now?
-- Published19 hours ago
-Trump has repeatedly suggested possible military action in Cuba since returning to office and the successful capture of Venezuelan President Nicolás Maduro in a raid in January.
-However, his rhetoric on the Communist island state has ramped up of late.
-Earlier this week, he said he would review whether military action was required and make a decision "over the next couple of weeks".
-The Trump administration argues the Caribbean nation - just 90 miles (145km) south of Florida - is a national security threat to the US.
-Cuba's economy woes have been exacerbated by a US "maximum pressure" campaign that has included sanctions and an effective oil blockade since January.
-Much of Cuba's energy relied heavily on Venezuelan imports that have dried up since Maduro's capture, with many other shipments blocked by the US. This has caused nationwide rolling blackouts and worsened food and medicine shortages.
-On Saturday, the Dominican Republic announced that it had seized 70,000 gallons of diesel that had been headed to Cuba with the help of US inspectors.
-Earlier this week, Trinidad and Tobago withdrew its diplomats from Havana.
-"The mythology, the fake propaganda on which it's sustained itself for nearly seven decades is crumbling and falling apart before the eyes of the world," Waltz, the incoming White House press secretary, said in the video posted on social media on Saturday.
-Cuban President Díaz-Canel was quoted by state-owned news outlet Granma the same day as saying: "We are fully aware of the challenges we are facing and the latent danger of aggression against the country - a scenario for which we have been preparing - because there will be no surrender and no surprises here."
-Cuba's ambassador to the UN, Ernesto Soberón Guzmán, told CBS News, the BBC's US news partner, on Thursday that his country was prepared for potential US military action.
-"The US government needs to understand that Cuba is an independent country and sovereign country, and they don't have the right to tell us what we have to do," he said.
-Relations between Cuba and the US showed signs of thawing earlier in the year, with the two engaging in several rounds of talks and the CIA director visiting Havana to discuss security concerns.
-However, public rhetoric has remained combative.
-Trump said last week: "I don't want to be talking about toppling a regime or anybody else right now, but there are some that are going to topple. They're not going to have a choice but to topple."
-US Secretary of State Marco Rubio, a Cuban-American, called Havana a "failed state" that "has to change".
-While other Cuban-Americans have welcomed the prospect of regime change, some US lawmakers have cautioned against potential military action.
-Senator Bill Cassidy, a Republican from Louisiana, argued that the Trump administration had made "zero effort" to prove Cuba was a risk to national security and said he wanted any pre-emptive attack to be approved by Congress.
-Senator-elect Abdul El-Sayed, a Democrat from Michigan, called potential US military action "unethical, immoral, unjustifiable and illegal".
-Any such action would be "completely in opposition to what the American public told us that they wanted", he said on Saturday.
-Additional reporting by the BBC Verify team
-Related topics
-- Published4 days ago
-- Published4 December
-- Published21 August`,
-    bodyJa: `US ambassador says Cuba's regime is 'shaky' as military activity draws attention
-- Published
-The US ambassador to the UN has said Cuba's regime is "shaky" and "losing its footing".
-Mike Waltz said on Saturday the country was "the most diplomatically isolated that it has ever been", as speculation grows that US President Donald Trump's administration is considering taking military action to topple the communist government there.
-The US military said it was conducting "maritime and amphibious training events" in the Caribbean, including near Guantanamo Bay. A US Navy warship was also spotted off the coast of Cuba this week.
-Cuban President Miguel Díaz-Canel said his country would not surrender in the face of "the latent danger of aggression".
-Footage verified by Reuters shows the USS Hershel "Woody" Williams about 7.5 miles (12km) off the coast of the eastern tip of Cuba as of Thursday morning. It was filmed by a cruise ship passenger.
-The BBC confirmed via satellite firm Kpler that a vessel matching the warship's description was at that location at that time. It said the ship was last seen just after 23:00 on Friday to the south-east of Guantanamo Bay.
-A spokesperson for US Southern Command told the BBC that activity in the region was part of ongoing training events.
-This included "maritime interdiction, personnel recovery, casualty evacuation, among other activities that strengthen the ability of US forces to operate across a range of maritime and amphibious operations against all hemispheric threats", it said.
-The Miami Herald also reported that more than a dozen US Air Force aerial refuelling tankers flew to Florida on Friday and Saturday.
-Why are tensions high between the US and Cuba right now?
-- Published19 hours ago
-Trump has repeatedly suggested possible military action in Cuba since returning to office and the successful capture of Venezuelan President Nicolás Maduro in a raid in January.
-However, his rhetoric on the Communist island state has ramped up of late.
-Earlier this week, he said he would review whether military action was required and make a decision "over the next couple of weeks".
-The Trump administration argues the Caribbean nation - just 90 miles (145km) south of Florida - is a national security threat to the US.
-Cuba's economy woes have been exacerbated by a US "maximum pressure" campaign that has included sanctions and an effective oil blockade since January.
-Much of Cuba's energy relied heavily on Venezuelan imports that have dried up since Maduro's capture, with many other shipments blocked by the US. This has caused nationwide rolling blackouts and worsened food and medicine shortages.
-On Saturday, the Dominican Republic announced that it had seized 70,000 gallons of diesel that had been headed to Cuba with the help of US inspectors.
-Earlier this week, Trinidad and Tobago withdrew its diplomats from Havana.
-"The mythology, the fake propaganda on which it's sustained itself for nearly seven decades is crumbling and falling apart before the eyes of the world," Waltz, the incoming White House press secretary, said in the video posted on social media on Saturday.
-Cuban President Díaz-Canel was quoted by state-owned news outlet Granma the same day as saying: "We are fully aware of the challenges we are facing and the latent danger of aggression against the country - a scenario for which we have been preparing - because there will be no surrender and no surprises here."
-Cuba's ambassador to the UN, Ernesto Soberón Guzmán, told CBS News, the BBC's US news partner, on Thursday that his country was prepared for potential US military action.
-"The US government needs to understand that Cuba is an independent country and sovereign country, and they don't have the right to tell us what we have to do," he said.
-Relations between Cuba and the US showed signs of thawing earlier in the year, with the two engaging in several rounds of talks and the CIA director visiting Havana to discuss security concerns.
-However, public rhetoric has remained combative.
-Trump said last week: "I don't want to be talking about toppling a regime or anybody else right now, but there are some that are going to topple. They're not going to have a choice but to topple."
-US Secretary of State Marco Rubio, a Cuban-American, called Havana a "failed state" that "has to change".
-While other Cuban-Americans have welcomed the prospect of regime change, some US lawmakers have cautioned against potential military action.
-Senator Bill Cassidy, a Republican from Louisiana, argued that the Trump administration had made "zero effort" to prove Cuba was a risk to national security and said he wanted any pre-emptive attack to be approved by Congress.
-Senator-elect Abdul El-Sayed, a Democrat from Michigan, called potential US military action "unethical, immoral, unjustifiable and illegal".
-Any such action would be "completely in opposition to what the American public told us that they wanted", he said on Saturday.
-Additional reporting by the BBC Verify team
-Related topics
-- Published4 days ago
-- Published4 December
-- Published21 August`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-27T08:33:11+00:00",
-    category: "エネルギー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
     readTime: 10,
   },
 ];
