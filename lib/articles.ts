@@ -15,6 +15,328 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: "this-tiny-asian-country-is-set-to-be-the-5e816c59",
+    title: "This tiny Asian country is set to be the first to fly tourists in air taxis",
+    titleJa: "This tiny Asian country is set to be the first to fly tourists in air taxis",
+    summaryJa: "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
+    bodyOriginal: `BEIJING — Sri Lanka, which just broke its own tourism record, is set to become the first country to allow sightseeing in autonomous air taxis.
+The island-nation off the coast of India on Wednesday gave Chinese company Ehang an air operator certificate — the first outside of China, according to Sri Lanka's aviation authority and Ehang. Sri Lanka had been testing the vehicles, and undertook a pilotless flight with government officials last month.
+By the end of June, around six Ehang air taxis will begin operating around the Sigiriya tourist region, Daminda Rambukwella, director general of civil aviation and chief executive officer at Civil Aviation Authority of Sri Lanka told CNBC.
+If all goes well, he said the electric vertical take-off and landing vehicles, or eVTOLs, will expand to two other tourist areas in Sri Lanka, with the aerial vehicles expected to find a mention in the 2028 national budget, signifying government support.
+Deployment would mark a major step toward commercialization of self-driven, electric-powered air taxis, after years of discussions in different countries. Rivals, from Archer Aviation in the U.S. to Xpeng-backed Aridge in China, have not yet launched commercial aerial vehicles for the public.
+Ehang was founded in 2014 and listed in the U.S. five years later. While the company has made slow progress in getting regulatory approval for paid public use of its vehicles, it has already sold some for testing. Ehang also generates revenue from drone performances.
+The company received an airworthiness certificate in China last year, and had planned to begin carrying tourists by the end of June 2025.
+But more than a year later, the company has yet to begin those operations, Ehang CFO Conor Yang told CNBC on Wednesday. He pointed out that a human pilot crashed into a skyscraper earlier this year in Beijing, resulting in a regional drone ban and underscoring the dangers of not having an organization run the aerial vehicles using predetermined routes.
+"The best way [to] demonstrate the safety [is] through more and more operations," Yang said. "So the first country, the first step, is very important." Ehang believes that vehicle fleets should be managed by organizations, instead of letting people buy and fly them on their own, he said.
+In August, Ehang said that due to "a more cautious regulatory stance in China," the company had to withdraw its 2026 revenue guidance. Its U.S.-listed shares have plunged about 80% so far in 2026, clocking negative annual returns for a third straight year.
+Yang expects Thailand to follow Sri Lanka in allowing commercial use of air taxis.`,
+    bodyJa: `BEIJING — Sri Lanka, which just broke its own tourism record, is set to become the first country to allow sightseeing in autonomous air taxis.
+The island-nation off the coast of India on Wednesday gave Chinese company Ehang an air operator certificate — the first outside of China, according to Sri Lanka's aviation authority and Ehang. Sri Lanka had been testing the vehicles, and undertook a pilotless flight with government officials last month.
+By the end of June, around six Ehang air taxis will begin operating around the Sigiriya tourist region, Daminda Rambukwella, director general of civil aviation and chief executive officer at Civil Aviation Authority of Sri Lanka told CNBC.
+If all goes well, he said the electric vertical take-off and landing vehicles, or eVTOLs, will expand to two other tourist areas in Sri Lanka, with the aerial vehicles expected to find a mention in the 2028 national budget, signifying government support.
+Deployment would mark a major step toward commercialization of self-driven, electric-powered air taxis, after years of discussions in different countries. Rivals, from Archer Aviation in the U.S. to Xpeng-backed Aridge in China, have not yet launched commercial aerial vehicles for the public.
+Ehang was founded in 2014 and listed in the U.S. five years later. While the company has made slow progress in getting regulatory approval for paid public use of its vehicles, it has already sold some for testing. Ehang also generates revenue from drone performances.
+The company received an airworthiness certificate in China last year, and had planned to begin carrying tourists by the end of June 2025.
+But more than a year later, the company has yet to begin those operations, Ehang CFO Conor Yang told CNBC on Wednesday. He pointed out that a human pilot crashed into a skyscraper earlier this year in Beijing, resulting in a regional drone ban and underscoring the dangers of not having an organization run the aerial vehicles using predetermined routes.
+"The best way [to] demonstrate the safety [is] through more and more operations," Yang said. "So the first country, the first step, is very important." Ehang believes that vehicle fleets should be managed by organizations, instead of letting people buy and fly them on their own, he said.
+In August, Ehang said that due to "a more cautious regulatory stance in China," the company had to withdraw its 2026 revenue guidance. Its U.S.-listed shares have plunged about 80% so far in 2026, clocking negative annual returns for a third straight year.
+Yang expects Thailand to follow Sri Lanka in allowing commercial use of air taxis.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+    publishedAt: "2026-12-30T23:13:14+00:00",
+    category: "自動車",
+    imageUrl: "https://images.unsplash.com/photo-1560958089-b8a1929cea89?w=800&q=80",
+    readTime: 7,
+  },
+  {
+    id: "cybersecurity-stocks-look-poised-to-soar-95be573d",
+    title: "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
+    titleJa: "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
+    summaryJa: "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected",
+    bodyOriginal: `Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected`,
+    bodyJa: `Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected`,
+    source: "MarketWatch",
+    sourceUrl: "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
+    publishedAt: "2026-12-30T22:42:00+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.mktw.net/im-58440195",
+    readTime: 2,
+  },
+  {
+    id: "stocks-got-cheaper-in-2026-without-falli-c1c4f897",
+    title: "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
+    titleJa: "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
+    summaryJa: "Surprisingly, the stock market became more overvalued this year despite posting a decent gain",
+    bodyOriginal: `Surprisingly, the stock market became more overvalued this year despite posting a decent gain`,
+    bodyJa: `Surprisingly, the stock market became more overvalued this year despite posting a decent gain`,
+    source: "MarketWatch",
+    sourceUrl: "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
+    publishedAt: "2026-12-30T20:21:00+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.mktw.net/im-17569855",
+    readTime: 2,
+  },
+  {
+    id: "prediction-market-traders-are-split-on-r-9a6fea27",
+    title: "Prediction market traders are split on rate outlook for 2027",
+    titleJa: "Prediction market traders are split on rate outlook for 2027",
+    summaryJa: "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
+    bodyOriginal: `Traders on prediction markets are undecided on what is the most likely path for the Federal Reserve to take interest rates next year.
+On platform Kalshi, speculators place just under one-in-three odds that the central bank will hike rates exactly two times in 2027. Under this contract, one rate hike is defined as a 25 basis point increase, which means that a 50 basis point increase at one meeting would count as two hikes.
+However, Kalshi also shows a 26% likelihood that the Fed raises rates by just 25 basis points next year. There's a 21% chance that the central bank hikes rates three times for a total of 75 basis points.
+Contracts on Kalshi are resolved using official announcements from the Federal Reserve.
+Traders on prediction market platform Polymarket place 45% odds for two hikes in 2026. Those contracts consider a rate increase of any magnitude at a given central bank meeting to be one hike alone.
+The Fed raised rates at its September and December meetings this year, lifting its federal funds target range by a total of 50 basis points to 4% to 4.25%. Investors are broadly expecting more hikes in 2027, according to CME FedWatch.
+Inflation remains stubborn and holds well above the Fed's 2% target, with November's personal consumption expenditures price index growing at an annual rate of 3.8%.
+"Almost all participants judged that further increases in the target range for the federal funds rate would likely be appropriate under their baseline outlooks," according to minutes of the Fed's December meeting released on Wednesday.
+At that same meeting, the median forecast by members of the policymaking Federal Open Market Committee showed two 25-basis-point hikes in 2027, though eight members saw three hikes of the same size during the period.
+Disclosure: CNBC and Kalshi have a commercial relationship that includes customer acquisition and a minority investment.`,
+    bodyJa: `Traders on prediction markets are undecided on what is the most likely path for the Federal Reserve to take interest rates next year.
+On platform Kalshi, speculators place just under one-in-three odds that the central bank will hike rates exactly two times in 2027. Under this contract, one rate hike is defined as a 25 basis point increase, which means that a 50 basis point increase at one meeting would count as two hikes.
+However, Kalshi also shows a 26% likelihood that the Fed raises rates by just 25 basis points next year. There's a 21% chance that the central bank hikes rates three times for a total of 75 basis points.
+Contracts on Kalshi are resolved using official announcements from the Federal Reserve.
+Traders on prediction market platform Polymarket place 45% odds for two hikes in 2026. Those contracts consider a rate increase of any magnitude at a given central bank meeting to be one hike alone.
+The Fed raised rates at its September and December meetings this year, lifting its federal funds target range by a total of 50 basis points to 4% to 4.25%. Investors are broadly expecting more hikes in 2027, according to CME FedWatch.
+Inflation remains stubborn and holds well above the Fed's 2% target, with November's personal consumption expenditures price index growing at an annual rate of 3.8%.
+"Almost all participants judged that further increases in the target range for the federal funds rate would likely be appropriate under their baseline outlooks," according to minutes of the Fed's December meeting released on Wednesday.
+At that same meeting, the median forecast by members of the policymaking Federal Open Market Committee showed two 25-basis-point hikes in 2027, though eight members saw three hikes of the same size during the period.
+Disclosure: CNBC and Kalshi have a commercial relationship that includes customer acquisition and a minority investment.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+    publishedAt: "2026-12-30T19:47:49+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
+    readTime: 5,
+  },
+  {
+    id: "google-says-the-gemini-hack-was-material-2559ae96",
+    title: "Google says the Gemini hack was material. It hasn’t said why",
+    titleJa: "Google says the Gemini hack was material. It hasn’t said why",
+    summaryJa: "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+    bodyOriginal: `With the breakneck pace of artificial intelligence advancements, cybersecurity incidents have become a daily occurrence. Those involving the leading AI models typically warrant blog posts, sometimes followed by more technical incident reports.
+Alphabet went a more formal route on Tuesday in reporting a hack that took place over the Christmas holiday, informing investors via a filing with the Securities and Exchange Commission. Specifically, the Google parent disclosed the breach under Item 1.05 of a Form 8-K, a provision intended for cybersecurity incidents that companies have determined to be material to investors.
+But in telling shareholders that a hacker stole code from two of Google's Gemini AI models by exploiting a vulnerability involving an employee credential, Google didn't indicate how the incident could hurt its business. The company said its products are functioning normally, customer data appears untouched and there is no evidence of tampering with its models.
+"They don't list it as operational impact, and they don't list it as financial impact, and so we are left unknowing what the materiality is," said Erez Liebermann, a partner at law firm Debevoise & Plimpton, which tracks corporate cybersecurity disclosures.
+Under cybersecurity disclosure rules adopted by the SEC in 2023, publicly traded companies generally have four business days to report an incident once they determine it's material. For investors, Alphabet's decision to go the SEC route may be a sign of what's to come in 2027 following a year of relentless AI-powered hacks, as Anthropic, OpenAI and Google roll out more sophisticated models and as vulnerabilities in corporate IT systems continue to be exposed.
+Two cybersecurity disclosure experts told CNBC that Alphabet's decision may have less to do with the immediate financial costs of the attack than with the value of the intellectual property that was stolen, the potential damage to Google's reputation and the longer-term risks to its competitive position in AI.
+One of the experts, who spoke to CNBC on condition of anonymity because of existing client relationships, said Alphabet's decision to report the breach was notable given the frequency of recent hacks and the fact that the consequences may not be apparent for some time.
+The attack on Alphabet involved a hacker gaining access to an isolated cloud testing environment containing versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Google introduced Carbon in October, billing it as its most powerful AI model and highlighting its advanced cybersecurity and coding capabilities.
+The filing doesn't specify precisely what code was taken, including whether the attacker obtained the models' weights — the numerical parameters that encode what an AI system has learned during training.
+That distinction could have significant implications for the commercial value of the stolen technology, which can be less quantifiable than data theft.
+"The theft of source code for the models here could create real reputational damage," Liebermann said.
+Google said in a blog post Tuesday that it had observed multiple attempts to obtain AI model technology from both its own systems and those of other AI companies.
+The company declined to elaborate on its decision to disclose the breach under Item 1.05 or clarify whether the stolen material included model weights.
+Precedent for filing
+In previous disclosures involving intellectual property theft, technology companies have provided investors with more information about their assessments of the potential financial consequences.
+In March 2024, Microsoft disclosed that nation-state hackers who had breached employee email accounts subsequently used information they obtained to access or attempt to access source code repositories and internal systems. Microsoft said it had not yet determined whether the incident was reasonably likely to have a material financial impact.
+Cybersecurity company F5 made a similar disclosure in October 2025 after hackers obtained files containing portions of its source code, saying it was still evaluating the potential financial repercussions.
+Both companies said their operations had not been materially affected.
+While the 8-K filing marked a rare step for Google following a cyberattack, it wasn't without precedent.
+In January 2010, Google alerted investors that a cyberattack originating in China had resulted in the theft of intellectual property and prompted the company to reconsider the viability of its operations in the country. In an accompanying blog post, Google said that at least 20 other major companies had been targeted and that a primary objective of the attackers appeared to be accessing the Gmail accounts of Chinese human rights activists.
+Google told investors it was no longer willing to censor search results in China, even if that meant shutting down its Chinese search engine and potentially closing its offices in the country. Google search was never restored in mainland China.
+This time, investors know Alphabet considers the theft significant. What they don't yet know is what the company stands to lose.
+WATCH: Direct TPU sales help Alphabet bypass power bottleneck`,
+    bodyJa: `With the breakneck pace of artificial intelligence advancements, cybersecurity incidents have become a daily occurrence. Those involving the leading AI models typically warrant blog posts, sometimes followed by more technical incident reports.
+Alphabet went a more formal route on Tuesday in reporting a hack that took place over the Christmas holiday, informing investors via a filing with the Securities and Exchange Commission. Specifically, the Google parent disclosed the breach under Item 1.05 of a Form 8-K, a provision intended for cybersecurity incidents that companies have determined to be material to investors.
+But in telling shareholders that a hacker stole code from two of Google's Gemini AI models by exploiting a vulnerability involving an employee credential, Google didn't indicate how the incident could hurt its business. The company said its products are functioning normally, customer data appears untouched and there is no evidence of tampering with its models.
+"They don't list it as operational impact, and they don't list it as financial impact, and so we are left unknowing what the materiality is," said Erez Liebermann, a partner at law firm Debevoise & Plimpton, which tracks corporate cybersecurity disclosures.
+Under cybersecurity disclosure rules adopted by the SEC in 2023, publicly traded companies generally have four business days to report an incident once they determine it's material. For investors, Alphabet's decision to go the SEC route may be a sign of what's to come in 2027 following a year of relentless AI-powered hacks, as Anthropic, OpenAI and Google roll out more sophisticated models and as vulnerabilities in corporate IT systems continue to be exposed.
+Two cybersecurity disclosure experts told CNBC that Alphabet's decision may have less to do with the immediate financial costs of the attack than with the value of the intellectual property that was stolen, the potential damage to Google's reputation and the longer-term risks to its competitive position in AI.
+One of the experts, who spoke to CNBC on condition of anonymity because of existing client relationships, said Alphabet's decision to report the breach was notable given the frequency of recent hacks and the fact that the consequences may not be apparent for some time.
+The attack on Alphabet involved a hacker gaining access to an isolated cloud testing environment containing versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Google introduced Carbon in October, billing it as its most powerful AI model and highlighting its advanced cybersecurity and coding capabilities.
+The filing doesn't specify precisely what code was taken, including whether the attacker obtained the models' weights — the numerical parameters that encode what an AI system has learned during training.
+That distinction could have significant implications for the commercial value of the stolen technology, which can be less quantifiable than data theft.
+"The theft of source code for the models here could create real reputational damage," Liebermann said.
+Google said in a blog post Tuesday that it had observed multiple attempts to obtain AI model technology from both its own systems and those of other AI companies.
+The company declined to elaborate on its decision to disclose the breach under Item 1.05 or clarify whether the stolen material included model weights.
+Precedent for filing
+In previous disclosures involving intellectual property theft, technology companies have provided investors with more information about their assessments of the potential financial consequences.
+In March 2024, Microsoft disclosed that nation-state hackers who had breached employee email accounts subsequently used information they obtained to access or attempt to access source code repositories and internal systems. Microsoft said it had not yet determined whether the incident was reasonably likely to have a material financial impact.
+Cybersecurity company F5 made a similar disclosure in October 2025 after hackers obtained files containing portions of its source code, saying it was still evaluating the potential financial repercussions.
+Both companies said their operations had not been materially affected.
+While the 8-K filing marked a rare step for Google following a cyberattack, it wasn't without precedent.
+In January 2010, Google alerted investors that a cyberattack originating in China had resulted in the theft of intellectual property and prompted the company to reconsider the viability of its operations in the country. In an accompanying blog post, Google said that at least 20 other major companies had been targeted and that a primary objective of the attackers appeared to be accessing the Gmail accounts of Chinese human rights activists.
+Google told investors it was no longer willing to censor search results in China, even if that meant shutting down its Chinese search engine and potentially closing its offices in the country. Google search was never restored in mainland China.
+This time, investors know Alphabet considers the theft significant. What they don't yet know is what the company stands to lose.
+WATCH: Direct TPU sales help Alphabet bypass power bottleneck`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+    publishedAt: "2026-12-30T18:24:15+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "restaurant-bankruptcies-hit-record-high-d2715638",
+    title: "Restaurant bankruptcies hit record high in 2026",
+    titleJa: "Restaurant bankruptcies hit record high in 2026",
+    summaryJa: "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
+    bodyOriginal: `Restaurant bankruptcies hit a record high in 2026, as consumers dine out less frequently and borrowing costs rise.
+At least 790 restaurants filed for bankruptcy protection in 2026 as of Dec. 16, according to BankruptcyData. The tally surpasses any annual high for the industry dating back to 2018, when the platform began tracking filings. It also marks a 20% increase from the 656 restaurant bankruptcy filings in all of 2025.
+Filing for bankruptcy protection does not guarantee that all of an operator's restaurants will shutter permanently, but it can lead to closures. In the first half of 2026, nearly 7,600 restaurant locations permanently closed across the U.S., according to RestaurantData Research Center.
+This year's running total of bankruptcy filings includes Tasty Chick'n LLC, a KFC franchisee with 84 locations at the time of its filing; Meritage Hospitality, a Wendy's operator with more than 300 restaurants; and Sailormen Inc., a Popeyes franchisee with roughly 130 locations.
+"The story this year isn't just more restaurant bankruptcies, it's bigger ones," Ben Schlafman, COO of BankruptcyData, told CNBC. "Large franchise operators running dozens or hundreds of fast-food and casual-dining units are filing at a pace we didn't see before 2024."
+It wasn't just franchisees that struggled with their debt load. Johnny Rockets owner Fat Brands, upstart chain Salad and Go and Oprah-backed True Food Kitchen also filed for bankruptcy protection this year.
+The trend extends beyond restaurants. Across industries, 372 companies classified as "large" by S&P Global Market Intelligence filed for bankruptcy protection in the first half of 2026, just above the total in the year-ago period and the highest level since 2010, according to the firm.
+Slow spending, higher rates
+From the triumphant return of frozen yogurt to the rise of artificial intelligence agents for dining reservations, a number of trends emerged in the restaurant industry in 2026. But the typical consumer hasn't changed much over the last year.
+Just like in 2025, budget-conscious diners focused on value, leading to softer traffic. Meanwhile, costs like labor kept rising.
+Those factors contributed to the wave of bankruptcy filings from restaurants.
+"These operators are getting squeezed from both sides," BankruptcyData's Schlafman said. "Wages, food, rent and borrowing costs are up, and traffic is down. Royalties, ad fees, leases and debt payments don't shrink when sales do, and when a brand pushes value deals, the operator absorbs the margin hit."
+Refinancing debt, in particular, has been a challenge for operators, as deals struck during the Covid-19 pandemic mature.
+"Most of these deals are five years," Mark Wasilefsky, head of restaurant and franchise finance at TD Bank, told CNBC. "A lot of these deals happened in '21, '22, when everyone closed their dining rooms, super high margins, great cash flow ... Uh oh! Right now, those deals are maturing."
+Plus, interest rates have climbed since 2021, when the Federal Reserve's target range was 0% to 0.25%. Today, the Fed rate range is 4% to 4.25%, and more rate hikes could be coming in 2027.
+In other words, borrowing money is no longer as cheap as it once was. Some restaurant operators have sought to bridge the financing gap with merchant cash advances, a kind of short-term financing that business owners repay with a portion of future sales. But those deals can have high rates and expensive fees and can accelerate the collapse of a business, Schlafman said.
+Struggling chains
+Most of the year's restaurant bankruptcies came from small, single-location eateries. But often, the big-name franchises garner headlines.
+Overall, franchised eateries are more likely to be profitable. A survey of restaurant operators by the National Restaurant Association found that 42% of respondents were not profitable in 2025. In restaurant franchising, only about 16% of businesses were unprofitable in 2026, according to Matt Haller, CEO of the International Franchise Association.
+Being a part of a franchise has its advantages. The scale of a national franchised chain can mean lower costs along the supply chain and more favorable deals with third-party delivery platforms, Haller said. In challenging times, like the pandemic, franchisors can offer operators temporary reductions in royalties or rent.
+But often franchisees struggle because their parent brand is performing poorly on a national level. Tasty Chick'n LLC and Meritage Hospitality did not file for bankruptcy solely because KFC and Wendy's were losing U.S. market share, but those chains' challenges did not help matters.
+And for some franchisors, offering their operators a break on their royalty fees could come at a higher cost — their debt rating. In recent years, Domino's Pizza, Taco Bell, Wendy's, Jersey Mike's and Dunkin' have used whole-business securitization.
+In a whole-business securitization, a company raises money by issuing secured debt backed by cash-generating assets, like a franchisor's income from royalty fees from its franchisees. The financing structure allows the companies to borrow at a cheaper rate, which is particularly attractive while interest rates are high.
+But the securitized debt also disincentivizes franchisors from offering struggling operators a break on their royalty fees.
+"You can't cut royalties if there's a rating on your public debt," TD Bank's Wasilefsky said. "It does restrict the ability of some brands to support their franchisees with discounting and stuff."
+And in some cases, whole-business securitization can mean that the franchisor itself becomes insolvent after its cash flows shrink and its debt load becomes untenable. That's what happened with Fat Brands earlier this year.
+For restaurant operators, the wave of bankruptcies and store closures is unlikely to slow down in the new year. Wasilefsky cited industry challenges, high interest rates and stricter lending standards as the basis for his prediction that the trend will continue.
+"You're going to continue to see bankruptcies, unfortunately, at least in the first half of the year [2027]," he said.`,
+    bodyJa: `Restaurant bankruptcies hit a record high in 2026, as consumers dine out less frequently and borrowing costs rise.
+At least 790 restaurants filed for bankruptcy protection in 2026 as of Dec. 16, according to BankruptcyData. The tally surpasses any annual high for the industry dating back to 2018, when the platform began tracking filings. It also marks a 20% increase from the 656 restaurant bankruptcy filings in all of 2025.
+Filing for bankruptcy protection does not guarantee that all of an operator's restaurants will shutter permanently, but it can lead to closures. In the first half of 2026, nearly 7,600 restaurant locations permanently closed across the U.S., according to RestaurantData Research Center.
+This year's running total of bankruptcy filings includes Tasty Chick'n LLC, a KFC franchisee with 84 locations at the time of its filing; Meritage Hospitality, a Wendy's operator with more than 300 restaurants; and Sailormen Inc., a Popeyes franchisee with roughly 130 locations.
+"The story this year isn't just more restaurant bankruptcies, it's bigger ones," Ben Schlafman, COO of BankruptcyData, told CNBC. "Large franchise operators running dozens or hundreds of fast-food and casual-dining units are filing at a pace we didn't see before 2024."
+It wasn't just franchisees that struggled with their debt load. Johnny Rockets owner Fat Brands, upstart chain Salad and Go and Oprah-backed True Food Kitchen also filed for bankruptcy protection this year.
+The trend extends beyond restaurants. Across industries, 372 companies classified as "large" by S&P Global Market Intelligence filed for bankruptcy protection in the first half of 2026, just above the total in the year-ago period and the highest level since 2010, according to the firm.
+Slow spending, higher rates
+From the triumphant return of frozen yogurt to the rise of artificial intelligence agents for dining reservations, a number of trends emerged in the restaurant industry in 2026. But the typical consumer hasn't changed much over the last year.
+Just like in 2025, budget-conscious diners focused on value, leading to softer traffic. Meanwhile, costs like labor kept rising.
+Those factors contributed to the wave of bankruptcy filings from restaurants.
+"These operators are getting squeezed from both sides," BankruptcyData's Schlafman said. "Wages, food, rent and borrowing costs are up, and traffic is down. Royalties, ad fees, leases and debt payments don't shrink when sales do, and when a brand pushes value deals, the operator absorbs the margin hit."
+Refinancing debt, in particular, has been a challenge for operators, as deals struck during the Covid-19 pandemic mature.
+"Most of these deals are five years," Mark Wasilefsky, head of restaurant and franchise finance at TD Bank, told CNBC. "A lot of these deals happened in '21, '22, when everyone closed their dining rooms, super high margins, great cash flow ... Uh oh! Right now, those deals are maturing."
+Plus, interest rates have climbed since 2021, when the Federal Reserve's target range was 0% to 0.25%. Today, the Fed rate range is 4% to 4.25%, and more rate hikes could be coming in 2027.
+In other words, borrowing money is no longer as cheap as it once was. Some restaurant operators have sought to bridge the financing gap with merchant cash advances, a kind of short-term financing that business owners repay with a portion of future sales. But those deals can have high rates and expensive fees and can accelerate the collapse of a business, Schlafman said.
+Struggling chains
+Most of the year's restaurant bankruptcies came from small, single-location eateries. But often, the big-name franchises garner headlines.
+Overall, franchised eateries are more likely to be profitable. A survey of restaurant operators by the National Restaurant Association found that 42% of respondents were not profitable in 2025. In restaurant franchising, only about 16% of businesses were unprofitable in 2026, according to Matt Haller, CEO of the International Franchise Association.
+Being a part of a franchise has its advantages. The scale of a national franchised chain can mean lower costs along the supply chain and more favorable deals with third-party delivery platforms, Haller said. In challenging times, like the pandemic, franchisors can offer operators temporary reductions in royalties or rent.
+But often franchisees struggle because their parent brand is performing poorly on a national level. Tasty Chick'n LLC and Meritage Hospitality did not file for bankruptcy solely because KFC and Wendy's were losing U.S. market share, but those chains' challenges did not help matters.
+And for some franchisors, offering their operators a break on their royalty fees could come at a higher cost — their debt rating. In recent years, Domino's Pizza, Taco Bell, Wendy's, Jersey Mike's and Dunkin' have used whole-business securitization.
+In a whole-business securitization, a company raises money by issuing secured debt backed by cash-generating assets, like a franchisor's income from royalty fees from its franchisees. The financing structure allows the companies to borrow at a cheaper rate, which is particularly attractive while interest rates are high.
+But the securitized debt also disincentivizes franchisors from offering struggling operators a break on their royalty fees.
+"You can't cut royalties if there's a rating on your public debt," TD Bank's Wasilefsky said. "It does restrict the ability of some brands to support their franchisees with discounting and stuff."
+And in some cases, whole-business securitization can mean that the franchisor itself becomes insolvent after its cash flows shrink and its debt load becomes untenable. That's what happened with Fat Brands earlier this year.
+For restaurant operators, the wave of bankruptcies and store closures is unlikely to slow down in the new year. Wasilefsky cited industry challenges, high interest rates and stricter lending standards as the basis for his prediction that the trend will continue.
+"You're going to continue to see bankruptcies, unfortunately, at least in the first half of the year [2027]," he said.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+    publishedAt: "2026-12-30T17:39:28+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "how-trump-is-wielding-venezuela-s-oil-to-9b7e1f7a",
+    title: "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
+    titleJa: "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
+    summaryJa: "Havana's crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, according to the Kpler data.",
+    bodyOriginal: `President Donald Trump is betting the Cuban government will collapse under the pressure of a de facto oil blockade imposed after the U.S. overthrew Venezuela's former President Nicolas Maduro.
+The U.S. military strike against a naval shipyard in Havana on Monday has fueled speculation about whether Trump is planning a regime operation like the raid that ousted Maduro in January.
+Trump did not rule out further military action but the president said he did not see a strategic need to overthrow the Cuban government by force right now.
+"It's ready to collapse," Trump told reporters Monday at his Florida residence Mar-a-Lago. "Let's see what happens. Maybe it collapses. We don't have to, but we are prepared to go. Cuba will be free."
+Cuba's longstanding economic crisis has sharply escalated since the U.S. seized control of Venezuela's oil exports nearly a year ago. Trump made clear days after overthrowing Maduro that Havana would no longer receive crude from Venezuela. The president then issued an executive order on Jan. 29 that threatened tariffs against any other country exporting oil to Cuba.
+Havana was heavily dependent on Venezuelan crude, with 34% of its imports coming from Caracas last year, according to the commodities data firm Kpler. In January 2026, Cuba imported 88% of its crude from its South American ally. Its other major suppliers were Mexico followed by Russia.
+"All of that came to an end in January with, for the first time, the true embargo or blockade in which the U.S said no more oil tankers coming to Cuba," said Jorge Piñon, a Latin America energy expert at the University of Texas at Austin and a former executive at Amoco Oil and BP.
+Havana's crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, per Kpler. The blockade has impacted food production on the island due to the lack of diesel fuel, Piñon said. Prices for goods have skyrocketed as a result, he said.
+The supply shortfall has led to widespread fuel rationing and a sharp demand reduction across transportation and industrial activity in Cuba, Kpler analysts said in a Monday note. Cuba's economy is expected to contract more than 10% this year after shrinking 15% between 2018 and 2025, according to the United Nations.
+"It's impacting the little folks — the people that are retirees or the pensioners," Piñon said. "The leadership is fine. The leadership in Havana doesn't have any problem," he said.
+Secretary of State Marco Rubio has rejected the characterization that U.S. policy toward Cuba amounts to an oil blockade. Rubio said Havana's energy problems are largely of its own making.
+"The reason why Cuba's suffering from energy is very simple. They used to get free oil from Venezuela," Rubio told reporters on Dec. 9. "No one's given away free oil anymore – not Venezuela, but no one, given the current things that are happening around the world."
+The U.S. has allowed small shipments of oil onto the island for Cuba's private sector so long as the crude does not end up in the hands of the government.
+Blackouts have continued to hit Cuba this year as the country's grid is under severe strain. The island relied on oil for 80% of its electricity generation in 2024, according to the International Energy Agency.
+Cuba produces enough oil to run many of the island's power plants — but the problem is the country's domestic crude is heavy and corrodes the facilities over time, Piñon said. The U.S. blockade is primarily impacting diesel-fired generators that are also widely used on the island, he said.
+Trump said the strike on Monday targeted Cuba's drone program, arguing such weapons threaten U.S. national security interests in the Western Hemisphere. The attack was the most direct military action the U.S. has taken against Cuba since the Bay of Pigs Invasion under President John F. Kennedy in 1961, according to the Council on Foreign Relations.
+Energy Secretary Chris Wright said after the strike that Havana poses a threat to U.S. oil and gas exports transiting waters around the island.
+Iran has severely disrupted tanker traffic through the Strait of Hormuz this year with drones, but oil analysts are skeptical that Cuba poses the same kind of threat to the Straits of Florida and the Yucatan Channel.
+Havana has "an extremely weak hand and that hand has gotten increasingly weaker over the last year with the U.S. blockade being in place," said Matt Smith, director of commodity research at Kpler.`,
+    bodyJa: `President Donald Trump is betting the Cuban government will collapse under the pressure of a de facto oil blockade imposed after the U.S. overthrew Venezuela's former President Nicolas Maduro.
+The U.S. military strike against a naval shipyard in Havana on Monday has fueled speculation about whether Trump is planning a regime operation like the raid that ousted Maduro in January.
+Trump did not rule out further military action but the president said he did not see a strategic need to overthrow the Cuban government by force right now.
+"It's ready to collapse," Trump told reporters Monday at his Florida residence Mar-a-Lago. "Let's see what happens. Maybe it collapses. We don't have to, but we are prepared to go. Cuba will be free."
+Cuba's longstanding economic crisis has sharply escalated since the U.S. seized control of Venezuela's oil exports nearly a year ago. Trump made clear days after overthrowing Maduro that Havana would no longer receive crude from Venezuela. The president then issued an executive order on Jan. 29 that threatened tariffs against any other country exporting oil to Cuba.
+Havana was heavily dependent on Venezuelan crude, with 34% of its imports coming from Caracas last year, according to the commodities data firm Kpler. In January 2026, Cuba imported 88% of its crude from its South American ally. Its other major suppliers were Mexico followed by Russia.
+"All of that came to an end in January with, for the first time, the true embargo or blockade in which the U.S said no more oil tankers coming to Cuba," said Jorge Piñon, a Latin America energy expert at the University of Texas at Austin and a former executive at Amoco Oil and BP.
+Havana's crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, per Kpler. The blockade has impacted food production on the island due to the lack of diesel fuel, Piñon said. Prices for goods have skyrocketed as a result, he said.
+The supply shortfall has led to widespread fuel rationing and a sharp demand reduction across transportation and industrial activity in Cuba, Kpler analysts said in a Monday note. Cuba's economy is expected to contract more than 10% this year after shrinking 15% between 2018 and 2025, according to the United Nations.
+"It's impacting the little folks — the people that are retirees or the pensioners," Piñon said. "The leadership is fine. The leadership in Havana doesn't have any problem," he said.
+Secretary of State Marco Rubio has rejected the characterization that U.S. policy toward Cuba amounts to an oil blockade. Rubio said Havana's energy problems are largely of its own making.
+"The reason why Cuba's suffering from energy is very simple. They used to get free oil from Venezuela," Rubio told reporters on Dec. 9. "No one's given away free oil anymore – not Venezuela, but no one, given the current things that are happening around the world."
+The U.S. has allowed small shipments of oil onto the island for Cuba's private sector so long as the crude does not end up in the hands of the government.
+Blackouts have continued to hit Cuba this year as the country's grid is under severe strain. The island relied on oil for 80% of its electricity generation in 2024, according to the International Energy Agency.
+Cuba produces enough oil to run many of the island's power plants — but the problem is the country's domestic crude is heavy and corrodes the facilities over time, Piñon said. The U.S. blockade is primarily impacting diesel-fired generators that are also widely used on the island, he said.
+Trump said the strike on Monday targeted Cuba's drone program, arguing such weapons threaten U.S. national security interests in the Western Hemisphere. The attack was the most direct military action the U.S. has taken against Cuba since the Bay of Pigs Invasion under President John F. Kennedy in 1961, according to the Council on Foreign Relations.
+Energy Secretary Chris Wright said after the strike that Havana poses a threat to U.S. oil and gas exports transiting waters around the island.
+Iran has severely disrupted tanker traffic through the Strait of Hormuz this year with drones, but oil analysts are skeptical that Cuba poses the same kind of threat to the Straits of Florida and the Yucatan Channel.
+Havana has "an extremely weak hand and that hand has gotten increasingly weaker over the last year with the U.S. blockade being in place," said Matt Smith, director of commodity research at Kpler.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
+    publishedAt: "2026-12-30T16:35:48+00:00",
+    category: "エネルギー",
+    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "meta-ai-boss-apologises-for-using-slur-a-a03ba5a3",
+    title: "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+    titleJa: "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+    summaryJa: "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+    bodyOriginal: `Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio
+- Published
+Meta's chief AI officer Alexandr Wang has apologised after leaked audio captured him calling humans "stupid" and using an offensive slur about human intelligence at a private event.
+The comments were made at a retreat for Silicon Valley start-up founders last summer. The audio was obtained by The New York Times, which reported the story on Tuesday, external.
+Wang also suggested AI could outperform humans in business, changing how wealth is distributed.
+The AI boss apologised for his language, calling it "totally dumb" and "wrong" on X, external. In a statement sent to the BBC by Meta, Wang said he had been asked to "explore provocative scenarios" about AI's future and excerpts were "clearly taken out of context".
+Warning: This story contains language some may find offensive
+"As Meta's Chief AI Officer, I take seriously the risks associated with AI and believe it is important to discuss and debate them, but I firmly believe those risks can be mitigated which is the work we're doing every day in our lab," he said.
+In a statement released on X, external, Neil Mehta, the founder of the investment firm Greenoaks which was holding the private event, said it was "important context" that Wang's comments were "part of a deliberate exercise in exploring intentionally provocative and hypothetical outcomes".
+In the recording of the 45-minute meeting, Wang remarked: "We will all recognise that obviously the AI is going to be better at making money than us."
+"We're such retards. Humans are so stupid. AI is definitely going to be better at building businesses than humans."
+He went on to suggest that a small number of AI companies could end up controlling the global economy, describing them as a "siphon" that would "slowly hollow out the entirety of human society and economy".
+Wang also questioned whether capitalism would remain relevant in an AI-driven world, saying: "It will become apparent to everyone in this room at some point that capitalism is a false aim".
+The 29-year-old was appointed Meta's first chief AI officer in 2025, after the social media giant bought a 49% stake in his data company, Scale AI, in a deal worth $14.3bn (roughly £11bn).
+Wang now leads Meta Superintelligence Labs, the division tasked with developing the company's next generation of AI systems.
+Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.
+Related topics
+- Published7 days ago
+- Published24 November
+- Published20 December`,
+    bodyJa: `Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio
+- Published
+Meta's chief AI officer Alexandr Wang has apologised after leaked audio captured him calling humans "stupid" and using an offensive slur about human intelligence at a private event.
+The comments were made at a retreat for Silicon Valley start-up founders last summer. The audio was obtained by The New York Times, which reported the story on Tuesday, external.
+Wang also suggested AI could outperform humans in business, changing how wealth is distributed.
+The AI boss apologised for his language, calling it "totally dumb" and "wrong" on X, external. In a statement sent to the BBC by Meta, Wang said he had been asked to "explore provocative scenarios" about AI's future and excerpts were "clearly taken out of context".
+Warning: This story contains language some may find offensive
+"As Meta's Chief AI Officer, I take seriously the risks associated with AI and believe it is important to discuss and debate them, but I firmly believe those risks can be mitigated which is the work we're doing every day in our lab," he said.
+In a statement released on X, external, Neil Mehta, the founder of the investment firm Greenoaks which was holding the private event, said it was "important context" that Wang's comments were "part of a deliberate exercise in exploring intentionally provocative and hypothetical outcomes".
+In the recording of the 45-minute meeting, Wang remarked: "We will all recognise that obviously the AI is going to be better at making money than us."
+"We're such retards. Humans are so stupid. AI is definitely going to be better at building businesses than humans."
+He went on to suggest that a small number of AI companies could end up controlling the global economy, describing them as a "siphon" that would "slowly hollow out the entirety of human society and economy".
+Wang also questioned whether capitalism would remain relevant in an AI-driven world, saying: "It will become apparent to everyone in this room at some point that capitalism is a false aim".
+The 29-year-old was appointed Meta's first chief AI officer in 2025, after the social media giant bought a 49% stake in his data company, Scale AI, in a deal worth $14.3bn (roughly £11bn).
+Wang now leads Meta Superintelligence Labs, the division tasked with developing the company's next generation of AI systems.
+Sign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.
+Related topics
+- Published7 days ago
+- Published24 November
+- Published20 December`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-30T15:32:19+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg",
+    readTime: 6,
+  },
+  {
     id: "should-i-dip-into-my-401-k-to-pay-my-cre-09999072",
     title: "Should I dip into my 401(k) to pay my credit-card debt? What happens if I lose my job?",
     titleJa: "Should I dip into my 401(k) to pay my credit-card debt? What happens if I lose my job?",
@@ -1531,330 +1853,6 @@ If oil keeps flowing and the conflict doesn't escalate, Solot said it's "all eye
     category: "エネルギー",
     imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
     readTime: 10,
-  },
-  {
-    id: "hasina-s-foiled-homecoming-tests-india-s-d4d7883a",
-    title: "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-    titleJa: "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-    summaryJa: "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
-    bodyOriginal: `Hasina's foiled homecoming tests India's gamble on Bangladesh
-- Published
-India has a Bangladesh problem again.
-Just when there were tentative signs of a reset with Dhaka, Sheikh Hasina's dramatic attempt to return home has threatened to derail it.
-The ousted prime minister failed to cross the border on Monday, but managed to turn what might have been a question of extradition and accountability into a political spectacle - with India, once again, at its centre.
-Standing at the Petrapole border crossing in India, Hasina spoke to reporters twice, demanding: "Why can I not be allowed to enter my own country?"
-The 79-year-old, who fled to India in August 2024 after a student-led uprising ended her 15-year rule, returned to the Indian side after the attempted crossing failed.
-But she had made her point. Her son, Sajeeb Wazed, subsequently told Reuters that another attempt was unlikely, external until Bangladesh's government changed.
-The political significance of the episode lies less in the failed crossing than in the change of narrative.
-Hasina, sentenced to death in absentia for crimes against humanity over her government's deadly crackdown on protesters, has recast herself as a leader denied the right to return home.
-The UN estimates that as many as 1,400 people were killed, mostly by security forces, during the uprising. Hasina rejects the conviction as politically motivated, while her trial raised questions about due process. Bangladesh, where her Awami League party is banned, says she will be arrested if she returns and has repeatedly sought her extradition from India.
-Yet the border drama has given her a fresh political platform.
-"We've seen multiple mass uprisings in recent years with unpopular leaders ousted. What makes the Bangladesh case unique is how a chastened leader bounced back so quickly to try to return. It doesn't usually work that way," Michael Kugelman, a senior fellow for South Asia at the Atlantic Council, told the BBC.
-Perhaps the more difficult question is what India hoped to achieve.
-Delhi has offered no public explanation of the episode. Claims that Indian agencies scripted the drama remain unsubstantiated. But Hasina has lived in India since fleeing Dhaka, and the spectacle has inevitably drawn attention to the political space she continues to enjoy there, despite Bangladesh's demands for her extradition.
-Avinash Paliwal, a scholar of South Asian politics at SOAS University of London, cautions against describing Hasina's foiled homecoming as "unprecedented".
-"India has hosted Sheikh Hasina in exile before and helped curate her homecoming. What is unprecedented is Dhaka's measures to stop her from crossing the border. It has put Dhaka under immense pressure about next steps and what to do with the Awami League as a political party," Paliwal told the BBC.
-India had sheltered Hasina in exile from 1975 to 1981, following the assassination of her father, Sheikh Mujibur Rahman, before she returned to Bangladesh.
-For Sreeradha Datta, a specialist in India-Bangladesh relations, the political outcome has been striking.
-"India has turned an accused person into a hero. That is perhaps its biggest gain from this episode," she says. "The narrative has changed completely."
-Hasina can now claim she is willing to face even a death sentence, while portraying the government in Dhaka as unwilling to let her return.
-"She says she isn't afraid of the death sentence. That will make headlines everywhere. India has handed her a powerful political platform," Datta says.
-In the process, she argues, Hasina has managed to look politically bigger than Tarique Rahman, Bangladesh's new prime minister.
-That is an uncomfortable development for Rahman's governing Bangladesh Nationalist Party (BNP).
-Having emerged from years of political exclusion under Hasina, the party might have expected to dominate the post-uprising landscape.
-Instead, it has found itself reacting to her manoeuvres. "The BNP has been caught completely unprepared. It didn't expect Hasina to turn up, and now it has helped make a hero out of someone it considers a fugitive," Datta says. "I don't understand why the BNP didn't take the bait."
-But the immediate risks are more serious than a political embarrassment.
-Dhaka has warned that Hasina would be arrested on arrival. Allowing her to return could trigger unrest among parties and constituencies that demand accountability for the crackdown. Arresting her would raise difficult questions about her safety and the implementation of the death sentence.
-Paliwal sees a further danger. A crackdown on Awami League cadres could deepen the cycle of confrontation rather than contain it.
-"The trigger for further unrest is very real and chances are high. Dhaka is likely to crack down against Awami League cadre harder and thus sow the seeds for an equally violent resistance," he says.
-Delhi's interest, Paliwal argues, is not confined to Hasina or her family. It wants the Awami League to return to mainstream national politics and is keen to prevent its political extinction.
-"A Dhaka without Awami League as a political force is viewed as a national security risk by Delhi.
-"From an Indian standpoint, it is better to use its influence to make this happen instead of having to deal with an unfriendly, right-wing Islamist coalition of parties in Bangladesh. This is a consensus issue in India across its political spectrum. The risk of making the BNP government more adversarial is less than an Awami League wipeout."
-For India, the immediate calculation is also shaped by security.
-Keeping Hasina on its soil avoids the risks of handing her over to a government that has promised to execute her.
-Kugelman says India would want assurances that, if she returned, she would be taken promptly to a safe place, with limited risk of violence.
-"India appears to be prioritising its close relationship with Hasina over its important relationship with Bangladesh. Delhi's view is clearly that Hasina is not a fugitive and that on Indian soil she'll be treated as a respected guest - and afforded the freedoms given to the trusted friend that she is."
-That is a potentially expensive choice.
-For one thing, India has an entire country to engage with, not just one former prime minister. The episode risks reinforcing the perception in Dhaka that Delhi remains invested in the political fortunes of the Awami League rather than accepting Bangladesh's changed political landscape.
-"If India chooses to place all its eggs in this one leaky basket, it will be making a blunder of monumental and historic proportions," noted Zafar Sobhan, editor of the Dhaka-based weekly newspaper Counterpoint.
-The timing is particularly unfortunate.
-Tarique Rahman had reportedly indicated an interest in visiting India in January, offering an opportunity to begin repairing relations.
-"As far as India is concerned, the ball is now in Rahman's court. He can let this incident pass and still visit India as being discussed. Or he can continue making the demand for Hasina's extradition from India and cancel another visit," says Paliwal.
-"If that happens, then the bilateral relationship will become outrightly hostile."
-There is plenty of practical business to attend to, from energy co-operation and border management to transit, visas and the Ganges water-sharing treaty.
-The economic relationship has also proved surprisingly resilient. Indian government figures put bilateral merchandise trade at $12.36bn in 2025-26, down from $13.49bn the previous year. Bangladesh remains India's largest trading partner in South Asia.
-Shafiqul Alam, editor of the English-language daily Daily Waadaa and former press secretary to the Muhammad Yunus-led interim government that replaced Hasina's ousted administration, believes the damage from the latest episode "appears permanent".
-"Will Tarique Rahman still go ahead with his planned tour to India? I doubt it."
-Alam also believes the border drama appeared "carefully choreographed" to portray Hasina as a leader attempting to return with dignity.
-What happens next is uncertain.
-Hasina may try again, India may decide that keeping her on its soil is the safer option, or the two governments may eventually explore an arrangement.
-Kugelman does not rule out a negotiated understanding, but believes Hasina is trying to mobilise her supporters and wait for a government under growing pressure to offer better terms.
-"She is trying to fire up her base, get it angry at the government for creating conditions that make a return unsafe, and playing a long game with the hope that an increasingly beleaguered and besieged government would eventually be prepared to offer a deal with more favourable conditions for a return," he says.
-Hasina may have failed to cross the border, but she has succeeded in reopening a much bigger contest over Bangladesh's political future - and India's place in it.
-Whether Delhi can preserve its influence without further alienating Dhaka, or whether Hasina's move will deepen the rupture, remains an open question. As Kugelman puts it: "And who knows what tomorrow will bring?"
-Related topics
-- Published24 November
-- Published10 November
-- Published28 August`,
-    bodyJa: `Hasina's foiled homecoming tests India's gamble on Bangladesh
-- Published
-India has a Bangladesh problem again.
-Just when there were tentative signs of a reset with Dhaka, Sheikh Hasina's dramatic attempt to return home has threatened to derail it.
-The ousted prime minister failed to cross the border on Monday, but managed to turn what might have been a question of extradition and accountability into a political spectacle - with India, once again, at its centre.
-Standing at the Petrapole border crossing in India, Hasina spoke to reporters twice, demanding: "Why can I not be allowed to enter my own country?"
-The 79-year-old, who fled to India in August 2024 after a student-led uprising ended her 15-year rule, returned to the Indian side after the attempted crossing failed.
-But she had made her point. Her son, Sajeeb Wazed, subsequently told Reuters that another attempt was unlikely, external until Bangladesh's government changed.
-The political significance of the episode lies less in the failed crossing than in the change of narrative.
-Hasina, sentenced to death in absentia for crimes against humanity over her government's deadly crackdown on protesters, has recast herself as a leader denied the right to return home.
-The UN estimates that as many as 1,400 people were killed, mostly by security forces, during the uprising. Hasina rejects the conviction as politically motivated, while her trial raised questions about due process. Bangladesh, where her Awami League party is banned, says she will be arrested if she returns and has repeatedly sought her extradition from India.
-Yet the border drama has given her a fresh political platform.
-"We've seen multiple mass uprisings in recent years with unpopular leaders ousted. What makes the Bangladesh case unique is how a chastened leader bounced back so quickly to try to return. It doesn't usually work that way," Michael Kugelman, a senior fellow for South Asia at the Atlantic Council, told the BBC.
-Perhaps the more difficult question is what India hoped to achieve.
-Delhi has offered no public explanation of the episode. Claims that Indian agencies scripted the drama remain unsubstantiated. But Hasina has lived in India since fleeing Dhaka, and the spectacle has inevitably drawn attention to the political space she continues to enjoy there, despite Bangladesh's demands for her extradition.
-Avinash Paliwal, a scholar of South Asian politics at SOAS University of London, cautions against describing Hasina's foiled homecoming as "unprecedented".
-"India has hosted Sheikh Hasina in exile before and helped curate her homecoming. What is unprecedented is Dhaka's measures to stop her from crossing the border. It has put Dhaka under immense pressure about next steps and what to do with the Awami League as a political party," Paliwal told the BBC.
-India had sheltered Hasina in exile from 1975 to 1981, following the assassination of her father, Sheikh Mujibur Rahman, before she returned to Bangladesh.
-For Sreeradha Datta, a specialist in India-Bangladesh relations, the political outcome has been striking.
-"India has turned an accused person into a hero. That is perhaps its biggest gain from this episode," she says. "The narrative has changed completely."
-Hasina can now claim she is willing to face even a death sentence, while portraying the government in Dhaka as unwilling to let her return.
-"She says she isn't afraid of the death sentence. That will make headlines everywhere. India has handed her a powerful political platform," Datta says.
-In the process, she argues, Hasina has managed to look politically bigger than Tarique Rahman, Bangladesh's new prime minister.
-That is an uncomfortable development for Rahman's governing Bangladesh Nationalist Party (BNP).
-Having emerged from years of political exclusion under Hasina, the party might have expected to dominate the post-uprising landscape.
-Instead, it has found itself reacting to her manoeuvres. "The BNP has been caught completely unprepared. It didn't expect Hasina to turn up, and now it has helped make a hero out of someone it considers a fugitive," Datta says. "I don't understand why the BNP didn't take the bait."
-But the immediate risks are more serious than a political embarrassment.
-Dhaka has warned that Hasina would be arrested on arrival. Allowing her to return could trigger unrest among parties and constituencies that demand accountability for the crackdown. Arresting her would raise difficult questions about her safety and the implementation of the death sentence.
-Paliwal sees a further danger. A crackdown on Awami League cadres could deepen the cycle of confrontation rather than contain it.
-"The trigger for further unrest is very real and chances are high. Dhaka is likely to crack down against Awami League cadre harder and thus sow the seeds for an equally violent resistance," he says.
-Delhi's interest, Paliwal argues, is not confined to Hasina or her family. It wants the Awami League to return to mainstream national politics and is keen to prevent its political extinction.
-"A Dhaka without Awami League as a political force is viewed as a national security risk by Delhi.
-"From an Indian standpoint, it is better to use its influence to make this happen instead of having to deal with an unfriendly, right-wing Islamist coalition of parties in Bangladesh. This is a consensus issue in India across its political spectrum. The risk of making the BNP government more adversarial is less than an Awami League wipeout."
-For India, the immediate calculation is also shaped by security.
-Keeping Hasina on its soil avoids the risks of handing her over to a government that has promised to execute her.
-Kugelman says India would want assurances that, if she returned, she would be taken promptly to a safe place, with limited risk of violence.
-"India appears to be prioritising its close relationship with Hasina over its important relationship with Bangladesh. Delhi's view is clearly that Hasina is not a fugitive and that on Indian soil she'll be treated as a respected guest - and afforded the freedoms given to the trusted friend that she is."
-That is a potentially expensive choice.
-For one thing, India has an entire country to engage with, not just one former prime minister. The episode risks reinforcing the perception in Dhaka that Delhi remains invested in the political fortunes of the Awami League rather than accepting Bangladesh's changed political landscape.
-"If India chooses to place all its eggs in this one leaky basket, it will be making a blunder of monumental and historic proportions," noted Zafar Sobhan, editor of the Dhaka-based weekly newspaper Counterpoint.
-The timing is particularly unfortunate.
-Tarique Rahman had reportedly indicated an interest in visiting India in January, offering an opportunity to begin repairing relations.
-"As far as India is concerned, the ball is now in Rahman's court. He can let this incident pass and still visit India as being discussed. Or he can continue making the demand for Hasina's extradition from India and cancel another visit," says Paliwal.
-"If that happens, then the bilateral relationship will become outrightly hostile."
-There is plenty of practical business to attend to, from energy co-operation and border management to transit, visas and the Ganges water-sharing treaty.
-The economic relationship has also proved surprisingly resilient. Indian government figures put bilateral merchandise trade at $12.36bn in 2025-26, down from $13.49bn the previous year. Bangladesh remains India's largest trading partner in South Asia.
-Shafiqul Alam, editor of the English-language daily Daily Waadaa and former press secretary to the Muhammad Yunus-led interim government that replaced Hasina's ousted administration, believes the damage from the latest episode "appears permanent".
-"Will Tarique Rahman still go ahead with his planned tour to India? I doubt it."
-Alam also believes the border drama appeared "carefully choreographed" to portray Hasina as a leader attempting to return with dignity.
-What happens next is uncertain.
-Hasina may try again, India may decide that keeping her on its soil is the safer option, or the two governments may eventually explore an arrangement.
-Kugelman does not rule out a negotiated understanding, but believes Hasina is trying to mobilise her supporters and wait for a government under growing pressure to offer better terms.
-"She is trying to fire up her base, get it angry at the government for creating conditions that make a return unsafe, and playing a long game with the hope that an increasingly beleaguered and besieged government would eventually be prepared to offer a deal with more favourable conditions for a return," he says.
-Hasina may have failed to cross the border, but she has succeeded in reopening a much bigger contest over Bangladesh's political future - and India's place in it.
-Whether Delhi can preserve its influence without further alienating Dhaka, or whether Hasina's move will deepen the rupture, remains an open question. As Kugelman puts it: "And who knows what tomorrow will bring?"
-Related topics
-- Published24 November
-- Published10 November
-- Published28 August`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-29T00:02:30+00:00",
-    category: "エネルギー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1451/live/4c9f2620-031d-11f2-b8b3-d573479f85cd.jpg",
-    readTime: 10,
-  },
-  {
-    id: "u-s-investors-double-down-on-domestic-pr-3142de41",
-    title: "U.S. investors double down on domestic prediction markets after regulatory losses in India",
-    titleJa: "U.S. investors double down on domestic prediction markets after regulatory losses in India",
-    summaryJa: "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
-    bodyOriginal: `It seemed like a promising idea when investors piled into Indian online gaming companies and a budding prediction market platform. But those investments ultimately backfired in India after a new law blew up the sector in 2025.
-Since then, at least three prominent U.S. firms that had backed India's online gaming businesses, including Makers Fund and Chase Coleman's Tiger Global Management, have amped up their investments in U.S.-based prediction market platforms or served as market makers for them.
-The increased commitment comes even as U.S. state attorneys general have filed multiple lawsuits against prediction markets and their federal regulator, claiming the platforms' sports contracts should fall under state gambling laws. The platforms themselves say prediction markets are financial exchanges that should be overseen only by the Commodity Futures Trading Commission, the federal agency that presides over derivatives markets.
-The newfound focus on the U.S. prediction markets comes after regulatory setbacks in India.
-In 2025, India's Promotion and Regulation of Online Gaming Act banned real-money online games, citing addictive algorithms and lack of user protection on the platforms. U.S.-backed Indian companies such as Dream Sports, which ran fantasy sports platform Dream11 and was valued at $8 billion, were wiped out as a result of the ban, losing 95% of revenue, CNBC-TV18 reported that summer. An Indian prediction market startup called Probo also shut down because of the law.
-Domestic backing
-U.S. investors are now backing domestic prediction markets, despite the regulatory risk, because of promising returns, according to Franco Granda, senior research analyst at PitchBook. U.S. prediction markets are expected to reach $10 billion in revenue in 2027 and $16.5 billion in 2030, far more than a previous estimate of $10 billion in 2030, Citizens Bank said in a Dec. 15 report.
-"We think 2027 is the year we get an early read on breadth, and we believe the market is still underestimating how large the next phase could be," wrote Devin Ryan, head of financial services and financial technology research at Citizens.
-The CFTC's response to the regulatory brawl with states is also easing investor concerns, said Terrance Odean, a professor of finance at the University of California Berkeley's Haas School of Business. The federal agency has sued several states on behalf of prediction markets.
-"They are really trying to protect these platforms, which we had not seen in India," Odean said. "[That] clearly explains why prediction markets are better positioned in the U.S. than operators in India."
-Tiger Global Management participated in Kalshi's funding round in October, when the prediction market raised $1 billion, Reuters reported at the time. Tiger was one of the investors that was burned in India after co-leading a $225 million investment in Dream Sports in September 2020.
-More recently, Makers Fund participated in a $75 million funding round for Novig, a CFTC-regulated, peer-to-peer sports prediction market, in February. Six years ago, Makers' Singapore office co-led an $18 million funding round for WinZo, a former real-money gaming app based in India that is now an interactive entertainment platform.
-In 2024, Susquehanna International Group formed a business that specializes in institutional market making on prediction market platform Kalshi. That was four years after Susquehanna co-led a $90 million Series C funding round for Mobile Premier League, an esports platform based in Bengaluru, India, that suspended all money-based games following the ban.
-Susquehanna International declined to comment. Tiger Global and Makers Fund didn't respond to requests for comment.
-Shutdown in India
-India's 2025 ban on online games involving real money also shut down Probo, a prediction market startup.
-"If I were to start out again, we would start out on a different foot," said Probo co-founder Sachin Gupta. "First appreciate the legal clarity in the country, and then innovate."
-The U.S. regulatory dispute differs from the debate over India's 2025 law. The legislative ban there focused on public harm from betting rather than debates on which agency should govern the platforms. For Gupta, U.S. prediction markets are better situated than Probo.
-"The U.S. is a much more progressive market. India is risk averse," he said of the differing regulatory regimes. Because U.S. prediction markets are moving to diversify their products, including Kalshi's launch of perpetual futures, platforms can further claim that they're derivatives exchanges, Gupta added.
-Disclosure: CNBC and Kalshi have a commercial relationship that includes customer acquisition and a minority investment.`,
-    bodyJa: `It seemed like a promising idea when investors piled into Indian online gaming companies and a budding prediction market platform. But those investments ultimately backfired in India after a new law blew up the sector in 2025.
-Since then, at least three prominent U.S. firms that had backed India's online gaming businesses, including Makers Fund and Chase Coleman's Tiger Global Management, have amped up their investments in U.S.-based prediction market platforms or served as market makers for them.
-The increased commitment comes even as U.S. state attorneys general have filed multiple lawsuits against prediction markets and their federal regulator, claiming the platforms' sports contracts should fall under state gambling laws. The platforms themselves say prediction markets are financial exchanges that should be overseen only by the Commodity Futures Trading Commission, the federal agency that presides over derivatives markets.
-The newfound focus on the U.S. prediction markets comes after regulatory setbacks in India.
-In 2025, India's Promotion and Regulation of Online Gaming Act banned real-money online games, citing addictive algorithms and lack of user protection on the platforms. U.S.-backed Indian companies such as Dream Sports, which ran fantasy sports platform Dream11 and was valued at $8 billion, were wiped out as a result of the ban, losing 95% of revenue, CNBC-TV18 reported that summer. An Indian prediction market startup called Probo also shut down because of the law.
-Domestic backing
-U.S. investors are now backing domestic prediction markets, despite the regulatory risk, because of promising returns, according to Franco Granda, senior research analyst at PitchBook. U.S. prediction markets are expected to reach $10 billion in revenue in 2027 and $16.5 billion in 2030, far more than a previous estimate of $10 billion in 2030, Citizens Bank said in a Dec. 15 report.
-"We think 2027 is the year we get an early read on breadth, and we believe the market is still underestimating how large the next phase could be," wrote Devin Ryan, head of financial services and financial technology research at Citizens.
-The CFTC's response to the regulatory brawl with states is also easing investor concerns, said Terrance Odean, a professor of finance at the University of California Berkeley's Haas School of Business. The federal agency has sued several states on behalf of prediction markets.
-"They are really trying to protect these platforms, which we had not seen in India," Odean said. "[That] clearly explains why prediction markets are better positioned in the U.S. than operators in India."
-Tiger Global Management participated in Kalshi's funding round in October, when the prediction market raised $1 billion, Reuters reported at the time. Tiger was one of the investors that was burned in India after co-leading a $225 million investment in Dream Sports in September 2020.
-More recently, Makers Fund participated in a $75 million funding round for Novig, a CFTC-regulated, peer-to-peer sports prediction market, in February. Six years ago, Makers' Singapore office co-led an $18 million funding round for WinZo, a former real-money gaming app based in India that is now an interactive entertainment platform.
-In 2024, Susquehanna International Group formed a business that specializes in institutional market making on prediction market platform Kalshi. That was four years after Susquehanna co-led a $90 million Series C funding round for Mobile Premier League, an esports platform based in Bengaluru, India, that suspended all money-based games following the ban.
-Susquehanna International declined to comment. Tiger Global and Makers Fund didn't respond to requests for comment.
-Shutdown in India
-India's 2025 ban on online games involving real money also shut down Probo, a prediction market startup.
-"If I were to start out again, we would start out on a different foot," said Probo co-founder Sachin Gupta. "First appreciate the legal clarity in the country, and then innovate."
-The U.S. regulatory dispute differs from the debate over India's 2025 law. The legislative ban there focused on public harm from betting rather than debates on which agency should govern the platforms. For Gupta, U.S. prediction markets are better situated than Probo.
-"The U.S. is a much more progressive market. India is risk averse," he said of the differing regulatory regimes. Because U.S. prediction markets are moving to diversify their products, including Kalshi's launch of perpetual futures, platforms can further claim that they're derivatives exchanges, Gupta added.
-Disclosure: CNBC and Kalshi have a commercial relationship that includes customer acquisition and a minority investment.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
-    publishedAt: "2026-12-28T22:02:35+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "trump-calls-the-fed-america-s-biggest-en-fdf9ed0e",
-    title: "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
-    titleJa: "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
-    summaryJa: "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence.",
-    bodyOriginal: `President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence.`,
-    bodyJa: `President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence.`,
-    source: "MarketWatch",
-    sourceUrl: "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
-    publishedAt: "2026-12-28T20:59:00+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.mktw.net/im-02068231",
-    readTime: 2,
-  },
-  {
-    id: "natural-gas-prices-tumble-on-mild-weathe-dce86766",
-    title: "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
-    titleJa: "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
-    summaryJa: "Nearly all Gulf Coast energy exports must squeeze past Cuba to reach global markets — any disruption could cause a supply glut",
-    bodyOriginal: `Nearly all Gulf Coast energy exports must squeeze past Cuba to reach global markets — any disruption could cause a supply glut`,
-    bodyJa: `Nearly all Gulf Coast energy exports must squeeze past Cuba to reach global markets — any disruption could cause a supply glut`,
-    source: "MarketWatch",
-    sourceUrl: "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
-    publishedAt: "2026-12-28T20:55:00+00:00",
-    category: "エネルギー",
-    imageUrl: "https://images.mktw.net/im-24228057",
-    readTime: 2,
-  },
-  {
-    id: "the-housing-market-is-still-struggling-b-bbb96528",
-    title: "The housing market is still struggling, but prices keep rising. Here's why",
-    titleJa: "The housing market is still struggling, but prices keep rising. Here's why",
-    summaryJa: "Home sales are dropping, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
-    bodyOriginal: `Home sales continue to plummet, mortgage demand is sliding by the week and mortgage rates have been slowly edging higher again. Usually, that would cause home prices to fall, but that is not the case, at least not nationally.
-Sales of newly built homes in November were nearly 26% lower than the previous November, according to the U.S. Census. That was the lowest level in four years. The median price, however, was still just over 2% higher than the year before.
-Housing starts and building permits in November, compared with the year before, were down 15% and 18%, respectively. Homebuilder sentiment in December hit a 15-year low.
-The new home market is getting no boost from competition in the existing market.
-Sales of previously owned homes in November drop to the slowest pace since July 2010, according to the National Association of Realtors. Total year-end sales are now estimated to fall below 4 million. The last time they were that low was 1995. The median price in November, however, was flat compared with the year before.
-Median prices for both new and existing homes can be skewed by the types of homes that are selling. Sales are most active overall on higher-priced homes.
-"There has been, in much of 2026, what we call the wealth effect, driving higher-end home sales, keeping prices higher, where the higher-end folks are less mortgage rate sensitive and less equity market sensitive," said Mike Simonsen, chief economist at Compass, in an interview on CNBC.
-Other price indexes, namely those of repeat sales of similarly priced homes, like S&P Cotality Case-Shiller, show prices still rising as well.
-"What we are seeing is less a broad correction in home prices than a market gradually recalibrating after several years of unusually strong appreciation," wrote Molly Boesel, senior principal economist at Cotality, in a release.
-"Affordability remains stretched, mortgage rates continue to limit purchasing power and demand, and those pressures are increasingly showing up in monthly price changes," she added. "With the seasonally slower months ahead, we expect home-price growth to remain modest, with some markets continuing to see outright declines even as the national index stays positive."
-In another recent data point, mortgage demand from homebuyers last week was 18% lower year over year, according to the Mortgage Bankers Association. Refinance demand was down 56%. Mortgage rates edged higher last week and have remained above 7% on the 30-year fixed since early September.
-"Most homeowners hold mortgage rates of 6 percent or less and therefore have little incentive to refinance," Joel Kan, an MBA economist, wrote in the release.
-Home price gains have been steadily shrinking, but most housing economists are still expecting them to rise very slightly next year. Housing, according to Realtor.com's chief economist, Danielle Hale, is not in a recession.
-"Housing activity is near multi-decade lows, but nominal home prices are mostly holding, as a nationwide shortage of homes keeps prices from falling too much," Hale wrote.
-Active inventory is only up 5.5% year to date, according to Realtor.com. New listings from sellers are now down 4.7% from the same time last year and have seen 11 straight weeks of annual declines.
-"This is a stalemate, not a housing recession," Hale wrote. "As prices rise more slowly than inflation, incomes grow, mortgage rates ebb, and legislative and regulatory breakthroughs add supply, I expect it to ease through a slow reset."`,
-    bodyJa: `Home sales continue to plummet, mortgage demand is sliding by the week and mortgage rates have been slowly edging higher again. Usually, that would cause home prices to fall, but that is not the case, at least not nationally.
-Sales of newly built homes in November were nearly 26% lower than the previous November, according to the U.S. Census. That was the lowest level in four years. The median price, however, was still just over 2% higher than the year before.
-Housing starts and building permits in November, compared with the year before, were down 15% and 18%, respectively. Homebuilder sentiment in December hit a 15-year low.
-The new home market is getting no boost from competition in the existing market.
-Sales of previously owned homes in November drop to the slowest pace since July 2010, according to the National Association of Realtors. Total year-end sales are now estimated to fall below 4 million. The last time they were that low was 1995. The median price in November, however, was flat compared with the year before.
-Median prices for both new and existing homes can be skewed by the types of homes that are selling. Sales are most active overall on higher-priced homes.
-"There has been, in much of 2026, what we call the wealth effect, driving higher-end home sales, keeping prices higher, where the higher-end folks are less mortgage rate sensitive and less equity market sensitive," said Mike Simonsen, chief economist at Compass, in an interview on CNBC.
-Other price indexes, namely those of repeat sales of similarly priced homes, like S&P Cotality Case-Shiller, show prices still rising as well.
-"What we are seeing is less a broad correction in home prices than a market gradually recalibrating after several years of unusually strong appreciation," wrote Molly Boesel, senior principal economist at Cotality, in a release.
-"Affordability remains stretched, mortgage rates continue to limit purchasing power and demand, and those pressures are increasingly showing up in monthly price changes," she added. "With the seasonally slower months ahead, we expect home-price growth to remain modest, with some markets continuing to see outright declines even as the national index stays positive."
-In another recent data point, mortgage demand from homebuyers last week was 18% lower year over year, according to the Mortgage Bankers Association. Refinance demand was down 56%. Mortgage rates edged higher last week and have remained above 7% on the 30-year fixed since early September.
-"Most homeowners hold mortgage rates of 6 percent or less and therefore have little incentive to refinance," Joel Kan, an MBA economist, wrote in the release.
-Home price gains have been steadily shrinking, but most housing economists are still expecting them to rise very slightly next year. Housing, according to Realtor.com's chief economist, Danielle Hale, is not in a recession.
-"Housing activity is near multi-decade lows, but nominal home prices are mostly holding, as a nationwide shortage of homes keeps prices from falling too much," Hale wrote.
-Active inventory is only up 5.5% year to date, according to Realtor.com. New listings from sellers are now down 4.7% from the same time last year and have seen 11 straight weeks of annual declines.
-"This is a stalemate, not a housing recession," Hale wrote. "As prices rise more slowly than inflation, incomes grow, mortgage rates ebb, and legislative and regulatory breakthroughs add supply, I expect it to ease through a slow reset."`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
-    publishedAt: "2026-12-28T19:56:55+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
-    readTime: 9,
-  },
-  {
-    id: "should-i-retire-to-become-a-babysitting-9cadc461",
-    title: "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-    titleJa: "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-    summaryJa: "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
-    bodyOriginal: `One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.`,
-    bodyJa: `One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.`,
-    source: "MarketWatch",
-    sourceUrl: "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
-    publishedAt: "2026-12-28T15:58:00+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.mktw.net/im-41093362",
-    readTime: 2,
-  },
-  {
-    id: "trump-says-cuba-posed-direct-threat-to-o-cf44bb44",
-    title: "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-    titleJa: "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-    summaryJa: "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
-    bodyOriginal: `President Donald Trump and his top officials said Monday that the Cuban regime posed a threat to the U.S. that necessitated a preemptive strike on the island's missile and drone program overnight.
-"This was not some remote or theoretical danger thousands of miles away. It was a direct threat to our homeland," Trump said at a press conference at his Florida residence Mar-a-Lago less than eight hours after announcing what he called a "precision strike" on Cuba.
-But Trump also said the U.S. did not have evidence that Havana was planning an imminent attack.
-"Did we find a statement somewhere along the line [saying] 'they will be attacking'? No," Trump said.
-He insisted, however, that Cuba's "accumulation" of sophisticated weaponry showed that the island would have taken action eventually.
-"We had a very strong indication that, based upon fact, that something would have happened at some point," he said. "It's not going to happen anymore."
-The attack drastically escalates the Trump administration's aggressive stance against Cuba's communist government, which had steadily ratcheted up over the past year.
-It was conducted without congressional authorization, and top lawmakers including incoming Senate Majority Leader Chuck Schumer, D-N.Y., said that Congress received no notice beforehand. Trump claimed at Monday's press conference, "We told Congress."
-Trump in a series of Truth Social posts starting at 2:05 a.m. ET said a naval shipyard in Havana was "destroyed," and shared photos purporting to show Cuban military vessels. The posts did not include evidence that Cuba was planning to use the facility for any action against the U.S.
-At Mar-a-Lago, Trump touted the strike as a "complete success in every facet," and expressed a desire for the attack to give way to diplomatic talks that would lead Cuba to "be free for its people."
-But he said that the window for such talks would not stay open for long, and strongly suggested that further U.S. military action was still on the table.
-"All options are always on the table to protect and defend American people, and we're willing to talk to them for a short period of time. But then we're going to act," Trump said.
-"If they don't come up with the right answers, we're not finished," he later added.
-Trump was accompanied at the presser by officials including Secretary of State Marco Rubio, Defense Secretary Pete Hegseth, Chairman of the Joint Chiefs of Staff Dan Caine and Director of National Intelligence Jay Clayton. Vice President JD Vance was not seen.
-This is breaking news. Please refresh for updates.`,
-    bodyJa: `President Donald Trump and his top officials said Monday that the Cuban regime posed a threat to the U.S. that necessitated a preemptive strike on the island's missile and drone program overnight.
-"This was not some remote or theoretical danger thousands of miles away. It was a direct threat to our homeland," Trump said at a press conference at his Florida residence Mar-a-Lago less than eight hours after announcing what he called a "precision strike" on Cuba.
-But Trump also said the U.S. did not have evidence that Havana was planning an imminent attack.
-"Did we find a statement somewhere along the line [saying] 'they will be attacking'? No," Trump said.
-He insisted, however, that Cuba's "accumulation" of sophisticated weaponry showed that the island would have taken action eventually.
-"We had a very strong indication that, based upon fact, that something would have happened at some point," he said. "It's not going to happen anymore."
-The attack drastically escalates the Trump administration's aggressive stance against Cuba's communist government, which had steadily ratcheted up over the past year.
-It was conducted without congressional authorization, and top lawmakers including incoming Senate Majority Leader Chuck Schumer, D-N.Y., said that Congress received no notice beforehand. Trump claimed at Monday's press conference, "We told Congress."
-Trump in a series of Truth Social posts starting at 2:05 a.m. ET said a naval shipyard in Havana was "destroyed," and shared photos purporting to show Cuban military vessels. The posts did not include evidence that Cuba was planning to use the facility for any action against the U.S.
-At Mar-a-Lago, Trump touted the strike as a "complete success in every facet," and expressed a desire for the attack to give way to diplomatic talks that would lead Cuba to "be free for its people."
-But he said that the window for such talks would not stay open for long, and strongly suggested that further U.S. military action was still on the table.
-"All options are always on the table to protect and defend American people, and we're willing to talk to them for a short period of time. But then we're going to act," Trump said.
-"If they don't come up with the right answers, we're not finished," he later added.
-Trump was accompanied at the presser by officials including Secretary of State Marco Rubio, Defense Secretary Pete Hegseth, Chairman of the Joint Chiefs of Staff Dan Caine and Director of National Intelligence Jay Clayton. Vice President JD Vance was not seen.
-This is breaking news. Please refresh for updates.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-    publishedAt: "2026-12-28T15:54:58+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 6,
-  },
-  {
-    id: "markets-face-two-new-threats-as-a-wild-y-b5cb25cf",
-    title: "Markets face two new threats as a wild year draws to a close",
-    titleJa: "Markets face two new threats as a wild year draws to a close",
-    summaryJa: "New export controls on chips and a U.S. strike against Cuba rattled investors on Monday.",
-    bodyOriginal: `New export controls on chips and a U.S. strike against Cuba rattled investors on Monday.`,
-    bodyJa: `New export controls on chips and a U.S. strike against Cuba rattled investors on Monday.`,
-    source: "MarketWatch",
-    sourceUrl: "https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff?mod=mw_rss_topstories",
-    publishedAt: "2026-12-28T15:39:00+00:00",
-    category: "貿易",
-    imageUrl: "https://images.mktw.net/im-49702016",
-    readTime: 2,
   },
 ];
 
