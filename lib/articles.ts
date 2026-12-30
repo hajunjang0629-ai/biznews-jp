@@ -15,6 +15,438 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: "asian-bank-cyberattacks-led-to-20-millio-ad17b4af",
+    title: "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+    titleJa: "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+    summaryJa: "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
+    bodyOriginal: `Four cyber incidents at banks in Singapore, India, Taiwan and Indonesia led to about $20 million in unauthorized transfers from customer accounts in 2026. The total includes institutional accounts and reflects the amounts transferred before recoveries or reimbursements.
+In the latest case, Malaysia's Maybank said Sunday it would reimburse customers in Singapore after a cybersecurity incident involving its web banking platform led to S$227,000 ($175,000) in unauthorized transfers from 138 customer accounts.
+Maybank's disclosure did not say whether AI played a role in its incident.
+For consumers, the fallout could mean tighter transfer limits and more banking services suspended at short notice in 2027, Chia Hock Lai, chairman of Singapore's Responsible Fintech Institute, told CNBC by email.
+In the largest of the four cases, Indian police said attackers siphoned about $10 million from Bank of Maharashtra customer accounts in mid-December, The Indian Express reported. Most of the money came from accounts linked to India's cricket board and a Maharashtra government road program.
+In July, Indonesian police said that a February attack on Bank Jambi led to about $8.6 million in transfers from the accounts of more than 6,600 customers. Taiwan's Bank SinoPac said it reimbursed 418 customers after hackers transferred about $1.27 million in November.
+The attacks were not limited to Asia. In Nigeria, Access Bank said in an August court filing that about $1 million was transferred without authorization from four customer accounts through its business banking app, according to local outlet TheCable.
+A cyberattack diverted funds from France's Crédit Mutuel Arkéa, Reuters reported, citing French business daily Les Echos. In Brazil, hackers moved funds out of an internal account at Caixa Econômica Federal, according to Brazilian news outlet UOL.
+Meanwhile, The Wall Street Journal reported that several major banks in the U.S. believe China and other state actors are likely behind a significant share of recent artificial intelligence-assisted cyberattacks targeting banks.
+Swiss private bank Syz Group outlined a 2027 scenario in which an AI-powered cyberattack takes a major central bank's payments system offline for a full business day, forcing it to inject emergency liquidity. Syz assigned the scenario a medium probability.
+Risks beyond banking
+At least six incidents in four days since Saturday were reported in Singapore, according to local news outlet Business Times.
+Lottery operator Singapore Pools said an intrusion exposed personal data on about 494,000 people and that it found no evidence of unauthorized betting or financial transactions. Action for AIDS Singapore said it received a ransom email threatening to release data the sender claimed to have taken from its HIV testing registration system.
+Singapore's Minister for Digital Development and Information Josephine Teo said on Dec. 11 that the average monthly number of cyber incidents reported to the Cyber Security Agency since September was three times the January-through-August average.
+CrowdStrike told Axios it observed about 600 AI-assisted intrusions in October and November. Cloud security firm Wiz said requests for its incident response team tripled. According to Reuters, some firms were turning away companies seeking help after breaches.
+In the U.S., Principal Financial Group CEO Deanna Strable told CNBC on Dec. 16 that there were signs AI played a role in the cyberattack behind a roughly 12-day outage at the 401(k) provider.
+Preventive measures
+Standard Chartered temporarily suspended internet and mobile banking in several markets earlier this month while it added security measures. Maybank Singapore suspended web banking and lowered some transfer limits after detecting unusual activity.
+Chia said banks could make greater use of anti-scam safeguards already in place. DBS, for example, requires customers to wait 12 hours before sending funds to a newly added payee or using a higher daily transfer limit. The bank says the delay gives customers time to spot and report unauthorized changes.
+"I expect banks to rely on these more, so banking will get a bit slower," Chia said.
+DBS is also looking to AI to patch security flaws faster. At the bank's November earnings briefing, CEO Tan Su Shan said banks "must fight AI with AI."
+Lior Div, CEO of AI security startup 7AI, separately told CNBC that AI has mainly increased the frequency of attacks. Many intrusions still start with familiar tactics, such as phishing, or weaknesses such as poor passwords, he said.
+Some other experts see 2027 offering little relief from the sheer frequency of cyberattacks, with one stating that the security situation will get worse before it gets better.`,
+    bodyJa: `Four cyber incidents at banks in Singapore, India, Taiwan and Indonesia led to about $20 million in unauthorized transfers from customer accounts in 2026. The total includes institutional accounts and reflects the amounts transferred before recoveries or reimbursements.
+In the latest case, Malaysia's Maybank said Sunday it would reimburse customers in Singapore after a cybersecurity incident involving its web banking platform led to S$227,000 ($175,000) in unauthorized transfers from 138 customer accounts.
+Maybank's disclosure did not say whether AI played a role in its incident.
+For consumers, the fallout could mean tighter transfer limits and more banking services suspended at short notice in 2027, Chia Hock Lai, chairman of Singapore's Responsible Fintech Institute, told CNBC by email.
+In the largest of the four cases, Indian police said attackers siphoned about $10 million from Bank of Maharashtra customer accounts in mid-December, The Indian Express reported. Most of the money came from accounts linked to India's cricket board and a Maharashtra government road program.
+In July, Indonesian police said that a February attack on Bank Jambi led to about $8.6 million in transfers from the accounts of more than 6,600 customers. Taiwan's Bank SinoPac said it reimbursed 418 customers after hackers transferred about $1.27 million in November.
+The attacks were not limited to Asia. In Nigeria, Access Bank said in an August court filing that about $1 million was transferred without authorization from four customer accounts through its business banking app, according to local outlet TheCable.
+A cyberattack diverted funds from France's Crédit Mutuel Arkéa, Reuters reported, citing French business daily Les Echos. In Brazil, hackers moved funds out of an internal account at Caixa Econômica Federal, according to Brazilian news outlet UOL.
+Meanwhile, The Wall Street Journal reported that several major banks in the U.S. believe China and other state actors are likely behind a significant share of recent artificial intelligence-assisted cyberattacks targeting banks.
+Swiss private bank Syz Group outlined a 2027 scenario in which an AI-powered cyberattack takes a major central bank's payments system offline for a full business day, forcing it to inject emergency liquidity. Syz assigned the scenario a medium probability.
+Risks beyond banking
+At least six incidents in four days since Saturday were reported in Singapore, according to local news outlet Business Times.
+Lottery operator Singapore Pools said an intrusion exposed personal data on about 494,000 people and that it found no evidence of unauthorized betting or financial transactions. Action for AIDS Singapore said it received a ransom email threatening to release data the sender claimed to have taken from its HIV testing registration system.
+Singapore's Minister for Digital Development and Information Josephine Teo said on Dec. 11 that the average monthly number of cyber incidents reported to the Cyber Security Agency since September was three times the January-through-August average.
+CrowdStrike told Axios it observed about 600 AI-assisted intrusions in October and November. Cloud security firm Wiz said requests for its incident response team tripled. According to Reuters, some firms were turning away companies seeking help after breaches.
+In the U.S., Principal Financial Group CEO Deanna Strable told CNBC on Dec. 16 that there were signs AI played a role in the cyberattack behind a roughly 12-day outage at the 401(k) provider.
+Preventive measures
+Standard Chartered temporarily suspended internet and mobile banking in several markets earlier this month while it added security measures. Maybank Singapore suspended web banking and lowered some transfer limits after detecting unusual activity.
+Chia said banks could make greater use of anti-scam safeguards already in place. DBS, for example, requires customers to wait 12 hours before sending funds to a newly added payee or using a higher daily transfer limit. The bank says the delay gives customers time to spot and report unauthorized changes.
+"I expect banks to rely on these more, so banking will get a bit slower," Chia said.
+DBS is also looking to AI to patch security flaws faster. At the bank's November earnings briefing, CEO Tan Su Shan said banks "must fight AI with AI."
+Lior Div, CEO of AI security startup 7AI, separately told CNBC that AI has mainly increased the frequency of attacks. Many intrusions still start with familiar tactics, such as phishing, or weaknesses such as poor passwords, he said.
+Some other experts see 2027 offering little relief from the sheer frequency of cyberattacks, with one stating that the security situation will get worse before it gets better.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+    publishedAt: "2026-12-30T05:42:45+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "china-s-stock-market-is-headed-for-its-w-ade7f4d8",
+    title: "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+    titleJa: "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+    summaryJa: "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+    bodyOriginal: `China's stock market is on course to clock its worst annual performance since pandemic-hit 2022, missing out on much of the technology-driven rally that has lifted other markets, despite Beijing emerging as a key challenger to the U.S. in the field of artificial intelligence.
+The divergence underscores a growing disconnect between China's industrial prowess and its ability to translate that into shareholder returns, as a protracted property slump, weak domestic demand and geopolitical headwinds weigh on corporate profitability.
+The MSCI China Index has shed 22.2% so far this year, putting it on track for its steepest annual decline since 2022, when it tumbled 23.6%, according to LSEG data.
+Mainland's China's CSI 300 has declined 15.51% so far in 2026, also putting it on course for its worst showing since 2022. In contrast, South Korea's Kospi and Taiwan's Taiex have gained over 24% and nearly 34%, respectively, on the back of tech-led gains.
+While South Korean memory chipmakers and Taiwanese semiconductor manufacturers have reaped substantial profits from the global AI infrastructure spending boom, China's technological advances have yet to deliver similarly broad-based earnings gains.
+That's reflected in the performance of its tech stocks. The Hang Seng Tech Index, which is dominated by mainland China tech names, is down 36% on year.
+"From a top-down perspective, the AI story in China is strong and still appears to be in its early innings. From a bottom-up perspective, however, we believe the opportunity set is narrow," Vivian Lin Thurston, portfolio manager at William Blair, said in the firm's recently published 2027 outlook.
+While China's AI industry has strong long-term growth prospects, those advances have not necessarily translated into attractive investment opportunities at the individual company level.
+Heavy capital expenditure and intense competition have squeezed margins, making it increasingly difficult to find Chinese companies delivering accelerating earnings growth, Thurston added. U.S. sanctions and export controls have further narrowed the pool of investable AI companies.
+A two-speed economy
+China's stock market woes also reflect a deepening imbalance in the world's second-largest economy that's increasingly being propped up by exports.
+While Beijing's push into advanced manufacturing has helped Chinese companies establish globally competitive positions in industries ranging from electric vehicles to robotics, the domestic economy remains mired in weakness.
+China's property downturn is now in its sixth year, with new home starts plunging 25% year on year in the first 10 months of 2026 and new home sales falling about 14%, according to investment management firm William Blair.
+The prolonged housing slump has eroded household wealth and consumer confidence, weighing on spending and the earnings prospects of domestically oriented businesses.
+"Exports alone aren't enough to lift the home market," Thurston said.
+The equity sell-off is also becoming a problem for Beijing's technological ambitions, threatening to undermine the financing capabilities of the very companies it is seeking to nurture, Homin Lee, senior macro strategist at Lombard Odier, told CNBC's "Squawk Box Asia."
+Can Chinese stocks turn the corner in 2027?
+Depressed valuations, light investor positioning and the prospect of additional policy support could prop up Chinese equities next year, though a pickup in domestic consumption will be key to boosting stocks.
+"The latest combination of policy measures from Beijing, in our view, are not enough to generate a sustained rally," Lee told CNBC, though he added that authorities' willingness to intervene was an encouraging sign.
+Lee expects Beijing could roll out further measures supporting both the broader economy and its technology ecosystem, potentially driving a recovery in onshore and offshore equities in the first half of 2027.
+The next phase of China's AI development could also unlock new sources of earnings growth as the focus shifts from building infrastructure to commercial applications.
+"China's deep manufacturing ecosystem provides a distinctive environment for AI deployment," said Elton Cheung, head of Greater China equities at global asset management firm Invesco.
+Applications spanning industrial automation, robotics and logistics could help businesses realize productivity gains, with market estimates cited by Invesco putting China's AI-related addressable market at $3 trillion to $4 trillion by 2030.
+U.S. technology restrictions, while presenting near-term challenges, could also accelerate domestic semiconductor adoption, benefiting Chinese chip suppliers as local technology companies are increasingly compelled to source components at home.
+Invesco also sees opportunities in Chinese manufacturers expanding overseas and embedding themselves more deeply into global supply chains.
+But whether those structural tailwinds can reverse the broader market's fortunes remains uncertain, particularly without a meaningful recovery in domestic consumption.
+"Economic and industrial progress has not consistently translated into attractive shareholder returns," said Todd McClone, portfolio manager at William Blair.`,
+    bodyJa: `China's stock market is on course to clock its worst annual performance since pandemic-hit 2022, missing out on much of the technology-driven rally that has lifted other markets, despite Beijing emerging as a key challenger to the U.S. in the field of artificial intelligence.
+The divergence underscores a growing disconnect between China's industrial prowess and its ability to translate that into shareholder returns, as a protracted property slump, weak domestic demand and geopolitical headwinds weigh on corporate profitability.
+The MSCI China Index has shed 22.2% so far this year, putting it on track for its steepest annual decline since 2022, when it tumbled 23.6%, according to LSEG data.
+Mainland's China's CSI 300 has declined 15.51% so far in 2026, also putting it on course for its worst showing since 2022. In contrast, South Korea's Kospi and Taiwan's Taiex have gained over 24% and nearly 34%, respectively, on the back of tech-led gains.
+While South Korean memory chipmakers and Taiwanese semiconductor manufacturers have reaped substantial profits from the global AI infrastructure spending boom, China's technological advances have yet to deliver similarly broad-based earnings gains.
+That's reflected in the performance of its tech stocks. The Hang Seng Tech Index, which is dominated by mainland China tech names, is down 36% on year.
+"From a top-down perspective, the AI story in China is strong and still appears to be in its early innings. From a bottom-up perspective, however, we believe the opportunity set is narrow," Vivian Lin Thurston, portfolio manager at William Blair, said in the firm's recently published 2027 outlook.
+While China's AI industry has strong long-term growth prospects, those advances have not necessarily translated into attractive investment opportunities at the individual company level.
+Heavy capital expenditure and intense competition have squeezed margins, making it increasingly difficult to find Chinese companies delivering accelerating earnings growth, Thurston added. U.S. sanctions and export controls have further narrowed the pool of investable AI companies.
+A two-speed economy
+China's stock market woes also reflect a deepening imbalance in the world's second-largest economy that's increasingly being propped up by exports.
+While Beijing's push into advanced manufacturing has helped Chinese companies establish globally competitive positions in industries ranging from electric vehicles to robotics, the domestic economy remains mired in weakness.
+China's property downturn is now in its sixth year, with new home starts plunging 25% year on year in the first 10 months of 2026 and new home sales falling about 14%, according to investment management firm William Blair.
+The prolonged housing slump has eroded household wealth and consumer confidence, weighing on spending and the earnings prospects of domestically oriented businesses.
+"Exports alone aren't enough to lift the home market," Thurston said.
+The equity sell-off is also becoming a problem for Beijing's technological ambitions, threatening to undermine the financing capabilities of the very companies it is seeking to nurture, Homin Lee, senior macro strategist at Lombard Odier, told CNBC's "Squawk Box Asia."
+Can Chinese stocks turn the corner in 2027?
+Depressed valuations, light investor positioning and the prospect of additional policy support could prop up Chinese equities next year, though a pickup in domestic consumption will be key to boosting stocks.
+"The latest combination of policy measures from Beijing, in our view, are not enough to generate a sustained rally," Lee told CNBC, though he added that authorities' willingness to intervene was an encouraging sign.
+Lee expects Beijing could roll out further measures supporting both the broader economy and its technology ecosystem, potentially driving a recovery in onshore and offshore equities in the first half of 2027.
+The next phase of China's AI development could also unlock new sources of earnings growth as the focus shifts from building infrastructure to commercial applications.
+"China's deep manufacturing ecosystem provides a distinctive environment for AI deployment," said Elton Cheung, head of Greater China equities at global asset management firm Invesco.
+Applications spanning industrial automation, robotics and logistics could help businesses realize productivity gains, with market estimates cited by Invesco putting China's AI-related addressable market at $3 trillion to $4 trillion by 2030.
+U.S. technology restrictions, while presenting near-term challenges, could also accelerate domestic semiconductor adoption, benefiting Chinese chip suppliers as local technology companies are increasingly compelled to source components at home.
+Invesco also sees opportunities in Chinese manufacturers expanding overseas and embedding themselves more deeply into global supply chains.
+But whether those structural tailwinds can reverse the broader market's fortunes remains uncertain, particularly without a meaningful recovery in domestic consumption.
+"Economic and industrial progress has not consistently translated into attractive shareholder returns," said Todd McClone, portfolio manager at William Blair.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+    publishedAt: "2026-12-30T04:51:27+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "claude-desktop-privacy-backlash-tests-an-33d8f2b4",
+    title: "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+    titleJa: "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+    summaryJa: "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+    bodyOriginal: `Kyle Mack was halfway through writing a LinkedIn post defending Anthropic's right to restrict how customers use Claude when he read that the desktop app had been collecting data from some users' computers.
+Mack, the founder and chief scientist of CultureAgent, said he had used Claude daily for more than a year. Now, he wrote, he was "seriously thinking about switching out my main provider."
+Anthropic said it had ended the previously undisclosed fraud-prevention test. The test ran from Dec. 15 to 27 on fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop.
+The company said it was trying to identify people who created fake accounts in bulk and resold access to Claude. The test gathered details such as whether a device's disk was encrypted or whether it used a VPN.
+Anthropic said it did not read chats, documents or anything users typed, though it acknowledged the code could have accessed more data than the company collected.
+The backlash puts pressure on a company that has made safety part of its pitch to businesses and governments. Some users said they canceled their subscriptions, Axios reported.
+"Trust. Earned in drips. Lost in buckets," CrowdStrike CEO George Kurtz wrote on X.
+Marcel Salathé, co-director of Swiss university EPFL's AI Center, wrote on LinkedIn that he had stopped using Anthropic's products in his personal life and was reconsidering their professional use.
+Meanwhile, Thibault Sottiaux, a product lead at rival OpenAI, took a jab at Anthropic on X, joking that his company had "thought about shipping some spyware."
+A second tracking test
+In July, Anthropic removed code from Claude Code after a security researcher found it was quietly monitoring users in China, Ars Technica reported. An Anthropic engineer said the test was meant to identify unauthorized resellers and prevent users from using Claude to train competing models.
+Five months later, outside developers uncovered the Claude Desktop test. Anthropic said it was deleting the data collected in the test except where legally required to keep it. The company also disclosed that it had ended a similar test on its iOS and Android apps and would remove the code in a future update.
+Anthropic's notice did not say whether it had notified users in advance, whether they could opt out while continuing to use the app, or whether it had changed its review process after July.
+James Benton, CEO of enterprise AI governance platform ExecLayer, said his company's account was unaffected. Benton, who described himself as a member of Anthropic's Startup and Partner Network, questioned why the code could access more information than the test required.
+"Telling me afterward what you didn't collect doesn't address why you had the capability to collect it in the first place," he wrote on LinkedIn.
+Cybersecurity consultant Aleksandar Shopski told CNBC that Anthropic had a legitimate reason to go after account resellers. He questioned why it ran a broad device check when it could have focused on accounts it already suspected of abuse.
+He also wrote that the episode could make users question what other desktop AI apps collect in the background.
+"The party making the claim should be able to demonstrate it, not ask users to take it on faith," said Shopski, who suggested an independent audit to verify what the test collected.
+Safety first?
+Anthropic's Cowork feature can already work directly with files in folders users choose to share. The desktop test raised a question about that relationship: Can users verify what Claude accesses and what the company collects?
+"While incidents involving user consent and transparency may not fundamentally change public perception overnight, they contribute to an erosion of trust that becomes increasingly difficult to reverse," Otto Jacobsson, CEO of public relations consultancy YAP Global, told CNBC.
+That trust matters to Anthropic's business, Jacobsson said. Its reputation for safety can help it win customers in industry and government, giving the company a stake in how it responds.
+Robert Salesas, co-founder and chief technology officer of Vela Intelligence, wrote on LinkedIn that the episode had damaged "the position of trust you hold when people let you into their machines and hand you their data."
+Anthropic said it would be more transparent about future tests. Jacobsson said that promise would matter the next time the company asked users to grant Claude more access.
+"Trust cannot simply be established through safety commitments or public statements," he said. "It needs to be demonstrated through consistent behavior, transparency and accountability, particularly when things go wrong."
+In October, Microsoft CEO Satya Nadella called for safeguards independent of the AI model, including an "emergency brake" that would let an authorized person pause or shut down a model mid-task.
+Tianyi Jiang, CEO of AI trust company AvePoint, said the Claude Desktop test exposed a "credibility gap" for a company that has made safety a selling point. As businesses give AI tools access to more files and apps, he said, they need to be able to limit that access and independently verify what the tools did with it.
+"You shouldn't have to hope an AI lab won't over-collect data or ship overbroad code," Jiang said.
+AI remarks draw scrutiny
+While the Claude Desktop test was underway, Anthropic co-founder Jack Clark told Sky News that AI progress in 2027 would feel like "10 times this year." His advice was to "get some sleep over Christmas."
+Anthropic faced separate criticism after engineer Michael Graczyk wrote in a now-deleted Dec. 23 post on X that he believed "Claude should be allowed to kill in some circumstances." Graczyk made the remark during a discussion about the company's guidelines for Claude. His profile said he spoke for himself.
+"I don't think it's ok and I'm glad Michael deleted that tweet," Edwin Arbus, Anthropic's interim communications head, wrote on X.
+At Meta, remarks by AI chief Alexandr Wang drew scrutiny after The New York Times obtained a recording of a private event for startup founders. Wang told the group that AI would be better than people at making money and building businesses. "We're such retards. Humans are so stupid," he said.
+Wang later apologized for his language on X and said the excerpts had been taken out of context. He said he had been asked to explore provocative scenarios about AI's future.`,
+    bodyJa: `Kyle Mack was halfway through writing a LinkedIn post defending Anthropic's right to restrict how customers use Claude when he read that the desktop app had been collecting data from some users' computers.
+Mack, the founder and chief scientist of CultureAgent, said he had used Claude daily for more than a year. Now, he wrote, he was "seriously thinking about switching out my main provider."
+Anthropic said it had ended the previously undisclosed fraud-prevention test. The test ran from Dec. 15 to 27 on fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop.
+The company said it was trying to identify people who created fake accounts in bulk and resold access to Claude. The test gathered details such as whether a device's disk was encrypted or whether it used a VPN.
+Anthropic said it did not read chats, documents or anything users typed, though it acknowledged the code could have accessed more data than the company collected.
+The backlash puts pressure on a company that has made safety part of its pitch to businesses and governments. Some users said they canceled their subscriptions, Axios reported.
+"Trust. Earned in drips. Lost in buckets," CrowdStrike CEO George Kurtz wrote on X.
+Marcel Salathé, co-director of Swiss university EPFL's AI Center, wrote on LinkedIn that he had stopped using Anthropic's products in his personal life and was reconsidering their professional use.
+Meanwhile, Thibault Sottiaux, a product lead at rival OpenAI, took a jab at Anthropic on X, joking that his company had "thought about shipping some spyware."
+A second tracking test
+In July, Anthropic removed code from Claude Code after a security researcher found it was quietly monitoring users in China, Ars Technica reported. An Anthropic engineer said the test was meant to identify unauthorized resellers and prevent users from using Claude to train competing models.
+Five months later, outside developers uncovered the Claude Desktop test. Anthropic said it was deleting the data collected in the test except where legally required to keep it. The company also disclosed that it had ended a similar test on its iOS and Android apps and would remove the code in a future update.
+Anthropic's notice did not say whether it had notified users in advance, whether they could opt out while continuing to use the app, or whether it had changed its review process after July.
+James Benton, CEO of enterprise AI governance platform ExecLayer, said his company's account was unaffected. Benton, who described himself as a member of Anthropic's Startup and Partner Network, questioned why the code could access more information than the test required.
+"Telling me afterward what you didn't collect doesn't address why you had the capability to collect it in the first place," he wrote on LinkedIn.
+Cybersecurity consultant Aleksandar Shopski told CNBC that Anthropic had a legitimate reason to go after account resellers. He questioned why it ran a broad device check when it could have focused on accounts it already suspected of abuse.
+He also wrote that the episode could make users question what other desktop AI apps collect in the background.
+"The party making the claim should be able to demonstrate it, not ask users to take it on faith," said Shopski, who suggested an independent audit to verify what the test collected.
+Safety first?
+Anthropic's Cowork feature can already work directly with files in folders users choose to share. The desktop test raised a question about that relationship: Can users verify what Claude accesses and what the company collects?
+"While incidents involving user consent and transparency may not fundamentally change public perception overnight, they contribute to an erosion of trust that becomes increasingly difficult to reverse," Otto Jacobsson, CEO of public relations consultancy YAP Global, told CNBC.
+That trust matters to Anthropic's business, Jacobsson said. Its reputation for safety can help it win customers in industry and government, giving the company a stake in how it responds.
+Robert Salesas, co-founder and chief technology officer of Vela Intelligence, wrote on LinkedIn that the episode had damaged "the position of trust you hold when people let you into their machines and hand you their data."
+Anthropic said it would be more transparent about future tests. Jacobsson said that promise would matter the next time the company asked users to grant Claude more access.
+"Trust cannot simply be established through safety commitments or public statements," he said. "It needs to be demonstrated through consistent behavior, transparency and accountability, particularly when things go wrong."
+In October, Microsoft CEO Satya Nadella called for safeguards independent of the AI model, including an "emergency brake" that would let an authorized person pause or shut down a model mid-task.
+Tianyi Jiang, CEO of AI trust company AvePoint, said the Claude Desktop test exposed a "credibility gap" for a company that has made safety a selling point. As businesses give AI tools access to more files and apps, he said, they need to be able to limit that access and independently verify what the tools did with it.
+"You shouldn't have to hope an AI lab won't over-collect data or ship overbroad code," Jiang said.
+AI remarks draw scrutiny
+While the Claude Desktop test was underway, Anthropic co-founder Jack Clark told Sky News that AI progress in 2027 would feel like "10 times this year." His advice was to "get some sleep over Christmas."
+Anthropic faced separate criticism after engineer Michael Graczyk wrote in a now-deleted Dec. 23 post on X that he believed "Claude should be allowed to kill in some circumstances." Graczyk made the remark during a discussion about the company's guidelines for Claude. His profile said he spoke for himself.
+"I don't think it's ok and I'm glad Michael deleted that tweet," Edwin Arbus, Anthropic's interim communications head, wrote on X.
+At Meta, remarks by AI chief Alexandr Wang drew scrutiny after The New York Times obtained a recording of a private event for startup founders. Wang told the group that AI would be better than people at making money and building businesses. "We're such retards. Humans are so stupid," he said.
+Wang later apologized for his language on X and said the excerpts had been taken out of context. He said he had been asked to explore provocative scenarios about AI's future.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+    publishedAt: "2026-12-30T04:37:33+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "trump-says-patience-with-cuban-dictators-3da50f88",
+    title: "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+    titleJa: "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+    summaryJa: "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
+    bodyOriginal: `U.S. President Donald Trump on Tuesday said that Washington's patience with "Cuban dictatorship is not unlimited," a day after conducting strikes against the Latin American country.
+Trump made the comments at the Shield of the Americas event at his Mar-a-Lago resort. The Shield of the Americas is a U.S.-coalition launched in March 2026 to coordinate against cartels, transnational criminal organizations, and foreign influence in the Western Hemisphere.
+At the event, Trump said that Secretary of State Marco Rubio had been holding "very good talks," and speaking with Cuba "on a daily basis, an hourly basis."
+"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen. We're going to get it. We're going to have a free Cuba. Secretary Rubio has been dispatched to deliver our terms." He did not elaborate on what those terms were.
+Cuba's permanent representative to the U.N., Ernesto Soberón Guzmán, told the Associated Press earlier in the day that there had been no talks with U.S. officials before or after the attack.
+The U.S. had launched strikes on Cuba on Monday, alleging that the country was building and stockpiling drones that posed a security threat to the U.S, with Trump saying that one of his asks for Cuba was for the country to "do as we say."
+"The United States will never seek permission to defend itself, and we will never apologize for using force to defend American citizens, and we'll use whatever means necessary to advance our new and strengthened Monroe Doctrine and ensure a hemisphere that's free from foreign enemies and adversaries," the U.S. president said Tuesday.
+President James Monroe outlined the Monroe Doctrine in 1823, warning European powers against further colonization in the Americas and intervention in newly independent nations. Trump has dubbed his version the "Donroe Doctrine," which seeks to assert U.S. primacy in the Western Hemisphere and counter the influence of rivals such as China and Russia.
+Describing the Cuban government as a "corrupt communist regime," Trump claimed that the operation was "widely backed by Americans."
+"President Kennedy had an unsuccessful event, but we had a very successful event, and we will continue on," he said, referring to the failed U.S. backed Bay of Pigs invasion in 1961.
+The attack by the U.S. has been widely condemned by the international community, with United Nations Secretary General António Guterres saying Tuesday that the strike was a "violation of international law."
+He said that while the U.S. and Cuba share a long and complex history that has deep divisions and festering grievances, they cannot be resolved through military action.
+Countries including Russia and China, as well as Mexico and France have also condemned the attack on Cuba.`,
+    bodyJa: `U.S. President Donald Trump on Tuesday said that Washington's patience with "Cuban dictatorship is not unlimited," a day after conducting strikes against the Latin American country.
+Trump made the comments at the Shield of the Americas event at his Mar-a-Lago resort. The Shield of the Americas is a U.S.-coalition launched in March 2026 to coordinate against cartels, transnational criminal organizations, and foreign influence in the Western Hemisphere.
+At the event, Trump said that Secretary of State Marco Rubio had been holding "very good talks," and speaking with Cuba "on a daily basis, an hourly basis."
+"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen. We're going to get it. We're going to have a free Cuba. Secretary Rubio has been dispatched to deliver our terms." He did not elaborate on what those terms were.
+Cuba's permanent representative to the U.N., Ernesto Soberón Guzmán, told the Associated Press earlier in the day that there had been no talks with U.S. officials before or after the attack.
+The U.S. had launched strikes on Cuba on Monday, alleging that the country was building and stockpiling drones that posed a security threat to the U.S, with Trump saying that one of his asks for Cuba was for the country to "do as we say."
+"The United States will never seek permission to defend itself, and we will never apologize for using force to defend American citizens, and we'll use whatever means necessary to advance our new and strengthened Monroe Doctrine and ensure a hemisphere that's free from foreign enemies and adversaries," the U.S. president said Tuesday.
+President James Monroe outlined the Monroe Doctrine in 1823, warning European powers against further colonization in the Americas and intervention in newly independent nations. Trump has dubbed his version the "Donroe Doctrine," which seeks to assert U.S. primacy in the Western Hemisphere and counter the influence of rivals such as China and Russia.
+Describing the Cuban government as a "corrupt communist regime," Trump claimed that the operation was "widely backed by Americans."
+"President Kennedy had an unsuccessful event, but we had a very successful event, and we will continue on," he said, referring to the failed U.S. backed Bay of Pigs invasion in 1961.
+The attack by the U.S. has been widely condemned by the international community, with United Nations Secretary General António Guterres saying Tuesday that the strike was a "violation of international law."
+He said that while the U.S. and Cuba share a long and complex history that has deep divisions and festering grievances, they cannot be resolved through military action.
+Countries including Russia and China, as well as Mexico and France have also condemned the attack on Cuba.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+    publishedAt: "2026-12-30T04:09:25+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 7,
+  },
+  {
+    id: "google-says-cutting-edge-ai-code-stolen-8c9e3d37",
+    title: "Google says cutting-edge AI code stolen in Christmas hack",
+    titleJa: "Google says cutting-edge AI code stolen in Christmas hack",
+    summaryJa: "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+    bodyOriginal: `Google says cutting-edge AI code stolen in Christmas hack
+- Published
+Google said on Tuesday that hackers have stolen copies of the code behind two of its cutting-edge artificial intelligence (AI) models after a cyber-security breach over Christmas.
+The tech giant says a hacker broke into a testing platform to obtain the codes of one of its latest AI systems called Gemini 4 Hydrogen and its most advanced model Gemini 4 Carbon.
+Google says it is working with the Federal Bureau of Investigation (FBI) to "investigate the incident and identify the attacker". The FBI declined to comment.
+The latest breach adds to a recent wave of cyber-attacks around the world that have been linked to the rise of sophisticated new AI systems that can carry out huge hacking campaigns.
+The firm experienced a "cyber intrusion" on 24 and 25 December into a digital testing environment hosting its Gemini models, Google's Vice President of Security Engineering Heather Adkins and Google Cloud's information security chief Chris Betz said in a blog post.
+The attacker exploited a vulnerability involving an employee's credential - such as a password - to obtain copies of Gemini 4 Hydrogen and Carbon code, according to the post.
+The two models were released in November, though the codes were kept secret by Google, which is part of technology group Alphabet.
+They specialise in carrying out autonomous tasks on behalf of users, with Carbon the more advanced of the two.
+The incident is believed to be the first publicly disclosed attack where code has been stolen from a major AI company, Paul Spain, chief executive of Gorilla Cyber Security, told the BBC.
+Spain added that tech companies are frequently targeted by attackers that aim to steal their code and other intellectual property that can potentially boost the performance of competing AI models.
+We have never seen this many cyber-attacks. This is why they're happening
+- Published18 December
+Cyber attacks are a question of 'when, not if', expert warns
+- Published8 hours ago
+Google's security teams managed to block the attacker's access to the testing environment and there are no signs of tampering with any model or unauthorised access to customer data, Adkins and Betz said.
+It was part of a "number of attempts" to access and steal code of AI models from Google and other AI firms, they added.
+"Our products and operations continue to operate normally. We are working with law enforcement to investigate the incident and identify the attacker," they added.
+The Google executives also said there had been a number of attempts to "distill" its AI models, referring to the process of extracting data from a more advanced AI model to train a less sophisticated one.
+US tech companies and authorities have repeatedly accused Chinese AI companies like DeepSeek and MoonShot of distilling American models to improve their own.
+The Chinese government has refuted those claims, saying the progress of the country's companies was "the result of its own dedication and effort as well as international cooperation".
+The latest incident is likely to raise concerns that even one of the world's largest technology companies is vulnerable to cyber-attacks.
+Authorities around the world have issued warnings over a rise in the number of cyber-attacks.
+Last month, the FBI warned that a Chinese open source AI system called Artex was being used by hackers - even by those with low expertise - to attack financial services, governments and other sectors.
+The bureau urged organisations, especially those with internet applications, to boost their cyber-security measures to reduce the likelihood of their networks being breached.
+As scrutiny of the AI industry intensifies, top executives US tech firms - including OpenAI, Google and Anthropic - have been summoned to testify before Congress in February.
+The hearing will be one of the first held by the new Congress after a slew of victories for the Democratic party in November's midterm elections.
+During their election campaigns many Democratic candidates pledged to push for stronger safeguards on AI development.
+The House Energy and Commerce Committee's incoming chairman, Frank Pallone, announced the hearing on Tuesday.
+"The American people want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guardrails," Pallone said in a statement.`,
+    bodyJa: `Google says cutting-edge AI code stolen in Christmas hack
+- Published
+Google said on Tuesday that hackers have stolen copies of the code behind two of its cutting-edge artificial intelligence (AI) models after a cyber-security breach over Christmas.
+The tech giant says a hacker broke into a testing platform to obtain the codes of one of its latest AI systems called Gemini 4 Hydrogen and its most advanced model Gemini 4 Carbon.
+Google says it is working with the Federal Bureau of Investigation (FBI) to "investigate the incident and identify the attacker". The FBI declined to comment.
+The latest breach adds to a recent wave of cyber-attacks around the world that have been linked to the rise of sophisticated new AI systems that can carry out huge hacking campaigns.
+The firm experienced a "cyber intrusion" on 24 and 25 December into a digital testing environment hosting its Gemini models, Google's Vice President of Security Engineering Heather Adkins and Google Cloud's information security chief Chris Betz said in a blog post.
+The attacker exploited a vulnerability involving an employee's credential - such as a password - to obtain copies of Gemini 4 Hydrogen and Carbon code, according to the post.
+The two models were released in November, though the codes were kept secret by Google, which is part of technology group Alphabet.
+They specialise in carrying out autonomous tasks on behalf of users, with Carbon the more advanced of the two.
+The incident is believed to be the first publicly disclosed attack where code has been stolen from a major AI company, Paul Spain, chief executive of Gorilla Cyber Security, told the BBC.
+Spain added that tech companies are frequently targeted by attackers that aim to steal their code and other intellectual property that can potentially boost the performance of competing AI models.
+We have never seen this many cyber-attacks. This is why they're happening
+- Published18 December
+Cyber attacks are a question of 'when, not if', expert warns
+- Published8 hours ago
+Google's security teams managed to block the attacker's access to the testing environment and there are no signs of tampering with any model or unauthorised access to customer data, Adkins and Betz said.
+It was part of a "number of attempts" to access and steal code of AI models from Google and other AI firms, they added.
+"Our products and operations continue to operate normally. We are working with law enforcement to investigate the incident and identify the attacker," they added.
+The Google executives also said there had been a number of attempts to "distill" its AI models, referring to the process of extracting data from a more advanced AI model to train a less sophisticated one.
+US tech companies and authorities have repeatedly accused Chinese AI companies like DeepSeek and MoonShot of distilling American models to improve their own.
+The Chinese government has refuted those claims, saying the progress of the country's companies was "the result of its own dedication and effort as well as international cooperation".
+The latest incident is likely to raise concerns that even one of the world's largest technology companies is vulnerable to cyber-attacks.
+Authorities around the world have issued warnings over a rise in the number of cyber-attacks.
+Last month, the FBI warned that a Chinese open source AI system called Artex was being used by hackers - even by those with low expertise - to attack financial services, governments and other sectors.
+The bureau urged organisations, especially those with internet applications, to boost their cyber-security measures to reduce the likelihood of their networks being breached.
+As scrutiny of the AI industry intensifies, top executives US tech firms - including OpenAI, Google and Anthropic - have been summoned to testify before Congress in February.
+The hearing will be one of the first held by the new Congress after a slew of victories for the Democratic party in November's midterm elections.
+During their election campaigns many Democratic candidates pledged to push for stronger safeguards on AI development.
+The House Energy and Commerce Committee's incoming chairman, Frank Pallone, announced the hearing on Tuesday.
+"The American people want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guardrails," Pallone said in a statement.`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-30T03:43:45+00:00",
+    category: "エネルギー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
+    readTime: 10,
+  },
+  {
+    id: "my-late-brother-left-70-of-his-estate-to-45b42eaa",
+    title: "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+    titleJa: "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+    summaryJa: "“Both of my brothers have struggled with mental illness throughout their lives.”",
+    bodyOriginal: `“Both of my brothers have struggled with mental illness throughout their lives.”`,
+    bodyJa: `“Both of my brothers have struggled with mental illness throughout their lives.”`,
+    source: "MarketWatch",
+    sourceUrl: "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+    publishedAt: "2026-12-30T01:45:00+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.mktw.net/im-25044000",
+    readTime: 2,
+  },
+  {
+    id: "india-s-biggest-corporate-feuds-that-wen-39a49340",
+    title: "India's biggest corporate feuds that went public in 2026",
+    titleJa: "India's biggest corporate feuds that went public in 2026",
+    summaryJa: "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+    bodyOriginal: `India's biggest corporate feuds that went public in 2026
+- Published
+India's biggest corporate houses have built their businesses and reputations over decades, often keeping their most difficult disagreements behind closed doors.
+But in 2026, some of those spilled into the open, exposing fault lines over power, ownership and control.
+Two of India's most respected conglomerates, the Tata Group and TVS Group, faced boardroom disputes at the very top this year, with every twist and turn dominating business headlines and setting off fevered speculation.
+At Tata, questions over leadership, control and governance exposed tensions between the group's holding company, Tata Sons, and its powerful owners, Tata Trusts.
+At TVS, a simmering dispute within a branch of the founding family spilled into a courtroom, raising questions about inheritance and control of family wealth.
+While the two battles are different in nature, both raised a larger question: how do business dynasties manage power when personal relationships and corporate interests collide?
+Amit Nandkeolyar, associate professor of organisational behaviour at the Indian Institute of Management Ahmedabad, says top-level conflicts are not necessarily bad. They can even improve decision-making if people are willing to listen to one another.
+"The problem happens when the conflict is relationship-oriented," he told the BBC.
+"If people can't sit together and talk to each other, next we know they are filing court cases," Nandkeolyar said.
+Much of the dispute at Tata Group - which owns brands such as Air India, Jaguar Land Rover and Tata Steel - has played out in public over the past few months.
+Tata Sons, the group's holding company, has reportedly told India's central bank, the Reserve Bank of India, that it is following its directive and preparing for an initial public offering (IPO).
+But Noel Tata, the head of Tata Trusts, the principal shareholder in Tata Sons, has opposed Tata Sons' decision to list and reappoint N Chandrasekaran as its chairman.
+Given his stance, he is likely to vote against the resolutions at its next annual general meeting, which has already been deferred once.
+The dispute also involves the Shapoorji Pallonji (SP) Group, which is the most significant minority shareholder owning an 18.4% stake in Tata Sons. SP Group has backed Tata Sons' decision and is keen to sell part of its stake to raise funds to reduce its own debt.
+SP Group was also a key stakeholder in one of the biggest controversies faced by the Tata Group. In 2016, Tata Sons abruptly ousted chairman Cyrus Mistry, heir to the SP Group, and brought back Ratan Tata as interim chairman. The ensuing legal battle ended in the Tatas' favour in 2021.
+But back then, Tata Sons and Tata Trusts stood united. Today, the fault lines are visible.
+Rifts within Tata Trusts also came to light after vice-chairmen Venu Srinivasan and Vijay Singh opposed chairman Noel Tata's stance on the listing and reappointment of Chandrasekaran, according to media reports.
+Industrialist Srinivasan, also the chairman emeritus of two-wheeler manufacturer TVS Motor Company and patriarch of one of the families that run the different branches of TVS Group, is facing another battle closer to home.
+His daughter, Lakshmi Venu, backed by her mother, Mallika Srinivasan, has gone to court in the southern state of Tamil Nadu, seeking a one-third share of what she claims are joint family assets.
+Lakshmi is the managing director of TVS Group's auto-component maker Sundaram Clayton Ltd and also the vice-chairwoman of tractor maker TAFE, part of her mother Mallika Srinivasan's family business group.
+According to legal news website Bar and Bench, at the hearing on 16 December, Venu and his son Sudarshan's side cited a partition document signed by the four family members in 2017 and a 10-year non-compete agreement signed by the mother and daughter in 2024.
+Lakshmi and Mallika maintain that those arrangements concerned the management of businesses, not the division of family wealth.
+In a statement issued on 25 November, Mallika said, "Lakshmi has a legitimate share of the family assets, not unequal to that of Sudarshan's."
+According to Lakshmi's lawyers, the current arrangement gives her brother a 95% beneficial interest in the family trust.
+On 18 December, the court said that Lakshmi must first prove that the disputed shares belong to the family collectively, rather than to individual family members, before claiming her share.
+Both battles have gripped Indian business watchers this year and raised the question of why succession, ownership and governance remain so difficult for even India's most established business houses.
+While Tata Sons is majority-owned by charitable trusts, its governance tensions echo those seen in family-controlled businesses, with the trusts chaired by Noel Tata, a member of the founding family, experts say.
+Family-controlled businesses across the world have struggled to balance legacy, ownership and management. For instance, in the US, the Murdoch family succession took years of legal and family battles to end with a settlement in September 2025 that secured Lachlan Murdoch as the sole controlling successor.
+JN Gupta, founder and managing director of corporate governance research and advisory firm Stakeholders Empowerment Services (SES), says that concentrated corporate ownership can deepen power struggles over management, control and succession.
+This is particularly relevant in India, where family businesses remain key drivers of wealth, jobs and economic growth.
+According to the 2026 Barclays Private Clients Hurun India report, the country's 300 most valuable family businesses are worth $1.46tn, up 27.5% since 2024. Combined, they would rank as the world's 18th-largest economy, ahead of the Netherlands and Saudi Arabia.
+And a conflict at the top, when the stakes are so high, can have an impact on other stakeholders such as employees, customers and partners.
+"Disputes can irreparably damage a reputation built over 100 years… just like a stone shatters a glass," Gupta says.
+Nandkeolyar says a good starting point is to put in place a "family constitution" for family-run businesses so that values, decision-making and succession are aligned.
+Companies should not delay succession planning, and the scope of economic ownership and management should be well defined.
+As India's biggest businesses prepare their next generation of leaders, how they navigate succession and control could determine the future of their corporate empires - and we may see that playing out in 2027.`,
+    bodyJa: `India's biggest corporate feuds that went public in 2026
+- Published
+India's biggest corporate houses have built their businesses and reputations over decades, often keeping their most difficult disagreements behind closed doors.
+But in 2026, some of those spilled into the open, exposing fault lines over power, ownership and control.
+Two of India's most respected conglomerates, the Tata Group and TVS Group, faced boardroom disputes at the very top this year, with every twist and turn dominating business headlines and setting off fevered speculation.
+At Tata, questions over leadership, control and governance exposed tensions between the group's holding company, Tata Sons, and its powerful owners, Tata Trusts.
+At TVS, a simmering dispute within a branch of the founding family spilled into a courtroom, raising questions about inheritance and control of family wealth.
+While the two battles are different in nature, both raised a larger question: how do business dynasties manage power when personal relationships and corporate interests collide?
+Amit Nandkeolyar, associate professor of organisational behaviour at the Indian Institute of Management Ahmedabad, says top-level conflicts are not necessarily bad. They can even improve decision-making if people are willing to listen to one another.
+"The problem happens when the conflict is relationship-oriented," he told the BBC.
+"If people can't sit together and talk to each other, next we know they are filing court cases," Nandkeolyar said.
+Much of the dispute at Tata Group - which owns brands such as Air India, Jaguar Land Rover and Tata Steel - has played out in public over the past few months.
+Tata Sons, the group's holding company, has reportedly told India's central bank, the Reserve Bank of India, that it is following its directive and preparing for an initial public offering (IPO).
+But Noel Tata, the head of Tata Trusts, the principal shareholder in Tata Sons, has opposed Tata Sons' decision to list and reappoint N Chandrasekaran as its chairman.
+Given his stance, he is likely to vote against the resolutions at its next annual general meeting, which has already been deferred once.
+The dispute also involves the Shapoorji Pallonji (SP) Group, which is the most significant minority shareholder owning an 18.4% stake in Tata Sons. SP Group has backed Tata Sons' decision and is keen to sell part of its stake to raise funds to reduce its own debt.
+SP Group was also a key stakeholder in one of the biggest controversies faced by the Tata Group. In 2016, Tata Sons abruptly ousted chairman Cyrus Mistry, heir to the SP Group, and brought back Ratan Tata as interim chairman. The ensuing legal battle ended in the Tatas' favour in 2021.
+But back then, Tata Sons and Tata Trusts stood united. Today, the fault lines are visible.
+Rifts within Tata Trusts also came to light after vice-chairmen Venu Srinivasan and Vijay Singh opposed chairman Noel Tata's stance on the listing and reappointment of Chandrasekaran, according to media reports.
+Industrialist Srinivasan, also the chairman emeritus of two-wheeler manufacturer TVS Motor Company and patriarch of one of the families that run the different branches of TVS Group, is facing another battle closer to home.
+His daughter, Lakshmi Venu, backed by her mother, Mallika Srinivasan, has gone to court in the southern state of Tamil Nadu, seeking a one-third share of what she claims are joint family assets.
+Lakshmi is the managing director of TVS Group's auto-component maker Sundaram Clayton Ltd and also the vice-chairwoman of tractor maker TAFE, part of her mother Mallika Srinivasan's family business group.
+According to legal news website Bar and Bench, at the hearing on 16 December, Venu and his son Sudarshan's side cited a partition document signed by the four family members in 2017 and a 10-year non-compete agreement signed by the mother and daughter in 2024.
+Lakshmi and Mallika maintain that those arrangements concerned the management of businesses, not the division of family wealth.
+In a statement issued on 25 November, Mallika said, "Lakshmi has a legitimate share of the family assets, not unequal to that of Sudarshan's."
+According to Lakshmi's lawyers, the current arrangement gives her brother a 95% beneficial interest in the family trust.
+On 18 December, the court said that Lakshmi must first prove that the disputed shares belong to the family collectively, rather than to individual family members, before claiming her share.
+Both battles have gripped Indian business watchers this year and raised the question of why succession, ownership and governance remain so difficult for even India's most established business houses.
+While Tata Sons is majority-owned by charitable trusts, its governance tensions echo those seen in family-controlled businesses, with the trusts chaired by Noel Tata, a member of the founding family, experts say.
+Family-controlled businesses across the world have struggled to balance legacy, ownership and management. For instance, in the US, the Murdoch family succession took years of legal and family battles to end with a settlement in September 2025 that secured Lachlan Murdoch as the sole controlling successor.
+JN Gupta, founder and managing director of corporate governance research and advisory firm Stakeholders Empowerment Services (SES), says that concentrated corporate ownership can deepen power struggles over management, control and succession.
+This is particularly relevant in India, where family businesses remain key drivers of wealth, jobs and economic growth.
+According to the 2026 Barclays Private Clients Hurun India report, the country's 300 most valuable family businesses are worth $1.46tn, up 27.5% since 2024. Combined, they would rank as the world's 18th-largest economy, ahead of the Netherlands and Saudi Arabia.
+And a conflict at the top, when the stakes are so high, can have an impact on other stakeholders such as employees, customers and partners.
+"Disputes can irreparably damage a reputation built over 100 years… just like a stone shatters a glass," Gupta says.
+Nandkeolyar says a good starting point is to put in place a "family constitution" for family-run businesses so that values, decision-making and succession are aligned.
+Companies should not delay succession planning, and the scope of economic ownership and management should be well defined.
+As India's biggest businesses prepare their next generation of leaders, how they navigate succession and control could determine the future of their corporate empires - and we may see that playing out in 2027.`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-30T01:40:10+00:00",
+    category: "金融政策",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5f8/live/7291bb40-03f9-11f2-ab2d-b3a3434c66a4.jpg",
+    readTime: 10,
+  },
+  {
+    id: "retirees-fear-their-401-k-s-will-run-dry-fae710a3",
+    title: "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+    titleJa: "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+    summaryJa: "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+    bodyOriginal: `“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”`,
+    bodyJa: `“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”`,
+    source: "MarketWatch",
+    sourceUrl: "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+    publishedAt: "2026-12-29T23:45:00+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.mktw.net/im-88436405",
+    readTime: 2,
+  },
+  {
     id: "ai-s-top-ceos-to-face-off-with-new-democ-08b5892e",
     title: "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
     titleJa: "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
@@ -1370,430 +1802,6 @@ Related topics
     publishedAt: "2026-12-28T03:37:58+00:00",
     category: "テクノロジー",
     imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
-    readTime: 10,
-  },
-  {
-    id: "the-federal-reserve-is-the-most-dangerou-e8bfb630",
-    title: "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-    titleJa: "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-    summaryJa: "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
-    bodyOriginal: `U.S. President Donald Trump has called the Federal Reserve the country's "most dangerous enemy," as he renewed his calls for lower interest rates.
-On Sunday night stateside, Trump said on Truth Social that "The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy."
-He accused the central bank of destroying American wealth and refusing to "allow the Great Economic Engine, that over the last two years has been built, to not do the job for which it was intended."
-The U.S. president highlighted policy rates of economies, including Switzerland, Japan and the Euro Zone, and reiterated that the U.S. should "pay the lowest Interest Rates in the World." Some of the data was outdated, showing the Bank of Japan's rates at 1.25%, instead 1.5%, and the European Central Bank's at 2.5%, instead of 2.75%.
-"Almost all of these countries that are paying a lower Interest Rate than us, are being substantially subsidized by the United States, and they are far less credit worthy," he alleged.
-Switzerland has a higher credit rating than the U.S. across all the three major rating agencies, and Canada has a higher credit rating than the U.S. from Moody's, as well as S&P Global Ratings.
-Trump's comments come as the Fed raised rates by 25 basis points in its last meeting of 2026 on Dec. 9, bringing the Federal Funds rate to 4.00%–4.25%.
-Back then, Fed Chairman Kevin Warsh had defended the decision, saying that inflation was still too high, while adding that he did not believe the situation was deteriorating. Inflation in the U.S. stood at 3.7% in November, sharply above the Fed's 2% target.
-The Fed's decision in December also came amid intensifying pressure from Trump to lower rates, with his aide Natalie Harp demanding rate cuts in an email to the Fed's board members.
-Trump in his post Sunday claimed that interest costs were the country's "Number One cost, higher than the Military, or anything else!"
-Interest costs for the financial year ending September 2026 came in at $1.05 trillion, making them the third largest outlay of the U.S. government, behind Social Security and Medicare costs. Spending for national defense came in at $965 billion, the fifth largest fiscal burden on the government.
-Trump has accused the Fed of "doing everything possible to kill the potentially Greatest Economy in the History of America."
-"Rather than raising Rates, they should lower them," he said.`,
-    bodyJa: `U.S. President Donald Trump has called the Federal Reserve the country's "most dangerous enemy," as he renewed his calls for lower interest rates.
-On Sunday night stateside, Trump said on Truth Social that "The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy."
-He accused the central bank of destroying American wealth and refusing to "allow the Great Economic Engine, that over the last two years has been built, to not do the job for which it was intended."
-The U.S. president highlighted policy rates of economies, including Switzerland, Japan and the Euro Zone, and reiterated that the U.S. should "pay the lowest Interest Rates in the World." Some of the data was outdated, showing the Bank of Japan's rates at 1.25%, instead 1.5%, and the European Central Bank's at 2.5%, instead of 2.75%.
-"Almost all of these countries that are paying a lower Interest Rate than us, are being substantially subsidized by the United States, and they are far less credit worthy," he alleged.
-Switzerland has a higher credit rating than the U.S. across all the three major rating agencies, and Canada has a higher credit rating than the U.S. from Moody's, as well as S&P Global Ratings.
-Trump's comments come as the Fed raised rates by 25 basis points in its last meeting of 2026 on Dec. 9, bringing the Federal Funds rate to 4.00%–4.25%.
-Back then, Fed Chairman Kevin Warsh had defended the decision, saying that inflation was still too high, while adding that he did not believe the situation was deteriorating. Inflation in the U.S. stood at 3.7% in November, sharply above the Fed's 2% target.
-The Fed's decision in December also came amid intensifying pressure from Trump to lower rates, with his aide Natalie Harp demanding rate cuts in an email to the Fed's board members.
-Trump in his post Sunday claimed that interest costs were the country's "Number One cost, higher than the Military, or anything else!"
-Interest costs for the financial year ending September 2026 came in at $1.05 trillion, making them the third largest outlay of the U.S. government, behind Social Security and Medicare costs. Spending for national defense came in at $965 billion, the fifth largest fiscal burden on the government.
-Trump has accused the Fed of "doing everything possible to kill the potentially Greatest Economy in the History of America."
-"Rather than raising Rates, they should lower them," he said.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-    publishedAt: "2026-12-28T02:29:02+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
-    readTime: 6,
-  },
-  {
-    id: "asia-s-year-in-review-who-had-it-best-an-4a84cfad",
-    title: "Asia’s year in review: Who had it best — and who had it worst — in 2026",
-    titleJa: "Asia’s year in review: Who had it best — and who had it worst — in 2026",
-    summaryJa: "From a bruising year for farmers to a banner one for K-pop superstar Lisa, we look back at who had it best and worst in Asia in 2026.",
-    bodyOriginal: `If 2025 seemed like a tough year, the present one for all too many across the region did not seem much better.
-Asia's resilient soft power — including the return of K-pop superstars BTS on a record-breaking concert tour in Southeast Asia — proved one bright spot culturally and economically. U.S.-China relations stabilized.
-Southeast Asia also saw Vietnam and the Philippines upgraded to the World Bank's "upper-middle-income" country status, and Laos graduate from the United Nations' "least-developed-country" category by the end of 2026.
-Yet for consumers hammered by inflation, businesses struggling with tariffs and supply chain disruptions, and people out of a job — from everyday workers to the vice presidents of Indonesia and the Philippines — the year could not be over soon enough.
-As 2026 comes to a close, we look back and see who had it bad and who had it good.
-Worst year: Asia's beleaguered farmers
-Asia and the Pacific is home to 70 percent of the world's family farmers, according to the U.N. Food and Agriculture Organization. But limited access to capital, finance, irrigation, markets and insurance, as well as often fragmented landholdings and the enduring threat of floods have often put their livelihoods at risk.
-In 2026, it was even worse, from Bangladesh to Thailand to the Philippines.
-The 2026/2027 El Niño is already costing millions to farmers in Southeast Asia — the heart of global rice production — according to a new FAO report. 2026, though, also brought the impact of war in the Middle East with the region's farmers facing rising fuel and, most critically, skyrocketing fertilizer costs.
-Large parts of South and Southeast Asia rely heavily on fertilizer-intensive farming to produce staple crops such as wheat and rice. About 28% of Southeast Asia's workforce was employed in agriculture, forestry, and fishing in 2022.
-In South Asia, the share was roughly 40% according to FAO estimates, with the agriculture sector now employing about 46 percent of the workforce in India, about 38 percent in Pakistan, nearly 40 percent in Bangladesh and more than 60 percent in Nepal.
-As continued high fuel and fertilizer costs disrupt the path from farm to market, and make life on the margins even more difficult, Asia's beleaguered farmers earn the distinction of having the worst year in Asia.
-Bad year: Cross-border climate casualties
-It was a bad year for cross-border climate victims. The comparison to a fictitious Japanese "monster movie" could be understood.
-Yet the images were all too real of a massive flash flood sweeping down on Aug. 26 from Tibet into Nepal, obliterating small towns, bridges, roads and buildings — including a China-Nepal border crossing — and killing thousands.
-Ultimately, the total number of those killed on the Nepal side of the Himalayan border alone topped 4,000, with around 33,000 people affected and nearly 7,500 houses destroyed, according to the Nepal government. The cost of recovery and reconstruction in Nepal is estimated at around $4.8 billion.
-Further south, the images were of haze-cloaked Southeast Asian streets and skyscrapers.
-August also saw the return of a "trans-boundary haze crisis" in Southeast Asia, as cross-border air pollution stemming from Indonesian wildfires led to school closures, flight cancellations, work-from-home orders and hundreds of thousands of respiratory illness cases across the region.
-Beyond Indonesia, impacted countries included Brunei, Malaysia, the Philippines, Thailand, Timor-Leste and Singapore. From China-Nepal to across Southeast Asia, hope rises that a deadly year of cross-border disasters may spur future cooperation.
-Mixed Year: Asia's 'K-shaped' Economies
-No, not the "K" powering "everything K," as in "Korea" from K-pop and K-drama to K-beauty, but the shape of growing divergence in Asia's prospects. For Asia's overall economy and individual economies, 2026 was decidedly mixed and increasingly unequal.
-"We have a world economy that is like on one leg," said IMF Managing Director Kristalina Georgieva at the 2026 IMF-World Bank fall meetings in Bangkok, while also describing the global economy as increasingly "K-shaped."
-Economies tied to the artificial intelligence boom and energy exports are pulling ahead, while many others face rising debt, inflation and high energy costs. Headline growth projections mask this widening divide, as this phenomenon is increasingly being experienced within countries too.
-Even as the Asian Development Bank projects 5% growth for developing Asia and the Pacific in 2026, the region has seen this growing K-shaped divergence.
-India, Japan, South Korea, Taiwan, mainland China, and parts of Southeast Asia benefit from investments in AI, semiconductors, electronics and advanced manufacturing.
-The downward leg, consisting of the agriculture, textile manufacturing, construction and tourism sectors, has been especially hit by energy prices, trader barriers and inflation. Cambodia, Nepal and Indonesia are some of the countries struggling against these headwinds.
-The result remains a year of uneven economic growth in Asia — a stark divide between a growing tech economy and a shrinking traditional one, with even mixed prospects emerging for the once all-powerful tech drivers of growth as the fallout over an unfolding NVIDIA scandal continues.
-It's a challenge with no easy solution in sight.
-Good Year: Asia's Tigers Back from the Brink
-Asia is known for the success of its economic tigers, but it was also a good year for the growth of its feline kind as science offered up a bit of hope in 2026.
-After decades of decline, wild tigers are returning in parts of Asia in one of conservation's most encouraging success stories. The wild tiger population has risen from around 3,200 in 2010 to roughly 5,700 today—a more than 70% increase, according to the World Wildlife Fund.
-India has been at the center of this recovery with its tigers increasing from 121 in 2009 to 429 in 2026. Nepal's tigers increased from just 121 in 2009 to 429 in 2026. That's a threefold increase across both countries.
-Thailand is another success story. In 2026, the country reported an estimated 210 wild tigers, up from 148 to 189 in 2022, making it the first Southeast Asian country to demonstrate an increase.
-Tigers are expanding into areas where they mostly disappeared, including parts of China and Central Asia, though most Southeast Asian countries still have dangerously low tiger populations.
-The comeback is driven by protected nature reserves and, most importantly, an emphasis on "people-and-tiger" coexistence where communities become a key part of the conservation efforts. Let's hope this good year and the ongoing comeback continue for Asia's apex predator.
-Best Year: Beyond the K—Lisa's Stardom Goes Supernova
-While BTS, as expected, continues to dominate concert ticket sales and music charts, 2026 also saw the continued rise of non-Korean stars across the region and, in at least one case, the world.
-There are breakout years — and then there is a year that redefines an artist. For Thai rapper, singer, dancer and actress Lalisa Manobal, known mononymously as Lisa, 2026 was the latter.
-Lisa debuted with the South Korean girl group Blackpink in 2016. But this year, her solo career turned into a global phenomenon on some of the world's biggest stages, including the FIFA World Cup opening ceremony.
-She became the first Asian solo artist to win the MTV Video Music Awards for Best Pop recording for "Dream" featuring Kentaro Sakaguchi — beating Taylor Swift.
-Her 2026 single "SaWaDiKa" landed on the Billboard Hot 100, and her documentary, "Always Lalisa," premiered at the Toronto International Film Festival. Partnerships with Nike, Bulgari and Louis Vuitton underscored her role as a fashion trendsetter and style icon.
-In Las Vegas, she made history again with her show "VIVA LA LISA," becoming the first K-pop artist to headline a residency at Caesars Palace.
-Lisa's accomplishments moved her well past her K-pop origins and placed her among pop culture's global elite. Not bad for a girl from Buriram, Thailand. For all these reasons and more, best year in Asia goes to Lalisa Manobal as she continues to chart her own destiny.
-Here's to a happy, meaningful, joy-filled and prosperous year for all in 2027.
-Curtis S. Chin, a former U.S. ambassador to the Asian Development Bank, is managing director of advisory firm RiverPeak Group and chair, senior fellows at Milken Institute. Jose B. Collazo is an analyst focusing on the Indo-Pacific region. Follow them on X at @CurtisSChin and @JoseBCollazo.`,
-    bodyJa: `If 2025 seemed like a tough year, the present one for all too many across the region did not seem much better.
-Asia's resilient soft power — including the return of K-pop superstars BTS on a record-breaking concert tour in Southeast Asia — proved one bright spot culturally and economically. U.S.-China relations stabilized.
-Southeast Asia also saw Vietnam and the Philippines upgraded to the World Bank's "upper-middle-income" country status, and Laos graduate from the United Nations' "least-developed-country" category by the end of 2026.
-Yet for consumers hammered by inflation, businesses struggling with tariffs and supply chain disruptions, and people out of a job — from everyday workers to the vice presidents of Indonesia and the Philippines — the year could not be over soon enough.
-As 2026 comes to a close, we look back and see who had it bad and who had it good.
-Worst year: Asia's beleaguered farmers
-Asia and the Pacific is home to 70 percent of the world's family farmers, according to the U.N. Food and Agriculture Organization. But limited access to capital, finance, irrigation, markets and insurance, as well as often fragmented landholdings and the enduring threat of floods have often put their livelihoods at risk.
-In 2026, it was even worse, from Bangladesh to Thailand to the Philippines.
-The 2026/2027 El Niño is already costing millions to farmers in Southeast Asia — the heart of global rice production — according to a new FAO report. 2026, though, also brought the impact of war in the Middle East with the region's farmers facing rising fuel and, most critically, skyrocketing fertilizer costs.
-Large parts of South and Southeast Asia rely heavily on fertilizer-intensive farming to produce staple crops such as wheat and rice. About 28% of Southeast Asia's workforce was employed in agriculture, forestry, and fishing in 2022.
-In South Asia, the share was roughly 40% according to FAO estimates, with the agriculture sector now employing about 46 percent of the workforce in India, about 38 percent in Pakistan, nearly 40 percent in Bangladesh and more than 60 percent in Nepal.
-As continued high fuel and fertilizer costs disrupt the path from farm to market, and make life on the margins even more difficult, Asia's beleaguered farmers earn the distinction of having the worst year in Asia.
-Bad year: Cross-border climate casualties
-It was a bad year for cross-border climate victims. The comparison to a fictitious Japanese "monster movie" could be understood.
-Yet the images were all too real of a massive flash flood sweeping down on Aug. 26 from Tibet into Nepal, obliterating small towns, bridges, roads and buildings — including a China-Nepal border crossing — and killing thousands.
-Ultimately, the total number of those killed on the Nepal side of the Himalayan border alone topped 4,000, with around 33,000 people affected and nearly 7,500 houses destroyed, according to the Nepal government. The cost of recovery and reconstruction in Nepal is estimated at around $4.8 billion.
-Further south, the images were of haze-cloaked Southeast Asian streets and skyscrapers.
-August also saw the return of a "trans-boundary haze crisis" in Southeast Asia, as cross-border air pollution stemming from Indonesian wildfires led to school closures, flight cancellations, work-from-home orders and hundreds of thousands of respiratory illness cases across the region.
-Beyond Indonesia, impacted countries included Brunei, Malaysia, the Philippines, Thailand, Timor-Leste and Singapore. From China-Nepal to across Southeast Asia, hope rises that a deadly year of cross-border disasters may spur future cooperation.
-Mixed Year: Asia's 'K-shaped' Economies
-No, not the "K" powering "everything K," as in "Korea" from K-pop and K-drama to K-beauty, but the shape of growing divergence in Asia's prospects. For Asia's overall economy and individual economies, 2026 was decidedly mixed and increasingly unequal.
-"We have a world economy that is like on one leg," said IMF Managing Director Kristalina Georgieva at the 2026 IMF-World Bank fall meetings in Bangkok, while also describing the global economy as increasingly "K-shaped."
-Economies tied to the artificial intelligence boom and energy exports are pulling ahead, while many others face rising debt, inflation and high energy costs. Headline growth projections mask this widening divide, as this phenomenon is increasingly being experienced within countries too.
-Even as the Asian Development Bank projects 5% growth for developing Asia and the Pacific in 2026, the region has seen this growing K-shaped divergence.
-India, Japan, South Korea, Taiwan, mainland China, and parts of Southeast Asia benefit from investments in AI, semiconductors, electronics and advanced manufacturing.
-The downward leg, consisting of the agriculture, textile manufacturing, construction and tourism sectors, has been especially hit by energy prices, trader barriers and inflation. Cambodia, Nepal and Indonesia are some of the countries struggling against these headwinds.
-The result remains a year of uneven economic growth in Asia — a stark divide between a growing tech economy and a shrinking traditional one, with even mixed prospects emerging for the once all-powerful tech drivers of growth as the fallout over an unfolding NVIDIA scandal continues.
-It's a challenge with no easy solution in sight.
-Good Year: Asia's Tigers Back from the Brink
-Asia is known for the success of its economic tigers, but it was also a good year for the growth of its feline kind as science offered up a bit of hope in 2026.
-After decades of decline, wild tigers are returning in parts of Asia in one of conservation's most encouraging success stories. The wild tiger population has risen from around 3,200 in 2010 to roughly 5,700 today—a more than 70% increase, according to the World Wildlife Fund.
-India has been at the center of this recovery with its tigers increasing from 121 in 2009 to 429 in 2026. Nepal's tigers increased from just 121 in 2009 to 429 in 2026. That's a threefold increase across both countries.
-Thailand is another success story. In 2026, the country reported an estimated 210 wild tigers, up from 148 to 189 in 2022, making it the first Southeast Asian country to demonstrate an increase.
-Tigers are expanding into areas where they mostly disappeared, including parts of China and Central Asia, though most Southeast Asian countries still have dangerously low tiger populations.
-The comeback is driven by protected nature reserves and, most importantly, an emphasis on "people-and-tiger" coexistence where communities become a key part of the conservation efforts. Let's hope this good year and the ongoing comeback continue for Asia's apex predator.
-Best Year: Beyond the K—Lisa's Stardom Goes Supernova
-While BTS, as expected, continues to dominate concert ticket sales and music charts, 2026 also saw the continued rise of non-Korean stars across the region and, in at least one case, the world.
-There are breakout years — and then there is a year that redefines an artist. For Thai rapper, singer, dancer and actress Lalisa Manobal, known mononymously as Lisa, 2026 was the latter.
-Lisa debuted with the South Korean girl group Blackpink in 2016. But this year, her solo career turned into a global phenomenon on some of the world's biggest stages, including the FIFA World Cup opening ceremony.
-She became the first Asian solo artist to win the MTV Video Music Awards for Best Pop recording for "Dream" featuring Kentaro Sakaguchi — beating Taylor Swift.
-Her 2026 single "SaWaDiKa" landed on the Billboard Hot 100, and her documentary, "Always Lalisa," premiered at the Toronto International Film Festival. Partnerships with Nike, Bulgari and Louis Vuitton underscored her role as a fashion trendsetter and style icon.
-In Las Vegas, she made history again with her show "VIVA LA LISA," becoming the first K-pop artist to headline a residency at Caesars Palace.
-Lisa's accomplishments moved her well past her K-pop origins and placed her among pop culture's global elite. Not bad for a girl from Buriram, Thailand. For all these reasons and more, best year in Asia goes to Lalisa Manobal as she continues to chart her own destiny.
-Here's to a happy, meaningful, joy-filled and prosperous year for all in 2027.
-Curtis S. Chin, a former U.S. ambassador to the Asian Development Bank, is managing director of advisory firm RiverPeak Group and chair, senior fellows at Milken Institute. Jose B. Collazo is an analyst focusing on the Indo-Pacific region. Follow them on X at @CurtisSChin and @JoseBCollazo.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
-    publishedAt: "2026-12-28T01:54:58+00:00",
-    category: "エネルギー",
-    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "i-m-tired-of-being-gouged-buying-an-suv-a08d5a3f",
-    title: "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
-    titleJa: "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
-    summaryJa: "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
-    bodyOriginal: `“We have been under a rate lock with a major car-insurance company for a couple of years.”`,
-    bodyJa: `“We have been under a rate lock with a major car-insurance company for a couple of years.”`,
-    source: "MarketWatch",
-    sourceUrl: "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-    publishedAt: "2026-12-28T00:15:00+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.mktw.net/im-56326553",
-    readTime: 2,
-  },
-  {
-    id: "zelensky-hails-strike-on-russia-using-on-eb748e49",
-    title: "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-    titleJa: "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-    summaryJa: "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-    bodyOriginal: `Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles
-- Published
-Ukraine's President Volodymyr Zelensky said the country has carried out its first strike inside Russia using only domestically-built cruise and ballistic missiles.
-The "important" operation targeted the Elektrodetal plant, which supplies electronics for Russian missiles in Karachev, Bryansk, about 75 miles (120km) from Ukraine's border, he added.
-It comes after fighting between the two countries resumed following the first of three short ceasefires ending on Friday. Further deadly strikes were reported across Ukraine on Sunday.
-Zelensky has warned of possible "massive" Russian attacks ahead of New Year's Eve, when the second ceasefire is due to begin.
-On Sunday, he wrote in a social media post: "For the first time, Ukrainian warriors successfully struck a target on Russian territory using exclusively Ukraine's own missile and ballistic capabilities."
-He said Ukraine had achieved its goal of putting home-made ballistic missiles into operational use before the end of the year.
-The attack included FP-5 and Neptune cruise missiles, as well as Sapsan and newly developed FP-7 ballistic missiles.
-Ballistic missiles are rocket-powered, reaching high speeds as they descend, while cruise missiles are propelled by jet engines and generally fly closer to the ground.
-Egor Kovalchuk, the governor of the Bryansk, said missiles hit Karachev, injuring three people and damaging buildings and civilian infrastructure. He did not mention the plant.
-Russia launched a full-scale invasion of Ukraine in February 2022.
-During the war, Ukraine has used weapons from its allies, including the US and UK, but supplies have been limited.
-Ukraine has been trying to produce missiles domestically, but it does not yet have the industrial capacity to produce as many long-range weapons as Russia.
-Meanwhile, Russian strikes continued across Ukraine, with 18 regions attacked since early on Sunday, according to the country's emergency service.
-In Kyiv, one person was killed when residential buildings and a car repair shop were hit, and another person was killed in a strike on a residential area in Kremenchuk.
-In Volyn, a person was killed when a drone crashed, according to local officials, and at least five people have been killed in Mykolaiv since Saturday night.
-Zelensky said on Sunday that Russia had launched more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week, which included the 48-hour ceasefire that ended on Christmas Day.
-A total of three short ceasefires were brokered by the US earlier this month.
-Both sides said the first truce largely held, although they also accused each other of smaller violations.
-The other two pauses in fighting are scheduled for 31 December to 2 January and from 6 to 8 January, covering Orthodox Christmas in Ukraine and Russia on 7 January.
-Zelensky has warned of possible "massive" Russian strikes ahead of the new year, citing his country's intelligence officers.`,
-    bodyJa: `Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles
-- Published
-Ukraine's President Volodymyr Zelensky said the country has carried out its first strike inside Russia using only domestically-built cruise and ballistic missiles.
-The "important" operation targeted the Elektrodetal plant, which supplies electronics for Russian missiles in Karachev, Bryansk, about 75 miles (120km) from Ukraine's border, he added.
-It comes after fighting between the two countries resumed following the first of three short ceasefires ending on Friday. Further deadly strikes were reported across Ukraine on Sunday.
-Zelensky has warned of possible "massive" Russian attacks ahead of New Year's Eve, when the second ceasefire is due to begin.
-On Sunday, he wrote in a social media post: "For the first time, Ukrainian warriors successfully struck a target on Russian territory using exclusively Ukraine's own missile and ballistic capabilities."
-He said Ukraine had achieved its goal of putting home-made ballistic missiles into operational use before the end of the year.
-The attack included FP-5 and Neptune cruise missiles, as well as Sapsan and newly developed FP-7 ballistic missiles.
-Ballistic missiles are rocket-powered, reaching high speeds as they descend, while cruise missiles are propelled by jet engines and generally fly closer to the ground.
-Egor Kovalchuk, the governor of the Bryansk, said missiles hit Karachev, injuring three people and damaging buildings and civilian infrastructure. He did not mention the plant.
-Russia launched a full-scale invasion of Ukraine in February 2022.
-During the war, Ukraine has used weapons from its allies, including the US and UK, but supplies have been limited.
-Ukraine has been trying to produce missiles domestically, but it does not yet have the industrial capacity to produce as many long-range weapons as Russia.
-Meanwhile, Russian strikes continued across Ukraine, with 18 regions attacked since early on Sunday, according to the country's emergency service.
-In Kyiv, one person was killed when residential buildings and a car repair shop were hit, and another person was killed in a strike on a residential area in Kremenchuk.
-In Volyn, a person was killed when a drone crashed, according to local officials, and at least five people have been killed in Mykolaiv since Saturday night.
-Zelensky said on Sunday that Russia had launched more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week, which included the 48-hour ceasefire that ended on Christmas Day.
-A total of three short ceasefires were brokered by the US earlier this month.
-Both sides said the first truce largely held, although they also accused each other of smaller violations.
-The other two pauses in fighting are scheduled for 31 December to 2 January and from 6 to 8 January, covering Orthodox Christmas in Ukraine and Russia on 7 January.
-Zelensky has warned of possible "massive" Russian strikes ahead of the new year, citing his country's intelligence officers.`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-27T23:05:52+00:00",
-    category: "自動車",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg",
-    readTime: 8,
-  },
-  {
-    id: "trump-says-he-will-let-export-control-bi-f141d5b2",
-    title: "Trump says he will let export-control bill become law without his signature",
-    titleJa: "Trump says he will let export-control bill become law without his signature",
-    summaryJa: "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
-    bodyOriginal: `President Donald Trump said Sunday that he will not sign the U.S. export control bill on advanced artificial intelligence chips, which has drawn threats of retaliation from China.
-Trump said in a post on Truth Social that he is refusing to sign the bipartisan legislation tightening export controls "because it is not necessary, and does serious damage to our relationship with China." The president also called the bill "bad and dangerous for our Country, and its National Security."
-He added, however, that he would allow the Export Controls Modernization Act of 2026 to become law without his signature. If the president neither signs the bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.
-The bill moved swiftly through Congress, fueled by bipartisan fury over the Nvidia scandal involving CEO Jensen Huang, as well as Commerce Secretary Howard Lutnick's handling of how the chip giant's technology made its way to China.
-The bill requires exported chips to include location verification technology, or other methods to ensure they are not improperly diverted. Those tougher controls come despite Lutnick's saying the Trump administration is working on a rule that would enhance chip tracking.
-The measure also increases penalties for export-control violations and requires federal agencies to work more closely with U.S. allies to ensure semiconductor manufacturing equipment and other hardware are not exported to certain countries.
-It also requires the administration to notify Congress whenever certain chips are approved for sale to China, while banning the sale of Nvidia's more advanced Blackwell chips to China.
-Trump on Tuesday declined to commit to signing the bill, which passed both chambers of Congress. The bill would limit his administration's authority to approve advanced AI chip sales to China and press U.S. allies to restrict exports of chipmaking equipment.
-Then, a day later, he warned in a text message to The Wall Street Journal that the bill could "likely cause a large-scale trade war."
-China's Commerce Ministry last week threatened retaliation, warning that it would disrupt global semiconductor supply chains. Beijing was reportedly weighing broader restrictions on rare-earth exports, including a possible outright ban.
-— CNBC's Luke Fountain and The Associated Press contributed to this report.`,
-    bodyJa: `President Donald Trump said Sunday that he will not sign the U.S. export control bill on advanced artificial intelligence chips, which has drawn threats of retaliation from China.
-Trump said in a post on Truth Social that he is refusing to sign the bipartisan legislation tightening export controls "because it is not necessary, and does serious damage to our relationship with China." The president also called the bill "bad and dangerous for our Country, and its National Security."
-He added, however, that he would allow the Export Controls Modernization Act of 2026 to become law without his signature. If the president neither signs the bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.
-The bill moved swiftly through Congress, fueled by bipartisan fury over the Nvidia scandal involving CEO Jensen Huang, as well as Commerce Secretary Howard Lutnick's handling of how the chip giant's technology made its way to China.
-The bill requires exported chips to include location verification technology, or other methods to ensure they are not improperly diverted. Those tougher controls come despite Lutnick's saying the Trump administration is working on a rule that would enhance chip tracking.
-The measure also increases penalties for export-control violations and requires federal agencies to work more closely with U.S. allies to ensure semiconductor manufacturing equipment and other hardware are not exported to certain countries.
-It also requires the administration to notify Congress whenever certain chips are approved for sale to China, while banning the sale of Nvidia's more advanced Blackwell chips to China.
-Trump on Tuesday declined to commit to signing the bill, which passed both chambers of Congress. The bill would limit his administration's authority to approve advanced AI chip sales to China and press U.S. allies to restrict exports of chipmaking equipment.
-Then, a day later, he warned in a text message to The Wall Street Journal that the bill could "likely cause a large-scale trade war."
-China's Commerce Ministry last week threatened retaliation, warning that it would disrupt global semiconductor supply chains. Beijing was reportedly weighing broader restrictions on rare-earth exports, including a possible outright ban.
-— CNBC's Luke Fountain and The Associated Press contributed to this report.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-    publishedAt: "2026-12-27T22:58:31+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 6,
-  },
-  {
-    id: "lawmakers-recoil-from-potential-war-with-5157c770",
-    title: "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
-    titleJa: "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
-    summaryJa: "Democrats, who will assume power in the House and Senate next week, would forcefully push back on any new military conflicts.",
-    bodyOriginal: `Bipartisan lawmakers are recoiling from a potential war with Cuba, as President Donald Trump continues to escalate threats against the Caribbean nation.
-Trump has dangled the prospect of military action against Cuba, a longtime U.S. adversary, for months. Recent aircraft and warship movements to the Caribbean have sparked speculation that the president could soon order an assault.
-Trump on Sunday escalated his rhetoric further, suggesting that an action could be imminent.
-"We have a chance to free Cuba," Trump said in an interview with Fox News. The president also reportedly said its communist-led government is building more drones and missiles across the country.
-The potential military action comes a week before Democrats assume control of the House and Senate. Democrats ran opposed to the Iran war, which Trump started last February.
-"Wars of choice have consequences even ones against small countries like Cuba. Men and women in uniform will die. Innocent civilians will die," said Sen. Ruben Gallego, D-Ariz., in a social media post. "There are lot of key board warriors that haven't seen or felt it first hand. It is not worth it for a war of choice."
-Gallego is a combat veteran of the Iraq War.
-"Cuba's communist regime jails critics, silences the press, and lets its people go hungry. It must end," said Democratic Rep. Josh Gottheimer of New Jersey, a moderate. "But with no imminent threat to Americans, the answer is economic and diplomatic pressure, not military force."
-Some Republicans, too, have demanded more from the administration if it is going to launch military action against Cuba.
-"A preemptive attack on Cuba should be approved by Congress unless there is an imminent threat to the United States," said Sen. Bill Cassidy, R-La., who will leave office in January after losing his primary to a Trump-backed challenger. "There has been zero effort to make the case that Cuba represents a significant national security risk to the U.S."
-Sen. Rand Paul, R-Ky., who has opposed the Iran war, said on social media: "Can we not start a new war please, some of us are still trying to stop the last one."
-The Wall Street Journal reported on Wednesday that Trump is considering options, including proposals that involve killing or capturing senior political leaders in Cuba or an assault on some of its military defenses.`,
-    bodyJa: `Bipartisan lawmakers are recoiling from a potential war with Cuba, as President Donald Trump continues to escalate threats against the Caribbean nation.
-Trump has dangled the prospect of military action against Cuba, a longtime U.S. adversary, for months. Recent aircraft and warship movements to the Caribbean have sparked speculation that the president could soon order an assault.
-Trump on Sunday escalated his rhetoric further, suggesting that an action could be imminent.
-"We have a chance to free Cuba," Trump said in an interview with Fox News. The president also reportedly said its communist-led government is building more drones and missiles across the country.
-The potential military action comes a week before Democrats assume control of the House and Senate. Democrats ran opposed to the Iran war, which Trump started last February.
-"Wars of choice have consequences even ones against small countries like Cuba. Men and women in uniform will die. Innocent civilians will die," said Sen. Ruben Gallego, D-Ariz., in a social media post. "There are lot of key board warriors that haven't seen or felt it first hand. It is not worth it for a war of choice."
-Gallego is a combat veteran of the Iraq War.
-"Cuba's communist regime jails critics, silences the press, and lets its people go hungry. It must end," said Democratic Rep. Josh Gottheimer of New Jersey, a moderate. "But with no imminent threat to Americans, the answer is economic and diplomatic pressure, not military force."
-Some Republicans, too, have demanded more from the administration if it is going to launch military action against Cuba.
-"A preemptive attack on Cuba should be approved by Congress unless there is an imminent threat to the United States," said Sen. Bill Cassidy, R-La., who will leave office in January after losing his primary to a Trump-backed challenger. "There has been zero effort to make the case that Cuba represents a significant national security risk to the U.S."
-Sen. Rand Paul, R-Ky., who has opposed the Iran war, said on social media: "Can we not start a new war please, some of us are still trying to stop the last one."
-The Wall Street Journal reported on Wednesday that Trump is considering options, including proposals that involve killing or capturing senior political leaders in Cuba or an assault on some of its military defenses.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
-    publishedAt: "2026-12-27T22:45:36+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 6,
-  },
-  {
-    id: "serbia-s-student-led-movement-declares-v-a6be9054",
-    title: "Serbia's student-led movement declares victory in presidential election",
-    titleJa: "Serbia's student-led movement declares victory in presidential election",
-    summaryJa: "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-    bodyOriginal: `Serbia's student-led movement declares victory in presidential election
-- Published
-Serbia's student led-movement has declared victory in the country's presidential election, with preliminary results showing their candidate, Radomir Saičić, winning more than 80% of the vote.
-The Student List said their data showed Saičić won 86.6% of the vote, while pollster CRTA said his share was 83.7%.
-Sunday's vote was held to decide who would replace long-time nationalist leader Aleksandar Vučić, who quit the post to stand in October's parliamentary vote in which he was ousted by Student List.
-Turnout in the election was 33.2%, according to CRTA - considerably lower than in October's parliamentary elections.
-"I sincerely believe that everyone who voted today, whether for me or another candidate, wanted a better and more beautiful Serbia," Saičić said after the announcement.
-Campaigning had been overshadowed by the devastating blast earlier this month at Serbia's Prva Iskra explosives factory at Barič in which 20 people were killed and 1,800 were injured.
-Outgoing interior minister Ivica Dačić, who has played a high-profile role in the caretaker government's response to the blast, was among those vying with Saičić for the role.
-Dačić, the Socialist Party leader and a long-time coalition partner of Vučić, stood without his backing and won 9.2% of the vote, according to CRTA.
-Vučić's SNS did not field a candidate in protest against what he complained was the political persecution the party has faced since losing power.
-Boguljub Karić, a wealthy businessman and former telecoms chief, also stood in the presidential election, winning 4.1%.
-Serbia's president serves a five-year term in a largely ceremonial role but nominates prime ministers and commands the armed forces.
-The munitions factory at the centre of the 12 December explosion was one of the few in Europe that still produces TNT and Serbian officials have not ruled out sabotage.
-Russia has categorically denied involvement, contradicting a US media report that suggested US intelligence believed Russia's GRU military intelligence was behind it.
-Ensuring a full and transparent investigation into the Barič blast will be one of the next government's biggest challenges.
-Saičić, who wants to speed up Serbia's accession towards the EU, said on Friday it was wrong to speculate too soon about who may be to blame for the blast, and that he wanted to wait for the preliminary results of an investigation.
-If the tragedy is confirmed as anything more than a terrible accident, Serbia's new leaders will be plunged straight into a period of geopolitical uncertainty.
-The student movement that toppled Vučić and his party's 14 years of political dominance began as a wave of protests demanding accountability for another disaster, the Novi Sad railway station canopy collapse in November 2024 that claimed 16 lives.
-After two years of investigations, 13 people have been accused of criminal responsibility, but no trial date has yet been set.
-Dejan Šoškić, whom Student List members voted to become their prime minister-elect earlier this week following their victory in the recent parliamentary elections, was among those casting his vote on Sunday.
-"I am glad to see that democracy is returning to our country," Šoškić told reporters afterwards.
-"Today, Serbia is confirming its democratic path. We have a chance to organise our country as it deserves."
-Šoškić still needs parliamentary approval in order to take office.
-- Published6 days ago`,
-    bodyJa: `Serbia's student-led movement declares victory in presidential election
-- Published
-Serbia's student led-movement has declared victory in the country's presidential election, with preliminary results showing their candidate, Radomir Saičić, winning more than 80% of the vote.
-The Student List said their data showed Saičić won 86.6% of the vote, while pollster CRTA said his share was 83.7%.
-Sunday's vote was held to decide who would replace long-time nationalist leader Aleksandar Vučić, who quit the post to stand in October's parliamentary vote in which he was ousted by Student List.
-Turnout in the election was 33.2%, according to CRTA - considerably lower than in October's parliamentary elections.
-"I sincerely believe that everyone who voted today, whether for me or another candidate, wanted a better and more beautiful Serbia," Saičić said after the announcement.
-Campaigning had been overshadowed by the devastating blast earlier this month at Serbia's Prva Iskra explosives factory at Barič in which 20 people were killed and 1,800 were injured.
-Outgoing interior minister Ivica Dačić, who has played a high-profile role in the caretaker government's response to the blast, was among those vying with Saičić for the role.
-Dačić, the Socialist Party leader and a long-time coalition partner of Vučić, stood without his backing and won 9.2% of the vote, according to CRTA.
-Vučić's SNS did not field a candidate in protest against what he complained was the political persecution the party has faced since losing power.
-Boguljub Karić, a wealthy businessman and former telecoms chief, also stood in the presidential election, winning 4.1%.
-Serbia's president serves a five-year term in a largely ceremonial role but nominates prime ministers and commands the armed forces.
-The munitions factory at the centre of the 12 December explosion was one of the few in Europe that still produces TNT and Serbian officials have not ruled out sabotage.
-Russia has categorically denied involvement, contradicting a US media report that suggested US intelligence believed Russia's GRU military intelligence was behind it.
-Ensuring a full and transparent investigation into the Barič blast will be one of the next government's biggest challenges.
-Saičić, who wants to speed up Serbia's accession towards the EU, said on Friday it was wrong to speculate too soon about who may be to blame for the blast, and that he wanted to wait for the preliminary results of an investigation.
-If the tragedy is confirmed as anything more than a terrible accident, Serbia's new leaders will be plunged straight into a period of geopolitical uncertainty.
-The student movement that toppled Vučić and his party's 14 years of political dominance began as a wave of protests demanding accountability for another disaster, the Novi Sad railway station canopy collapse in November 2024 that claimed 16 lives.
-After two years of investigations, 13 people have been accused of criminal responsibility, but no trial date has yet been set.
-Dejan Šoškić, whom Student List members voted to become their prime minister-elect earlier this week following their victory in the recent parliamentary elections, was among those casting his vote on Sunday.
-"I am glad to see that democracy is returning to our country," Šoškić told reporters afterwards.
-"Today, Serbia is confirming its democratic path. We have a chance to organise our country as it deserves."
-Šoškić still needs parliamentary approval in order to take office.
-- Published6 days ago`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-27T21:08:48+00:00",
-    category: "貿易",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
-    readTime: 9,
-  },
-  {
-    id: "rail-passengers-in-parts-of-uk-urged-not-9baaeb0a",
-    title: "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-    titleJa: "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-    summaryJa: "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-    bodyOriginal: `Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services
-- Published
-Rail passengers have been asked not to travel in northern England on Sunday with "severe disruption" expected.
-National Rail and London North Eastern Railway (LNER) have issued advisories warning of "extremely busy" services in the region and routes into Scotland.
-The problems have been caused by a mixture of staffing shortages, engineering works and industrial action.
-The date 27 December is already a traditionally busy day on the roads and railways with festive travellers on the move between their Christmas and New Year's Eve plans.
-Some services were already encountering delays by Sunday lunchtime, with LNER's website listing 26 services with either minor delays or alterations and 15 Northern services between Manchester Piccadilly and Crewe axed.
-National Rail said the East Coast Mainline between Doncaster, York, Darlington, Newcastle and Edinburgh, and services in the north west of England, would be particularly disrupted.
-The agency added: "Where problems are expected, trains will be significantly disrupted and trains that do run are expected to be extremely busy, and we strongly advise you to avoid travelling if you can."
-LNER, which runs inter-city services between London and Edinburgh, said: "Our services are expected to be exceptionally busy today, and it has been advised to avoid travel if possible."
-An LNER spokesperson told BBC News it was still running a full timetable, adding: "Reduced services with other train operators mean we are expecting significantly more customers on board than originally anticipated."
-Tickets for LNER dated 27 December can be used until and including 30 December, the rail operator said.
-Earlier this weekend, some passengers reported on social media that LNER had stopped selling tickets for trains on the popular route because of overcrowding concerns.
-Analysis by the BBC on Sunday morning showed all rail tickets between Edinburgh and London and vice versa unavailable and listed as a "full train" throughout Monday, with many Lumo services were also showing as full. Some were available to book later in the day.
-CrossCountry and Northern services are expected to face problems too because of train crew availability, with tickets able to be used at different times.
-Parts of the rail industry still rely heavily on staff overtime shifts on Sundays, which can contribute to shortages on these days.
-Among the other issues:
-CrossCountry said "most" services on its Bristol to Plymouth route will not run
-Only "some" Crosscountry services will run on routes between Edinburgh and Derby via Newcastle, Leeds, Sheffield; Manchester and Birmingham; Derby and Bristol; and Birmingham and Bristol
-Disruption from Nottingham to Coleshill Parkway and Cardiff, with rail replacement buses between Coleshill Parkway and Birmingham New Street
-Birmingham New Street station is completely shut until 29 December because of Network Rail engineering works
-Only a very limited number of TransPennine Express services will operate while members of the Rail, Maritime and Transport union take industrial action on 27 December and 31 December over pay and conditions
-Services at London's Paddington station will be affected until Monday 4 January, with no Great Western Railway trains to or from the station before then
-Further planned disruption over the festive period is listed here.
-Some passengers complained on social media of "standing room only" on services as far south as the South Western Railway route from Exeter to London Waterloo on Sunday.
-In the affected area in the north of England, HR consultant Sam Dickinson complained of "disgraceful service" from Northern as "over 50 people on the platform [were] refused entry" for a Newcastle-bound service.
-Another passenger said he had been forced to stand for two hours on an LNER train having paid a £75 fare.
-Joel James, who was on a standing room only LNER train from Newcastle to York, told the BBC: "It was extremely busy. All the CrossCountry and Transpennine Express services were cancelled so everyone had to get the LNER trains... there were four or five train loads on one train.
-"The staff were great though, and only about a 20 minute delay. But it's not great for one of the busiest travel days of the year."
-Sam Woolley, director of operations at industry body the Rail Delivery Group, apologised for any disruption and urged passengers to avoid travelling if possible on affected routes on Sunday.
-"If you do need to travel, please check your journey before setting off using NationalRail.co.uk or your train operator's website," he added.
-Get in touch
-Are you experiencing disruption? Share your story.
-- Published11 hours ago
-- Published4 days ago`,
-    bodyJa: `Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services
-- Published
-Rail passengers have been asked not to travel in northern England on Sunday with "severe disruption" expected.
-National Rail and London North Eastern Railway (LNER) have issued advisories warning of "extremely busy" services in the region and routes into Scotland.
-The problems have been caused by a mixture of staffing shortages, engineering works and industrial action.
-The date 27 December is already a traditionally busy day on the roads and railways with festive travellers on the move between their Christmas and New Year's Eve plans.
-Some services were already encountering delays by Sunday lunchtime, with LNER's website listing 26 services with either minor delays or alterations and 15 Northern services between Manchester Piccadilly and Crewe axed.
-National Rail said the East Coast Mainline between Doncaster, York, Darlington, Newcastle and Edinburgh, and services in the north west of England, would be particularly disrupted.
-The agency added: "Where problems are expected, trains will be significantly disrupted and trains that do run are expected to be extremely busy, and we strongly advise you to avoid travelling if you can."
-LNER, which runs inter-city services between London and Edinburgh, said: "Our services are expected to be exceptionally busy today, and it has been advised to avoid travel if possible."
-An LNER spokesperson told BBC News it was still running a full timetable, adding: "Reduced services with other train operators mean we are expecting significantly more customers on board than originally anticipated."
-Tickets for LNER dated 27 December can be used until and including 30 December, the rail operator said.
-Earlier this weekend, some passengers reported on social media that LNER had stopped selling tickets for trains on the popular route because of overcrowding concerns.
-Analysis by the BBC on Sunday morning showed all rail tickets between Edinburgh and London and vice versa unavailable and listed as a "full train" throughout Monday, with many Lumo services were also showing as full. Some were available to book later in the day.
-CrossCountry and Northern services are expected to face problems too because of train crew availability, with tickets able to be used at different times.
-Parts of the rail industry still rely heavily on staff overtime shifts on Sundays, which can contribute to shortages on these days.
-Among the other issues:
-CrossCountry said "most" services on its Bristol to Plymouth route will not run
-Only "some" Crosscountry services will run on routes between Edinburgh and Derby via Newcastle, Leeds, Sheffield; Manchester and Birmingham; Derby and Bristol; and Birmingham and Bristol
-Disruption from Nottingham to Coleshill Parkway and Cardiff, with rail replacement buses between Coleshill Parkway and Birmingham New Street
-Birmingham New Street station is completely shut until 29 December because of Network Rail engineering works
-Only a very limited number of TransPennine Express services will operate while members of the Rail, Maritime and Transport union take industrial action on 27 December and 31 December over pay and conditions
-Services at London's Paddington station will be affected until Monday 4 January, with no Great Western Railway trains to or from the station before then
-Further planned disruption over the festive period is listed here.
-Some passengers complained on social media of "standing room only" on services as far south as the South Western Railway route from Exeter to London Waterloo on Sunday.
-In the affected area in the north of England, HR consultant Sam Dickinson complained of "disgraceful service" from Northern as "over 50 people on the platform [were] refused entry" for a Newcastle-bound service.
-Another passenger said he had been forced to stand for two hours on an LNER train having paid a £75 fare.
-Joel James, who was on a standing room only LNER train from Newcastle to York, told the BBC: "It was extremely busy. All the CrossCountry and Transpennine Express services were cancelled so everyone had to get the LNER trains... there were four or five train loads on one train.
-"The staff were great though, and only about a 20 minute delay. But it's not great for one of the busiest travel days of the year."
-Sam Woolley, director of operations at industry body the Rail Delivery Group, apologised for any disruption and urged passengers to avoid travelling if possible on affected routes on Sunday.
-"If you do need to travel, please check your journey before setting off using NationalRail.co.uk or your train operator's website," he added.
-Get in touch
-Are you experiencing disruption? Share your story.
-- Published11 hours ago
-- Published4 days ago`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-27T19:16:26+00:00",
-    category: "マクロ経済",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
     readTime: 10,
   },
 ];
