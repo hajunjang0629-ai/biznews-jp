@@ -15,6 +15,542 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: "china-rehearsed-keeping-u-s-forces-out-o-0937d325",
+    title: "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+    titleJa: "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+    summaryJa: "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
+    bodyOriginal: `China's military rehearsed operations in 2025 aimed at preventing U.S. forces from intervening in a conflict over Taiwan, as Beijing expanded its options to strike, blockade or seize the island, the Pentagon said in an annual report released Tuesday.
+The 2026 China Military Power Report, which primarily covers 2025, says Beijing wants the People's Liberation Army to be able to prevail in a conflict over Taiwan even if Washington intervenes.
+By the PLA's centenary in August 2027, Beijing aims to be able to "win conflicts like a Taiwan invasion with U.S. involvement at an acceptable cost," the Pentagon said. It also aims to develop "enhanced nuclear and other deterrence means" to offset U.S. advantages.
+A separate U.S. intelligence assessment in March said Chinese leaders had no plans at the time to invade Taiwan in 2027 and had set no fixed timetable for unification.
+The Pentagon assessed that Beijing seeks to avoid direct conflict with the U.S. and is willing to take limited steps to improve communication between the two militaries during a crisis.
+China expands military drills
+China broadened its military operations in and around the First Island Chain, an arc of islands that runs from Japan through Taiwan and the Philippines toward Borneo.
+In 2025, it held large amphibious landing exercises and stepped up air operations. Around Taiwan, the PLA increased air and maritime patrols and held what the Pentagon described as the closest ballistic-missile live-fire drills to the island since 1996.
+During its Strait Thunder exercises in April 2025, Chinese forces fired on a mock-up of a Taiwanese liquefied natural gas facility, while the coast guard simulated vessel inspections and seizures.
+In December 2025, after Washington announced $11.1 billion in arms sales to Taipei, China simulated a blockade of key Taiwanese ports and rehearsed how it would deter outside intervention. Its coast guard deployed 14 ships around Taiwan's outlying Kinmen and Matsu islands.
+The Pentagon recorded about 3,800 detections of Chinese military aircraft in Taiwan's air defense identification zone in 2025, up from about 3,075 in 2024. The number of joint air and naval patrols held steady at 40.
+Taiwan's defense ministry tracks aircraft across a wider area around the island. It reported 2,713 Chinese military sorties through Dec. 31, 2026, about half the 5,448 recorded through the same date in 2025. Detections of Chinese government ships rose to 940 from 286.
+The Pentagon estimates that China has 2,300 fighters to Taiwan's 400, 166 coast guard ships to Taiwan's 37, and roughly 10 times as many active-duty ground personnel.
+Taiwan expanded its own military exercises in 2025, doubling the length of its annual Han Kuang drill to 10 days and calling up about 22,000 reservists for training, up from 14,000 the previous year, according to the report.
+Trump and Xi on Taiwan
+The Pentagon report comes after Trump privately warned Republican lawmakers over the holidays that a tighter chip export controls on China would make a Chinese invasion of Taiwan "inevitable," according to Axios and The Wall Street Journal.
+Trump also criticized the bill Congress passed to tighten those controls in a Dec. 27 Truth Social post, writing that "almost all Chips are made in China (Taiwan!)."
+Trump and Xi met four times in 2026, most recently at a private dinner after the G20 summit in Doral, Florida, on Dec. 15. Trump told Reuters they discussed Taiwan only briefly.
+China's Foreign ministry said Trump told Xi at the dinner that Washington did not support the views or actions of Taiwanese President Lai Ching-te. A U.S. official told CNBC that U.S. policy on Taiwan was unchanged and that Washington opposed any unilateral change to the status quo.
+At the dinner, Xi urged both sides to respect each other's core interests and maintain what Beijing calls a "constructive relationship of strategic stability."
+During his Sept. 24 state visit to Washington, Xi said the two countries "must hold the line of no conflict and no confrontation" and that the "Thucydides Trap can be overcome." The term refers to the risk of war when a rising power challenges an established one.
+A proposed $14 billion U.S. arms package for Taiwan was still awaiting formal notification to Congress as of mid-December. After meeting Xi in May, Trump called the package a "bargaining chip" and said he was holding it in "abeyance."`,
+    bodyJa: `China's military rehearsed operations in 2025 aimed at preventing U.S. forces from intervening in a conflict over Taiwan, as Beijing expanded its options to strike, blockade or seize the island, the Pentagon said in an annual report released Tuesday.
+The 2026 China Military Power Report, which primarily covers 2025, says Beijing wants the People's Liberation Army to be able to prevail in a conflict over Taiwan even if Washington intervenes.
+By the PLA's centenary in August 2027, Beijing aims to be able to "win conflicts like a Taiwan invasion with U.S. involvement at an acceptable cost," the Pentagon said. It also aims to develop "enhanced nuclear and other deterrence means" to offset U.S. advantages.
+A separate U.S. intelligence assessment in March said Chinese leaders had no plans at the time to invade Taiwan in 2027 and had set no fixed timetable for unification.
+The Pentagon assessed that Beijing seeks to avoid direct conflict with the U.S. and is willing to take limited steps to improve communication between the two militaries during a crisis.
+China expands military drills
+China broadened its military operations in and around the First Island Chain, an arc of islands that runs from Japan through Taiwan and the Philippines toward Borneo.
+In 2025, it held large amphibious landing exercises and stepped up air operations. Around Taiwan, the PLA increased air and maritime patrols and held what the Pentagon described as the closest ballistic-missile live-fire drills to the island since 1996.
+During its Strait Thunder exercises in April 2025, Chinese forces fired on a mock-up of a Taiwanese liquefied natural gas facility, while the coast guard simulated vessel inspections and seizures.
+In December 2025, after Washington announced $11.1 billion in arms sales to Taipei, China simulated a blockade of key Taiwanese ports and rehearsed how it would deter outside intervention. Its coast guard deployed 14 ships around Taiwan's outlying Kinmen and Matsu islands.
+The Pentagon recorded about 3,800 detections of Chinese military aircraft in Taiwan's air defense identification zone in 2025, up from about 3,075 in 2024. The number of joint air and naval patrols held steady at 40.
+Taiwan's defense ministry tracks aircraft across a wider area around the island. It reported 2,713 Chinese military sorties through Dec. 31, 2026, about half the 5,448 recorded through the same date in 2025. Detections of Chinese government ships rose to 940 from 286.
+The Pentagon estimates that China has 2,300 fighters to Taiwan's 400, 166 coast guard ships to Taiwan's 37, and roughly 10 times as many active-duty ground personnel.
+Taiwan expanded its own military exercises in 2025, doubling the length of its annual Han Kuang drill to 10 days and calling up about 22,000 reservists for training, up from 14,000 the previous year, according to the report.
+Trump and Xi on Taiwan
+The Pentagon report comes after Trump privately warned Republican lawmakers over the holidays that a tighter chip export controls on China would make a Chinese invasion of Taiwan "inevitable," according to Axios and The Wall Street Journal.
+Trump also criticized the bill Congress passed to tighten those controls in a Dec. 27 Truth Social post, writing that "almost all Chips are made in China (Taiwan!)."
+Trump and Xi met four times in 2026, most recently at a private dinner after the G20 summit in Doral, Florida, on Dec. 15. Trump told Reuters they discussed Taiwan only briefly.
+China's Foreign ministry said Trump told Xi at the dinner that Washington did not support the views or actions of Taiwanese President Lai Ching-te. A U.S. official told CNBC that U.S. policy on Taiwan was unchanged and that Washington opposed any unilateral change to the status quo.
+At the dinner, Xi urged both sides to respect each other's core interests and maintain what Beijing calls a "constructive relationship of strategic stability."
+During his Sept. 24 state visit to Washington, Xi said the two countries "must hold the line of no conflict and no confrontation" and that the "Thucydides Trap can be overcome." The term refers to the risk of war when a rising power challenges an established one.
+A proposed $14 billion U.S. arms package for Taiwan was still awaiting formal notification to Congress as of mid-December. After meeting Xi in May, Trump called the package a "bargaining chip" and said he was holding it in "abeyance."`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+    publishedAt: "2026-12-31T05:39:43+00:00",
+    category: "エネルギー",
+    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "trump-signs-legislation-to-ban-chinese-c-24ba0c8e",
+    title: "Trump signs legislation to ban Chinese cars from US market",
+    titleJa: "Trump signs legislation to ban Chinese cars from US market",
+    summaryJa: "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+    bodyOriginal: `Trump signs legislation to ban Chinese cars from US market
+- Published
+US President Donald Trump has signed legislation to ban Chinese cars from being sold in America until at least 2042, the White House has said.
+It comes after lawmakers raised concerns about national security and jobs despite existing high tariffs on Chinese cars already effectively blocking its cars from the US market.
+The measure, one of the most significant motor industry actions by Washington in decades, will allow the Commerce Department to extend the ban indefinitely.
+Also on Wednesday, Trump signed a proclamation to impose tariffs on copper imports to the US. From 1 January imports of refined copper, including copper alloys, will be subject to tariffs of 15%, doubling to 30% a year later.
+The bill targeting car imports, known as the Connected Vehicle Security Act and backed by both Republicans and Democrats, was passed by lawmakers on 17 December.
+The legislation bans the import, manufacture and sale of Chinese motor vehicles and related technology. It also extends the prohibitions on Chinese heavy-duty trucks and buses to 2032.
+The law also applies to cars from North Korea, Iran and Russia, though China's car industry is by far the largest.
+The move risks increasing tensions between Washington and Beijing as both Trump and his Chinese counterpart Xi Jinping have made public expressions of cooperation between the world's two biggest economies in recent months.
+After the measure was passed by lawmakers, a spokesperson for the Chinese embassy in Washington DC told the BBC that China opposed the measures.
+The ban "violates the principles of a market economy and fair competition, and is typical protectionism and economic coercion," the spokesperson said.
+In a separate move, Trump signed a proclamation to impose tariffs on copper imports to "address the national security threat posed by refined copper imports into the United States and to boost the production of refined copper in the United States."
+It came after the president launched a national security probe in February 2025 into copper imports.
+US Commerce Secretary Howard Lutnick was tasked with reporting to the White House on copper refining capacity and markets by the end of June to determine whether additional duties should be imposed.
+"I also determine that it is necessary and appropriate to enter into negotiations with trading partners to adjust imports of copper articles," Trump said in the proclamation.
+The announcement added that "the Commerce Department will propose additional inclusions to the tariffs on copper derivatives in the coming weeks."
+On Thursday morning in Asia, copper prices surged with the most-traded copper contract on the Shanghai Futures Exchange rising by nearly 9%.
+Tariffs have been central to Trump's foreign and trade policies despite concerns that they could push up prices for consumers, while judges have also ruled against some of his actions.
+On 2 April 2025, he announced sweeping tariffs on goods from countries across the world, on what he called "Liberation Day" .
+After months of legal wrangling, the US Supreme Court struck down the levies in February 2026.
+The following day Trump announced that the US would raise global tariffs to 15%.
+Related topics
+- Published27 May
+- Published19 August
+- Published17 April
+- Published25 September`,
+    bodyJa: `Trump signs legislation to ban Chinese cars from US market
+- Published
+US President Donald Trump has signed legislation to ban Chinese cars from being sold in America until at least 2042, the White House has said.
+It comes after lawmakers raised concerns about national security and jobs despite existing high tariffs on Chinese cars already effectively blocking its cars from the US market.
+The measure, one of the most significant motor industry actions by Washington in decades, will allow the Commerce Department to extend the ban indefinitely.
+Also on Wednesday, Trump signed a proclamation to impose tariffs on copper imports to the US. From 1 January imports of refined copper, including copper alloys, will be subject to tariffs of 15%, doubling to 30% a year later.
+The bill targeting car imports, known as the Connected Vehicle Security Act and backed by both Republicans and Democrats, was passed by lawmakers on 17 December.
+The legislation bans the import, manufacture and sale of Chinese motor vehicles and related technology. It also extends the prohibitions on Chinese heavy-duty trucks and buses to 2032.
+The law also applies to cars from North Korea, Iran and Russia, though China's car industry is by far the largest.
+The move risks increasing tensions between Washington and Beijing as both Trump and his Chinese counterpart Xi Jinping have made public expressions of cooperation between the world's two biggest economies in recent months.
+After the measure was passed by lawmakers, a spokesperson for the Chinese embassy in Washington DC told the BBC that China opposed the measures.
+The ban "violates the principles of a market economy and fair competition, and is typical protectionism and economic coercion," the spokesperson said.
+In a separate move, Trump signed a proclamation to impose tariffs on copper imports to "address the national security threat posed by refined copper imports into the United States and to boost the production of refined copper in the United States."
+It came after the president launched a national security probe in February 2025 into copper imports.
+US Commerce Secretary Howard Lutnick was tasked with reporting to the White House on copper refining capacity and markets by the end of June to determine whether additional duties should be imposed.
+"I also determine that it is necessary and appropriate to enter into negotiations with trading partners to adjust imports of copper articles," Trump said in the proclamation.
+The announcement added that "the Commerce Department will propose additional inclusions to the tariffs on copper derivatives in the coming weeks."
+On Thursday morning in Asia, copper prices surged with the most-traded copper contract on the Shanghai Futures Exchange rising by nearly 9%.
+Tariffs have been central to Trump's foreign and trade policies despite concerns that they could push up prices for consumers, while judges have also ruled against some of his actions.
+On 2 April 2025, he announced sweeping tariffs on goods from countries across the world, on what he called "Liberation Day" .
+After months of legal wrangling, the US Supreme Court struck down the levies in February 2026.
+The following day Trump announced that the US would raise global tariffs to 15%.
+Related topics
+- Published27 May
+- Published19 August
+- Published17 April
+- Published25 September`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-31T05:26:06+00:00",
+    category: "自動車",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+    readTime: 8,
+  },
+  {
+    id: "is-the-stock-market-open-on-new-year-s-e-14b7c34f",
+    title: "Is the stock market open on New Year’s Eve and New Year’s Day?",
+    titleJa: "Is the stock market open on New Year’s Eve and New Year’s Day?",
+    summaryJa: "Wall Street enjoys another three-day holiday weekend this year as New Year’s Day falls on a Friday.",
+    bodyOriginal: `Wall Street enjoys another three-day holiday weekend this year as New Year’s Day falls on a Friday.`,
+    bodyJa: `Wall Street enjoys another three-day holiday weekend this year as New Year’s Day falls on a Friday.`,
+    source: "MarketWatch",
+    sourceUrl: "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
+    publishedAt: "2026-12-31T05:01:00+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.mktw.net/im-59909071",
+    readTime: 2,
+  },
+  {
+    id: "crypto-hack-losses-more-than-tripled-to-2f6d8490",
+    title: "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+    titleJa: "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+    summaryJa: "Crypto hack losses than tripled to a record $9.1 billion in 2026. Binance accounted for most of the total, though losses also rose beyond the biggest hacks.",
+    bodyOriginal: `Cryptocurrency hacks caused record losses in 2026, more than tripling from the previous year, as cyberattacks soared — though average loss per incident declined substantially.
+While decentralized finance analytics and data aggregator DefiLlama pegged losses at $9.06 billion in 2026, compared with $2.72 billion last year, blockchain analytics firm Chainalysis estimates more than $10 billion in cryptocurrency was stolen from January through early December, up from $4.34 billion in all of 2025.
+Chainalysis' broader theft estimate includes losses from attacks on personal wallets, a category DefiLlama generally excludes from its hacks tally.
+Attacks on crypto services such as exchanges caused nearly $9 billion in losses through early December, compared with about $2.7 billion last year, according to Chainalysis. The rest came from compromises of personal wallets, which accounted for just over $1.3 billion.
+The surge in theft has worsened sentiment around crypto that has already been hit by a sharp downturn on the back of macroeconomic factors including higher interest rates, while AI and quantum computing further threaten blockchain security. Bitcoin has plunged 42% this year, and was last trading at $51,010.50.
+Billions of dollars' worth of long-dormant bitcoins moved in early December, including about $714 million traced to a single early miner. The motive for those transfers remains unclear. Bitcoin developers have said they were working on protections against threats from future quantum computers.
+Software flaws exploited
+Hacks exploiting software flaws more than quadrupled in 2026, even as the median loss per incident fell to $125,000 from $640,000 a year earlier, said blockchain analytics firm TRM Labs. AI tools could be making smaller targets more attractive by helping attackers find flaws faster, the firm added, though it could not measure how much AI contributed to the increase.
+DefiLlama's loss tally includes a Wednesday attack on Bittensor, a blockchain network for artificial intelligence projects. The attacker exchanged the stolen tokens for about $12.3 million worth of ether, CoinDesk reported.
+About $6.3 billion stolen from crypto exchange Binance in late October accounted for 65% to 70% of the year's losses, but thefts also rose outside the biggest heists. Excluding the five largest hacks in each year, TRM found that attackers stole $1.37 billion through Dec. 7, up 58% from all of 2025.
+The Federal Bureau of Investigation and TRM attributed the Binance hack to North Korea, though the country denied involvement. South Korea's National Intelligence Service estimated that North Korea stole about $7 billion in cryptocurrency from overseas firms in 2026, including Binance.
+By Nov. 23, the U.S. had helped freeze, seize or return more than $2.9 billion in cryptocurrency linked to the Binance theft, the Justice Department said.
+In 2027, smaller hacks could become more frequent as AI tools help attackers find software flaws, according to TRM. The firm said AI could also make impersonation more convincing, raising the risk of attackers gaining access to systems that control large pools of crypto.
+Stronger identity checks and hardware-backed transaction signing could make it harder to breach systems, TRM said. Withdrawal limits and separate approvals for large transfers could limit the damage if attackers gain access.
+Cyberattacks have also siphoned money from traditional bank accounts in 2026. Four incidents at banks in Singapore, India, Taiwan and Indonesia led to about $20 million in unauthorized transfers.`,
+    bodyJa: `Cryptocurrency hacks caused record losses in 2026, more than tripling from the previous year, as cyberattacks soared — though average loss per incident declined substantially.
+While decentralized finance analytics and data aggregator DefiLlama pegged losses at $9.06 billion in 2026, compared with $2.72 billion last year, blockchain analytics firm Chainalysis estimates more than $10 billion in cryptocurrency was stolen from January through early December, up from $4.34 billion in all of 2025.
+Chainalysis' broader theft estimate includes losses from attacks on personal wallets, a category DefiLlama generally excludes from its hacks tally.
+Attacks on crypto services such as exchanges caused nearly $9 billion in losses through early December, compared with about $2.7 billion last year, according to Chainalysis. The rest came from compromises of personal wallets, which accounted for just over $1.3 billion.
+The surge in theft has worsened sentiment around crypto that has already been hit by a sharp downturn on the back of macroeconomic factors including higher interest rates, while AI and quantum computing further threaten blockchain security. Bitcoin has plunged 42% this year, and was last trading at $51,010.50.
+Billions of dollars' worth of long-dormant bitcoins moved in early December, including about $714 million traced to a single early miner. The motive for those transfers remains unclear. Bitcoin developers have said they were working on protections against threats from future quantum computers.
+Software flaws exploited
+Hacks exploiting software flaws more than quadrupled in 2026, even as the median loss per incident fell to $125,000 from $640,000 a year earlier, said blockchain analytics firm TRM Labs. AI tools could be making smaller targets more attractive by helping attackers find flaws faster, the firm added, though it could not measure how much AI contributed to the increase.
+DefiLlama's loss tally includes a Wednesday attack on Bittensor, a blockchain network for artificial intelligence projects. The attacker exchanged the stolen tokens for about $12.3 million worth of ether, CoinDesk reported.
+About $6.3 billion stolen from crypto exchange Binance in late October accounted for 65% to 70% of the year's losses, but thefts also rose outside the biggest heists. Excluding the five largest hacks in each year, TRM found that attackers stole $1.37 billion through Dec. 7, up 58% from all of 2025.
+The Federal Bureau of Investigation and TRM attributed the Binance hack to North Korea, though the country denied involvement. South Korea's National Intelligence Service estimated that North Korea stole about $7 billion in cryptocurrency from overseas firms in 2026, including Binance.
+By Nov. 23, the U.S. had helped freeze, seize or return more than $2.9 billion in cryptocurrency linked to the Binance theft, the Justice Department said.
+In 2027, smaller hacks could become more frequent as AI tools help attackers find software flaws, according to TRM. The firm said AI could also make impersonation more convincing, raising the risk of attackers gaining access to systems that control large pools of crypto.
+Stronger identity checks and hardware-backed transaction signing could make it harder to breach systems, TRM said. Withdrawal limits and separate approvals for large transfers could limit the damage if attackers gain access.
+Cyberattacks have also siphoned money from traditional bank accounts in 2026. Four incidents at banks in Singapore, India, Taiwan and Indonesia led to about $20 million in unauthorized transfers.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+    publishedAt: "2026-12-31T03:26:20+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
+    readTime: 9,
+  },
+  {
+    id: "australian-supermarket-giant-woolworths-372dd128",
+    title: "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+    titleJa: "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+    summaryJa: "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+    bodyOriginal: `Australian supermarket giant Woolworths says cyber-attack cost it $647m
+- Published
+Australian retail giant Woolworths has revealed A$1bn ($647m, £509m) in losses this month after it suffered a cyber-attack that forced it to shut down its online operations.
+The country's largest supermarket chain announced in early December that a database containing the information of 14 million customers had been breached.
+Days later, it said it had detected further potential "unauthorised activity" and shut the Woolworths and Big W department store websites and Milkrun delivery service.
+On Thursday it said the worst impact of its losses, between 8 and 30 December, were in the week before Christmas "as customer demand peaked and availability was most constrained".
+Around A$860m of the total figure was related to food sales in Australia, the company's largest source of revenue.
+The outage also cost the firm's Big W department stores A$80m, while its New Zealand food operations took a NZ$90m ($48.1m; £37.9m) hit.
+The company said it expected online shopping at Woolworths to be restored by the end of January and that customers can now browse its website. Some Milkrun delivery services have also been restored.
+The supermarket's physical stores have remained open but disruption to its distribution network has led to empty shelves in some stores, particularly regional areas.
+Days after the company said hackers had accessed data including the names, addresses, dates of birth and emails of its customers the Australian national broadcaster, ABC, reported that the data of 10 million customers had been put up for sale on the dark web.
+The hack was one of many that have hit Australian companies in the recent weeks.
+Australia Post, DIY chain Bunnings, department store David Jones, home appliances company Electrolux, fertility firm Monash IVF and the country's second largest supermarket chain Coles are among those that have also reported attacks.
+The country's government has also been affected, with the Department of Home Affairs, which is responsible for cyber-security, reporting a cyber-incident just before Christmas and the Attorney General's department confirming a breach on 11 December.
+The hacks have raised concerns that the rapid development of artificial intelligence (AI) has made it easier for cyber criminals to attack businesses and other organisations, including key infrastructure like water and power providers.
+Australian Home Affairs Minister Tony Burke warned on 9 December that cyber-attacks that were previously two and a half years in the making could now take just 31 minutes due to hackers having access to tools that were "previously unheard of".`,
+    bodyJa: `Australian supermarket giant Woolworths says cyber-attack cost it $647m
+- Published
+Australian retail giant Woolworths has revealed A$1bn ($647m, £509m) in losses this month after it suffered a cyber-attack that forced it to shut down its online operations.
+The country's largest supermarket chain announced in early December that a database containing the information of 14 million customers had been breached.
+Days later, it said it had detected further potential "unauthorised activity" and shut the Woolworths and Big W department store websites and Milkrun delivery service.
+On Thursday it said the worst impact of its losses, between 8 and 30 December, were in the week before Christmas "as customer demand peaked and availability was most constrained".
+Around A$860m of the total figure was related to food sales in Australia, the company's largest source of revenue.
+The outage also cost the firm's Big W department stores A$80m, while its New Zealand food operations took a NZ$90m ($48.1m; £37.9m) hit.
+The company said it expected online shopping at Woolworths to be restored by the end of January and that customers can now browse its website. Some Milkrun delivery services have also been restored.
+The supermarket's physical stores have remained open but disruption to its distribution network has led to empty shelves in some stores, particularly regional areas.
+Days after the company said hackers had accessed data including the names, addresses, dates of birth and emails of its customers the Australian national broadcaster, ABC, reported that the data of 10 million customers had been put up for sale on the dark web.
+The hack was one of many that have hit Australian companies in the recent weeks.
+Australia Post, DIY chain Bunnings, department store David Jones, home appliances company Electrolux, fertility firm Monash IVF and the country's second largest supermarket chain Coles are among those that have also reported attacks.
+The country's government has also been affected, with the Department of Home Affairs, which is responsible for cyber-security, reporting a cyber-incident just before Christmas and the Attorney General's department confirming a breach on 11 December.
+The hacks have raised concerns that the rapid development of artificial intelligence (AI) has made it easier for cyber criminals to attack businesses and other organisations, including key infrastructure like water and power providers.
+Australian Home Affairs Minister Tony Burke warned on 9 December that cyber-attacks that were previously two and a half years in the making could now take just 31 minutes due to hackers having access to tools that were "previously unheard of".`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-31T01:52:39+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
+    readTime: 7,
+  },
+  {
+    id: "inside-india-newsletter-gold-s-worst-dro-31e35705",
+    title: "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+    titleJa: "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+    summaryJa: "Bain Capital, Blackstone and Japanese financial behemoth MUFG invested in Indian shadow lenders earlier this year to get a slice of the growing demand for gold loans.",
+    bodyOriginal: `Hello, this is Priyanka Salve, writing to you from Singapore.
+Welcome to the latest edition of "Inside India" — your one-stop destination for stories and developments from the world's fastest-growing large economy.
+India's $224 billion gold loan market is under pressure as the precious metal heads for its worst annual drop since 2013. Bain Capital, Blackstone and Japan's MUFG invested in Indian lenders that had been looking to ride a booming demand for gold loans.
+Now, with collateral values falling, some lenders are starting to feel the squeeze.
+Any thoughts on today's newsletter? Share them with the team.
+The big story
+A sharp drop in bullion prices this year is threatening to pull down India's booming gold loan market, the country's second-largest retail lending segment after home loans.
+Banks and non-banking financial companies in the world's fastest-growing economy had outstanding gold loans of over 21 trillion rupees ($224 billion) at the end of September, according to official government data shared on Tuesday.
+Global investors such as U.S. private equity firm Bain Capital, Blackstone and Japanese financial behemoth MUFG this year invested in Indian shadow lenders that had doubled down on gold loans.
+But as gold prices head for their worst fall since 2013, concerns are mounting about the gold loan sector as some lenders push borrowers to make partial repayment to bridge the loan-to-value gap.
+Last week, India's Finance Minister Nirmala Sitharaman urged gold loan companies to give "reasonable time" to borrowers to repay before lenders choose to auction the precious metal held as collateral. Sitharaman, while cautioning against hasty actions by gold loan firms, underscored that the non-banking financial companies had higher rates of non-performing assets than other banks.
+The country's banking regulator too had warned in December that "a few NBFCs" who pursued a "little aggressive growth" had diluted the underwriting standards.
+Growth & slump
+Experts told CNBC that NBFCs that chased aggressive growth and extended additional loans solely on the rising value of the gold held as collateral, without assessing the repayment ability of borrowers, will face mounting stress in the coming months.
+Shares of some of the leading gold loan companies such as Muthoot Finance, Bain Capital-backed Manappuram Finance and Blackstone-backed IIFL Finance are down 35%, 19% and 20% so far this year, respectively, compared with a 3% gain in the Nifty MidSmallcap 400 index.
+From 2024 to early 2026, gold gained more than 170%, crossing $5,000 per ounce, and setting several records. That rally opened a new credit opportunity for Indian households, which, according to Morgan Stanley, held 34,000 tons of the yellow metal as of October 2025.
+"Many have relied on gold loans to meet emergency expenses or short-term bridging and working capital needs," A.M. Karthik, vice president of ratings, Moody's Ratings, told CNBC. He explained that rising gold prices fueled the loan growth and have "left borrowers overleveraged in a short period of time."
+The expansion of gold loan companies across the country, at a time when the banking regulator clamped down on unsecured loans, also boosted the rapid rise of the industry, experts said.
+Back in 2013-14 and after Covid-19, when gold prices tumbled, but the market was not as big as now, large NBFCs auctioned collateral backing 15%-20% of their gold loans, with shortfalls of 10%-15% of total dues, including interest, as per data from Moody's Ratings.
+Last year, amid the euphoric growth of the gold loan industry, the RBI introduced maximum loan-to-value caps for gold loans at 85% for loans up to 250,000 rupees and 75% for loans above half a million rupees.
+Now, with gold prices plummeting, loans where payments are overdue for 31 days to 90 days have risen to 2.2% year on year for private banks and 3.9% for NBFCs, Simranjeet Singh, chief executive of SME and Retail Business at Anand Rathi Global Finance, told CNBC.
+That is resulting in a "substantial increase in margin calls & auction notices," he added.
+Earlier this month, India's banking regulator had dismissed concerns over broader asset quality of gold loans while acknowledging that some NBFCs were "under stress." The Reserve Bank of India also added that over 75% of gold loans were with banks and have "super" asset quality.
+"The stress is selective to a few lenders rather than being systemic," which will have a limited impact on the economy in the short term, Singh said, adding that "prolonged stress and translation of select borrowers' distress to broader system-wide problem" could lead to tightening of lending resulting in restricted liquidity and muted consumption growth.
+Need to know
+Japan's Sumitomo Mitsui Financial Group to raise stake in Indian lender Yes Bank
+Japan's Sumitomo Mitsui Financial Group on Wednesday agreed to acquire a controlling stake in India's Yes Bank, infusing $5.7 billion in fresh equity. The Japanese firm's shareholding in the Indian lender is set to rise to at least 62% from about 25%.
+India's IT ministry summons Meta over takedowns of Facebook, Instagram posts: Report
+Indian IT Ministry reportedly asked U.S. social media giant Meta on Monday to fix its automated systems, following the arbitrary, large-scale removal and blocking of posts on Facebook and Instagram.
+Coming up
+Dec. 31: India fiscal deficit as of November end.
+Jan. 4: HSBC manufacturing PMI for December.`,
+    bodyJa: `Hello, this is Priyanka Salve, writing to you from Singapore.
+Welcome to the latest edition of "Inside India" — your one-stop destination for stories and developments from the world's fastest-growing large economy.
+India's $224 billion gold loan market is under pressure as the precious metal heads for its worst annual drop since 2013. Bain Capital, Blackstone and Japan's MUFG invested in Indian lenders that had been looking to ride a booming demand for gold loans.
+Now, with collateral values falling, some lenders are starting to feel the squeeze.
+Any thoughts on today's newsletter? Share them with the team.
+The big story
+A sharp drop in bullion prices this year is threatening to pull down India's booming gold loan market, the country's second-largest retail lending segment after home loans.
+Banks and non-banking financial companies in the world's fastest-growing economy had outstanding gold loans of over 21 trillion rupees ($224 billion) at the end of September, according to official government data shared on Tuesday.
+Global investors such as U.S. private equity firm Bain Capital, Blackstone and Japanese financial behemoth MUFG this year invested in Indian shadow lenders that had doubled down on gold loans.
+But as gold prices head for their worst fall since 2013, concerns are mounting about the gold loan sector as some lenders push borrowers to make partial repayment to bridge the loan-to-value gap.
+Last week, India's Finance Minister Nirmala Sitharaman urged gold loan companies to give "reasonable time" to borrowers to repay before lenders choose to auction the precious metal held as collateral. Sitharaman, while cautioning against hasty actions by gold loan firms, underscored that the non-banking financial companies had higher rates of non-performing assets than other banks.
+The country's banking regulator too had warned in December that "a few NBFCs" who pursued a "little aggressive growth" had diluted the underwriting standards.
+Growth & slump
+Experts told CNBC that NBFCs that chased aggressive growth and extended additional loans solely on the rising value of the gold held as collateral, without assessing the repayment ability of borrowers, will face mounting stress in the coming months.
+Shares of some of the leading gold loan companies such as Muthoot Finance, Bain Capital-backed Manappuram Finance and Blackstone-backed IIFL Finance are down 35%, 19% and 20% so far this year, respectively, compared with a 3% gain in the Nifty MidSmallcap 400 index.
+From 2024 to early 2026, gold gained more than 170%, crossing $5,000 per ounce, and setting several records. That rally opened a new credit opportunity for Indian households, which, according to Morgan Stanley, held 34,000 tons of the yellow metal as of October 2025.
+"Many have relied on gold loans to meet emergency expenses or short-term bridging and working capital needs," A.M. Karthik, vice president of ratings, Moody's Ratings, told CNBC. He explained that rising gold prices fueled the loan growth and have "left borrowers overleveraged in a short period of time."
+The expansion of gold loan companies across the country, at a time when the banking regulator clamped down on unsecured loans, also boosted the rapid rise of the industry, experts said.
+Back in 2013-14 and after Covid-19, when gold prices tumbled, but the market was not as big as now, large NBFCs auctioned collateral backing 15%-20% of their gold loans, with shortfalls of 10%-15% of total dues, including interest, as per data from Moody's Ratings.
+Last year, amid the euphoric growth of the gold loan industry, the RBI introduced maximum loan-to-value caps for gold loans at 85% for loans up to 250,000 rupees and 75% for loans above half a million rupees.
+Now, with gold prices plummeting, loans where payments are overdue for 31 days to 90 days have risen to 2.2% year on year for private banks and 3.9% for NBFCs, Simranjeet Singh, chief executive of SME and Retail Business at Anand Rathi Global Finance, told CNBC.
+That is resulting in a "substantial increase in margin calls & auction notices," he added.
+Earlier this month, India's banking regulator had dismissed concerns over broader asset quality of gold loans while acknowledging that some NBFCs were "under stress." The Reserve Bank of India also added that over 75% of gold loans were with banks and have "super" asset quality.
+"The stress is selective to a few lenders rather than being systemic," which will have a limited impact on the economy in the short term, Singh said, adding that "prolonged stress and translation of select borrowers' distress to broader system-wide problem" could lead to tightening of lending resulting in restricted liquidity and muted consumption growth.
+Need to know
+Japan's Sumitomo Mitsui Financial Group to raise stake in Indian lender Yes Bank
+Japan's Sumitomo Mitsui Financial Group on Wednesday agreed to acquire a controlling stake in India's Yes Bank, infusing $5.7 billion in fresh equity. The Japanese firm's shareholding in the Indian lender is set to rise to at least 62% from about 25%.
+India's IT ministry summons Meta over takedowns of Facebook, Instagram posts: Report
+Indian IT Ministry reportedly asked U.S. social media giant Meta on Monday to fix its automated systems, following the arbitrary, large-scale removal and blocking of posts on Facebook and Instagram.
+Coming up
+Dec. 31: India fiscal deficit as of November end.
+Jan. 4: HSBC manufacturing PMI for December.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
+    publishedAt: "2026-12-31T00:24:13+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "kering-ceo-s-remarks-about-crazy-consume-fb8c5564",
+    title: "Kering CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
+    titleJa: "Kering CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
+    summaryJa: "Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods industry doesn’t care so much about its wealthiest customers.",
+    bodyOriginal: `Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods industry doesn’t care so much about its wealthiest customers.`,
+    bodyJa: `Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods industry doesn’t care so much about its wealthiest customers.`,
+    source: "MarketWatch",
+    sourceUrl: "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
+    publishedAt: "2026-12-31T00:22:00+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.mktw.net/im-86912469",
+    readTime: 2,
+  },
+  {
+    id: "rising-costs-and-fears-of-blackouts-insi-5c0e1ff8",
+    title: "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+    titleJa: "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+    summaryJa: "Questions are being raised about Britain's energy security and the system's increasing cost.",
+    bodyOriginal: `For much of Tuesday 23 June, the engineers responsible for keeping Britain's lights on were relatively relaxed.
+Temperatures as high as 34C (93.2F) were driving up demand for air conditioning, and while there was little wind to turn Britain's turbines, there appeared to be enough electricity.
+It was even hotter in France, though, where temperatures topped 44C. Air conditioning units were working overtime and high river temperatures were restricting nuclear power output.
+That's when things started to go wrong.
+As French electricity prices soared, traders at the National Energy System Operator (Neso) began selling British power across the undersea cables connecting us to continental Europe.
+Within a couple of hours, the swing from importing to exporting electricity had deprived Britain's grid operators of power they had been counting on - equivalent to almost a sixth of national demand.
+By around 7pm, grid frequency - a measure of the balance between supply and demand - had fallen below normal operating limits. Engineers struggled for much of the next hour to restore that balance.
+They kept the lights on, but what happened that day exposed what some believe are deep vulnerabilities in the electricity grid and contributed to the resignation in early December of NESO chief executive Fintan Slye.
+An internal report seen by the BBC recorded a troubling conclusion: "During the incident, system constraints were breached and system security [the grid's ability to withstand disruptions] was compromised."
+Neso stresses this was a preliminary operational account and that frequency remained within statutory limits.
+However, an engineer with experience of operating the grid says restoring stability was even harder than it had been in August 2019, when a lightning strike triggered power cuts affecting more than a million customers.
+"That was nothing compared to what we went through [in June]," they told me.
+The incident in June this year would lead to whistleblower allegations, bitter exchanges in Parliament and two investigations separate from the internal report.
+The story of how extreme heat in France put Britain's electricity system under such strain raises questions not just about our energy security, but also about why the cost of keeping supply and demand in balance has reached record levels.
+The cost of achieving that balance has more than doubled from around £1.2bn in 2018/19 to £3.1bn last financial year - accounting for 4.3% of a typical price-capped electricity bill, according to Neso.
+And the costs are rising faster than expected. In its annual report, published shortly before Christmas, NESO warned it was likely to need either more funding from the government or to bring forward an increase in charges to electricity companies.
+So is keeping Britain's lights on becoming more precarious? And does it really need to be this expensive?
+Whistleblower claims
+After the 23 June incident, the shadow energy secretary Claire Coutinho says whistleblowers approached her alleging the grid was being operated insecurely. They also alleged Neso's corporate affairs team was influencing operational decisions and records were not being properly preserved.
+The implication was that protecting Neso's reputation might compromise grid security.
+An independent investigation by law firm Eversheds Sutherland did not substantiate allegations of deliberate suppression of records or direct operational interference. But it identified the potential for indirect pressure on engineers concerned about bad publicity.
+Neso says it has accepted the recommendations and is working with engineers to improve how concerns are raised and acted upon.
+One experienced control room engineer, whose work involves assessing and maintaining the security of Britain's electricity system, says engineers had raised concerns with both the energy regulator Ofgem and the government before 23 June, but felt they were getting nowhere. The government says it has no record of receiving such complaints.
+Ofgem says it cannot confirm or deny such approaches, citing whistleblower protections under the Utilities Act.
+The whistleblower believes they have a duty to speak out. Their assessment is that the risk of a nationwide blackout is increasing.
+"If the grid goes down, people will die," they tell me.
+This is not a universally held view. A source with detailed knowledge of Neso's operations says that while risks may have increased slightly, they remain within acceptable limits.
+A Neso spokesperson said: "Britain has one of the most resilient electricity systems in the world, and keeping it secure is our absolute priority." Meanwhile the government disputes the suggestion that the risk of blackouts has increased.
+The messy middle
+The source with the detailed knowledge of Neso's operations describes this as the "messy middle" of the energy transition away from fossil fuels. The way we generate and consume electricity is changing faster than the infrastructure, computer systems and market rules that allow engineers to manage it.
+Because electricity is so difficult to store in large quantities, supply has to match demand almost exactly, all the time.
+When demand exceeds supply, grid frequency falls. If engineers cannot restore the balance, customers may automatically be disconnected. In extreme circumstances, the entire system could collapse.
+For decades, engineers could adjust the output of relatively few large fossil fuel-fired power stations. Now they contend with thousands of wind turbines and solar installations whose output depends on the weather.
+Demand is becoming more unpredictable too. Some electricity suppliers offer cheaper tariffs to householders in return for the supplier controlling exactly when electric cars charge, meaning large numbers of cars can start charging simultaneously without Neso knowing precisely when, explains Professor Keith Bell, a power systems expert at the University of Strathclyde.
+And large-scale batteries can both draw large amounts of power from the grid and supply it.
+The market was designed so engineers would only need to make adjustments at the margins, a government source explains.
+But now engineers are having to intervene much more frequently - instructing generators to increase or reduce output, for example. In June alone, Neso says it took more than 200,000 of these so-called balancing actions.
+In 2003, the government told Parliament that around 2-3% of electricity demand in England and Wales was traded through the balancing mechanism - the market engineers use to make these adjustments. Neso's latest figures show Britain's balancing volumes are now equivalent to around 15% of demand.
+"It can be harder to do it, but it's not unmanageable," the government source says.
+But do the engineers have the tools they need?
+The whistleblower says Neso's forecasting systems haven't kept pace.
+A confidential April report for Neso by Cornwall Insight, first reported by The Times and seen by the BBC, found no standardised method for calculating how much extra power Neso needed.
+Staff were having to correct computer-generated forecasts manually to compensate for shortcomings in the modelling, using a variety of methods.
+Neso was "highly reliant on skilled individuals who need to account for the shortcomings in the calculation process", the consultants concluded.
+They warned of a "substantial risk" of forecasting errors, likely to grow, although Neso had managed the risks successfully to date.
+Greater uncertainty means holding more generating capacity in reserve - a safety cushion we pay for through our bills.
+Neso says it has spent or committed more than half a billion pounds upgrading its computer systems. Ofgem says it has already told Neso it must improve the accuracy of its forecasts.
+Neso says it has already improved its systems, including its information about electricity available from batteries.
+Some of the current software is still written in a language first introduced in the late 1950s. But better software alone won't solve the problems created by the way the electricity market in England, Scotland and Wales works (Northern Ireland has a different system).
+Too much electricity - and not enough
+When the wind blows hard in Scotland, wholesale electricity prices can fall across Britain. The problem is that not enough power lines have been built to take that cheap electricity south, creating bottlenecks in the system.
+However, the market operates as if those bottlenecks didn't exist. The market allows Scottish wind farms to sell their electricity regardless of the bottlenecks and traders can export this apparently abundant cheap power.
+The result is that Neso ends up paying wind farms not to generate electricity while at the same time either paying gas-fired power stations to generate replacement electricity or having to buy back electricity that has previously been exported.
+When Neso has few alternatives, gas generators can demand very high prices.
+"Some of the gas plants are absolutely gouging the markets," says Adam Bell, an energy analyst at Stonehaven.
+In a separate incident last year, Neso confirmed it had paid gas generators up to £5,750 a megawatt hour - more than 70 times that year's average wholesale price, according to data from energy analysts Montel.
+Ofgem described some prices as "extremely high" but found no breach of the licence condition it examined.
+The gas industry's argument is that its plants need to charge more when called upon because they run less frequently than they once did.
+Ofgem has announced a study of the electricity generation market to assess whether it is delivering fair and competitive outcomes for consumers.
+These market distortions mean Britain can appear awash with cheap electricity while engineers struggle to secure enough power where it is needed.
+Neso says wind power has helped reduce wholesale prices and Britain's reliance on imported gas but acknowledges bottlenecks are pushing up the cost of keeping the system in balance.
+So why didn't we build the power lines?
+Prof Bell says Ofgem was reluctant to approve investment in infrastructure that might not be needed.
+In 2010, a policy known as "connect and manage" allowed generators to connect before the necessary power lines were built. The assumption was that construction would catch up and the additional balancing costs would be relatively modest.
+Ofgem points out that this was government policy and says it raised concerns about the potential costs at the time.
+The additional costs turned out to be anything but modest.
+In November 2024, Neso warned bottleneck costs could reach almost £8bn annually by 2030 unless network construction was accelerated.
+"This cannot be allowed to happen," declared the government's clean power action plan the following month.
+Yet Neso's latest modelling suggests costs could still reach £7.7bn in 2030 if network construction is not accelerated and gas and carbon prices remain high.
+The government says this underlines the need to address years of underinvestment. Ofgem says it has introduced faster approval processes and enabled earlier investment in the electricity network.
+A crisis of confidence
+Which brings us back to the control room. Imagine being one of the engineers trying to manage all of this.
+Your job is not just to keep the grid in balance but to ensure it can withstand the sudden failure of a major power station or a cable connecting Britain to another country's grid.
+It is the fear the system might not withstand another failure that makes the job particularly stressful, according to another engineer who has spoken to the BBC.
+The whistleblower says staff sometimes feel unable even to leave their desks to go to the toilet and some of the most experienced engineers are looking to leave - precisely the kind of loss of expertise Cornwall Insight warned about.
+The Eversheds investigation found high stress levels and a disconnect between engineers and management. Neso says it has approved 20 additional control room posts and is giving engineers a greater role in shaping operations.
+But are the engineers' fears about grid security justified?
+On 3 December, the day Slye resigned, energy minister Michael Shanks told Parliament the safety margin he had previously assured MPs was in place on 23 June might not have been adequate. The government says ministers were alerted two days earlier.
+Could the lights really go out?
+The events of 23 June also illustrate how Britain's electricity relationship with its neighbours is changing. Several European grid operators have announced limits on how much electricity Neso can trade with them at short notice amid concerns that its requests were putting their grids under strain. Neso is working with neighbouring grid operators to improve those arrangements.
+But what if Britain and its neighbours all find themselves short of electricity at the same time?
+Neso's winter outlook concluded Britain had sufficient supplies to meet expected demand.
+The whistleblower's concern is whether the system delivering that electricity can always be operated securely.
+However, Professor Bell says that although frequency appears to stray outside normal operating limits more often, breaches of the wider statutory limits remain rare.
+"So that's not really changed very much, which suggests that things are okay."
+There are layers of defence against a nationwide blackout, Bell explains. In August 2019, the first of eight stages of automatic disconnection of customers was enough to arrest the fall in grid frequency.
+Ofgem's technical investigation, due to report by the end of January, will shed light on how close Britain came to losing supplies on 23 June. Wider findings are expected by the end of March.
+All this is happening at a time of wider argument about Britain's energy policy, with the dispute over grid security becoming entwined with it. As energy secretary in the last Conservative government, Claire Coutinho had supported the net zero commitment. She now opposes it.
+Yet despite the disagreements about operating Britain's electricity system today, there is a surprising level of agreement about its future.
+"Renewables are not the problem," the whistleblower tells me. "It is a problem if you don't develop your control systems to work with them."
+Both the whistleblower and the source with detailed knowledge of Neso's operations believe digital technology - including artificial intelligence - could give engineers more sophisticated control.
+More from InDepth
+Why some cyclists run red lights - and what could stop them
+- Published18 December
+Britain's tap water is overwhelmingly safe. So why are some people worried?
+- Published17 December
+The system we are building could ultimately be more resilient than the one it is replacing, the government source argues.
+Prof Bell points out that batteries respond far faster than conventional power stations, while advances in power electronics allow more precise control of wind and solar farms.
+Neso acknowledges bottlenecks are pushing up the cost of keeping the system in balance, but it expects balancing costs to fall significantly as major new power lines come into service and the electricity market is reformed.
+That, however, is little solace for the engineers maintaining that increasingly delicate balance, minute by minute.
+Britain is attempting to transform the way it generates electricity, rebuild the network that carries it, replace the computer systems that control it and redesign the markets through which it is traded - all at the same time.
+And the engineers charged with managing this extraordinary transformation don't have the luxury of being able to switch the system off while the work is done.
+Top image credit: PA/Getty
+BBC InDepth is the home on the website and app for the best analysis, with fresh perspectives that challenge assumptions and deep reporting on the biggest issues of the day. Emma Barnett and John Simpson bring their pick of the most thought-provoking deep reads and analysis, every Saturday. Sign up for the newsletter here
+Get in touch
+Are you personally affected by the issues raised in this story?`,
+    bodyJa: `For much of Tuesday 23 June, the engineers responsible for keeping Britain's lights on were relatively relaxed.
+Temperatures as high as 34C (93.2F) were driving up demand for air conditioning, and while there was little wind to turn Britain's turbines, there appeared to be enough electricity.
+It was even hotter in France, though, where temperatures topped 44C. Air conditioning units were working overtime and high river temperatures were restricting nuclear power output.
+That's when things started to go wrong.
+As French electricity prices soared, traders at the National Energy System Operator (Neso) began selling British power across the undersea cables connecting us to continental Europe.
+Within a couple of hours, the swing from importing to exporting electricity had deprived Britain's grid operators of power they had been counting on - equivalent to almost a sixth of national demand.
+By around 7pm, grid frequency - a measure of the balance between supply and demand - had fallen below normal operating limits. Engineers struggled for much of the next hour to restore that balance.
+They kept the lights on, but what happened that day exposed what some believe are deep vulnerabilities in the electricity grid and contributed to the resignation in early December of NESO chief executive Fintan Slye.
+An internal report seen by the BBC recorded a troubling conclusion: "During the incident, system constraints were breached and system security [the grid's ability to withstand disruptions] was compromised."
+Neso stresses this was a preliminary operational account and that frequency remained within statutory limits.
+However, an engineer with experience of operating the grid says restoring stability was even harder than it had been in August 2019, when a lightning strike triggered power cuts affecting more than a million customers.
+"That was nothing compared to what we went through [in June]," they told me.
+The incident in June this year would lead to whistleblower allegations, bitter exchanges in Parliament and two investigations separate from the internal report.
+The story of how extreme heat in France put Britain's electricity system under such strain raises questions not just about our energy security, but also about why the cost of keeping supply and demand in balance has reached record levels.
+The cost of achieving that balance has more than doubled from around £1.2bn in 2018/19 to £3.1bn last financial year - accounting for 4.3% of a typical price-capped electricity bill, according to Neso.
+And the costs are rising faster than expected. In its annual report, published shortly before Christmas, NESO warned it was likely to need either more funding from the government or to bring forward an increase in charges to electricity companies.
+So is keeping Britain's lights on becoming more precarious? And does it really need to be this expensive?
+Whistleblower claims
+After the 23 June incident, the shadow energy secretary Claire Coutinho says whistleblowers approached her alleging the grid was being operated insecurely. They also alleged Neso's corporate affairs team was influencing operational decisions and records were not being properly preserved.
+The implication was that protecting Neso's reputation might compromise grid security.
+An independent investigation by law firm Eversheds Sutherland did not substantiate allegations of deliberate suppression of records or direct operational interference. But it identified the potential for indirect pressure on engineers concerned about bad publicity.
+Neso says it has accepted the recommendations and is working with engineers to improve how concerns are raised and acted upon.
+One experienced control room engineer, whose work involves assessing and maintaining the security of Britain's electricity system, says engineers had raised concerns with both the energy regulator Ofgem and the government before 23 June, but felt they were getting nowhere. The government says it has no record of receiving such complaints.
+Ofgem says it cannot confirm or deny such approaches, citing whistleblower protections under the Utilities Act.
+The whistleblower believes they have a duty to speak out. Their assessment is that the risk of a nationwide blackout is increasing.
+"If the grid goes down, people will die," they tell me.
+This is not a universally held view. A source with detailed knowledge of Neso's operations says that while risks may have increased slightly, they remain within acceptable limits.
+A Neso spokesperson said: "Britain has one of the most resilient electricity systems in the world, and keeping it secure is our absolute priority." Meanwhile the government disputes the suggestion that the risk of blackouts has increased.
+The messy middle
+The source with the detailed knowledge of Neso's operations describes this as the "messy middle" of the energy transition away from fossil fuels. The way we generate and consume electricity is changing faster than the infrastructure, computer systems and market rules that allow engineers to manage it.
+Because electricity is so difficult to store in large quantities, supply has to match demand almost exactly, all the time.
+When demand exceeds supply, grid frequency falls. If engineers cannot restore the balance, customers may automatically be disconnected. In extreme circumstances, the entire system could collapse.
+For decades, engineers could adjust the output of relatively few large fossil fuel-fired power stations. Now they contend with thousands of wind turbines and solar installations whose output depends on the weather.
+Demand is becoming more unpredictable too. Some electricity suppliers offer cheaper tariffs to householders in return for the supplier controlling exactly when electric cars charge, meaning large numbers of cars can start charging simultaneously without Neso knowing precisely when, explains Professor Keith Bell, a power systems expert at the University of Strathclyde.
+And large-scale batteries can both draw large amounts of power from the grid and supply it.
+The market was designed so engineers would only need to make adjustments at the margins, a government source explains.
+But now engineers are having to intervene much more frequently - instructing generators to increase or reduce output, for example. In June alone, Neso says it took more than 200,000 of these so-called balancing actions.
+In 2003, the government told Parliament that around 2-3% of electricity demand in England and Wales was traded through the balancing mechanism - the market engineers use to make these adjustments. Neso's latest figures show Britain's balancing volumes are now equivalent to around 15% of demand.
+"It can be harder to do it, but it's not unmanageable," the government source says.
+But do the engineers have the tools they need?
+The whistleblower says Neso's forecasting systems haven't kept pace.
+A confidential April report for Neso by Cornwall Insight, first reported by The Times and seen by the BBC, found no standardised method for calculating how much extra power Neso needed.
+Staff were having to correct computer-generated forecasts manually to compensate for shortcomings in the modelling, using a variety of methods.
+Neso was "highly reliant on skilled individuals who need to account for the shortcomings in the calculation process", the consultants concluded.
+They warned of a "substantial risk" of forecasting errors, likely to grow, although Neso had managed the risks successfully to date.
+Greater uncertainty means holding more generating capacity in reserve - a safety cushion we pay for through our bills.
+Neso says it has spent or committed more than half a billion pounds upgrading its computer systems. Ofgem says it has already told Neso it must improve the accuracy of its forecasts.
+Neso says it has already improved its systems, including its information about electricity available from batteries.
+Some of the current software is still written in a language first introduced in the late 1950s. But better software alone won't solve the problems created by the way the electricity market in England, Scotland and Wales works (Northern Ireland has a different system).
+Too much electricity - and not enough
+When the wind blows hard in Scotland, wholesale electricity prices can fall across Britain. The problem is that not enough power lines have been built to take that cheap electricity south, creating bottlenecks in the system.
+However, the market operates as if those bottlenecks didn't exist. The market allows Scottish wind farms to sell their electricity regardless of the bottlenecks and traders can export this apparently abundant cheap power.
+The result is that Neso ends up paying wind farms not to generate electricity while at the same time either paying gas-fired power stations to generate replacement electricity or having to buy back electricity that has previously been exported.
+When Neso has few alternatives, gas generators can demand very high prices.
+"Some of the gas plants are absolutely gouging the markets," says Adam Bell, an energy analyst at Stonehaven.
+In a separate incident last year, Neso confirmed it had paid gas generators up to £5,750 a megawatt hour - more than 70 times that year's average wholesale price, according to data from energy analysts Montel.
+Ofgem described some prices as "extremely high" but found no breach of the licence condition it examined.
+The gas industry's argument is that its plants need to charge more when called upon because they run less frequently than they once did.
+Ofgem has announced a study of the electricity generation market to assess whether it is delivering fair and competitive outcomes for consumers.
+These market distortions mean Britain can appear awash with cheap electricity while engineers struggle to secure enough power where it is needed.
+Neso says wind power has helped reduce wholesale prices and Britain's reliance on imported gas but acknowledges bottlenecks are pushing up the cost of keeping the system in balance.
+So why didn't we build the power lines?
+Prof Bell says Ofgem was reluctant to approve investment in infrastructure that might not be needed.
+In 2010, a policy known as "connect and manage" allowed generators to connect before the necessary power lines were built. The assumption was that construction would catch up and the additional balancing costs would be relatively modest.
+Ofgem points out that this was government policy and says it raised concerns about the potential costs at the time.
+The additional costs turned out to be anything but modest.
+In November 2024, Neso warned bottleneck costs could reach almost £8bn annually by 2030 unless network construction was accelerated.
+"This cannot be allowed to happen," declared the government's clean power action plan the following month.
+Yet Neso's latest modelling suggests costs could still reach £7.7bn in 2030 if network construction is not accelerated and gas and carbon prices remain high.
+The government says this underlines the need to address years of underinvestment. Ofgem says it has introduced faster approval processes and enabled earlier investment in the electricity network.
+A crisis of confidence
+Which brings us back to the control room. Imagine being one of the engineers trying to manage all of this.
+Your job is not just to keep the grid in balance but to ensure it can withstand the sudden failure of a major power station or a cable connecting Britain to another country's grid.
+It is the fear the system might not withstand another failure that makes the job particularly stressful, according to another engineer who has spoken to the BBC.
+The whistleblower says staff sometimes feel unable even to leave their desks to go to the toilet and some of the most experienced engineers are looking to leave - precisely the kind of loss of expertise Cornwall Insight warned about.
+The Eversheds investigation found high stress levels and a disconnect between engineers and management. Neso says it has approved 20 additional control room posts and is giving engineers a greater role in shaping operations.
+But are the engineers' fears about grid security justified?
+On 3 December, the day Slye resigned, energy minister Michael Shanks told Parliament the safety margin he had previously assured MPs was in place on 23 June might not have been adequate. The government says ministers were alerted two days earlier.
+Could the lights really go out?
+The events of 23 June also illustrate how Britain's electricity relationship with its neighbours is changing. Several European grid operators have announced limits on how much electricity Neso can trade with them at short notice amid concerns that its requests were putting their grids under strain. Neso is working with neighbouring grid operators to improve those arrangements.
+But what if Britain and its neighbours all find themselves short of electricity at the same time?
+Neso's winter outlook concluded Britain had sufficient supplies to meet expected demand.
+The whistleblower's concern is whether the system delivering that electricity can always be operated securely.
+However, Professor Bell says that although frequency appears to stray outside normal operating limits more often, breaches of the wider statutory limits remain rare.
+"So that's not really changed very much, which suggests that things are okay."
+There are layers of defence against a nationwide blackout, Bell explains. In August 2019, the first of eight stages of automatic disconnection of customers was enough to arrest the fall in grid frequency.
+Ofgem's technical investigation, due to report by the end of January, will shed light on how close Britain came to losing supplies on 23 June. Wider findings are expected by the end of March.
+All this is happening at a time of wider argument about Britain's energy policy, with the dispute over grid security becoming entwined with it. As energy secretary in the last Conservative government, Claire Coutinho had supported the net zero commitment. She now opposes it.
+Yet despite the disagreements about operating Britain's electricity system today, there is a surprising level of agreement about its future.
+"Renewables are not the problem," the whistleblower tells me. "It is a problem if you don't develop your control systems to work with them."
+Both the whistleblower and the source with detailed knowledge of Neso's operations believe digital technology - including artificial intelligence - could give engineers more sophisticated control.
+More from InDepth
+Why some cyclists run red lights - and what could stop them
+- Published18 December
+Britain's tap water is overwhelmingly safe. So why are some people worried?
+- Published17 December
+The system we are building could ultimately be more resilient than the one it is replacing, the government source argues.
+Prof Bell points out that batteries respond far faster than conventional power stations, while advances in power electronics allow more precise control of wind and solar farms.
+Neso acknowledges bottlenecks are pushing up the cost of keeping the system in balance, but it expects balancing costs to fall significantly as major new power lines come into service and the electricity market is reformed.
+That, however, is little solace for the engineers maintaining that increasingly delicate balance, minute by minute.
+Britain is attempting to transform the way it generates electricity, rebuild the network that carries it, replace the computer systems that control it and redesign the markets through which it is traded - all at the same time.
+And the engineers charged with managing this extraordinary transformation don't have the luxury of being able to switch the system off while the work is done.
+Top image credit: PA/Getty
+BBC InDepth is the home on the website and app for the best analysis, with fresh perspectives that challenge assumptions and deep reporting on the biggest issues of the day. Emma Barnett and John Simpson bring their pick of the most thought-provoking deep reads and analysis, every Saturday. Sign up for the newsletter here
+Get in touch
+Are you personally affected by the issues raised in this story?`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-31T00:07:05+00:00",
+    category: "エネルギー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41e2/live/2e0bedd0-fdf3-11f1-83aa-1be806eb3ef7.jpg",
+    readTime: 10,
+  },
+  {
     id: "this-tiny-asian-country-is-set-to-be-the-5e816c59",
     title: "This tiny Asian country is set to be the first to fly tourists in air taxis",
     titleJa: "This tiny Asian country is set to be the first to fly tourists in air taxis",
@@ -1465,394 +2001,6 @@ There is an 83% probability of another quarter-percentage-point hike at the cent
     category: "金融政策",
     imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
     readTime: 4,
-  },
-  {
-    id: "here-are-the-amounts-you-need-to-save-by-67890f6f",
-    title: "Here are the amounts you need to save — by income level — in 2027 if you want to be wealthy",
-    titleJa: "Here are the amounts you need to save — by income level — in 2027 if you want to be wealthy",
-    summaryJa: "The path starts with saving so much that it “hurts,” says one financial guru who retired at 34.",
-    bodyOriginal: `The path starts with saving so much that it “hurts,” says one financial guru who retired at 34.`,
-    bodyJa: `The path starts with saving so much that it “hurts,” says one financial guru who retired at 34.`,
-    source: "MarketWatch",
-    sourceUrl: "https://www.marketwatch.com/story/here-are-the-painful-amounts-you-need-to-save-in-2027-if-you-really-want-to-be-wealthy-15-wont-cut-it-ba1ab0f4?mod=mw_rss_topstories",
-    publishedAt: "2026-12-29T14:52:00+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.mktw.net/im-98036692",
-    readTime: 2,
-  },
-  {
-    id: "2026-was-a-pivotal-year-for-prediction-m-78c1c135",
-    title: "2026 was a pivotal year for prediction markets. What awaits them in 2027",
-    titleJa: "2026 was a pivotal year for prediction markets. What awaits them in 2027",
-    summaryJa: "Sports helped drive prediction market growth in 2026. Here’s what courts and Congress may do next.",
-    bodyOriginal: `Prediction markets expanded their reach in 2026 through sporting events like the FIFA World Cup and increased attention around their forecasts for the midterm elections, though it wasn't without turbulence.
-This year, the first individuals accused of insider trading on the markets faced criminal charges. The industry also grappled with a series of court decisions fueling a regulatory turf war between states and the federal government.
-Notional volume data suggests sports and combo markets will continue to dominate the platforms next year — the key contracts at the center of a regulatory clash between states and federal lawmakers.
-Top prediction market platforms like Kalshi and Polymarket are also expected to confront fresh scrutiny from a recently elected Congress in 2027, legal and academic experts told CNBC.
-Through the numbers
-Combo event contracts drove volume across platforms in 2026. These offerings contain a bundle of contracts that will only pay out if every outcome is correct. The primary driver of combo volume is sports contracts.
-Over 53% of Kalshi's total volume this year derived from combos, according to an analysis of monthly notional volume data from January to November published on Prediction.com. In that time, trading volume for combo markets grew over 70 times.
-Those combo contracts also helped Polymarket's domestic exchange — which officially launched in May — to overtake volume on its international platform by September.
-Traders mostly place mere cents on combos but any amount placed on such markets will be measured up to the total potential payout, meaning it can equate to thousands of dollars in volume because of the market makers taking the other side of the these trades. The way combos are measured can help boost total volume figures for platforms.
-Outside of combos, Kalshi and Polymarket separately measure volume on binary sports contracts. Polymarket U.S. sports notional volume from January to November grew by 15 times while Kalshi's grew by 2.62 times only.
-An April report from Bernstein estimated that by 2030, sports will make up just 30% of volume on prediction market platforms. There's no guarantee that sports trading will start declining next year, however.
-That's partially due to their popularity, but also the nature of how often sporting events occur, said Tom Chippas, CEO of prediction market Rothera, which launched in June ahead of the World Cup.
-"The calendar's lumpy for these things," he said. "It's a category that has substantially broad appeal… and there's always a sport being played."
-Potential new oversight
-The CFTC has played the biggest role in regulating prediction markets so far at the federal level, but the highest court in the country and U.S. legislators may enter the fray.
-The U.S. Supreme Court at a Jan. 8 conference could determine if it should hear an appeal brought by New Jersey that seeks to determine who has the right to regulate sports-related event contracts: states or the federal government.
-New Jersey's request comes after the Third Circuit Court of Appeals ruled in April that only the federal government has the right to regulate any type of prediction market offering, as all are event contracts which the court viewed as swaps. Other circuit courts, though, have ruled differently and said states — which argue sports-related event contracts amount to gambling — have the power to regulate these markets.
-Platforms are split on whether the Supreme Court should hear the case. Kalshi argues it needs to wait, asserting the CFTC finalized a rule that alters ongoing legal arguments. Meanwhile, Crypto.com — which runs its own exchange — says the court should settle the debate now.
-The court's intervention in 2027 is uncertain but no matter what Congress is expected to step up its work in these markets.
-The most likely intervention will be through federal oversight by various committees. Sen. Richard Blumenthal, D-Conn., who is expected to chair the Senate's subcommittee on investigations, spoke at a Semafor event earlier this month. He said he expects industry executives will be called to testify before the new Congress.
-"I think we will forge a bipartisan approach," Blumenthal said. "We're not trying to ban people from prediction markets, but the insider trading that we've seen and the potential market manipulation I think should inspire this kind of more active intervention."
-He said he believes that work could extend to comprehensive legislation.
-Last week, the first prediction market legislation — the Death Bets Act — was passed by the House of Representatives after receiving Senate approval in November. The measure bans CFTC-registered entities from listing contracts tied to war and death.
-The Senate has also confirmed two bipartisan commissioners to join the five-member board of the CFTC, which had Chairman Michael Selig as its only commissioner.
-"Having those extra layers, I think, will slow things down a little bit in terms of getting things approved and out the door," said Liz Lan Davis, partner at Davis Wright Tremaine and former chief trial attorney at the CFTC. "It will be slightly slower… But I still think that they'll still proceed."
-But Yesha Yadav, associate dean at Vanderbilt University's Law School, said that the agency — even when it has five commissioners — is used to working quickly.
-"The CFTC has always been quite the pioneer in speedy rulemaking," she said, "so I imagine that it's not going to slow it down too much."
-Farewell to certain contracts?
-Earlier this month, Selig told CNBC's "Squawk Box" the CFTC would block more contracts from platforms after the agency established a framework to determine whether event contracts are contrary to the public interest.
-This final rule is a tighter measure platforms must abide by, according to Jeff Le Riche, partner at Husch Blackwell and former chief trial attorney at the CFTC.
-"I thought that this was the CFTC saying 'listen you wanted to play in our sandbox? You're going to play. You're a financial company now, you're not a gambling company,'" he said.
-The rule defines whether event contracts fall under war, terrorism, assassination or gaming. That framework may push the CFTC to review event contracts published on the exchanges. The agency is already scrutinizing mention markets, where traders speculate on what individuals may say during an event.
-In November, the CFTC paused all markets tied to what President Donald Trump would say on Kalshi, the only U.S. regulated exchange to offer those contracts. More of those mention markets could be under scrutiny by the agency after its new rule, Le Riche said.
-"I don't see the real argument for keeping those," he said, "and it's really difficult to come up with economic justifications."
-The agency could go beyond its already-public distaste for mention markets. Contracts tied to the U.S.-Iran nuclear deal and Strait of Hormuz traffic may also be reviewed after the CFTC's final rule, said Davis.
-This regulation is being challenged by a bipartisan coalition of 24 states, who say that its interpretation of gaming violates states' rights to regulate gambling. Despite the "final" nature of the rule, legal challenges' success could throw it out.
-"Agencies are working, but with no guarantee that their work is going to be recognized in the courts," Yadav said. "The courts now are not giving hardly any deference to what the agencies are doing."
-Disclosure: CNBC and Kalshi have a commercial relationship that includes customer acquisition and a minority investment.`,
-    bodyJa: `Prediction markets expanded their reach in 2026 through sporting events like the FIFA World Cup and increased attention around their forecasts for the midterm elections, though it wasn't without turbulence.
-This year, the first individuals accused of insider trading on the markets faced criminal charges. The industry also grappled with a series of court decisions fueling a regulatory turf war between states and the federal government.
-Notional volume data suggests sports and combo markets will continue to dominate the platforms next year — the key contracts at the center of a regulatory clash between states and federal lawmakers.
-Top prediction market platforms like Kalshi and Polymarket are also expected to confront fresh scrutiny from a recently elected Congress in 2027, legal and academic experts told CNBC.
-Through the numbers
-Combo event contracts drove volume across platforms in 2026. These offerings contain a bundle of contracts that will only pay out if every outcome is correct. The primary driver of combo volume is sports contracts.
-Over 53% of Kalshi's total volume this year derived from combos, according to an analysis of monthly notional volume data from January to November published on Prediction.com. In that time, trading volume for combo markets grew over 70 times.
-Those combo contracts also helped Polymarket's domestic exchange — which officially launched in May — to overtake volume on its international platform by September.
-Traders mostly place mere cents on combos but any amount placed on such markets will be measured up to the total potential payout, meaning it can equate to thousands of dollars in volume because of the market makers taking the other side of the these trades. The way combos are measured can help boost total volume figures for platforms.
-Outside of combos, Kalshi and Polymarket separately measure volume on binary sports contracts. Polymarket U.S. sports notional volume from January to November grew by 15 times while Kalshi's grew by 2.62 times only.
-An April report from Bernstein estimated that by 2030, sports will make up just 30% of volume on prediction market platforms. There's no guarantee that sports trading will start declining next year, however.
-That's partially due to their popularity, but also the nature of how often sporting events occur, said Tom Chippas, CEO of prediction market Rothera, which launched in June ahead of the World Cup.
-"The calendar's lumpy for these things," he said. "It's a category that has substantially broad appeal… and there's always a sport being played."
-Potential new oversight
-The CFTC has played the biggest role in regulating prediction markets so far at the federal level, but the highest court in the country and U.S. legislators may enter the fray.
-The U.S. Supreme Court at a Jan. 8 conference could determine if it should hear an appeal brought by New Jersey that seeks to determine who has the right to regulate sports-related event contracts: states or the federal government.
-New Jersey's request comes after the Third Circuit Court of Appeals ruled in April that only the federal government has the right to regulate any type of prediction market offering, as all are event contracts which the court viewed as swaps. Other circuit courts, though, have ruled differently and said states — which argue sports-related event contracts amount to gambling — have the power to regulate these markets.
-Platforms are split on whether the Supreme Court should hear the case. Kalshi argues it needs to wait, asserting the CFTC finalized a rule that alters ongoing legal arguments. Meanwhile, Crypto.com — which runs its own exchange — says the court should settle the debate now.
-The court's intervention in 2027 is uncertain but no matter what Congress is expected to step up its work in these markets.
-The most likely intervention will be through federal oversight by various committees. Sen. Richard Blumenthal, D-Conn., who is expected to chair the Senate's subcommittee on investigations, spoke at a Semafor event earlier this month. He said he expects industry executives will be called to testify before the new Congress.
-"I think we will forge a bipartisan approach," Blumenthal said. "We're not trying to ban people from prediction markets, but the insider trading that we've seen and the potential market manipulation I think should inspire this kind of more active intervention."
-He said he believes that work could extend to comprehensive legislation.
-Last week, the first prediction market legislation — the Death Bets Act — was passed by the House of Representatives after receiving Senate approval in November. The measure bans CFTC-registered entities from listing contracts tied to war and death.
-The Senate has also confirmed two bipartisan commissioners to join the five-member board of the CFTC, which had Chairman Michael Selig as its only commissioner.
-"Having those extra layers, I think, will slow things down a little bit in terms of getting things approved and out the door," said Liz Lan Davis, partner at Davis Wright Tremaine and former chief trial attorney at the CFTC. "It will be slightly slower… But I still think that they'll still proceed."
-But Yesha Yadav, associate dean at Vanderbilt University's Law School, said that the agency — even when it has five commissioners — is used to working quickly.
-"The CFTC has always been quite the pioneer in speedy rulemaking," she said, "so I imagine that it's not going to slow it down too much."
-Farewell to certain contracts?
-Earlier this month, Selig told CNBC's "Squawk Box" the CFTC would block more contracts from platforms after the agency established a framework to determine whether event contracts are contrary to the public interest.
-This final rule is a tighter measure platforms must abide by, according to Jeff Le Riche, partner at Husch Blackwell and former chief trial attorney at the CFTC.
-"I thought that this was the CFTC saying 'listen you wanted to play in our sandbox? You're going to play. You're a financial company now, you're not a gambling company,'" he said.
-The rule defines whether event contracts fall under war, terrorism, assassination or gaming. That framework may push the CFTC to review event contracts published on the exchanges. The agency is already scrutinizing mention markets, where traders speculate on what individuals may say during an event.
-In November, the CFTC paused all markets tied to what President Donald Trump would say on Kalshi, the only U.S. regulated exchange to offer those contracts. More of those mention markets could be under scrutiny by the agency after its new rule, Le Riche said.
-"I don't see the real argument for keeping those," he said, "and it's really difficult to come up with economic justifications."
-The agency could go beyond its already-public distaste for mention markets. Contracts tied to the U.S.-Iran nuclear deal and Strait of Hormuz traffic may also be reviewed after the CFTC's final rule, said Davis.
-This regulation is being challenged by a bipartisan coalition of 24 states, who say that its interpretation of gaming violates states' rights to regulate gambling. Despite the "final" nature of the rule, legal challenges' success could throw it out.
-"Agencies are working, but with no guarantee that their work is going to be recognized in the courts," Yadav said. "The courts now are not giving hardly any deference to what the agencies are doing."
-Disclosure: CNBC and Kalshi have a commercial relationship that includes customer acquisition and a minority investment.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
-    publishedAt: "2026-12-29T14:51:07+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "corporate-insiders-used-trusts-to-avoid-3cd67cc3",
-    title: "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds",
-    titleJa: "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds",
-    summaryJa: "Grantor-retained annuity trusts let investors pass stock gains to heirs with little or no gift tax.",
-    bodyOriginal: `Grantor-retained annuity trusts are one of the most powerful tools that wealthy families can use to slash their tax bills, but their savings are typically kept out of public view. A first-of-its-kind study offers a rare look at how company insiders have used GRATs to shift $830 billion in stock to heirs while reducing their tax bills by at least $178 billion over two decades.
-"In my mind, a lot of gift and estate taxes have been functionally defeated, and GRATs are are one of the major reasons why," said Andrew Granato, one of the study's authors and an assistant professor at The University of Texas at Austin School of Law.
-GRATs are commonly used by wealthy individuals to pass assets expected to rise in value, such as stock, to their heirs. The grantor transfers the assets to the trust in exchange for annuity payments equal to their initial value plus interest at a rate set by the IRS. If the assets appreciate faster than that rate, the excess growth can pass to beneficiaries without gift tax and outside the grantor's taxable estate.
-GRATs are generally private, but when corporate executives, directors and major shareholders use company stock to fund them, the transfers can appear in regulatory filings. The New York Times estimated that Nvidia CEO Jensen Huang has avoided about $6 billion in estate taxes by putting some three million Nvidia shares in GRATs in 2016.
-The study reviewed securities filings to identify stock transfers into GRATs by corporate insiders from 2003 to 2025. The researchers found at least $830 billion, in 2025 dollars, of company stock was contributed to GRATs over that period. Granato said the figure is a conservative estimate as securities filings are incomplete, do not always specify the type of trust and capture only transfers of stock in the insider's own company.
-The study estimated that the GRATs formed from 2003 to early 2023 allowed beneficiaries to receive more than $178 billion free of gift tax. The trusts were funded with $653 billion in stock, meaning each dollar of contributed stock generated at least 27 cents in tax-free gifts on average.
-The tax savings are likely much higher, according to study co-author Matthew Pierson, finance scholar and senior research support director at Wharton Research Data Services at the University of Pennsylvania. Since distributions to beneficiaries are not reported to the Securities and Exchange Commission, the authors modeled returns assuming that each trust lasted two years and that grantors did not use asset swaps.
-In practice, Pierson said estate planners often advise grantors to replace stock with cash after a run-up in share price, locking in gains and increasing the value transferred to heirs free of gift tax. If the stock falls sharply, estate planners can replace it with cash and use the shares to start a new GRAT at the lower price, he added.
-Pierson noted that the study also did not account for complex strategies that can be used to lower an asset's value for tax purposes. For example, rather than contributing stock directly to a GRAT, a shareholder can put it in a limited-liability company or a family-limited partnership and then contribute an interest in the entity, which may qualify for a valuation discount, he said.
-While the number of GRATs created per year was roughly stable over time, the yearly value of assets contributed skyrocketed from just under $5 billion in 2003 to $75 billion in 2025. Granato said that strong market performance likely contributed to this growth.
-The paper also found that GRAT use can be a signal of greater risk-taking at the company. In the year after high-level insiders contributed company stock to a GRAT, the firms were more likely to take actions associated with greater risk-taking, including issuing more debt and increasing leverage.
-Granato said that the data does not prove that using trusts causes those decisions. For instance, an executive who already expects the company to take on more risk — and its stock to appreciate — may have more incentive to form a GRAT.
-That said, GRATs can give executives an added incentive to take risks because they work like a call option on their company's stock, according to Pierson. If the shares rise above the IRS-set benchmark rate, the growth goes to the executive's heirs free of gift tax. If the shares do not outperform, the trust may transfer nothing to heirs, but the grantor generally does not incur a gift-tax cost. That asymmetry limits the downside while preserving the potential upside.
-Pierson said that this does not mean that GRATs are inherently bad or should be prohibited. However, he said he believes investors deserve greater transparency into their use since trusts can reshape executives' incentives.
-"Their compensation incentive structure is something that they can manipulate and something that changes. That matters for shareholders basically there's a whole level of alignment with the firm and the firm's incentives that they cannot observe," he said. "I don't think it's a stretch to argue that is material."`,
-    bodyJa: `Grantor-retained annuity trusts are one of the most powerful tools that wealthy families can use to slash their tax bills, but their savings are typically kept out of public view. A first-of-its-kind study offers a rare look at how company insiders have used GRATs to shift $830 billion in stock to heirs while reducing their tax bills by at least $178 billion over two decades.
-"In my mind, a lot of gift and estate taxes have been functionally defeated, and GRATs are are one of the major reasons why," said Andrew Granato, one of the study's authors and an assistant professor at The University of Texas at Austin School of Law.
-GRATs are commonly used by wealthy individuals to pass assets expected to rise in value, such as stock, to their heirs. The grantor transfers the assets to the trust in exchange for annuity payments equal to their initial value plus interest at a rate set by the IRS. If the assets appreciate faster than that rate, the excess growth can pass to beneficiaries without gift tax and outside the grantor's taxable estate.
-GRATs are generally private, but when corporate executives, directors and major shareholders use company stock to fund them, the transfers can appear in regulatory filings. The New York Times estimated that Nvidia CEO Jensen Huang has avoided about $6 billion in estate taxes by putting some three million Nvidia shares in GRATs in 2016.
-The study reviewed securities filings to identify stock transfers into GRATs by corporate insiders from 2003 to 2025. The researchers found at least $830 billion, in 2025 dollars, of company stock was contributed to GRATs over that period. Granato said the figure is a conservative estimate as securities filings are incomplete, do not always specify the type of trust and capture only transfers of stock in the insider's own company.
-The study estimated that the GRATs formed from 2003 to early 2023 allowed beneficiaries to receive more than $178 billion free of gift tax. The trusts were funded with $653 billion in stock, meaning each dollar of contributed stock generated at least 27 cents in tax-free gifts on average.
-The tax savings are likely much higher, according to study co-author Matthew Pierson, finance scholar and senior research support director at Wharton Research Data Services at the University of Pennsylvania. Since distributions to beneficiaries are not reported to the Securities and Exchange Commission, the authors modeled returns assuming that each trust lasted two years and that grantors did not use asset swaps.
-In practice, Pierson said estate planners often advise grantors to replace stock with cash after a run-up in share price, locking in gains and increasing the value transferred to heirs free of gift tax. If the stock falls sharply, estate planners can replace it with cash and use the shares to start a new GRAT at the lower price, he added.
-Pierson noted that the study also did not account for complex strategies that can be used to lower an asset's value for tax purposes. For example, rather than contributing stock directly to a GRAT, a shareholder can put it in a limited-liability company or a family-limited partnership and then contribute an interest in the entity, which may qualify for a valuation discount, he said.
-While the number of GRATs created per year was roughly stable over time, the yearly value of assets contributed skyrocketed from just under $5 billion in 2003 to $75 billion in 2025. Granato said that strong market performance likely contributed to this growth.
-The paper also found that GRAT use can be a signal of greater risk-taking at the company. In the year after high-level insiders contributed company stock to a GRAT, the firms were more likely to take actions associated with greater risk-taking, including issuing more debt and increasing leverage.
-Granato said that the data does not prove that using trusts causes those decisions. For instance, an executive who already expects the company to take on more risk — and its stock to appreciate — may have more incentive to form a GRAT.
-That said, GRATs can give executives an added incentive to take risks because they work like a call option on their company's stock, according to Pierson. If the shares rise above the IRS-set benchmark rate, the growth goes to the executive's heirs free of gift tax. If the shares do not outperform, the trust may transfer nothing to heirs, but the grantor generally does not incur a gift-tax cost. That asymmetry limits the downside while preserving the potential upside.
-Pierson said that this does not mean that GRATs are inherently bad or should be prohibited. However, he said he believes investors deserve greater transparency into their use since trusts can reshape executives' incentives.
-"Their compensation incentive structure is something that they can manipulate and something that changes. That matters for shareholders basically there's a whole level of alignment with the firm and the firm's incentives that they cannot observe," he said. "I don't think it's a stretch to argue that is material."`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/29/executives-passed-178-billion-to-heirs-tax-free-using-trusts-new-study.html",
-    publishedAt: "2026-12-29T14:12:06+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "starbucks-to-test-new-food-items-in-2027-c2095a96",
-    title: "Starbucks to test new food items in 2027 as turnaround gains steam",
-    titleJa: "Starbucks to test new food items in 2027 as turnaround gains steam",
-    summaryJa: "Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list.",
-    bodyOriginal: `Starbucks has big plans for its food menu.
-The coffee giant said Tuesday that in fiscal 2027 it will test a range of new offerings, from pizza-inspired bites to updated breakfast sandwiches, as part of the latest stage in Starbucks' growth plan.
-While Starbucks' drinks represent most of its sales, the company's food business also plays an important role. Food accounts for about $6 billion in annual revenue for Starbucks' North American business, according to the company. Thanks to items like cake pops and egg bites, food represents about a quarter of sales for its U.S. company-operated cafes.
-Under CEO Brian Niccol, the coffee giant has embarked on a turnaround for its U.S. business. When he took the reins of the company more than two years ago, the chain's U.S. cafes were dealing with a sales slump as customers ditched Starbucks for inexpensive at-home coffee or trendy upstarts, including Dutch Bros.
-The company's "Back to Starbucks" strategy initially focused on making its cafes more welcoming, sharpening its marketing and improving the customer experience. The turnaround has taken hold, and its U.S. same-store sales have shown improvement. In its most recent fiscal quarter, the company reported domestic same-store sales growth of 7.7%.
-Looking to fiscal 2027, Starbucks is projecting North American same-store sales growth of 4%, fueled in part by food innovation, as well as its drinks, delivery and improved hospitality.
-New grilled cheese, muffins and more
-Recently, Starbucks has taken aim at its food, which is sometimes viewed as underwhelming by its customers. The company is trying to convince customers to add snacks and sandwiches to their orders, boosting the average check and same-store sales growth.
-"We're getting to the place where we really want the menu to feel curated, and we really want to make sure that we're innovating in what I would call depth, not necessarily breadth," Dana Pellicano, Starbucks' senior vice president of global menu experience, told CNBC.
-In fiscal 2026, the company introduced new snacks like protein balls, more premium options and a refreshed bakery lineup, including a Dubai Chocolate Bite. The recent changes to its food and pastry case have driven increased food purchases, particularly in the afternoon, Niccol said on the company's earnings conference call in late October.
-Starbucks' Braised Short Rib Grilled Cheese is an easy example of the company's food strategy. The limited-time menu item, which made its debut during the holiday season, is an elevated version of the chain's Sourdough Grilled Cheese. Customer reactions and sales of the seasonal sandwich have bolstered the company's confidence in the strategy, and more grilled cheese sandwich options will follow in early 2027.
-Likewise, Starbucks plans to build off of existing successful food items, like its popular egg bites and pockets. The company will test a range of savory new bites and flavors for its existing lines. In 2026, Starbucks tested Mini Everything Bagels, filled with cream cheese, in Texas.
-"We're not trying to be the lunch space," Pellicano said. "We know that for lunch, people will want a more significant and substantive meal."
-Its bakery case will also test new varieties of existing cookies and muffins, including the Chocolate Chunk Cookie, Double Chocolate Brownie Cookie and the Cinnamon Coffee Cake Muffin.
-Later in 2027, the company will try out new twists on its breakfast sandwiches. Those upgrades will include new types of bread, crispier bacon and new protein and vegetarian options, Starbucks said.
-Additionally, Starbucks plans to expand its seasonal food innovation, with new limited-time flavors. Its afternoon offerings will change. Beyond new savory bites, the chain will offer dips and new packaged snacks from emerging brands.
-Starbucks is the latest company to explore upgrading the quality of its food to entice customers. Other restaurant companies, including Chili's and Wendy's, have recently shared plans to improve their food as diners have become more choosy about where they eat and how much they spend.`,
-    bodyJa: `Starbucks has big plans for its food menu.
-The coffee giant said Tuesday that in fiscal 2027 it will test a range of new offerings, from pizza-inspired bites to updated breakfast sandwiches, as part of the latest stage in Starbucks' growth plan.
-While Starbucks' drinks represent most of its sales, the company's food business also plays an important role. Food accounts for about $6 billion in annual revenue for Starbucks' North American business, according to the company. Thanks to items like cake pops and egg bites, food represents about a quarter of sales for its U.S. company-operated cafes.
-Under CEO Brian Niccol, the coffee giant has embarked on a turnaround for its U.S. business. When he took the reins of the company more than two years ago, the chain's U.S. cafes were dealing with a sales slump as customers ditched Starbucks for inexpensive at-home coffee or trendy upstarts, including Dutch Bros.
-The company's "Back to Starbucks" strategy initially focused on making its cafes more welcoming, sharpening its marketing and improving the customer experience. The turnaround has taken hold, and its U.S. same-store sales have shown improvement. In its most recent fiscal quarter, the company reported domestic same-store sales growth of 7.7%.
-Looking to fiscal 2027, Starbucks is projecting North American same-store sales growth of 4%, fueled in part by food innovation, as well as its drinks, delivery and improved hospitality.
-New grilled cheese, muffins and more
-Recently, Starbucks has taken aim at its food, which is sometimes viewed as underwhelming by its customers. The company is trying to convince customers to add snacks and sandwiches to their orders, boosting the average check and same-store sales growth.
-"We're getting to the place where we really want the menu to feel curated, and we really want to make sure that we're innovating in what I would call depth, not necessarily breadth," Dana Pellicano, Starbucks' senior vice president of global menu experience, told CNBC.
-In fiscal 2026, the company introduced new snacks like protein balls, more premium options and a refreshed bakery lineup, including a Dubai Chocolate Bite. The recent changes to its food and pastry case have driven increased food purchases, particularly in the afternoon, Niccol said on the company's earnings conference call in late October.
-Starbucks' Braised Short Rib Grilled Cheese is an easy example of the company's food strategy. The limited-time menu item, which made its debut during the holiday season, is an elevated version of the chain's Sourdough Grilled Cheese. Customer reactions and sales of the seasonal sandwich have bolstered the company's confidence in the strategy, and more grilled cheese sandwich options will follow in early 2027.
-Likewise, Starbucks plans to build off of existing successful food items, like its popular egg bites and pockets. The company will test a range of savory new bites and flavors for its existing lines. In 2026, Starbucks tested Mini Everything Bagels, filled with cream cheese, in Texas.
-"We're not trying to be the lunch space," Pellicano said. "We know that for lunch, people will want a more significant and substantive meal."
-Its bakery case will also test new varieties of existing cookies and muffins, including the Chocolate Chunk Cookie, Double Chocolate Brownie Cookie and the Cinnamon Coffee Cake Muffin.
-Later in 2027, the company will try out new twists on its breakfast sandwiches. Those upgrades will include new types of bread, crispier bacon and new protein and vegetarian options, Starbucks said.
-Additionally, Starbucks plans to expand its seasonal food innovation, with new limited-time flavors. Its afternoon offerings will change. Beyond new savory bites, the chain will offer dips and new packaged snacks from emerging brands.
-Starbucks is the latest company to explore upgrading the quality of its food to entice customers. Other restaurant companies, including Chili's and Wendy's, have recently shared plans to improve their food as diners have become more choosy about where they eat and how much they spend.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
-    publishedAt: "2026-12-29T14:03:05+00:00",
-    category: "マクロ経済",
-    imageUrl: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "discount-retailer-poundstretcher-on-brin-fa5eaba4",
-    title: "Discount retailer Poundstretcher on brink of administration",
-    titleJa: "Discount retailer Poundstretcher on brink of administration",
-    summaryJa: "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
-    bodyOriginal: `Discount retailer Poundstretcher on brink of administration
-- Published
-The discount British retailer Poundstretcher has filed a notice of intention to appoint administrators.
-The company, which employs around 3,000 staff, says its made the decision "with the full support" of its shareholder, US investment firm Fortress Investment Group.
-It gives the business 10 working days of breathing room from its creditors as efforts continue to find a new owner.
-It comes weeks after rival discount chain Poundland was rescued in a last-minute deal by Blackburn-based property investor Salim Patel, saving 10,500 jobs.
-Poundstretcher has about 300 shops and approximately 3,000 staff across the business, which also includes its distribution centre and head office based in Leicestershire.
-A source close to the High Street retailer said on Monday the chain is "definitely stressed" and "focus is on a sale" with working continuing over the Christmas period.
-The sales process and administration process could happen in parallel.
-In a statement Poundstretcher said: "This is not a decision the board has taken lightly.
-"Like many high street retailers, Poundstretcher has faced significant headwinds over the past year.
-"The board remains focused on protecting stores and jobs and the sale process is ongoing.
-"Our stores remain open as usual, and we thank our colleagues and customers for their incredible and continued support."
-Discount retailer Poundstretcher up for sale, boss tells staff
-- Published1 December
-Fortress put Poundstretcher up for sale in early December. At the time, Poundstretcher's boss Andy Atkinson warned the retailer was facing "significant pressures" including rising costs and weaker household spending.
-Poundstretcher's difficulties have included being unable to pay its business rates, its PAYE and VAT liabilities, as well as the cost of living crisis damaging a business with very small profit margins.
-It is understood those pressures have intensified because of the troubles of rival Poundland.
-The spillover has meant that that Poundstretcher has had difficulties securing stock from suppliers who have been requesting payment on delivery rather than the usual 30, 60 or 90 day credit.
-It has been described as a situation that "can get worse pretty quickly" as it can create difficulties with getting goods into store to sell.
-This has exacerbated cashflow difficulties at Poundstretcher, which has been suffering as a result of a combination of factors, including the cost of living crisis which has been particularly acutely felt at the discount end of the retail landscape.
-In its latest financial results, Poundstretcher reported losses of £43.8m during its 15-month reporting period to the end of June.
-In June Fortress staved off administration by securing court approval for a restructuring plan that saw the company slash the rent payments on many of its stores and the owners writing off £8.9m of debt it was owed by the company.
-Its turnaround plan also saw it introduce more branded products onto shop shelves in a bid to attract customers.
-Fortress, which owns other UK High Street brands such as Majestic Wine and Curzon Cinemas, had initially expressed an interest in buying a number of Poundland stores when it fell into administration in November.
-Fortress quickly abandoned those plans in favour of selling Poundstretcher, which it has owned since 2024.
-There are a number of bids on the table but some are said to lacking financial credibility.
-Fortress has offered to write off the chain's debts as part of any rescue deal.
-Related topics
-- Published17 December`,
-    bodyJa: `Discount retailer Poundstretcher on brink of administration
-- Published
-The discount British retailer Poundstretcher has filed a notice of intention to appoint administrators.
-The company, which employs around 3,000 staff, says its made the decision "with the full support" of its shareholder, US investment firm Fortress Investment Group.
-It gives the business 10 working days of breathing room from its creditors as efforts continue to find a new owner.
-It comes weeks after rival discount chain Poundland was rescued in a last-minute deal by Blackburn-based property investor Salim Patel, saving 10,500 jobs.
-Poundstretcher has about 300 shops and approximately 3,000 staff across the business, which also includes its distribution centre and head office based in Leicestershire.
-A source close to the High Street retailer said on Monday the chain is "definitely stressed" and "focus is on a sale" with working continuing over the Christmas period.
-The sales process and administration process could happen in parallel.
-In a statement Poundstretcher said: "This is not a decision the board has taken lightly.
-"Like many high street retailers, Poundstretcher has faced significant headwinds over the past year.
-"The board remains focused on protecting stores and jobs and the sale process is ongoing.
-"Our stores remain open as usual, and we thank our colleagues and customers for their incredible and continued support."
-Discount retailer Poundstretcher up for sale, boss tells staff
-- Published1 December
-Fortress put Poundstretcher up for sale in early December. At the time, Poundstretcher's boss Andy Atkinson warned the retailer was facing "significant pressures" including rising costs and weaker household spending.
-Poundstretcher's difficulties have included being unable to pay its business rates, its PAYE and VAT liabilities, as well as the cost of living crisis damaging a business with very small profit margins.
-It is understood those pressures have intensified because of the troubles of rival Poundland.
-The spillover has meant that that Poundstretcher has had difficulties securing stock from suppliers who have been requesting payment on delivery rather than the usual 30, 60 or 90 day credit.
-It has been described as a situation that "can get worse pretty quickly" as it can create difficulties with getting goods into store to sell.
-This has exacerbated cashflow difficulties at Poundstretcher, which has been suffering as a result of a combination of factors, including the cost of living crisis which has been particularly acutely felt at the discount end of the retail landscape.
-In its latest financial results, Poundstretcher reported losses of £43.8m during its 15-month reporting period to the end of June.
-In June Fortress staved off administration by securing court approval for a restructuring plan that saw the company slash the rent payments on many of its stores and the owners writing off £8.9m of debt it was owed by the company.
-Its turnaround plan also saw it introduce more branded products onto shop shelves in a bid to attract customers.
-Fortress, which owns other UK High Street brands such as Majestic Wine and Curzon Cinemas, had initially expressed an interest in buying a number of Poundland stores when it fell into administration in November.
-Fortress quickly abandoned those plans in favour of selling Poundstretcher, which it has owned since 2024.
-There are a number of bids on the table but some are said to lacking financial credibility.
-Fortress has offered to write off the chain's debts as part of any rescue deal.
-Related topics
-- Published17 December`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-29T13:21:02+00:00",
-    category: "マクロ経済",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc69/live/c4e5d310-02bc-11f2-8f7a-674c63c71558.jpg",
-    readTime: 9,
-  },
-  {
-    id: "trump-says-u-s-has-total-control-of-horm-6e03144c",
-    title: "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
-    titleJa: "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
-    summaryJa: "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
-    bodyOriginal: `President Donald Trump said Monday that the U.S. had gained "total control" of the Strait of Hormuz, as maritime authorities continued to report attacks on ships in and around the key oil shipping route.
-Trump told reporters at Mar-a-Lago in Florida that Iran was in its "final period" and that the U.S. was waiting to see what Tehran would do next.
-"We have total control of the Hormuz Strait. We're taking out more oil now than we did before the war started," Trump said.
-Meanwhile, Iran's Revolutionary Guard Navy on Tuesday said three oil tankers struck mines in the strait, leading to "explosions and intense fires," as reported by the Iranian state media Tasnim News Agency.
-The Guard's Navy said that one of these tankers was located north of Port Khasab, while the other two were west of the strait. It added that the tankers struck naval mines while under the "aerial cover of U.S. military fighter jets."
-Separately, United Kingdom Maritime Trade Operations issued four alerts on reported attacks involving tankers in the strait since Sunday.
-At least 13 vessels, mostly oil tankers, were reported attacked in and around the strait from Dec. 14 to 20, the highest weekly tally since the war began in February, according to the BBC.
-Trump said the U.S. was "not fighting now with Iran" and added, "We haven't fought for months."
-U.S. Central Command said separately that its forces destroyed an Iranian sea drone Monday that it suspected was attempting to lay mines in the strait. Washington continues to blockade Iranian ports.
-"We're not going to let any oil go through the Strait of Hormuz, no oil," Trump said.
-Iranian Foreign Ministry spokesperson Esmail Baghaei confirmed Monday that Tehran had received a U.S. proposal for direct talks through intermediaries earlier this month.
-Baghaei said Iran would not negotiate unless Washington addressed U.S. sanctions and the naval blockade. He urged the U.S. to "demonstrate its seriousness regarding diplomacy."
-Axios reported Sunday that Vice President JD Vance and Treasury Secretary Scott Bessent sent the message to break the diplomatic stalemate and prevent further escalation. The message was dated Dec. 5 and delivered around Dec. 10, according to the report.
-Following the U.S. midterm elections, Trump said renewed strikes against Iran were "highly unlikely" if talks with Tehran made progress. On Dec. 22, after meeting Israeli Prime Minister Gadi Eisenkot, Trump said there was "no immediate plan" for new military action against Iran.
-Security analysts have warned that Iran could escalate its attacks on shipping in the region as the U.S. naval blockade squeezes its oil revenue.`,
-    bodyJa: `President Donald Trump said Monday that the U.S. had gained "total control" of the Strait of Hormuz, as maritime authorities continued to report attacks on ships in and around the key oil shipping route.
-Trump told reporters at Mar-a-Lago in Florida that Iran was in its "final period" and that the U.S. was waiting to see what Tehran would do next.
-"We have total control of the Hormuz Strait. We're taking out more oil now than we did before the war started," Trump said.
-Meanwhile, Iran's Revolutionary Guard Navy on Tuesday said three oil tankers struck mines in the strait, leading to "explosions and intense fires," as reported by the Iranian state media Tasnim News Agency.
-The Guard's Navy said that one of these tankers was located north of Port Khasab, while the other two were west of the strait. It added that the tankers struck naval mines while under the "aerial cover of U.S. military fighter jets."
-Separately, United Kingdom Maritime Trade Operations issued four alerts on reported attacks involving tankers in the strait since Sunday.
-At least 13 vessels, mostly oil tankers, were reported attacked in and around the strait from Dec. 14 to 20, the highest weekly tally since the war began in February, according to the BBC.
-Trump said the U.S. was "not fighting now with Iran" and added, "We haven't fought for months."
-U.S. Central Command said separately that its forces destroyed an Iranian sea drone Monday that it suspected was attempting to lay mines in the strait. Washington continues to blockade Iranian ports.
-"We're not going to let any oil go through the Strait of Hormuz, no oil," Trump said.
-Iranian Foreign Ministry spokesperson Esmail Baghaei confirmed Monday that Tehran had received a U.S. proposal for direct talks through intermediaries earlier this month.
-Baghaei said Iran would not negotiate unless Washington addressed U.S. sanctions and the naval blockade. He urged the U.S. to "demonstrate its seriousness regarding diplomacy."
-Axios reported Sunday that Vice President JD Vance and Treasury Secretary Scott Bessent sent the message to break the diplomatic stalemate and prevent further escalation. The message was dated Dec. 5 and delivered around Dec. 10, according to the report.
-Following the U.S. midterm elections, Trump said renewed strikes against Iran were "highly unlikely" if talks with Tehran made progress. On Dec. 22, after meeting Israeli Prime Minister Gadi Eisenkot, Trump said there was "no immediate plan" for new military action against Iran.
-Security analysts have warned that Iran could escalate its attacks on shipping in the region as the U.S. naval blockade squeezes its oil revenue.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
-    publishedAt: "2026-12-29T13:00:11+00:00",
-    category: "エネルギー",
-    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
-    readTime: 7,
-  },
-  {
-    id: "the-year-s-most-popular-moneyist-letter-25d6f6fc",
-    title: "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-    titleJa: "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-    summaryJa: "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-    bodyOriginal: `Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.`,
-    bodyJa: `Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.`,
-    source: "MarketWatch",
-    sourceUrl: "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-    publishedAt: "2026-12-29T01:30:00+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.mktw.net/im-88436405",
-    readTime: 2,
-  },
-  {
-    id: "the-iran-war-tested-crypto-here-s-how-du-676ad6a7",
-    title: "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
-    titleJa: "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
-    summaryJa: "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
-    bodyOriginal: `When Iran retaliated against U.S. and Israeli strikes in late February, it reached some of Dubai's best-known landmarks. Dubai International Airport sustained damage, and falling debris started fires at the Burj Al Arab hotel and a berth at Jebel Ali Port.
-Dubai had spent decades building a reputation as a safe haven in a volatile region. More recently, it had become a crypto hub. For an industry built around moving money across borders. The war raised the question: Would some of that business shift to Singapore or Hong Kong?
-Nearly 10 months on, Marex strategist Ilan Solot said he had seen no conclusive evidence of a sustained shift in crypto activity from the United Arab Emirates to either Asian hub.
-Crypto wallet addresses don't identify their owners' nationality, he said, so "there is no way to literally measure" flows from one country to another.
-During Gulf business hours in the first week of the war, stablecoin deposits exceeded withdrawals by about $1.3 billion on exchanges tracked by crypto trading technology firm Talos. The firm interpreted that as a sign traders were getting ready to buy.
-Talos could not determine where those traders were based and found no increase in Singapore dollar trading volume that week.
-In Iran, the war's effect was clearer. The number of bitcoin transactions within the country fell about 80% when the government imposed its wartime internet blackout, then recovered to more than three-quarters of their earlier level by the time it ended, according to Chainalysis.
-Stablecoin transfers into Iran recovered faster, surpassing their earlier level after the April 7 ceasefire while the blackout was still in place. Recipients can receive transfers while offline, though users need internet access to withdraw.
-That recovery faces another test in 2027. The U.S. Treasury sanctioned four Iranian crypto exchanges in June, including Nobitex, the country's largest.
-Bitcoin's tests
-Bitcoin was already trading when the U.S. and Israel launched their first strikes on Feb. 28. It fell to about $63,000 that weekend, before recovering to about $69,100 by the end of Monday, according to Coin Metrics, which is owned by Talos.
-With major stock and oil markets closed, bitcoin was one of the assets traders could sell immediately to cut risk, Solot said. In moments like that, he said, "liquidity becomes a curse."
-"The grade has been mixed, in terms of pass or failure, especially for bitcoin," Solot said, adding that the token "didn't prove itself to be a store of value in the sense that many would have liked it to be."
-Solot saw a stronger case for decentralized finance and the infrastructure used to move and settle assets on blockchains. A more polarized and fragmented world, he said, has strengthened the case for an "alternative financial landscape."
-By Dec. 29, bitcoin was trading around $49,000, after investor concerns about quantum computing weighed on the cryptocurrency's fortunes.
-Dubai's crypto return
-The strikes disrupted Dubai's crypto conference calendar. TOKEN2049 postponed its 2026 Dubai conference to April 2027, citing regional uncertainty and its impact on safety, travel and logistics. Organizers offered ticket holders the option to transfer to the Singapore conference in October.
-By late April, Dubai was hosting crypto events again. ZIGChain held its second annual summit at the Meydan Hotel on April 28, the organizer said.
-Kelly Ye, head of research at Talos, said many of her contacts in Dubai's crypto industry who left during the strikes appeared to have returned.
-By late March, Talos also found that flows on the exchanges it tracked returned to their 2025-26 range, while "later moves such as Binance's BTC outflows in September and October were larger."
-"Maybe people were more impacted than actual flows," Solot said. Crypto businesses built around digital wallets can operate without "a gigantic physical footprint," he added, making the sector "more resilient by nature because it's so virtual."
-Elsewhere in the UAE, the Abu Dhabi Securities Exchange cross-listed the Grayscale Bitcoin Trust ETF and the Grayscale Ethereum Staking ETF on Dec. 9, the first digital asset ETFs to trade on the exchange. Both funds already traded on NYSE Arca.
-Still, Solot said a prolonged conflict could shape where firms put their next office or investment. A company could keep its UAE operations and give Singapore or Hong Kong more weight when deciding where to expand.
-Sanctions and oil
-The U.S. Treasury sanctioned Nobitex, Iran's largest crypto exchange, and three other Iranian exchanges in June. In August, it broadened its authority to sanction people and companies operating in Iran's digital asset sector.
-Ari Redbord, global head of policy at blockchain analytics firm TRM Labs, expects further U.S. action in the first half of 2027. He said demand in Iran for access to dollars and ways to settle cross-border payments would persist.
-"Each designation changes the shape of the activity without ending it," Redbord said.
-For bitcoin investors, Solot said oil shipments are worth watching. Another disruption could push up energy prices and add to inflation pressure. The Federal Reserve raised its benchmark rate by a quarter percentage point in December, to a range of 4% to 4.25%.
-If oil keeps flowing and the conflict doesn't escalate, Solot said it's "all eyes on the Fed."`,
-    bodyJa: `When Iran retaliated against U.S. and Israeli strikes in late February, it reached some of Dubai's best-known landmarks. Dubai International Airport sustained damage, and falling debris started fires at the Burj Al Arab hotel and a berth at Jebel Ali Port.
-Dubai had spent decades building a reputation as a safe haven in a volatile region. More recently, it had become a crypto hub. For an industry built around moving money across borders. The war raised the question: Would some of that business shift to Singapore or Hong Kong?
-Nearly 10 months on, Marex strategist Ilan Solot said he had seen no conclusive evidence of a sustained shift in crypto activity from the United Arab Emirates to either Asian hub.
-Crypto wallet addresses don't identify their owners' nationality, he said, so "there is no way to literally measure" flows from one country to another.
-During Gulf business hours in the first week of the war, stablecoin deposits exceeded withdrawals by about $1.3 billion on exchanges tracked by crypto trading technology firm Talos. The firm interpreted that as a sign traders were getting ready to buy.
-Talos could not determine where those traders were based and found no increase in Singapore dollar trading volume that week.
-In Iran, the war's effect was clearer. The number of bitcoin transactions within the country fell about 80% when the government imposed its wartime internet blackout, then recovered to more than three-quarters of their earlier level by the time it ended, according to Chainalysis.
-Stablecoin transfers into Iran recovered faster, surpassing their earlier level after the April 7 ceasefire while the blackout was still in place. Recipients can receive transfers while offline, though users need internet access to withdraw.
-That recovery faces another test in 2027. The U.S. Treasury sanctioned four Iranian crypto exchanges in June, including Nobitex, the country's largest.
-Bitcoin's tests
-Bitcoin was already trading when the U.S. and Israel launched their first strikes on Feb. 28. It fell to about $63,000 that weekend, before recovering to about $69,100 by the end of Monday, according to Coin Metrics, which is owned by Talos.
-With major stock and oil markets closed, bitcoin was one of the assets traders could sell immediately to cut risk, Solot said. In moments like that, he said, "liquidity becomes a curse."
-"The grade has been mixed, in terms of pass or failure, especially for bitcoin," Solot said, adding that the token "didn't prove itself to be a store of value in the sense that many would have liked it to be."
-Solot saw a stronger case for decentralized finance and the infrastructure used to move and settle assets on blockchains. A more polarized and fragmented world, he said, has strengthened the case for an "alternative financial landscape."
-By Dec. 29, bitcoin was trading around $49,000, after investor concerns about quantum computing weighed on the cryptocurrency's fortunes.
-Dubai's crypto return
-The strikes disrupted Dubai's crypto conference calendar. TOKEN2049 postponed its 2026 Dubai conference to April 2027, citing regional uncertainty and its impact on safety, travel and logistics. Organizers offered ticket holders the option to transfer to the Singapore conference in October.
-By late April, Dubai was hosting crypto events again. ZIGChain held its second annual summit at the Meydan Hotel on April 28, the organizer said.
-Kelly Ye, head of research at Talos, said many of her contacts in Dubai's crypto industry who left during the strikes appeared to have returned.
-By late March, Talos also found that flows on the exchanges it tracked returned to their 2025-26 range, while "later moves such as Binance's BTC outflows in September and October were larger."
-"Maybe people were more impacted than actual flows," Solot said. Crypto businesses built around digital wallets can operate without "a gigantic physical footprint," he added, making the sector "more resilient by nature because it's so virtual."
-Elsewhere in the UAE, the Abu Dhabi Securities Exchange cross-listed the Grayscale Bitcoin Trust ETF and the Grayscale Ethereum Staking ETF on Dec. 9, the first digital asset ETFs to trade on the exchange. Both funds already traded on NYSE Arca.
-Still, Solot said a prolonged conflict could shape where firms put their next office or investment. A company could keep its UAE operations and give Singapore or Hong Kong more weight when deciding where to expand.
-Sanctions and oil
-The U.S. Treasury sanctioned Nobitex, Iran's largest crypto exchange, and three other Iranian exchanges in June. In August, it broadened its authority to sanction people and companies operating in Iran's digital asset sector.
-Ari Redbord, global head of policy at blockchain analytics firm TRM Labs, expects further U.S. action in the first half of 2027. He said demand in Iran for access to dollars and ways to settle cross-border payments would persist.
-"Each designation changes the shape of the activity without ending it," Redbord said.
-For bitcoin investors, Solot said oil shipments are worth watching. Another disruption could push up energy prices and add to inflation pressure. The Federal Reserve raised its benchmark rate by a quarter percentage point in December, to a range of 4% to 4.25%.
-If oil keeps flowing and the conflict doesn't escalate, Solot said it's "all eyes on the Fed."`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
-    publishedAt: "2026-12-29T00:21:14+00:00",
-    category: "エネルギー",
-    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
-    readTime: 10,
   },
 ];
 
