@@ -15,6 +15,240 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: "trump-raises-us-auto-tariffs-on-canada-i-79c02075",
+    title: "Trump raises US auto tariffs on Canada in trade war escalation",
+    titleJa: "Trump raises US auto tariffs on Canada in trade war escalation",
+    summaryJa: "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+    bodyOriginal: `Trump raises US auto tariffs on Canada in trade war escalation
+- Published
+President Donald Trump has raised US tariffs on Canadian vehicles by another 10%, marking an escalation in a trade war between the countries.
+Trump signed a proclamation on Thursday hiking auto tariffs from 25% to 35%. It will go into effect in a week.
+Speaking later in Florida, Trump said he had increased the tariffs because Canada had "taken advantage" of the US for "many, many years".
+But he said the countries would "probably make a deal". Washington and Ottawa have previously said a trade deal felt within reach, but that they had yet to resolve some key issues.
+Experts say the levies could result in disruptions to North America's motor industry.
+It is the second-largest automotive sector in the world behind China and is deeply integrated between Canada, the US and Mexico.
+Trump previously threatened to hike auto tariffs to 50% after trade talks between Canada and the US collapsed in August.
+At the time, both US and Canadian officials accused the opposing side of making unreasonable last-minute demands, but negotiations remained ongoing.
+Those efforts appear to have failed, at least for now. The White House said Trump's proclamation on Thursday will increase tariffs on Canadian passenger vehicles to 35%. Canadian core automobile parts will also face a 35% levy.
+"President Trump is taking action to protect our national security and address Canada's retaliatory tariffs targeting the American automotive industry," the White House said in a statement.
+Canadian Prime Minister Mark Carney responded to the new levies on X, calling them "entirely unjustified and directly violate U.S. obligations under the Canada–United States–Mexico Agreement".
+"If implemented, these new tariffs will harm the entire North American automotive industry, which directly employs 125,000 workers in Canada, 800,000 workers in Mexico, and 1 million workers in the United States," Carney wrote.
+The White House, though, accused Canada of retaliatory actions against the US and said the new levies were about "leveling the playing field".
+"Canada was offered the most generous trade deal of any U.S. trading partner," spokesman Matthew Middleton said in a statement. "Instead of accepting that deal, Canada decided to make its relationship to the United States even more unfair and one-sided by engaging in senseless retaliation."
+'Half my business will be gone' - firms in Canada and US fear trade war
+- Published24 August 2026
+The US-Canada trade war in 5 charts
+- Published31 August 2026
+How Canada could hit back to hurt the US economy - and Trump
+- Published25 August 2026
+Canada has been in search of a trade deal that would lower US tariffs on its key sectors, including steel, aluminium and autos.
+The Trump administration, meanwhile, had asked for more market access to American dairy farmers and for US alcohol products to be reinstated on liquor store shelves, after they were pulled by most provinces in retaliation to the ongoing trade war.
+US tariffs on Canadian autos were already disrupting the sector and manufacturing on both sides of the border.
+US automakers rely on parts that are made and assembled in Canada, and a car crosses the US-Canada-Mexico borders multiple times before it is ready to be sold.
+Canadian auto production fell by 5.4% after the first year of tariffs in 2025, according to a report from Canadian bank TD, while sales of cars in the US were down 2% this year.
+The slump has led Stellantis - the company behind models like the Jeep Wrangler and the Dodge Charger - to pause production at factories in Canada, the US and Mexico starting in January to manage costs.
+The company also idled a plant in Brampton, Ontario, and shifted production to the US due to tariff pressures.
+Economists say the slowdown in sales is due to inflation that is partially driven by tariffs.
+Trump has argued his tariff policy will help bring manufacturing jobs back to the US and protect key industries.
+The Canadian government has tried to limit the impact of the levies on key sectors by offering financial help to companies directly hit.
+This includes Stellantis, which recently received a three year, C$159m per year deal to cover benefits for about 2,200 furloughed workers at its Brampton plant, as well as another C$60m in tariff relief.
+Canada and the US have been in a trade war since Trump's return to the White House, when the president launched a tariff scheme on most US trade partners.
+The levies were imposed despite a free trade deal between Canada, the US and Mexico that was signed during Trump's first term.
+The future of that trade deal, known as the USMCA in the US and CUSMA in Canada, is now uncertain after the Trump administration said it did not want to renew it in its current form.
+Canada and Mexico have said they want it in place, with negotiations between the three North American countries still ongoing.`,
+    bodyJa: `Trump raises US auto tariffs on Canada in trade war escalation
+- Published
+President Donald Trump has raised US tariffs on Canadian vehicles by another 10%, marking an escalation in a trade war between the countries.
+Trump signed a proclamation on Thursday hiking auto tariffs from 25% to 35%. It will go into effect in a week.
+Speaking later in Florida, Trump said he had increased the tariffs because Canada had "taken advantage" of the US for "many, many years".
+But he said the countries would "probably make a deal". Washington and Ottawa have previously said a trade deal felt within reach, but that they had yet to resolve some key issues.
+Experts say the levies could result in disruptions to North America's motor industry.
+It is the second-largest automotive sector in the world behind China and is deeply integrated between Canada, the US and Mexico.
+Trump previously threatened to hike auto tariffs to 50% after trade talks between Canada and the US collapsed in August.
+At the time, both US and Canadian officials accused the opposing side of making unreasonable last-minute demands, but negotiations remained ongoing.
+Those efforts appear to have failed, at least for now. The White House said Trump's proclamation on Thursday will increase tariffs on Canadian passenger vehicles to 35%. Canadian core automobile parts will also face a 35% levy.
+"President Trump is taking action to protect our national security and address Canada's retaliatory tariffs targeting the American automotive industry," the White House said in a statement.
+Canadian Prime Minister Mark Carney responded to the new levies on X, calling them "entirely unjustified and directly violate U.S. obligations under the Canada–United States–Mexico Agreement".
+"If implemented, these new tariffs will harm the entire North American automotive industry, which directly employs 125,000 workers in Canada, 800,000 workers in Mexico, and 1 million workers in the United States," Carney wrote.
+The White House, though, accused Canada of retaliatory actions against the US and said the new levies were about "leveling the playing field".
+"Canada was offered the most generous trade deal of any U.S. trading partner," spokesman Matthew Middleton said in a statement. "Instead of accepting that deal, Canada decided to make its relationship to the United States even more unfair and one-sided by engaging in senseless retaliation."
+'Half my business will be gone' - firms in Canada and US fear trade war
+- Published24 August 2026
+The US-Canada trade war in 5 charts
+- Published31 August 2026
+How Canada could hit back to hurt the US economy - and Trump
+- Published25 August 2026
+Canada has been in search of a trade deal that would lower US tariffs on its key sectors, including steel, aluminium and autos.
+The Trump administration, meanwhile, had asked for more market access to American dairy farmers and for US alcohol products to be reinstated on liquor store shelves, after they were pulled by most provinces in retaliation to the ongoing trade war.
+US tariffs on Canadian autos were already disrupting the sector and manufacturing on both sides of the border.
+US automakers rely on parts that are made and assembled in Canada, and a car crosses the US-Canada-Mexico borders multiple times before it is ready to be sold.
+Canadian auto production fell by 5.4% after the first year of tariffs in 2025, according to a report from Canadian bank TD, while sales of cars in the US were down 2% this year.
+The slump has led Stellantis - the company behind models like the Jeep Wrangler and the Dodge Charger - to pause production at factories in Canada, the US and Mexico starting in January to manage costs.
+The company also idled a plant in Brampton, Ontario, and shifted production to the US due to tariff pressures.
+Economists say the slowdown in sales is due to inflation that is partially driven by tariffs.
+Trump has argued his tariff policy will help bring manufacturing jobs back to the US and protect key industries.
+The Canadian government has tried to limit the impact of the levies on key sectors by offering financial help to companies directly hit.
+This includes Stellantis, which recently received a three year, C$159m per year deal to cover benefits for about 2,200 furloughed workers at its Brampton plant, as well as another C$60m in tariff relief.
+Canada and the US have been in a trade war since Trump's return to the White House, when the president launched a tariff scheme on most US trade partners.
+The levies were imposed despite a free trade deal between Canada, the US and Mexico that was signed during Trump's first term.
+The future of that trade deal, known as the USMCA in the US and CUSMA in Canada, is now uncertain after the Trump administration said it did not want to renew it in its current form.
+Canada and Mexico have said they want it in place, with negotiations between the three North American countries still ongoing.`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2027-01-01T04:10:27+00:00",
+    category: "金融政策",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+    readTime: 10,
+  },
+  {
+    id: "tornado-hits-la-as-powerful-storm-upends-ff9dff22",
+    title: "Tornado hits LA as powerful storm upends California New Year celebrations",
+    titleJa: "Tornado hits LA as powerful storm upends California New Year celebrations",
+    summaryJa: "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+    bodyOriginal: `Tornado hits LA as powerful storm upends California New Year celebrations
+- Published
+A tornado has ripped through the Los Angeles area as a powerful storm continued to ramp up strength on New Year's Eve.
+The "significant" weather system began on Wednesday however the worst impact is expected overnight as people celebrate the new year, the National Weather Service (NWS) told the BBC.
+The storm has already prompted evacuations, flooded homes and businesses, as well as closed some roads and highways.
+"It's gathering its strength," said Andrew Rorke, a senior forecaster at the NWS's office in Oxnard, which serves the LA area.
+"Tomorrow is going to be a really wild weather day and the main force of the storm will move in," he added.
+The NWS confirmed on Thursday that a tornado hit Altadena, a city roughly 15 miles (24 km) northeast of Los Angeles, at a speed of at least 75mph (120km/h).
+Images shared online show downed trees being tossed along city streets, smashing into cars and pavements.
+A video shows a roof being partially ripped from a home as debris flies down a suburban street.
+While the storm is rated an F0, the lowest rating on a tornado scale, it is relatively unusual to occur in the busy Los Angeles metropolitan area.
+Rorke told the BBC that crews were still out surveying the damage but that the worst was due to hit in the early hours of 2027.
+"Right when people want to be going out for midnight - it will not be pleasant".
+Rain started to hit California on Monday and intensified on Wednesday night, creating dangerous driving conditions and low visibility in many areas. It prompted officials to issue a rare high-risk designation.
+Videos shared by US media show floodwaters rushing down a staircase at the historic Madonna Inn in San Luis Obispo, in central California, although the landmark hotel's guest rooms and restaurants were not affected.
+More than 7ft (2m) of snow has fallen in the Sierra Nevada mountains over the last week, with more predicted in the coming days.
+The weather service in Los Angeles has forecast up to 8in (20cm) of rain in the coasts and valleys and up to 16in of rain in the foothills and mountains between Wednesday and Saturday.
+"We are looking at a potential extreme, life-threatening, catastrophic weather event," Dr Ariel Cohen, the meteorologist in charge of the NWS office in Oxnard, said at a Thursday press conference.
+"That potential is very real, and so is the uncertainty," he added.
+The weather service has warned of the risk of tornadoes, damaging winds, hail and a "high risk" of flash flooding for parts of southwest California Thursday night through Friday.
+It has also issued flood watches for Los Angeles County, with the highest risk in the mountains, foothills and canyons.
+There is also a high risk for mudslides, rockslides and landslides in certain areas.
+During the heaviest downpour, parts of LA County could see up to two inches of rain per hour, said Los Angeles Mayor Nithya Raman at Thursday's press briefing.
+"We're preparing for heavy rainfall, strong winds, potential flash flooding, thunderstorms, and dangerous mud and debris flows, particularly in areas that have been affected by recent wildfires," Raman added.
+As of Thursday morning, the highest three-day rainfall totals - between 10.44in and 12.56in - were in mountainous areas of Ventura County, Los Angeles County, and San Luis Obispo County, according to the NWS.
+The Weather Prediction Center escalated its flash flood warning to the highest level for parts of Los Angeles and surrounding areas on Thursday.
+The storm already has caused evacuations and water rescues, the collapse of a beach pier and forced the cancellation of some New Year's celebrations.
+For the first time in its 137 year history, the New Year's Day Rose Parade in Pasadena had to be postponed due to the weather.
+The parade, watched by millions of Americans on TV, is known for its large flower-covered floats and marching bands from across the country.
+The storm has also led several cities to cancel their New Year's Eve events, including Los Angeles' flagship celebration at Gloria Molina Grand Park, Marina Del Rey's fireworks and glow party, and Fullerton's downtown celebration.
+Related topics
+- Published31 December 2026
+- Published30 December 2026`,
+    bodyJa: `Tornado hits LA as powerful storm upends California New Year celebrations
+- Published
+A tornado has ripped through the Los Angeles area as a powerful storm continued to ramp up strength on New Year's Eve.
+The "significant" weather system began on Wednesday however the worst impact is expected overnight as people celebrate the new year, the National Weather Service (NWS) told the BBC.
+The storm has already prompted evacuations, flooded homes and businesses, as well as closed some roads and highways.
+"It's gathering its strength," said Andrew Rorke, a senior forecaster at the NWS's office in Oxnard, which serves the LA area.
+"Tomorrow is going to be a really wild weather day and the main force of the storm will move in," he added.
+The NWS confirmed on Thursday that a tornado hit Altadena, a city roughly 15 miles (24 km) northeast of Los Angeles, at a speed of at least 75mph (120km/h).
+Images shared online show downed trees being tossed along city streets, smashing into cars and pavements.
+A video shows a roof being partially ripped from a home as debris flies down a suburban street.
+While the storm is rated an F0, the lowest rating on a tornado scale, it is relatively unusual to occur in the busy Los Angeles metropolitan area.
+Rorke told the BBC that crews were still out surveying the damage but that the worst was due to hit in the early hours of 2027.
+"Right when people want to be going out for midnight - it will not be pleasant".
+Rain started to hit California on Monday and intensified on Wednesday night, creating dangerous driving conditions and low visibility in many areas. It prompted officials to issue a rare high-risk designation.
+Videos shared by US media show floodwaters rushing down a staircase at the historic Madonna Inn in San Luis Obispo, in central California, although the landmark hotel's guest rooms and restaurants were not affected.
+More than 7ft (2m) of snow has fallen in the Sierra Nevada mountains over the last week, with more predicted in the coming days.
+The weather service in Los Angeles has forecast up to 8in (20cm) of rain in the coasts and valleys and up to 16in of rain in the foothills and mountains between Wednesday and Saturday.
+"We are looking at a potential extreme, life-threatening, catastrophic weather event," Dr Ariel Cohen, the meteorologist in charge of the NWS office in Oxnard, said at a Thursday press conference.
+"That potential is very real, and so is the uncertainty," he added.
+The weather service has warned of the risk of tornadoes, damaging winds, hail and a "high risk" of flash flooding for parts of southwest California Thursday night through Friday.
+It has also issued flood watches for Los Angeles County, with the highest risk in the mountains, foothills and canyons.
+There is also a high risk for mudslides, rockslides and landslides in certain areas.
+During the heaviest downpour, parts of LA County could see up to two inches of rain per hour, said Los Angeles Mayor Nithya Raman at Thursday's press briefing.
+"We're preparing for heavy rainfall, strong winds, potential flash flooding, thunderstorms, and dangerous mud and debris flows, particularly in areas that have been affected by recent wildfires," Raman added.
+As of Thursday morning, the highest three-day rainfall totals - between 10.44in and 12.56in - were in mountainous areas of Ventura County, Los Angeles County, and San Luis Obispo County, according to the NWS.
+The Weather Prediction Center escalated its flash flood warning to the highest level for parts of Los Angeles and surrounding areas on Thursday.
+The storm already has caused evacuations and water rescues, the collapse of a beach pier and forced the cancellation of some New Year's celebrations.
+For the first time in its 137 year history, the New Year's Day Rose Parade in Pasadena had to be postponed due to the weather.
+The parade, watched by millions of Americans on TV, is known for its large flower-covered floats and marching bands from across the country.
+The storm has also led several cities to cancel their New Year's Eve events, including Los Angeles' flagship celebration at Gloria Molina Grand Park, Marina Del Rey's fireworks and glow party, and Fullerton's downtown celebration.
+Related topics
+- Published31 December 2026
+- Published30 December 2026`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2027-01-01T02:52:11+00:00",
+    category: "貿易",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg",
+    readTime: 10,
+  },
+  {
+    id: "at-least-60-dead-after-avalanche-buries-84bb17cc",
+    title: "At least 60 dead after avalanche buries Kashmir village",
+    titleJa: "At least 60 dead after avalanche buries Kashmir village",
+    summaryJa: "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+    bodyOriginal: `At least 60 dead after avalanche buries Kashmir village
+- Published
+At least 60 people have been killed by a massive avalanche that struck a remote village in Indian-administered Kashmir in recent days, reports say.
+Federal minister Jitendra Singh put the death toll at 65, adding that the recovery of bodies "is proving difficult" because of extreme weather conditions.
+The avalanche buried a number of homes in GG Sheikh village in the scenic Gurez valley, a popular tourist destination close to the Line of Control separating Indian- and Pakistan-administered Kashmir.
+Roads have been blocked and heavy snowfall is preventing helicopters from landing, while the Himalayas is expected to receive more snowfall in the coming days. One child has been found alive so far.
+"The moment weather improves, the authorities are also preparing to shift other inhabitants of the area to safer places in view of the bad weather forecast over the next few days," Singh said in an X post on Thursday night.
+The military and the National Disaster Response Force have been coordinating rescue efforts.
+Police said efforts were under way to move the injured to a helipad in Usangam so they could be flown to Bandipora for treatment.
+But with helicopters unable to land, police teams are trying to reach the village on foot.
+The avalanche was first reported on Thursday, but regional authorities have not yet established when exactly it happened. Communications have been disrupted by the avalanche.
+The disaster follows a series of avalanches across the Himalayan region in recent days, triggered by successive spells of heavy snowfall.
+At least 23 people, including four Indian soldiers, had died in weather-related incidents across Jammu and Kashmir and neighbouring Ladakh before the latest avalanche.
+The extreme weather has also disrupted travel during Kashmir's busy winter tourist season, when thousands of visitors flock to its mountain resorts for New Year celebrations.
+More than 1,000 tourists stranded in the resort town of Sonamarg have been evacuated, while temperatures in Gulmarg and Pahalgam have dropped to -13C.`,
+    bodyJa: `At least 60 dead after avalanche buries Kashmir village
+- Published
+At least 60 people have been killed by a massive avalanche that struck a remote village in Indian-administered Kashmir in recent days, reports say.
+Federal minister Jitendra Singh put the death toll at 65, adding that the recovery of bodies "is proving difficult" because of extreme weather conditions.
+The avalanche buried a number of homes in GG Sheikh village in the scenic Gurez valley, a popular tourist destination close to the Line of Control separating Indian- and Pakistan-administered Kashmir.
+Roads have been blocked and heavy snowfall is preventing helicopters from landing, while the Himalayas is expected to receive more snowfall in the coming days. One child has been found alive so far.
+"The moment weather improves, the authorities are also preparing to shift other inhabitants of the area to safer places in view of the bad weather forecast over the next few days," Singh said in an X post on Thursday night.
+The military and the National Disaster Response Force have been coordinating rescue efforts.
+Police said efforts were under way to move the injured to a helipad in Usangam so they could be flown to Bandipora for treatment.
+But with helicopters unable to land, police teams are trying to reach the village on foot.
+The avalanche was first reported on Thursday, but regional authorities have not yet established when exactly it happened. Communications have been disrupted by the avalanche.
+The disaster follows a series of avalanches across the Himalayan region in recent days, triggered by successive spells of heavy snowfall.
+At least 23 people, including four Indian soldiers, had died in weather-related incidents across Jammu and Kashmir and neighbouring Ladakh before the latest avalanche.
+The extreme weather has also disrupted travel during Kashmir's busy winter tourist season, when thousands of visitors flock to its mountain resorts for New Year celebrations.
+More than 1,000 tourists stranded in the resort town of Sonamarg have been evacuated, while temperatures in Gulmarg and Pahalgam have dropped to -13C.`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2027-01-01T01:43:18+00:00",
+    category: "貿易",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
+    readTime: 5,
+  },
+  {
+    id: "retirees-fear-their-401-k-s-will-run-dry-fae710a3",
+    title: "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+    titleJa: "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+    summaryJa: "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+    bodyOriginal: `“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”`,
+    bodyJa: `“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”`,
+    source: "MarketWatch",
+    sourceUrl: "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+    publishedAt: "2026-12-31T23:45:00+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.mktw.net/im-88436405",
+    readTime: 2,
+  },
+  {
+    id: "the-year-s-most-popular-moneyist-letter-25d6f6fc",
+    title: "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+    titleJa: "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+    summaryJa: "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+    bodyOriginal: `Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.`,
+    bodyJa: `Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.`,
+    source: "MarketWatch",
+    sourceUrl: "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+    publishedAt: "2026-12-31T23:31:00+00:00",
+    category: "金融政策",
+    imageUrl: "https://images.mktw.net/im-88436405",
+    readTime: 2,
+  },
+  {
     id: "trump-hikes-canada-auto-tariffs-to-35-4778186b",
     title: "Trump hikes Canada auto tariffs to 35%",
     titleJa: "Trump hikes Canada auto tariffs to 35%",
@@ -79,6 +313,60 @@ Those tariffs have proven durable compared to several other tariff authorities T
     readTime: 2,
   },
   {
+    id: "trump-says-us-working-to-get-stranded-am-56e08c77",
+    title: "Trump says US working to get stranded Americans out of Cuba",
+    titleJa: "Trump says US working to get stranded Americans out of Cuba",
+    summaryJa: "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+    bodyOriginal: `Trump says US working to get stranded Americans out of Cuba
+- Published
+US President Donald Trump has said his administration is working to get stranded Americans out of Cuba after the US launched a military strike in the country earlier this week.
+"We're working to get them out," he said in an interview with NBC News.
+In the interview, Trump also said that he had been briefed on Israeli intelligence that Cuban drones could target his Mar-a-Lago estate in Florida - though former Israeli Prime Minister Benjamin Netanyahu has denied knowledge of the threat or speaking to Trump about it.
+Trump has said the "precision strike" targeted Cuban drones and missiles that posed a threat to the US, but Cuba has denied this and accused the US of "slander".
+Trump's interview came shortly after multiple media outlets reported that US intelligence assessments have found that Cuban weapons were not capable of reaching the US, according to reporting by CBS, the BBC's US news partner.
+CNN was first to report on the intelligence assessment on Cuban weaponry, while sources also confirmed to outlets including Reuters that intelligence had not determined Cuban weapons could reach the US.
+Two US officials told CBS News that a CIA assessment found that Cuban-made drones were not capable of reaching the US mainland, with Florida just 90 miles away. In response, the CIA said that it had compiled "numerous intelligence products" to the US Congress on Cuba's drone abilities and criticised the leaked information.
+"Those who anonymously leak purported intelligence assessments in an effort to undermine or discredit legitimate national security concerns will be held accountable to the fullest extent of the law," an agency spokesperson said in a statement.
+Trump, in his interview with NBC News, confirmed being briefed that his Mar-a-Lago estate could be targeted by Cuba - but downplayed the threat.
+"It's not dangerous as long as we know about it," he told the outlet. "We have great defence. If we didn't know about it, it would have been dangerous. But we knew about it."
+Netanyahu denied briefing Trump on any Cuban threat in a statement to the Times of Israel - but his office would not say whether any Israeli intelligence related to the subject reached the US.
+Cuban officials have denied seeking offensive weapons systems targeting the US, and the US strikes have sparked widespread international criticism.
+Cuban President Miguel Díaz-Canel has said that pictures of Cuban drones shown by US officials to justify the strikes had been "ridiculed by experts from the whole world". He accused the Trump administration of spreading "lies and slander."
+On Thursday, the Cuban president called for "respectful, serious and responsible dialogue" on a path forward. Writing on X on New Year's Eve, he said he had "shared the immense challenges our people have faced in the year now ending" and the efforts across the country to find solutions.
+Over the days since the early Monday strikes, Díaz-Canel said he has spoken with "various leaders" who have "expressed their unequivocal solidarity ... in the face of this brutal aggression".
+Related topics
+- Published30 December 2026
+- Published31 December 2026
+- Published30 December 2026`,
+    bodyJa: `Trump says US working to get stranded Americans out of Cuba
+- Published
+US President Donald Trump has said his administration is working to get stranded Americans out of Cuba after the US launched a military strike in the country earlier this week.
+"We're working to get them out," he said in an interview with NBC News.
+In the interview, Trump also said that he had been briefed on Israeli intelligence that Cuban drones could target his Mar-a-Lago estate in Florida - though former Israeli Prime Minister Benjamin Netanyahu has denied knowledge of the threat or speaking to Trump about it.
+Trump has said the "precision strike" targeted Cuban drones and missiles that posed a threat to the US, but Cuba has denied this and accused the US of "slander".
+Trump's interview came shortly after multiple media outlets reported that US intelligence assessments have found that Cuban weapons were not capable of reaching the US, according to reporting by CBS, the BBC's US news partner.
+CNN was first to report on the intelligence assessment on Cuban weaponry, while sources also confirmed to outlets including Reuters that intelligence had not determined Cuban weapons could reach the US.
+Two US officials told CBS News that a CIA assessment found that Cuban-made drones were not capable of reaching the US mainland, with Florida just 90 miles away. In response, the CIA said that it had compiled "numerous intelligence products" to the US Congress on Cuba's drone abilities and criticised the leaked information.
+"Those who anonymously leak purported intelligence assessments in an effort to undermine or discredit legitimate national security concerns will be held accountable to the fullest extent of the law," an agency spokesperson said in a statement.
+Trump, in his interview with NBC News, confirmed being briefed that his Mar-a-Lago estate could be targeted by Cuba - but downplayed the threat.
+"It's not dangerous as long as we know about it," he told the outlet. "We have great defence. If we didn't know about it, it would have been dangerous. But we knew about it."
+Netanyahu denied briefing Trump on any Cuban threat in a statement to the Times of Israel - but his office would not say whether any Israeli intelligence related to the subject reached the US.
+Cuban officials have denied seeking offensive weapons systems targeting the US, and the US strikes have sparked widespread international criticism.
+Cuban President Miguel Díaz-Canel has said that pictures of Cuban drones shown by US officials to justify the strikes had been "ridiculed by experts from the whole world". He accused the Trump administration of spreading "lies and slander."
+On Thursday, the Cuban president called for "respectful, serious and responsible dialogue" on a path forward. Writing on X on New Year's Eve, he said he had "shared the immense challenges our people have faced in the year now ending" and the efforts across the country to find solutions.
+Over the days since the early Monday strikes, Díaz-Canel said he has spoken with "various leaders" who have "expressed their unequivocal solidarity ... in the face of this brutal aggression".
+Related topics
+- Published30 December 2026
+- Published31 December 2026
+- Published30 December 2026`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-31T21:46:27+00:00",
+    category: "貿易",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
+    readTime: 8,
+  },
+  {
     id: "faa-strikes-deal-for-potential-stake-in-ea084c09",
     title: "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
     titleJa: "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
@@ -109,6 +397,22 @@ The contract also expands upon ASI's Flow Management Data and Services, or FMDS,
     readTime: 5,
   },
   {
+    id: "the-toughest-year-for-cubans-bbc-report-4108926d",
+    title: "'The toughest year for Cubans' - BBC reports from Havana",
+    titleJa: "'The toughest year for Cubans' - BBC reports from Havana",
+    summaryJa: "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+    bodyOriginal: `'The toughest year for Cubans' - BBC reports from Havana
+The BBC's Will Grant explains how it feels in the streets of Havana, Cuba, just days after the US launched strikes on a military facility and naval shipyard. US President Donald Trump says the strikes targeted weapons that threatened the US, a claim Cuba denies.`,
+    bodyJa: `'The toughest year for Cubans' - BBC reports from Havana
+The BBC's Will Grant explains how it feels in the streets of Havana, Cuba, just days after the US launched strikes on a military facility and naval shipyard. US President Donald Trump says the strikes targeted weapons that threatened the US, a claim Cuba denies.`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2026-12-31T21:09:02+00:00",
+    category: "貿易",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg",
+    readTime: 2,
+  },
+  {
     id: "social-security-s-future-dolly-parton-s-7d0fe757",
     title: "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
     titleJa: "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
@@ -120,6 +424,20 @@ The contract also expands upon ASI's Flow Management Data and Services, or FMDS,
     publishedAt: "2026-12-31T20:59:00+00:00",
     category: "金融政策",
     imageUrl: "https://images.mktw.net/im-79525034",
+    readTime: 2,
+  },
+  {
+    id: "nvidia-s-stock-just-had-its-worst-year-s-dbf1c66e",
+    title: "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+    titleJa: "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+    summaryJa: "The chip maker has been weighed down by concerns over competition and a national-security scandal — but Nvidia’s recent moves could be enough to turn the tide.",
+    bodyOriginal: `The chip maker has been weighed down by concerns over competition and a national-security scandal — but Nvidia’s recent moves could be enough to turn the tide.`,
+    bodyJa: `The chip maker has been weighed down by concerns over competition and a national-security scandal — but Nvidia’s recent moves could be enough to turn the tide.`,
+    source: "MarketWatch",
+    sourceUrl: "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+    publishedAt: "2026-12-31T20:35:00+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.mktw.net/im-65317343",
     readTime: 2,
   },
   {
@@ -1611,362 +1929,6 @@ Related topics
     category: "テクノロジー",
     imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg",
     readTime: 6,
-  },
-  {
-    id: "should-i-dip-into-my-401-k-to-pay-my-cre-09999072",
-    title: "Should I dip into my 401(k) to pay my credit-card debt? What happens if I lose my job?",
-    titleJa: "Should I dip into my 401(k) to pay my credit-card debt? What happens if I lose my job?",
-    summaryJa: "Juggling retirement planning with saving and paying off debt can be tough — but not impossible.",
-    bodyOriginal: `Juggling retirement planning with saving and paying off debt can be tough — but not impossible.`,
-    bodyJa: `Juggling retirement planning with saving and paying off debt can be tough — but not impossible.`,
-    source: "MarketWatch",
-    sourceUrl: "https://www.marketwatch.com/story/should-i-dip-into-my-401-k-to-pay-my-credit-card-debt-what-happens-if-i-lose-my-job-7b7c7327?mod=mw_rss_topstories",
-    publishedAt: "2026-12-30T14:00:00+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.mktw.net/im-46490663",
-    readTime: 2,
-  },
-  {
-    id: "trump-s-cuba-strikes-raise-stakes-for-ru-2f4bc4f4",
-    title: "Trump's Cuba strikes raise stakes for Rubio in 2028",
-    titleJa: "Trump's Cuba strikes raise stakes for Rubio in 2028",
-    summaryJa: "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
-    bodyOriginal: `When President Donald Trump defended U.S. military strikes on Cuba at Mar-a-Lago in Florida on Monday, Secretary of State Marco Rubio stood at his side. Vice President JD Vance was absent.
-For Rubio, the Miami-born son of Cuban immigrants, the intervention offers a chance to realize a long-standing political ambition: ending communist rule in Cuba. Some of the GOP's wealthiest donors see another potential payoff: a path to the White House.
-Three Republican donors, including two megadonors privately urging Rubio to seek the party's 2028 presidential nomination, told CNBC that a breakthrough in Havana could give him a signature foreign policy achievement to campaign on, just as doubts grow among conservatives about Vance's political prospects.
-All three spoke on condition of anonymity to discuss private donor conversations without publicly taking sides in the emerging 2028 race.
-"It shows how ready Rubio is for the ultimate job," said Marcell Felipe, a Miami attorney and longtime Rubio ally with ties to the Republican donor network. "This gives more cover for Republican donors who may have already been looking for an alternative to Vance."
-The two megadonors said the push to draft Rubio has gained momentum since the GOP's midterm rout.
-Success in Cuba could also reenergize Trump's Cuban American base in South Florida, where his immigration crackdown and the lack of political change in Havana have been sources of frustration, according to Eduardo Gamarra, a professor of politics and international relations at Florida International University.
-But the gamble cuts both ways. Failures in Cuba and Venezuela could turn Rubio's foreign policy credentials into a liability and lend credence to Vance's long-standing skepticism of overseas military interventions.
-"What does Rubio value most as a legacy, liberating Cuba or becoming president? It might be Cuba," said Rob Stutzman, a California-based Republican consultant who raised money for Rubio's 2016 presidential campaign.
-Rubio defended Monday's strikes on national security grounds. Trump said Rubio had been in direct contact with Cuban leaders and would hold further talks this week. Havana denied any contact, condemned the strikes and announced it was severing diplomatic ties with Washington.
-Vance, for his part, was briefed on the operation but was not closely involved in its planning and did not oppose the strikes, given their limited scope, CBS News reported.
-To be sure, the donors face a more immediate obstacle: Rubio himself. The secretary of State told Vanity Fair in December 2025 that he would back Vance should he run. Bloomberg reported earlier this month that Rubio was leaning against challenging Vance, in part because Republicans may struggle in 2028.
-"As Secretary Rubio has repeatedly said, he is focused on being Secretary of State and National Security Advisor," said Edgar Vasquez, the State Department's deputy assistant secretary for press. "He loves the jobs he is doing and has no other plans. Anything else about 2028 is baseless speculation."
-The White House, Rubio and Vance did not respond to CNBC's requests for comment.
-Competing visions for the GOP
-Neither Vance nor Rubio has said they would run for president, and Trump has yet to endorse a successor. But the jockeying among donors has exposed a divide over the GOP's future and raised questions about whether Trump's coalition can hold together without him.
-Vance champions the economic populism and professed foreign policy restraint of the Trump-era right, while Rubio's roots lie in the GOP's more traditional blend of free market economics and hawkish foreign policy.
-"It's early stages of the primary," Stutzman said. "The money is sort of shaping up as an ideological battle for what Republican donors want from a candidate."
-The two megadonors, both longtime supporters of Israel, are more aligned with Rubio's views on the Middle East. After spending much of the year campaigning to preserve Republican majorities in Congress, Vance blamed their loss on the war with Iran, breaking with Trump and Rubio.
-Rubio is also drawing renewed interest from at least one GOP megadonor who backed his failed 2016 presidential bid. Billionaire Citadel founder Ken Griffin gave at least $2.6 million to Conservative Solutions PAC, a pro-Rubio super PAC in 2015, Federal Election Commission records show. In July, Griffin told attendees at a private conference in Idaho that he would back Rubio over Vance in a hypothetical 2028 primary, Axios reported.
-Griffin did not respond to CNBC's questions about the 2028 election.
-Vance has been courting the GOP's big donors in his own right. In March 2025, he became the first sitting vice president to chair the Republican National Committee's finance operation, a role he's used to expand his donor network beyond the Silicon Valley investors who helped launch his political career.
-In August, Vance headlined a fundraiser in New York's Hamptons that drew a younger generation of wealthy Republicans and raised more than $5 million for the RNC, according to Axios. On Dec. 2, he schmoozed with billionaire investor Peter Thiel, Airbnb co-founder Joe Gebbia and other GOP benefactors at his official residence, the outlet also reported.
-RNC Chairman Joe Gruters called Vance a "fundraising powerhouse" in a statement to CNBC, praising him for "holding record-breaking events across the country" and bringing together new and longtime donors.
-Diverging political fortunes
-The midterms punctured Vance's air of inevitability as Trump's political heir. At Turning Point USA's AmericaFest on Dec. 19 — typically friendly MAGA territory for the vice president — a group of protesters interrupted Vance's speech with boos and chants of "no more wars" and "never Vance." He still won the conference's presidential straw poll, but his support fell from 84% a year earlier to 44%, while Rubio's climbed from 5% to 30%. The straw poll is not representative of Republican voters nationally.
-Vance's lead has narrowed in national polling, too. Among Republicans and Republican-leaning independents, Vance's support fell from 40% in November to 34% in December, while Rubio's rose from 26% to 31%, according to Echelon Insights surveys.
-"If Vance had a real grip on the base, these numbers wouldn't be this close," Felipe told CNBC.
-Still, neither man can readily escape the political fallout of Trump's overseas ventures.
-With Democrats taking control of Congress in January, Trump could pivot to foreign policy for the rest of his presidency, giving Rubio a bigger stage but also more to answer for if things go awry.`,
-    bodyJa: `When President Donald Trump defended U.S. military strikes on Cuba at Mar-a-Lago in Florida on Monday, Secretary of State Marco Rubio stood at his side. Vice President JD Vance was absent.
-For Rubio, the Miami-born son of Cuban immigrants, the intervention offers a chance to realize a long-standing political ambition: ending communist rule in Cuba. Some of the GOP's wealthiest donors see another potential payoff: a path to the White House.
-Three Republican donors, including two megadonors privately urging Rubio to seek the party's 2028 presidential nomination, told CNBC that a breakthrough in Havana could give him a signature foreign policy achievement to campaign on, just as doubts grow among conservatives about Vance's political prospects.
-All three spoke on condition of anonymity to discuss private donor conversations without publicly taking sides in the emerging 2028 race.
-"It shows how ready Rubio is for the ultimate job," said Marcell Felipe, a Miami attorney and longtime Rubio ally with ties to the Republican donor network. "This gives more cover for Republican donors who may have already been looking for an alternative to Vance."
-The two megadonors said the push to draft Rubio has gained momentum since the GOP's midterm rout.
-Success in Cuba could also reenergize Trump's Cuban American base in South Florida, where his immigration crackdown and the lack of political change in Havana have been sources of frustration, according to Eduardo Gamarra, a professor of politics and international relations at Florida International University.
-But the gamble cuts both ways. Failures in Cuba and Venezuela could turn Rubio's foreign policy credentials into a liability and lend credence to Vance's long-standing skepticism of overseas military interventions.
-"What does Rubio value most as a legacy, liberating Cuba or becoming president? It might be Cuba," said Rob Stutzman, a California-based Republican consultant who raised money for Rubio's 2016 presidential campaign.
-Rubio defended Monday's strikes on national security grounds. Trump said Rubio had been in direct contact with Cuban leaders and would hold further talks this week. Havana denied any contact, condemned the strikes and announced it was severing diplomatic ties with Washington.
-Vance, for his part, was briefed on the operation but was not closely involved in its planning and did not oppose the strikes, given their limited scope, CBS News reported.
-To be sure, the donors face a more immediate obstacle: Rubio himself. The secretary of State told Vanity Fair in December 2025 that he would back Vance should he run. Bloomberg reported earlier this month that Rubio was leaning against challenging Vance, in part because Republicans may struggle in 2028.
-"As Secretary Rubio has repeatedly said, he is focused on being Secretary of State and National Security Advisor," said Edgar Vasquez, the State Department's deputy assistant secretary for press. "He loves the jobs he is doing and has no other plans. Anything else about 2028 is baseless speculation."
-The White House, Rubio and Vance did not respond to CNBC's requests for comment.
-Competing visions for the GOP
-Neither Vance nor Rubio has said they would run for president, and Trump has yet to endorse a successor. But the jockeying among donors has exposed a divide over the GOP's future and raised questions about whether Trump's coalition can hold together without him.
-Vance champions the economic populism and professed foreign policy restraint of the Trump-era right, while Rubio's roots lie in the GOP's more traditional blend of free market economics and hawkish foreign policy.
-"It's early stages of the primary," Stutzman said. "The money is sort of shaping up as an ideological battle for what Republican donors want from a candidate."
-The two megadonors, both longtime supporters of Israel, are more aligned with Rubio's views on the Middle East. After spending much of the year campaigning to preserve Republican majorities in Congress, Vance blamed their loss on the war with Iran, breaking with Trump and Rubio.
-Rubio is also drawing renewed interest from at least one GOP megadonor who backed his failed 2016 presidential bid. Billionaire Citadel founder Ken Griffin gave at least $2.6 million to Conservative Solutions PAC, a pro-Rubio super PAC in 2015, Federal Election Commission records show. In July, Griffin told attendees at a private conference in Idaho that he would back Rubio over Vance in a hypothetical 2028 primary, Axios reported.
-Griffin did not respond to CNBC's questions about the 2028 election.
-Vance has been courting the GOP's big donors in his own right. In March 2025, he became the first sitting vice president to chair the Republican National Committee's finance operation, a role he's used to expand his donor network beyond the Silicon Valley investors who helped launch his political career.
-In August, Vance headlined a fundraiser in New York's Hamptons that drew a younger generation of wealthy Republicans and raised more than $5 million for the RNC, according to Axios. On Dec. 2, he schmoozed with billionaire investor Peter Thiel, Airbnb co-founder Joe Gebbia and other GOP benefactors at his official residence, the outlet also reported.
-RNC Chairman Joe Gruters called Vance a "fundraising powerhouse" in a statement to CNBC, praising him for "holding record-breaking events across the country" and bringing together new and longtime donors.
-Diverging political fortunes
-The midterms punctured Vance's air of inevitability as Trump's political heir. At Turning Point USA's AmericaFest on Dec. 19 — typically friendly MAGA territory for the vice president — a group of protesters interrupted Vance's speech with boos and chants of "no more wars" and "never Vance." He still won the conference's presidential straw poll, but his support fell from 84% a year earlier to 44%, while Rubio's climbed from 5% to 30%. The straw poll is not representative of Republican voters nationally.
-Vance's lead has narrowed in national polling, too. Among Republicans and Republican-leaning independents, Vance's support fell from 40% in November to 34% in December, while Rubio's rose from 26% to 31%, according to Echelon Insights surveys.
-"If Vance had a real grip on the base, these numbers wouldn't be this close," Felipe told CNBC.
-Still, neither man can readily escape the political fallout of Trump's overseas ventures.
-With Democrats taking control of Congress in January, Trump could pivot to foreign policy for the rest of his presidency, giving Rubio a bigger stage but also more to answer for if things go awry.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
-    publishedAt: "2026-12-30T13:48:53+00:00",
-    category: "マクロ経済",
-    imageUrl: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "oracle-lines-up-to-15-7-billion-from-bro-e6b72a73",
-    title: "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-    titleJa: "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-    summaryJa: "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
-    bodyOriginal: `Oracle has arranged to borrow up to $15.7 billion from Broadcom to buy OpenAI's custom Jalapeño chips, The Information reported, citing two people familiar with the deal. Under the arrangement, Oracle could buy the chips and lease them to OpenAI.
-Oracle and Broadcom disclosed matching terms in separate regulatory filings. The filings did not name the other company or identify the chips.
-Oracle said it could draw funds through March 29, 2029, at a fixed annual interest rate of 5.5% and repay each draw in quarterly installments over five years. It reported no outstanding borrowings under the agreement as of Nov. 30.
-However, the total purchase could exceed the size of the loan, according to The Information.
-CNBC has reached out to Oracle, Broadcom and OpenAI for comment.
-Oracle finance chief Hilary Maxson said this month that the company had secured the funding it needed for its buildout through fiscal 2030, excluding refinancing of existing debt. The plan relies in part on customer prepayments, supplier financing and customers providing their own hardware.
-OpenAI and Broadcom unveiled Jalapeño, OpenAI's first custom AI chip, in June. It was designed for inference, the process of running a trained AI model.
-After OpenAI released benchmark results in August, Yole Group analyst Adrien Sanchez told CNBC the chip shows that a "hyperscaler-designed chip can now match or beat Nvidia's Blackwell-class GPUs on inference efficiency."
-Sanchez added that Jalapeño could put pressure on Nvidia's near-monopoly over the most advanced AI chips. Google, Meta and Amazon Web Services are also developing chips for their data centers.
-OpenAI agreed to buy about $300 billion in computing capacity from Oracle over roughly five years, The Wall Street Journal previously reported. Oracle said this month that it had completed its Stargate campus for OpenAI in Abilene, Texas, ahead of schedule.
-The company disclosed $263 billion in additional lease commitments as of Nov. 30, almost all related to data centers.
-Nvidia graphics processors have so far accounted for most of the chips in Oracle's data centers, The Information reported. The outlet also reported separate talks about financing additional Nvidia chip purchases for OpenAI.
-In early December, The Information reported that OpenAI was in talks with SoftBank-backed SB Energy to deploy about 300 megawatts' worth of Jalapeño chips at a data center OpenAI would lease from the company.`,
-    bodyJa: `Oracle has arranged to borrow up to $15.7 billion from Broadcom to buy OpenAI's custom Jalapeño chips, The Information reported, citing two people familiar with the deal. Under the arrangement, Oracle could buy the chips and lease them to OpenAI.
-Oracle and Broadcom disclosed matching terms in separate regulatory filings. The filings did not name the other company or identify the chips.
-Oracle said it could draw funds through March 29, 2029, at a fixed annual interest rate of 5.5% and repay each draw in quarterly installments over five years. It reported no outstanding borrowings under the agreement as of Nov. 30.
-However, the total purchase could exceed the size of the loan, according to The Information.
-CNBC has reached out to Oracle, Broadcom and OpenAI for comment.
-Oracle finance chief Hilary Maxson said this month that the company had secured the funding it needed for its buildout through fiscal 2030, excluding refinancing of existing debt. The plan relies in part on customer prepayments, supplier financing and customers providing their own hardware.
-OpenAI and Broadcom unveiled Jalapeño, OpenAI's first custom AI chip, in June. It was designed for inference, the process of running a trained AI model.
-After OpenAI released benchmark results in August, Yole Group analyst Adrien Sanchez told CNBC the chip shows that a "hyperscaler-designed chip can now match or beat Nvidia's Blackwell-class GPUs on inference efficiency."
-Sanchez added that Jalapeño could put pressure on Nvidia's near-monopoly over the most advanced AI chips. Google, Meta and Amazon Web Services are also developing chips for their data centers.
-OpenAI agreed to buy about $300 billion in computing capacity from Oracle over roughly five years, The Wall Street Journal previously reported. Oracle said this month that it had completed its Stargate campus for OpenAI in Abilene, Texas, ahead of schedule.
-The company disclosed $263 billion in additional lease commitments as of Nov. 30, almost all related to data centers.
-Nvidia graphics processors have so far accounted for most of the chips in Oracle's data centers, The Information reported. The outlet also reported separate talks about financing additional Nvidia chip purchases for OpenAI.
-In early December, The Information reported that OpenAI was in talks with SoftBank-backed SB Energy to deploy about 300 megawatts' worth of Jalapeño chips at a data center OpenAI would lease from the company.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-    publishedAt: "2026-12-30T13:33:31+00:00",
-    category: "エネルギー",
-    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
-    readTime: 6,
-  },
-  {
-    id: "gucci-owner-shares-fall-after-its-boss-s-182391b3",
-    title: "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
-    titleJa: "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
-    summaryJa: "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-    bodyOriginal: `Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'
-- Published
-The shares of Gucci's owner have fallen after its boss said its high-spending clients are "crazy" and can be milked "like cows".
-Footage shared on social media shows Luca de Meo, the boss of Kering which also owns fashion houses Balenciaga and YSL, making the comments at a company meeting.
-The FT said it had verified the remarks with people who attended the event, which took place earlier in December.
-Kering shares fell by 4% on Tuesday morning, before recovering slightly.
-The BBC has contacted Gucci and Kering for comment. In a statement reported by the FT and other outlets, Kering said the comments in isolation "do not reflect the substance or spirit of the discussion".
-A spokesperson for the firm's main shareholding Pinault family said it still has confidence in de Meo.
-The footage, translated by the BBC from Italian, shows de Meo discussing "VICs [Very Important Clients] ... crazy people who are able to spend 20, 30, 50, 100,000 euros per year".
-"I mean you must have some sort of pathology to do such a thing, but we like them a lot. They are the ones we know, the ones we go out with, to dinner, the Venice festival - they become almost friends.
-"So it's always those same 20 or 30 people whom you know, whom you milk like cows. Right?"
-Fashion buyer and blogger Priya Raj told the BBC clients may "feel embarrassed as much as angry".
-"Top clients know they're being sold to," she said, "but they expect the relationship to be somewhat sincere. Calling them 'crazy' and comparing them to cows tells them dinners, gifts and private appointments were only ever about extraction".
-"These are also the easiest customers to lose, because every rival house would love to have them, woo them, schmooze them," she added.
-The reports come after de Meo, at the same meeting, was said to have blamed Gucci's downturn on its "depressed" staff.
-Kering has been trying to turn around the fortunes of some of its luxury brands after flagging sales, alongside a general downturn in Europe's biggest luxury fashion houses.
-Lower demand from buyers in China and a general squeeze on consumer spending has been hitting the sector for a number of years.`,
-    bodyJa: `Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'
-- Published
-The shares of Gucci's owner have fallen after its boss said its high-spending clients are "crazy" and can be milked "like cows".
-Footage shared on social media shows Luca de Meo, the boss of Kering which also owns fashion houses Balenciaga and YSL, making the comments at a company meeting.
-The FT said it had verified the remarks with people who attended the event, which took place earlier in December.
-Kering shares fell by 4% on Tuesday morning, before recovering slightly.
-The BBC has contacted Gucci and Kering for comment. In a statement reported by the FT and other outlets, Kering said the comments in isolation "do not reflect the substance or spirit of the discussion".
-A spokesperson for the firm's main shareholding Pinault family said it still has confidence in de Meo.
-The footage, translated by the BBC from Italian, shows de Meo discussing "VICs [Very Important Clients] ... crazy people who are able to spend 20, 30, 50, 100,000 euros per year".
-"I mean you must have some sort of pathology to do such a thing, but we like them a lot. They are the ones we know, the ones we go out with, to dinner, the Venice festival - they become almost friends.
-"So it's always those same 20 or 30 people whom you know, whom you milk like cows. Right?"
-Fashion buyer and blogger Priya Raj told the BBC clients may "feel embarrassed as much as angry".
-"Top clients know they're being sold to," she said, "but they expect the relationship to be somewhat sincere. Calling them 'crazy' and comparing them to cows tells them dinners, gifts and private appointments were only ever about extraction".
-"These are also the easiest customers to lose, because every rival house would love to have them, woo them, schmooze them," she added.
-The reports come after de Meo, at the same meeting, was said to have blamed Gucci's downturn on its "depressed" staff.
-Kering has been trying to turn around the fortunes of some of its luxury brands after flagging sales, alongside a general downturn in Europe's biggest luxury fashion houses.
-Lower demand from buyers in China and a general squeeze on consumer spending has been hitting the sector for a number of years.`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-30T13:27:36+00:00",
-    category: "マクロ経済",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad76/live/e21e95e0-0440-11f2-867a-3f6d23f2a099.jpg",
-    readTime: 6,
-  },
-  {
-    id: "bombshell-court-ruling-takes-down-one-of-73acefeb",
-    title: "Bombshell court ruling takes down one of crypto’s hottest trades",
-    titleJa: "Bombshell court ruling takes down one of crypto’s hottest trades",
-    summaryJa: "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
-    bodyOriginal: `The biggest market-structure story in the derivatives world got a big year-end jolt Tuesday, when a Federal judge ordered a halt to single-stock perpetuals trading on Kalshi, Coinbase and Kraken-backed exchange Binomial. The ruling also knocked down one of the hottest tokens.
-The decision from a New York district judge gives the exchanges seven days to comply with the order, reversing a November decision by the Commodities Futures and Trading Commission that paved the way for designated contract markets like Kalshi to trade the never-expiring, high-leverage derivatives, or perpetual futures.
-Since then, Kalshi has added more than 100 single-stock perps to its platform. The top five contracts all traded at least $10 million the past 24 hours.
-It's a win for incumbent exchanges such as CME Group and Cboe Global Markets — which has argued perps should be classified as swaps, not futures — as well as the newly-formed Capital Markets Alliance Association, a trade group spearheaded by Cboe and Citadel Securities that sued the CFTC in November, saying "perps" should fall under supervision of the Securities and Exchange Commission.
-Another key player in the story is Hyperliquid, the decentralized exchange that's helped popularize perpetual contracts. TradeXYZ, the main developer of markets on Hyperliquid, announced in October it would pair with Intercontinental Exchange to bring perps onto a regulated onshore exchange. HYPE, the native token of the Hyperliquid blockchain, fell more than 7 percent Tuesday.
-HYPE is one of the few crypto assets closing out a great year. The coin is up 160%, but Hyperliquid Strategies' own stock has trailed, up 120% after an 8.5% sell-off Tuesday.
-"We believe strongly that perpetual futures will give U.S. investors another valuable tool for both investing and hedging," said David Schamis, CEO of Hyperliquid Strategies. "I'm not surprised to see the token down today, as the market had already priced in, to some extent the prospect of Hyperliquid coming onshore."
-Options traders in PURR might be looking through the short-term fog of regulatory war. Of the 40,000 contracts traded on Tuesday, 33,000 were calls, according to SpotGamma data. More of the premium traded was tied to calls likely sold, the data suggest, with one heavy seller of 8-strike calls expiring Feb. 19. Still, that was also the most heavily purchased contract on the day.`,
-    bodyJa: `The biggest market-structure story in the derivatives world got a big year-end jolt Tuesday, when a Federal judge ordered a halt to single-stock perpetuals trading on Kalshi, Coinbase and Kraken-backed exchange Binomial. The ruling also knocked down one of the hottest tokens.
-The decision from a New York district judge gives the exchanges seven days to comply with the order, reversing a November decision by the Commodities Futures and Trading Commission that paved the way for designated contract markets like Kalshi to trade the never-expiring, high-leverage derivatives, or perpetual futures.
-Since then, Kalshi has added more than 100 single-stock perps to its platform. The top five contracts all traded at least $10 million the past 24 hours.
-It's a win for incumbent exchanges such as CME Group and Cboe Global Markets — which has argued perps should be classified as swaps, not futures — as well as the newly-formed Capital Markets Alliance Association, a trade group spearheaded by Cboe and Citadel Securities that sued the CFTC in November, saying "perps" should fall under supervision of the Securities and Exchange Commission.
-Another key player in the story is Hyperliquid, the decentralized exchange that's helped popularize perpetual contracts. TradeXYZ, the main developer of markets on Hyperliquid, announced in October it would pair with Intercontinental Exchange to bring perps onto a regulated onshore exchange. HYPE, the native token of the Hyperliquid blockchain, fell more than 7 percent Tuesday.
-HYPE is one of the few crypto assets closing out a great year. The coin is up 160%, but Hyperliquid Strategies' own stock has trailed, up 120% after an 8.5% sell-off Tuesday.
-"We believe strongly that perpetual futures will give U.S. investors another valuable tool for both investing and hedging," said David Schamis, CEO of Hyperliquid Strategies. "I'm not surprised to see the token down today, as the market had already priced in, to some extent the prospect of Hyperliquid coming onshore."
-Options traders in PURR might be looking through the short-term fog of regulatory war. Of the 40,000 contracts traded on Tuesday, 33,000 were calls, according to SpotGamma data. More of the premium traded was tied to calls likely sold, the data suggest, with one heavy seller of 8-strike calls expiring Feb. 19. Still, that was also the most heavily purchased contract on the day.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
-    publishedAt: "2026-12-30T13:25:09+00:00",
-    category: "貿易",
-    imageUrl: "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=800&q=80",
-    readTime: 6,
-  },
-  {
-    id: "6-stocks-that-look-attractive-because-th-a077cb3f",
-    title: "6 stocks that look attractive because they are beaten down by tax-loss selling",
-    titleJa: "6 stocks that look attractive because they are beaten down by tax-loss selling",
-    summaryJa: "January can be a good time for investors to get healthy discounts on quality stocks",
-    bodyOriginal: `January can be a good time for investors to get healthy discounts on quality stocks`,
-    bodyJa: `January can be a good time for investors to get healthy discounts on quality stocks`,
-    source: "MarketWatch",
-    sourceUrl: "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
-    publishedAt: "2026-12-30T12:30:00+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.mktw.net/im-09217129",
-    readTime: 2,
-  },
-  {
-    id: "the-boldest-bitcoin-predictions-for-2027-43fce01f",
-    title: "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
-    titleJa: "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
-    summaryJa: "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
-    bodyOriginal: `An existential threat to Bitcoin, the world's biggest crypto theft, and a brutal price reset — these were the events that defined cryptocurrency markets in 2026.
-Bitcoin started the year at around $87,562, but as of Dec. 30, it was trading at $48,799.
-Multiple factors have weighed on the price.
-Investors have poured money into artificial intelligence stocks rather than crypto. Macro events such as rising interest rates have hit risk assets like bitcoin. Binance, the world's biggest cryptocurrency exchange, suffered a more than $6 billion theft, the largest the industry has ever seen. And there are growing concerns that advancing cyber and quantum capabilities could threaten the cryptography underpinning bitcoin.
-In CNBC's annual roundup of bitcoin price predictions for 2026, nearly all of the commentators saw bitcoin reaching new all-time highs. That did not materialize.
-For 2027, industry participants who spoke to CNBC see a much more muted picture for the world's biggest cryptocurrency.
-Here are some forecasts for the price of bitcoin in 2027.
-Maple Finance: $150,000
-The boldest call on the list comes from Sid Powell, CEO of Maple Finance, who told CNBC he expects bitcoin to peak at around $150,000 in 2027 and settle at near $120,000 by the end of the year.
-Powell expects tokenized stocks to see strong growth, with traders starting to borrow against them. This will lead to more financial activity on blockchains, which will help lift bitcoin as well. Tokenized stocks are blockchain-based versions of equities. Companies like Robinhood and Binance offer tokenized stocks to customers in certain jurisdictions. Proponents say they will allow people around the world to trade stocks in the U.S. and elsewhere 24 hours a day.
-Powell has been continuously bullish on bitcoin. For 2026, he previously said bitcoin would go to $175,000. "I was wrong, by a lot," he told CNBC, citing factors such as the Iran war, interest rate hikes, and the stalling of a key piece of crypto legislation known as the Clarity Act — as reasons for his call not materializing.
-Nexo: $70,000 to $95,000
-The 2027 outlook is a "base-building year rather than a sprint," said Neil Steinhardt, head of Nexo U.S.
-Bitcoin will move to the upper end of the target if "policy stops tightening, oil eases and ETF flows turn," he added.
-Bitcoin has no CEO or central entity that runs it. Instead, groups of developers around the world have taken responsibility for the network's upkeep and upgrades. Some core bitcoin developers have put forward proposals to make the underlying blockchain safe from quantum computers, which should "remove a source of uncertainty" from the cryptocurrency, Steinhardt said.
-Steinhardt said bitcoin may be nearing a bottom because it is trading around the average price investors paid for their coins — a level that has marked bear-market lows before. But there are some holders who bought bitcoin at higher levels who could sell as prices rise. That means any rally might not see moves of 100% to 200% to the upside.
-"Recovery is a process of absorption rather than a single move," Steinhardt said.
-For 2026, Nexo had a price target of $150,000 to $200,000, which did not materialize.
-CoinShares: $60,000–$90,000
-James Butterfill, head of research for crypto-focused asset manager CoinShares, said his price range is based on "restrictive monetary policy limiting the upside until inflation subsides."
-"Valuations suggest we are approaching the end of the bear market and look very attractive," Butterfill added.
-Read more
-Late 2027 could "prove more constructive as whales," which are large holders of bitcoin, "begin positioning for the 2028 halving."
-"Halving" is an event written into bitcoin's code that happens roughly every four years, when the supply of new bitcoin entering the market is cut in half. In past cycles, bitcoin's price has often risen in the run-up to a halving.
-Butterfill had a price target of $120,000 to $170,000 for bitcoin for 2026, which did not materialize. "My 2026 call was too optimistic," Butterfill said, citing factors such as the Iran war, energy price shock, and monetary tightening as reasons why bitcoin did not reach the heights he expected.
-Carol Alexander: $25,000-$75,000
-Carol Alexander, a professor of finance at the University of Sussex, had said bitcoin would trade in a range of $75,000 to $150,000 this year. The higher end of her forecast did not pan out, and bitcoin fell below the lower end of her range.
-For 2027, Alexander has a much lower forecast.
-"Bitcoin is facing increasing competition for speculative capital from highly volatile technology and AI stocks, whilst more risk-averse investors are favoring yield-bearing securities," Alexander said when explaining her call.
-"Bitcoin itself generates no income, making it relatively unattractive in an environment of elevated interest rates," she added.
-Alexander also said confidence in the broader crypto ecosystem has been "severely undermined" by the Binance hack. Alexander said confidence in the security of digital assets could also be impacted by increasingly sophisticated AI-assisted cyberattacks.
-Standard Chartered: $100,000
-For 2027, Geoff Kendrick, global head of digital assets research at Standard Chartered, cut his Bitcoin forecast from $200,000 to $100,000.
-"We think risks from quantum computing are more pertinent to Bitcoin than to other blockchains," Kendrick said in a note in December.
-"As a result, we expect cross-asset correlations within digital assets to gradually decouple from Bitcoin, and Bitcoin's share of overall crypto market cap to decline," he added.
-Kendrick added, however, that Bitcoin is likely to see "structural inflows from institutions over time" as the cryptocurrency moves to quantum-resistant wallets.
-Correction: The headline has been updated to reflect that the predictions are for 2027.`,
-    bodyJa: `An existential threat to Bitcoin, the world's biggest crypto theft, and a brutal price reset — these were the events that defined cryptocurrency markets in 2026.
-Bitcoin started the year at around $87,562, but as of Dec. 30, it was trading at $48,799.
-Multiple factors have weighed on the price.
-Investors have poured money into artificial intelligence stocks rather than crypto. Macro events such as rising interest rates have hit risk assets like bitcoin. Binance, the world's biggest cryptocurrency exchange, suffered a more than $6 billion theft, the largest the industry has ever seen. And there are growing concerns that advancing cyber and quantum capabilities could threaten the cryptography underpinning bitcoin.
-In CNBC's annual roundup of bitcoin price predictions for 2026, nearly all of the commentators saw bitcoin reaching new all-time highs. That did not materialize.
-For 2027, industry participants who spoke to CNBC see a much more muted picture for the world's biggest cryptocurrency.
-Here are some forecasts for the price of bitcoin in 2027.
-Maple Finance: $150,000
-The boldest call on the list comes from Sid Powell, CEO of Maple Finance, who told CNBC he expects bitcoin to peak at around $150,000 in 2027 and settle at near $120,000 by the end of the year.
-Powell expects tokenized stocks to see strong growth, with traders starting to borrow against them. This will lead to more financial activity on blockchains, which will help lift bitcoin as well. Tokenized stocks are blockchain-based versions of equities. Companies like Robinhood and Binance offer tokenized stocks to customers in certain jurisdictions. Proponents say they will allow people around the world to trade stocks in the U.S. and elsewhere 24 hours a day.
-Powell has been continuously bullish on bitcoin. For 2026, he previously said bitcoin would go to $175,000. "I was wrong, by a lot," he told CNBC, citing factors such as the Iran war, interest rate hikes, and the stalling of a key piece of crypto legislation known as the Clarity Act — as reasons for his call not materializing.
-Nexo: $70,000 to $95,000
-The 2027 outlook is a "base-building year rather than a sprint," said Neil Steinhardt, head of Nexo U.S.
-Bitcoin will move to the upper end of the target if "policy stops tightening, oil eases and ETF flows turn," he added.
-Bitcoin has no CEO or central entity that runs it. Instead, groups of developers around the world have taken responsibility for the network's upkeep and upgrades. Some core bitcoin developers have put forward proposals to make the underlying blockchain safe from quantum computers, which should "remove a source of uncertainty" from the cryptocurrency, Steinhardt said.
-Steinhardt said bitcoin may be nearing a bottom because it is trading around the average price investors paid for their coins — a level that has marked bear-market lows before. But there are some holders who bought bitcoin at higher levels who could sell as prices rise. That means any rally might not see moves of 100% to 200% to the upside.
-"Recovery is a process of absorption rather than a single move," Steinhardt said.
-For 2026, Nexo had a price target of $150,000 to $200,000, which did not materialize.
-CoinShares: $60,000–$90,000
-James Butterfill, head of research for crypto-focused asset manager CoinShares, said his price range is based on "restrictive monetary policy limiting the upside until inflation subsides."
-"Valuations suggest we are approaching the end of the bear market and look very attractive," Butterfill added.
-Read more
-Late 2027 could "prove more constructive as whales," which are large holders of bitcoin, "begin positioning for the 2028 halving."
-"Halving" is an event written into bitcoin's code that happens roughly every four years, when the supply of new bitcoin entering the market is cut in half. In past cycles, bitcoin's price has often risen in the run-up to a halving.
-Butterfill had a price target of $120,000 to $170,000 for bitcoin for 2026, which did not materialize. "My 2026 call was too optimistic," Butterfill said, citing factors such as the Iran war, energy price shock, and monetary tightening as reasons why bitcoin did not reach the heights he expected.
-Carol Alexander: $25,000-$75,000
-Carol Alexander, a professor of finance at the University of Sussex, had said bitcoin would trade in a range of $75,000 to $150,000 this year. The higher end of her forecast did not pan out, and bitcoin fell below the lower end of her range.
-For 2027, Alexander has a much lower forecast.
-"Bitcoin is facing increasing competition for speculative capital from highly volatile technology and AI stocks, whilst more risk-averse investors are favoring yield-bearing securities," Alexander said when explaining her call.
-"Bitcoin itself generates no income, making it relatively unattractive in an environment of elevated interest rates," she added.
-Alexander also said confidence in the broader crypto ecosystem has been "severely undermined" by the Binance hack. Alexander said confidence in the security of digital assets could also be impacted by increasingly sophisticated AI-assisted cyberattacks.
-Standard Chartered: $100,000
-For 2027, Geoff Kendrick, global head of digital assets research at Standard Chartered, cut his Bitcoin forecast from $200,000 to $100,000.
-"We think risks from quantum computing are more pertinent to Bitcoin than to other blockchains," Kendrick said in a note in December.
-"As a result, we expect cross-asset correlations within digital assets to gradually decouple from Bitcoin, and Bitcoin's share of overall crypto market cap to decline," he added.
-Kendrick added, however, that Bitcoin is likely to see "structural inflows from institutions over time" as the cryptocurrency moves to quantum-resistant wallets.
-Correction: The headline has been updated to reflect that the predictions are for 2027.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
-    publishedAt: "2026-12-30T06:44:35+00:00",
-    category: "エネルギー",
-    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "asian-bank-cyberattacks-led-to-20-millio-ad17b4af",
-    title: "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
-    titleJa: "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
-    summaryJa: "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
-    bodyOriginal: `Four cyber incidents at banks in Singapore, India, Taiwan and Indonesia led to about $20 million in unauthorized transfers from customer accounts in 2026. The total includes institutional accounts and reflects the amounts transferred before recoveries or reimbursements.
-In the latest case, Malaysia's Maybank said Sunday it would reimburse customers in Singapore after a cybersecurity incident involving its web banking platform led to S$227,000 ($175,000) in unauthorized transfers from 138 customer accounts.
-Maybank's disclosure did not say whether AI played a role in its incident.
-For consumers, the fallout could mean tighter transfer limits and more banking services suspended at short notice in 2027, Chia Hock Lai, chairman of Singapore's Responsible Fintech Institute, told CNBC by email.
-In the largest of the four cases, Indian police said attackers siphoned about $10 million from Bank of Maharashtra customer accounts in mid-December, The Indian Express reported. Most of the money came from accounts linked to India's cricket board and a Maharashtra government road program.
-In July, Indonesian police said that a February attack on Bank Jambi led to about $8.6 million in transfers from the accounts of more than 6,600 customers. Taiwan's Bank SinoPac said it reimbursed 418 customers after hackers transferred about $1.27 million in November.
-The attacks were not limited to Asia. In Nigeria, Access Bank said in an August court filing that about $1 million was transferred without authorization from four customer accounts through its business banking app, according to local outlet TheCable.
-A cyberattack diverted funds from France's Crédit Mutuel Arkéa, Reuters reported, citing French business daily Les Echos. In Brazil, hackers moved funds out of an internal account at Caixa Econômica Federal, according to Brazilian news outlet UOL.
-Meanwhile, The Wall Street Journal reported that several major banks in the U.S. believe China and other state actors are likely behind a significant share of recent artificial intelligence-assisted cyberattacks targeting banks.
-Swiss private bank Syz Group outlined a 2027 scenario in which an AI-powered cyberattack takes a major central bank's payments system offline for a full business day, forcing it to inject emergency liquidity. Syz assigned the scenario a medium probability.
-Risks beyond banking
-At least six incidents in four days since Saturday were reported in Singapore, according to local news outlet Business Times.
-Lottery operator Singapore Pools said an intrusion exposed personal data on about 494,000 people and that it found no evidence of unauthorized betting or financial transactions. Action for AIDS Singapore said it received a ransom email threatening to release data the sender claimed to have taken from its HIV testing registration system.
-Singapore's Minister for Digital Development and Information Josephine Teo said on Dec. 11 that the average monthly number of cyber incidents reported to the Cyber Security Agency since September was three times the January-through-August average.
-CrowdStrike told Axios it observed about 600 AI-assisted intrusions in October and November. Cloud security firm Wiz said requests for its incident response team tripled. According to Reuters, some firms were turning away companies seeking help after breaches.
-In the U.S., Principal Financial Group CEO Deanna Strable told CNBC on Dec. 16 that there were signs AI played a role in the cyberattack behind a roughly 12-day outage at the 401(k) provider.
-Preventive measures
-Standard Chartered temporarily suspended internet and mobile banking in several markets earlier this month while it added security measures. Maybank Singapore suspended web banking and lowered some transfer limits after detecting unusual activity.
-Chia said banks could make greater use of anti-scam safeguards already in place. DBS, for example, requires customers to wait 12 hours before sending funds to a newly added payee or using a higher daily transfer limit. The bank says the delay gives customers time to spot and report unauthorized changes.
-"I expect banks to rely on these more, so banking will get a bit slower," Chia said.
-DBS is also looking to AI to patch security flaws faster. At the bank's November earnings briefing, CEO Tan Su Shan said banks "must fight AI with AI."
-Lior Div, CEO of AI security startup 7AI, separately told CNBC that AI has mainly increased the frequency of attacks. Many intrusions still start with familiar tactics, such as phishing, or weaknesses such as poor passwords, he said.
-Some other experts see 2027 offering little relief from the sheer frequency of cyberattacks, with one stating that the security situation will get worse before it gets better.`,
-    bodyJa: `Four cyber incidents at banks in Singapore, India, Taiwan and Indonesia led to about $20 million in unauthorized transfers from customer accounts in 2026. The total includes institutional accounts and reflects the amounts transferred before recoveries or reimbursements.
-In the latest case, Malaysia's Maybank said Sunday it would reimburse customers in Singapore after a cybersecurity incident involving its web banking platform led to S$227,000 ($175,000) in unauthorized transfers from 138 customer accounts.
-Maybank's disclosure did not say whether AI played a role in its incident.
-For consumers, the fallout could mean tighter transfer limits and more banking services suspended at short notice in 2027, Chia Hock Lai, chairman of Singapore's Responsible Fintech Institute, told CNBC by email.
-In the largest of the four cases, Indian police said attackers siphoned about $10 million from Bank of Maharashtra customer accounts in mid-December, The Indian Express reported. Most of the money came from accounts linked to India's cricket board and a Maharashtra government road program.
-In July, Indonesian police said that a February attack on Bank Jambi led to about $8.6 million in transfers from the accounts of more than 6,600 customers. Taiwan's Bank SinoPac said it reimbursed 418 customers after hackers transferred about $1.27 million in November.
-The attacks were not limited to Asia. In Nigeria, Access Bank said in an August court filing that about $1 million was transferred without authorization from four customer accounts through its business banking app, according to local outlet TheCable.
-A cyberattack diverted funds from France's Crédit Mutuel Arkéa, Reuters reported, citing French business daily Les Echos. In Brazil, hackers moved funds out of an internal account at Caixa Econômica Federal, according to Brazilian news outlet UOL.
-Meanwhile, The Wall Street Journal reported that several major banks in the U.S. believe China and other state actors are likely behind a significant share of recent artificial intelligence-assisted cyberattacks targeting banks.
-Swiss private bank Syz Group outlined a 2027 scenario in which an AI-powered cyberattack takes a major central bank's payments system offline for a full business day, forcing it to inject emergency liquidity. Syz assigned the scenario a medium probability.
-Risks beyond banking
-At least six incidents in four days since Saturday were reported in Singapore, according to local news outlet Business Times.
-Lottery operator Singapore Pools said an intrusion exposed personal data on about 494,000 people and that it found no evidence of unauthorized betting or financial transactions. Action for AIDS Singapore said it received a ransom email threatening to release data the sender claimed to have taken from its HIV testing registration system.
-Singapore's Minister for Digital Development and Information Josephine Teo said on Dec. 11 that the average monthly number of cyber incidents reported to the Cyber Security Agency since September was three times the January-through-August average.
-CrowdStrike told Axios it observed about 600 AI-assisted intrusions in October and November. Cloud security firm Wiz said requests for its incident response team tripled. According to Reuters, some firms were turning away companies seeking help after breaches.
-In the U.S., Principal Financial Group CEO Deanna Strable told CNBC on Dec. 16 that there were signs AI played a role in the cyberattack behind a roughly 12-day outage at the 401(k) provider.
-Preventive measures
-Standard Chartered temporarily suspended internet and mobile banking in several markets earlier this month while it added security measures. Maybank Singapore suspended web banking and lowered some transfer limits after detecting unusual activity.
-Chia said banks could make greater use of anti-scam safeguards already in place. DBS, for example, requires customers to wait 12 hours before sending funds to a newly added payee or using a higher daily transfer limit. The bank says the delay gives customers time to spot and report unauthorized changes.
-"I expect banks to rely on these more, so banking will get a bit slower," Chia said.
-DBS is also looking to AI to patch security flaws faster. At the bank's November earnings briefing, CEO Tan Su Shan said banks "must fight AI with AI."
-Lior Div, CEO of AI security startup 7AI, separately told CNBC that AI has mainly increased the frequency of attacks. Many intrusions still start with familiar tactics, such as phishing, or weaknesses such as poor passwords, he said.
-Some other experts see 2027 offering little relief from the sheer frequency of cyberattacks, with one stating that the security situation will get worse before it gets better.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-    publishedAt: "2026-12-30T05:42:45+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
-    readTime: 10,
   },
 ];
 
