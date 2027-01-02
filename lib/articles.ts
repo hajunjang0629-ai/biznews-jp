@@ -15,6 +15,236 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: "oil-jumps-in-offshore-trading-bitcoin-sl-794f9f70",
+    title: "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+    titleJa: "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+    summaryJa: "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+    bodyOriginal: `Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.`,
+    bodyJa: `Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.`,
+    source: "MarketWatch",
+    sourceUrl: "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+    publishedAt: "2027-01-02T02:26:00+00:00",
+    category: "エネルギー",
+    imageUrl: "https://images.mktw.net/im-46905603",
+    readTime: 2,
+  },
+  {
+    id: "trump-says-the-u-s-has-launched-airstrik-7cc37ca9",
+    title: "Trump says the U.S. has launched airstrikes against Iran",
+    titleJa: "Trump says the U.S. has launched airstrikes against Iran",
+    summaryJa: "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+    bodyOriginal: `The U.S. and Israel launched major combat operations against Iran on Friday with the opening salvo targeting military commanders, missile launch sites, and air defenses across the Islamic Republic.
+In a statement posted to his Truth Social account, President Donald Trump said the U.S. bombed Iran "in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era."
+The Israeli military said the goal of the joint operation was to degrade Iran's nuclear program and weaken the regime in Tehran.
+Trump warned Iran in his statement that the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.
+The return to major combat operations comes as Iran has sharply escalated attacks on oil tankers transiting the Persian Gulf, Strait of Hormuz and Gulf of Oman. December saw more attacks on commercial ships in the Middle East than any other month of the war.
+Trump launched the military operation less than 48 hours before the Democrats will take control of Congress. Incoming House Speaker Hakeem Jeffries, D-N.Y., said his party will advance "binding legislation to end the reckless and costly war of choice in Iran" early next week.
+Trump cited longstanding U.S. grievances against Iran as well as new accusations to justify his decision to resume the war.
+Trump said Iran was plotting an assassination campaign against himself, his Cabinet, U.S. lawmakers and military personnel. He also claimed Iran was rapidly developing chemical weapons and planning to disperse "aerosolized fentanyl over large population centers."
+Trump said he has declassified "specific intelligence" for the world and Congress to review. "In doing so, it will be clear to all that I had an absolute duty to act," the president said.
+In a social media post at 7:46 p.m. ET, U.S. Central Command said military operations against Iran are ongoing. "Iranian civilians should take appropriate precautions by remaining indoors and staying away from" the Revolutionary Guard, Centcom said.`,
+    bodyJa: `The U.S. and Israel launched major combat operations against Iran on Friday with the opening salvo targeting military commanders, missile launch sites, and air defenses across the Islamic Republic.
+In a statement posted to his Truth Social account, President Donald Trump said the U.S. bombed Iran "in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era."
+The Israeli military said the goal of the joint operation was to degrade Iran's nuclear program and weaken the regime in Tehran.
+Trump warned Iran in his statement that the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.
+The return to major combat operations comes as Iran has sharply escalated attacks on oil tankers transiting the Persian Gulf, Strait of Hormuz and Gulf of Oman. December saw more attacks on commercial ships in the Middle East than any other month of the war.
+Trump launched the military operation less than 48 hours before the Democrats will take control of Congress. Incoming House Speaker Hakeem Jeffries, D-N.Y., said his party will advance "binding legislation to end the reckless and costly war of choice in Iran" early next week.
+Trump cited longstanding U.S. grievances against Iran as well as new accusations to justify his decision to resume the war.
+Trump said Iran was plotting an assassination campaign against himself, his Cabinet, U.S. lawmakers and military personnel. He also claimed Iran was rapidly developing chemical weapons and planning to disperse "aerosolized fentanyl over large population centers."
+Trump said he has declassified "specific intelligence" for the world and Congress to review. "In doing so, it will be clear to all that I had an absolute duty to act," the president said.
+In a social media post at 7:46 p.m. ET, U.S. Central Command said military operations against Iran are ongoing. "Iranian civilians should take appropriate precautions by remaining indoors and staying away from" the Revolutionary Guard, Centcom said.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+    publishedAt: "2027-01-02T01:47:44+00:00",
+    category: "エネルギー",
+    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
+    readTime: 5,
+  },
+  {
+    id: "burnham-urged-alternative-to-iran-strike-c619545b",
+    title: "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+    titleJa: "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+    summaryJa: "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+    bodyOriginal: `Burnham urged alternative to Iran strikes in Trump call, No 10 says
+- Published
+Prime Minister Andy Burnham "pressed for all alternatives to military action" in the Middle East to be considered in a phone call with Donald Trump on Friday evening, Downing Street says.
+The US president said on Friday night that America had struck Iran in a "missile, aerial, and drone attack", with explosions reported across the country.
+BBC News has been told British bases were not used in the US strikes.
+Burnham outlined to Trump "how the ongoing conflict impacted people both at home and in the region", No 10 said in a statement less than an hour after the strikes began.
+Earlier, the Foreign Office said staff at the British embassy in Iran had been temporarily withdrawn on security grounds.
+During their call the prime minister "underlined the need for restraint on all sides", Downing Street said, and the two leaders agreed to stay in close touch.
+Trump had said on Thursday there was "nothing imminent" planned against Iran following reports he was considering renewed strikes against the country.
+But on Friday he confirmed the attack, saying similar actions had "rarely been seen in the Modern Day Military Era".
+An update on the Foreign Office website said the withdrawal of embassy staff had been taken as a "precautionary measure", and they would continue to operate remotely.
+Foreign Office advice against travelling to Iran, external was already in place.
+Staff at the embassy in Tehran were previously withdrawn on a temporary basis in February, shortly before the start of US-Israeli attacks on Iran, and in July when hostilities restarted.
+Its website says: "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high."
+The UK government has previously said that British bases could only be used by the US for "specific defensive operations".
+On Thursday, Iranian Foreign Minister Abbas Araghchi warned that his country's armed forces were "locked and loaded to confront any new aggression".
+The New York Times, Axios and Wall Street Journal all reported that Trump had met his national security team on Wednesday to discuss whether to resume major combat operations against Iran.
+Axios also reported on Friday that Trump had spoken to Israeli Prime Minister Gadi Eisenkot on Thursday and discussed Iran.
+- Published5 October 2026`,
+    bodyJa: `Burnham urged alternative to Iran strikes in Trump call, No 10 says
+- Published
+Prime Minister Andy Burnham "pressed for all alternatives to military action" in the Middle East to be considered in a phone call with Donald Trump on Friday evening, Downing Street says.
+The US president said on Friday night that America had struck Iran in a "missile, aerial, and drone attack", with explosions reported across the country.
+BBC News has been told British bases were not used in the US strikes.
+Burnham outlined to Trump "how the ongoing conflict impacted people both at home and in the region", No 10 said in a statement less than an hour after the strikes began.
+Earlier, the Foreign Office said staff at the British embassy in Iran had been temporarily withdrawn on security grounds.
+During their call the prime minister "underlined the need for restraint on all sides", Downing Street said, and the two leaders agreed to stay in close touch.
+Trump had said on Thursday there was "nothing imminent" planned against Iran following reports he was considering renewed strikes against the country.
+But on Friday he confirmed the attack, saying similar actions had "rarely been seen in the Modern Day Military Era".
+An update on the Foreign Office website said the withdrawal of embassy staff had been taken as a "precautionary measure", and they would continue to operate remotely.
+Foreign Office advice against travelling to Iran, external was already in place.
+Staff at the embassy in Tehran were previously withdrawn on a temporary basis in February, shortly before the start of US-Israeli attacks on Iran, and in July when hostilities restarted.
+Its website says: "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high."
+The UK government has previously said that British bases could only be used by the US for "specific defensive operations".
+On Thursday, Iranian Foreign Minister Abbas Araghchi warned that his country's armed forces were "locked and loaded to confront any new aggression".
+The New York Times, Axios and Wall Street Journal all reported that Trump had met his national security team on Wednesday to discuss whether to resume major combat operations against Iran.
+Axios also reported on Friday that Trump had spoken to Israeli Prime Minister Gadi Eisenkot on Thursday and discussed Iran.
+- Published5 October 2026`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2027-01-01T23:42:46+00:00",
+    category: "貿易",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg",
+    readTime: 6,
+  },
+  {
+    id: "israeli-attacks-kill-20-palestinians-in-7d7192c0",
+    title: "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+    titleJa: "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+    summaryJa: "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+    bodyOriginal: `Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say
+- Published
+Twenty Palestinians have been killed by Israeli air strikes and artillery attacks in Gaza as the new year began, according to medical sources.
+In one of the deadliest attacks, seven members of one family, including two children and a woman, were killed by Israeli shelling on a home in Gaza City minutes after 2027 started, relatives and witnesses said.
+The Israeli military said it had targeted more than five "terrorists", including a sniper it said had infiltrated Israeli territory during the Hamas-led attacks on 7 October 2023.
+It identified five men killed as members of Hamas's military wing, who had been targeted in strikes at several locations across the Gaza Strip.
+There have been near daily Israeli attacks since new Prime Minister Gadi Eisenkot took office vowing to end Hamas rule in Gaza.
+Dozens of Palestinians have been killed, among them at least eight children and four women, according to Palestinian health officials.
+The Israeli military has named at least 24 people killed it says were members of the Palestinian armed groups Hamas and Islamic Jihad, while Hamas has accused Israel of using the ceasefire as cover for further attacks on civilians.
+On Friday, ambulances could be heard rushing through the streets as rescuers tried to reach those caught in the attacks.
+Gaza's Hamas-run health ministry, whose figures are considered reliable by the UN, said 10 people had been killed in the central Strip, eight in the north and two in the south.
+Relatives of the family whose home was struck in Gaza City confirmed to the BBC that the seven people killed included two children aged five and 14, and a 37-year-old woman.
+Gaza City's al-Shifa Hospital said it had received seven bodies, including those of two children, from the strike.
+Gaza's Civil Defence agency spokesman told the BBC that its rescue teams had been unable to reach the family home for several hours because of the intensity of the Israeli bombardment.
+Among those killed was Walid al-Khalili, a paramedic with the Palestinian Medical Relief Society, a non-profit organisation operating in northern Gaza.
+His friend, Khalil Abu Shamala, paid tribute to him in a Facebook post, describing al-Khalili's death alongside his wife, children and other relatives as a particularly painful end to the year.
+"I don't know how to find the words to mourn Walid al-Khalili," he wrote. "He was a generous and devoted man, always ready to help others. He never lost his smile, and his kindness and manners in dealing with people were beyond words."
+In a video shared widely on social media, a woman attending the funeral of members of the al-Khalili family could be seen crying and shouting: "Stop the war, stop the killing. The world is celebrating life, while Gaza is saying goodbye to its people."
+Other attacks were reported in different parts of the Strip.
+Two Palestinians were killed in an attack in Deir al-Balah, while three others died when a vehicle belonging to the Coastal Municipalities Water Utility was struck in the al-Sawarah area west of al-Zawayda in central Gaza.
+In northern Gaza, a Palestinian was killed near Anwar Aziz Square in Jabalia refugee camp, while another died when a vehicle was hit in an attack targeting the son of Deir al-Balah's mayor.
+The territory's health ministry has said that more than 75,000 Palestinians, mostly civilians, had been killed by the Israeli military in Gaza. Those figures include more than 1,800 Palestinians killed since a US-brokered ceasefire came into force last October.
+The war in Gaza was triggered by the Hamas-led attack on southern Israel on 7 October 2023, when nearly 1,200 people were killed and 251 taken hostage.
+Eisenkot has said Hamas's military wing must be destroyed either through US President Donald Trump's peace plan or by force. The US plan has largely stalled for 14 months, with Hamas's disarmament a key sticking point.
+The Palestinian group has agreed to give up its weapons in exchange for a phased Israeli withdrawal from more than 60% of Gaza currently occupied by its forces, but Israel insists the Palestinian group must fully disarm before it pulls its forces out.
+Most of Gaza's population is displaced and an estimated 1.4 million people live in tents or makeshift shelters that offer little protection from the cold, rain and wind.
+The change of government in Israel has also brought expectations among the international community of more aid being allowed into Gaza to alleviate the humanitarian crisis.
+The UN has said that restrictions imposed by Israel on the entry of critical supplies and equipment, together with funding shortfalls, are constraining aid agencies' efforts to protect displaced families from the harsh winter weather.
+Israeli officials have said supplies were already being allowed in by Israel, including more than 120,000 tents. Earlier in December, Israel's new foreign minister Yair Lapid said the suffering of people in Gaza was a "human tragedy".
+- Published13 December 2026
+- Published1 December 2026
+- Published1 December 2026`,
+    bodyJa: `Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say
+- Published
+Twenty Palestinians have been killed by Israeli air strikes and artillery attacks in Gaza as the new year began, according to medical sources.
+In one of the deadliest attacks, seven members of one family, including two children and a woman, were killed by Israeli shelling on a home in Gaza City minutes after 2027 started, relatives and witnesses said.
+The Israeli military said it had targeted more than five "terrorists", including a sniper it said had infiltrated Israeli territory during the Hamas-led attacks on 7 October 2023.
+It identified five men killed as members of Hamas's military wing, who had been targeted in strikes at several locations across the Gaza Strip.
+There have been near daily Israeli attacks since new Prime Minister Gadi Eisenkot took office vowing to end Hamas rule in Gaza.
+Dozens of Palestinians have been killed, among them at least eight children and four women, according to Palestinian health officials.
+The Israeli military has named at least 24 people killed it says were members of the Palestinian armed groups Hamas and Islamic Jihad, while Hamas has accused Israel of using the ceasefire as cover for further attacks on civilians.
+On Friday, ambulances could be heard rushing through the streets as rescuers tried to reach those caught in the attacks.
+Gaza's Hamas-run health ministry, whose figures are considered reliable by the UN, said 10 people had been killed in the central Strip, eight in the north and two in the south.
+Relatives of the family whose home was struck in Gaza City confirmed to the BBC that the seven people killed included two children aged five and 14, and a 37-year-old woman.
+Gaza City's al-Shifa Hospital said it had received seven bodies, including those of two children, from the strike.
+Gaza's Civil Defence agency spokesman told the BBC that its rescue teams had been unable to reach the family home for several hours because of the intensity of the Israeli bombardment.
+Among those killed was Walid al-Khalili, a paramedic with the Palestinian Medical Relief Society, a non-profit organisation operating in northern Gaza.
+His friend, Khalil Abu Shamala, paid tribute to him in a Facebook post, describing al-Khalili's death alongside his wife, children and other relatives as a particularly painful end to the year.
+"I don't know how to find the words to mourn Walid al-Khalili," he wrote. "He was a generous and devoted man, always ready to help others. He never lost his smile, and his kindness and manners in dealing with people were beyond words."
+In a video shared widely on social media, a woman attending the funeral of members of the al-Khalili family could be seen crying and shouting: "Stop the war, stop the killing. The world is celebrating life, while Gaza is saying goodbye to its people."
+Other attacks were reported in different parts of the Strip.
+Two Palestinians were killed in an attack in Deir al-Balah, while three others died when a vehicle belonging to the Coastal Municipalities Water Utility was struck in the al-Sawarah area west of al-Zawayda in central Gaza.
+In northern Gaza, a Palestinian was killed near Anwar Aziz Square in Jabalia refugee camp, while another died when a vehicle was hit in an attack targeting the son of Deir al-Balah's mayor.
+The territory's health ministry has said that more than 75,000 Palestinians, mostly civilians, had been killed by the Israeli military in Gaza. Those figures include more than 1,800 Palestinians killed since a US-brokered ceasefire came into force last October.
+The war in Gaza was triggered by the Hamas-led attack on southern Israel on 7 October 2023, when nearly 1,200 people were killed and 251 taken hostage.
+Eisenkot has said Hamas's military wing must be destroyed either through US President Donald Trump's peace plan or by force. The US plan has largely stalled for 14 months, with Hamas's disarmament a key sticking point.
+The Palestinian group has agreed to give up its weapons in exchange for a phased Israeli withdrawal from more than 60% of Gaza currently occupied by its forces, but Israel insists the Palestinian group must fully disarm before it pulls its forces out.
+Most of Gaza's population is displaced and an estimated 1.4 million people live in tents or makeshift shelters that offer little protection from the cold, rain and wind.
+The change of government in Israel has also brought expectations among the international community of more aid being allowed into Gaza to alleviate the humanitarian crisis.
+The UN has said that restrictions imposed by Israel on the entry of critical supplies and equipment, together with funding shortfalls, are constraining aid agencies' efforts to protect displaced families from the harsh winter weather.
+Israeli officials have said supplies were already being allowed in by Israel, including more than 120,000 tents. Earlier in December, Israel's new foreign minister Yair Lapid said the suffering of people in Gaza was a "human tragedy".
+- Published13 December 2026
+- Published1 December 2026
+- Published1 December 2026`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2027-01-01T22:20:53+00:00",
+    category: "自動車",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+    readTime: 10,
+  },
+  {
+    id: "cuba-says-drones-targeted-in-us-strikes-4309484a",
+    title: "Cuba says drones targeted in US strikes were for 'defensive' use",
+    titleJa: "Cuba says drones targeted in US strikes were for 'defensive' use",
+    summaryJa: "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+    bodyOriginal: `Cuba says drones targeted in US strikes were for 'defensive' use
+- Published
+Cuba has defended its drone programme, saying air and naval drones made at a military site bombed by the US were intended only for "defensive" purposes.
+Speaking during a media tour of the Granma military-industrial complex in Havana on Friday, Captain Lazaro Hernandez Gomez said the site had housed up to 30 aerial drones and 50 naval drones, which could not "in any way be offensive".
+US President Donald Trump has said he ordered the strike because the site was being used to develop "offensive weapons". Cuban President Miguel Díaz-Canel called this "utterly slanderous and false" and denied that Havana had acquired or developed any weapons to target the US
+Meanwhile US intelligence officials have released documents detailing the country's drone programme and warning of a potential threat to US interests.
+In a letter seen by the BBC and sent to senior Republicans and Democrats on congressional intelligence committees, US officials revealed newly declassified details of drone programmes around the world, including claims that Cuba had been developing unmanned systems since at least 2019.
+According to the assessment, Cuba had been testing and producing unmanned underwater vehicles since at least 2024, and had tested systems that could be modified to carry out one-way attacks.
+It warned that if Havana believed the stability of its government was threatened, it could resort to measures that put "US persons, interests and property at risk."
+The letter also said Cuban officials had made more urgent requests for drones from an unnamed country in early 2026, "potentially at least in part in response to the US capture of Venezuelan President Maduro".
+Cuba was also described as relying on "partnerships with our adversaries, including China, Russia, Iran, and Nicaragua" to develop its military capabilities.
+Both Cuba and Nicaragua were said to have relied "heavily on China" for drone technology, while possibly seeking "specialised components, training and technical support" from countries including Russia.
+The release of the intelligence follows criticism from leaders around the world, who have questioned Trump's justification for launching the strikes.
+French President Emmanuel Macron said the strike "was carried out in violation of international law", while Prime Minister Andy Burnham said the UK had not "seen evidence to justify US action in Cuba and can't support it".
+Democrats who were briefed by the Trump administration after the attack also expressed dissatisfaction with the information they were given, arguing they did not hear sufficient evidence of a Cuban threat.
+The White House has been approached for comment on Cuba's latest remarks and the intelligence assessment.
+Earlier on Friday, Cuba's 95-year-old former president Raúl Castro said his country will "overcome all obstacles" but did not directly address the US strike in his first comments since it happened.
+Speaking to reporters on Thursday night, US President Donald Trump said he expected the Castro family "would be leaving" Cuba and that "all options" remained on the table.
+The US and Cuba have been at odds since Fidel Castro's socialist revolution succeeded more than six decades ago.
+Also on Thursday multiple US media outlets reported that US intelligence assessed that Cuban weapons were not capable of reaching the US. In response, the CIA said that it had compiled "numerous intelligence products" for the US Congress on Cuba's drone abilities and criticised the leaked information.
+Related topics
+More on Cuba
+- Published30 December 2026`,
+    bodyJa: `Cuba says drones targeted in US strikes were for 'defensive' use
+- Published
+Cuba has defended its drone programme, saying air and naval drones made at a military site bombed by the US were intended only for "defensive" purposes.
+Speaking during a media tour of the Granma military-industrial complex in Havana on Friday, Captain Lazaro Hernandez Gomez said the site had housed up to 30 aerial drones and 50 naval drones, which could not "in any way be offensive".
+US President Donald Trump has said he ordered the strike because the site was being used to develop "offensive weapons". Cuban President Miguel Díaz-Canel called this "utterly slanderous and false" and denied that Havana had acquired or developed any weapons to target the US
+Meanwhile US intelligence officials have released documents detailing the country's drone programme and warning of a potential threat to US interests.
+In a letter seen by the BBC and sent to senior Republicans and Democrats on congressional intelligence committees, US officials revealed newly declassified details of drone programmes around the world, including claims that Cuba had been developing unmanned systems since at least 2019.
+According to the assessment, Cuba had been testing and producing unmanned underwater vehicles since at least 2024, and had tested systems that could be modified to carry out one-way attacks.
+It warned that if Havana believed the stability of its government was threatened, it could resort to measures that put "US persons, interests and property at risk."
+The letter also said Cuban officials had made more urgent requests for drones from an unnamed country in early 2026, "potentially at least in part in response to the US capture of Venezuelan President Maduro".
+Cuba was also described as relying on "partnerships with our adversaries, including China, Russia, Iran, and Nicaragua" to develop its military capabilities.
+Both Cuba and Nicaragua were said to have relied "heavily on China" for drone technology, while possibly seeking "specialised components, training and technical support" from countries including Russia.
+The release of the intelligence follows criticism from leaders around the world, who have questioned Trump's justification for launching the strikes.
+French President Emmanuel Macron said the strike "was carried out in violation of international law", while Prime Minister Andy Burnham said the UK had not "seen evidence to justify US action in Cuba and can't support it".
+Democrats who were briefed by the Trump administration after the attack also expressed dissatisfaction with the information they were given, arguing they did not hear sufficient evidence of a Cuban threat.
+The White House has been approached for comment on Cuba's latest remarks and the intelligence assessment.
+Earlier on Friday, Cuba's 95-year-old former president Raúl Castro said his country will "overcome all obstacles" but did not directly address the US strike in his first comments since it happened.
+Speaking to reporters on Thursday night, US President Donald Trump said he expected the Castro family "would be leaving" Cuba and that "all options" remained on the table.
+The US and Cuba have been at odds since Fidel Castro's socialist revolution succeeded more than six decades ago.
+Also on Thursday multiple US media outlets reported that US intelligence assessed that Cuban weapons were not capable of reaching the US. In response, the CIA said that it had compiled "numerous intelligence products" for the US Congress on Cuba's drone abilities and criticised the leaked information.
+Related topics
+More on Cuba
+- Published30 December 2026`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2027-01-01T18:18:02+00:00",
+    category: "貿易",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
+    readTime: 9,
+  },
+  {
     id: "6-stocks-that-look-attractive-because-th-a077cb3f",
     title: "6 stocks that look attractive because they are beaten down by tax-loss selling",
     titleJa: "6 stocks that look attractive because they are beaten down by tax-loss selling",
@@ -169,6 +399,96 @@ WATCH: NY Assemblyman Alex Bores on AI regulation: Need to ensure AI benefits th
     category: "金融政策",
     imageUrl: "https://images.mktw.net/im-13795157",
     readTime: 2,
+  },
+  {
+    id: "inside-havana-shipyard-targeted-by-us-st-ac5fd3dd",
+    title: "Inside Havana shipyard targeted by US strikes",
+    titleJa: "Inside Havana shipyard targeted by US strikes",
+    summaryJa: "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+    bodyOriginal: `Watch: BBC reports from inside Havana shipyard targeted by US strikes
+The BBC's Will Grant reports from the destroyed military facility and naval shipyard in Cuba, days after the US launched what it described as a "precision strike".
+US President Donald Trump says the strikes targeted weapons that threatened the US, a claim Cuba denies.`,
+    bodyJa: `Watch: BBC reports from inside Havana shipyard targeted by US strikes
+The BBC's Will Grant reports from the destroyed military facility and naval shipyard in Cuba, days after the US launched what it described as a "precision strike".
+US President Donald Trump says the strikes targeted weapons that threatened the US, a claim Cuba denies.`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2027-01-01T17:12:38+00:00",
+    category: "貿易",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png",
+    readTime: 2,
+  },
+  {
+    id: "every-step-we-take-is-a-victory-one-yea-38d4a679",
+    title: "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+    titleJa: "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+    summaryJa: "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+    bodyOriginal: `'Every step we take is a victory': One year on from deadly Swiss ski resort fire
+- Published
+A year after a fire in a Swiss bar killed 41 young people, and left more than 100 with lifelong and life-changing injuries, no-one has been formally held to account.
+Seventeen people, including the owners of the bar and the mayor of the ski resort town where it happened, are being formally investigated for various charges relating to negligence.
+The fire broke out at 01:26 on 1 January 2026. Le Constellation, a basement bar in the heart of Crans-Montana, was packed with more than 100 young people celebrating the new year. Many were under the age of 18.
+Lit sparklers attached to champagne bottles were raised too close to the ceiling, igniting the flammable material overhead.
+Videos online showed flames licking across the bar as the music continued to pump, the people inside not fully realising the danger they were in.
+More than half of those who died were under 18. The youngest were a Swiss girl and a French boy, both 14. Another 115 people were injured.
+Kean Talingdan, a 17-year-old Italian national, was badly burned. He still has to travel frequently from his home in Italy to hospital in Switzerland.
+He said being able to walk and eat again unaided felt like a victory, but he misses doing things he enjoyed before the fire, like playing football.
+After having to relearn basic movements, even small steps towards normal life now carry special meaning. "Every thought and every step we take is, in the end, a victory," he said.
+The bar itself is still being treated as a crime scene. The windows enveloping the entrance still bear marks from the flames a year ago. The ski hire shop situated behind the bar has reopened. Skis and snowboards are propped up against the scorched windows.
+Forming the bar's entrance, a temporary memorial has been created. Pictures of 41 faces look down from one side, and a huge heart bearing their names is carved into the other.
+Overnight, survivors and families of those who died gathered together here to bring in 2027. They were huddled beneath umbrellas, braving snow and freezing conditions for more than an hour.
+At 01:26 on Friday morning there was silence across Crans-Montana but for the pealing of town's bells to mark the exact moment a year ago when Le Constellation caught fire.
+Standing a distance back with his parents was 18-year-old Romeo Loetscher. He told us how three of his friends died in the fire.
+"They actually invited me, and I just couldn't come. That was what saved my life. So I can very well imagine how it would've been," he said.
+"I also sometimes feel like I wish I could have been there, so maybe I could have helped."
+This tragedy is still very raw for the wider community in Crans-Montana. Many who live and work here find the events of that night too painful to talk about.
+Angela Tenmann is an estate agent. Her office is just across the road from Le Constellation.
+"It's a very small community and everyone is so close - so what happened really moved all of us in the deepest way. It was the saddest moment of our lives," she said.
+On Friday, an official commemoration was attended by the incoming Swiss president, Ignazio Cassis, who listened to the stories of those whose lives have been irrevocably altered by that night a year ago.
+Charlotte, a young Swiss woman who was severely injured and lost six friends in the blaze, told the gathering of around 500 people: "There were 12 of us when we arrived and six when we left.
+She described the "guilt of having survived when [her friends] did not".
+Cassis told the survivors and families of the dead they "deserved justice".
+The bar's owners Jacques and Jessica Moretti, as well as the Mayor of Crans-Montana Nicholas Feraud, are among the 17 people who face multiple charges of negligence.
+But a criminal trial is still many months away, exacerbating the pain of those whose wounds will never heal.
+Related topics
+- Published10 January 2026
+- Published6 January 2026`,
+    bodyJa: `'Every step we take is a victory': One year on from deadly Swiss ski resort fire
+- Published
+A year after a fire in a Swiss bar killed 41 young people, and left more than 100 with lifelong and life-changing injuries, no-one has been formally held to account.
+Seventeen people, including the owners of the bar and the mayor of the ski resort town where it happened, are being formally investigated for various charges relating to negligence.
+The fire broke out at 01:26 on 1 January 2026. Le Constellation, a basement bar in the heart of Crans-Montana, was packed with more than 100 young people celebrating the new year. Many were under the age of 18.
+Lit sparklers attached to champagne bottles were raised too close to the ceiling, igniting the flammable material overhead.
+Videos online showed flames licking across the bar as the music continued to pump, the people inside not fully realising the danger they were in.
+More than half of those who died were under 18. The youngest were a Swiss girl and a French boy, both 14. Another 115 people were injured.
+Kean Talingdan, a 17-year-old Italian national, was badly burned. He still has to travel frequently from his home in Italy to hospital in Switzerland.
+He said being able to walk and eat again unaided felt like a victory, but he misses doing things he enjoyed before the fire, like playing football.
+After having to relearn basic movements, even small steps towards normal life now carry special meaning. "Every thought and every step we take is, in the end, a victory," he said.
+The bar itself is still being treated as a crime scene. The windows enveloping the entrance still bear marks from the flames a year ago. The ski hire shop situated behind the bar has reopened. Skis and snowboards are propped up against the scorched windows.
+Forming the bar's entrance, a temporary memorial has been created. Pictures of 41 faces look down from one side, and a huge heart bearing their names is carved into the other.
+Overnight, survivors and families of those who died gathered together here to bring in 2027. They were huddled beneath umbrellas, braving snow and freezing conditions for more than an hour.
+At 01:26 on Friday morning there was silence across Crans-Montana but for the pealing of town's bells to mark the exact moment a year ago when Le Constellation caught fire.
+Standing a distance back with his parents was 18-year-old Romeo Loetscher. He told us how three of his friends died in the fire.
+"They actually invited me, and I just couldn't come. That was what saved my life. So I can very well imagine how it would've been," he said.
+"I also sometimes feel like I wish I could have been there, so maybe I could have helped."
+This tragedy is still very raw for the wider community in Crans-Montana. Many who live and work here find the events of that night too painful to talk about.
+Angela Tenmann is an estate agent. Her office is just across the road from Le Constellation.
+"It's a very small community and everyone is so close - so what happened really moved all of us in the deepest way. It was the saddest moment of our lives," she said.
+On Friday, an official commemoration was attended by the incoming Swiss president, Ignazio Cassis, who listened to the stories of those whose lives have been irrevocably altered by that night a year ago.
+Charlotte, a young Swiss woman who was severely injured and lost six friends in the blaze, told the gathering of around 500 people: "There were 12 of us when we arrived and six when we left.
+She described the "guilt of having survived when [her friends] did not".
+Cassis told the survivors and families of the dead they "deserved justice".
+The bar's owners Jacques and Jessica Moretti, as well as the Mayor of Crans-Montana Nicholas Feraud, are among the 17 people who face multiple charges of negligence.
+But a criminal trial is still many months away, exacerbating the pain of those whose wounds will never heal.
+Related topics
+- Published10 January 2026
+- Published6 January 2026`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2027-01-01T15:21:46+00:00",
+    category: "貿易",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1fd/live/ceec2ad0-05ff-11f2-9482-1fe8b740ebf2.jpg",
+    readTime: 10,
   },
   {
     id: "energy-bills-rise-for-millions-as-price-77488bf4",
@@ -1471,539 +1791,59 @@ Related topics
     readTime: 6,
   },
   {
-    id: "china-rehearsed-keeping-u-s-forces-out-o-0937d325",
-    title: "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-    titleJa: "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-    summaryJa: "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
-    bodyOriginal: `China's military rehearsed operations in 2025 aimed at preventing U.S. forces from intervening in a conflict over Taiwan, as Beijing expanded its options to strike, blockade or seize the island, the Pentagon said in an annual report released Tuesday.
-The 2026 China Military Power Report, which primarily covers 2025, says Beijing wants the People's Liberation Army to be able to prevail in a conflict over Taiwan even if Washington intervenes.
-By the PLA's centenary in August 2027, Beijing aims to be able to "win conflicts like a Taiwan invasion with U.S. involvement at an acceptable cost," the Pentagon said. It also aims to develop "enhanced nuclear and other deterrence means" to offset U.S. advantages.
-A separate U.S. intelligence assessment in March said Chinese leaders had no plans at the time to invade Taiwan in 2027 and had set no fixed timetable for unification.
-The Pentagon assessed that Beijing seeks to avoid direct conflict with the U.S. and is willing to take limited steps to improve communication between the two militaries during a crisis.
-China expands military drills
-China broadened its military operations in and around the First Island Chain, an arc of islands that runs from Japan through Taiwan and the Philippines toward Borneo.
-In 2025, it held large amphibious landing exercises and stepped up air operations. Around Taiwan, the PLA increased air and maritime patrols and held what the Pentagon described as the closest ballistic-missile live-fire drills to the island since 1996.
-During its Strait Thunder exercises in April 2025, Chinese forces fired on a mock-up of a Taiwanese liquefied natural gas facility, while the coast guard simulated vessel inspections and seizures.
-In December 2025, after Washington announced $11.1 billion in arms sales to Taipei, China simulated a blockade of key Taiwanese ports and rehearsed how it would deter outside intervention. Its coast guard deployed 14 ships around Taiwan's outlying Kinmen and Matsu islands.
-The Pentagon recorded about 3,800 detections of Chinese military aircraft in Taiwan's air defense identification zone in 2025, up from about 3,075 in 2024. The number of joint air and naval patrols held steady at 40.
-Taiwan's defense ministry tracks aircraft across a wider area around the island. It reported 2,713 Chinese military sorties through Dec. 31, 2026, about half the 5,448 recorded through the same date in 2025. Detections of Chinese government ships rose to 940 from 286.
-The Pentagon estimates that China has 2,300 fighters to Taiwan's 400, 166 coast guard ships to Taiwan's 37, and roughly 10 times as many active-duty ground personnel.
-Taiwan expanded its own military exercises in 2025, doubling the length of its annual Han Kuang drill to 10 days and calling up about 22,000 reservists for training, up from 14,000 the previous year, according to the report.
-Trump and Xi on Taiwan
-The Pentagon report comes after Trump privately warned Republican lawmakers over the holidays that a tighter chip export controls on China would make a Chinese invasion of Taiwan "inevitable," according to Axios and The Wall Street Journal.
-Trump also criticized the bill Congress passed to tighten those controls in a Dec. 27 Truth Social post, writing that "almost all Chips are made in China (Taiwan!)."
-Trump and Xi met four times in 2026, most recently at a private dinner after the G20 summit in Doral, Florida, on Dec. 15. Trump told Reuters they discussed Taiwan only briefly.
-China's Foreign ministry said Trump told Xi at the dinner that Washington did not support the views or actions of Taiwanese President Lai Ching-te. A U.S. official told CNBC that U.S. policy on Taiwan was unchanged and that Washington opposed any unilateral change to the status quo.
-At the dinner, Xi urged both sides to respect each other's core interests and maintain what Beijing calls a "constructive relationship of strategic stability."
-During his Sept. 24 state visit to Washington, Xi said the two countries "must hold the line of no conflict and no confrontation" and that the "Thucydides Trap can be overcome." The term refers to the risk of war when a rising power challenges an established one.
-A proposed $14 billion U.S. arms package for Taiwan was still awaiting formal notification to Congress as of mid-December. After meeting Xi in May, Trump called the package a "bargaining chip" and said he was holding it in "abeyance."`,
-    bodyJa: `China's military rehearsed operations in 2025 aimed at preventing U.S. forces from intervening in a conflict over Taiwan, as Beijing expanded its options to strike, blockade or seize the island, the Pentagon said in an annual report released Tuesday.
-The 2026 China Military Power Report, which primarily covers 2025, says Beijing wants the People's Liberation Army to be able to prevail in a conflict over Taiwan even if Washington intervenes.
-By the PLA's centenary in August 2027, Beijing aims to be able to "win conflicts like a Taiwan invasion with U.S. involvement at an acceptable cost," the Pentagon said. It also aims to develop "enhanced nuclear and other deterrence means" to offset U.S. advantages.
-A separate U.S. intelligence assessment in March said Chinese leaders had no plans at the time to invade Taiwan in 2027 and had set no fixed timetable for unification.
-The Pentagon assessed that Beijing seeks to avoid direct conflict with the U.S. and is willing to take limited steps to improve communication between the two militaries during a crisis.
-China expands military drills
-China broadened its military operations in and around the First Island Chain, an arc of islands that runs from Japan through Taiwan and the Philippines toward Borneo.
-In 2025, it held large amphibious landing exercises and stepped up air operations. Around Taiwan, the PLA increased air and maritime patrols and held what the Pentagon described as the closest ballistic-missile live-fire drills to the island since 1996.
-During its Strait Thunder exercises in April 2025, Chinese forces fired on a mock-up of a Taiwanese liquefied natural gas facility, while the coast guard simulated vessel inspections and seizures.
-In December 2025, after Washington announced $11.1 billion in arms sales to Taipei, China simulated a blockade of key Taiwanese ports and rehearsed how it would deter outside intervention. Its coast guard deployed 14 ships around Taiwan's outlying Kinmen and Matsu islands.
-The Pentagon recorded about 3,800 detections of Chinese military aircraft in Taiwan's air defense identification zone in 2025, up from about 3,075 in 2024. The number of joint air and naval patrols held steady at 40.
-Taiwan's defense ministry tracks aircraft across a wider area around the island. It reported 2,713 Chinese military sorties through Dec. 31, 2026, about half the 5,448 recorded through the same date in 2025. Detections of Chinese government ships rose to 940 from 286.
-The Pentagon estimates that China has 2,300 fighters to Taiwan's 400, 166 coast guard ships to Taiwan's 37, and roughly 10 times as many active-duty ground personnel.
-Taiwan expanded its own military exercises in 2025, doubling the length of its annual Han Kuang drill to 10 days and calling up about 22,000 reservists for training, up from 14,000 the previous year, according to the report.
-Trump and Xi on Taiwan
-The Pentagon report comes after Trump privately warned Republican lawmakers over the holidays that a tighter chip export controls on China would make a Chinese invasion of Taiwan "inevitable," according to Axios and The Wall Street Journal.
-Trump also criticized the bill Congress passed to tighten those controls in a Dec. 27 Truth Social post, writing that "almost all Chips are made in China (Taiwan!)."
-Trump and Xi met four times in 2026, most recently at a private dinner after the G20 summit in Doral, Florida, on Dec. 15. Trump told Reuters they discussed Taiwan only briefly.
-China's Foreign ministry said Trump told Xi at the dinner that Washington did not support the views or actions of Taiwanese President Lai Ching-te. A U.S. official told CNBC that U.S. policy on Taiwan was unchanged and that Washington opposed any unilateral change to the status quo.
-At the dinner, Xi urged both sides to respect each other's core interests and maintain what Beijing calls a "constructive relationship of strategic stability."
-During his Sept. 24 state visit to Washington, Xi said the two countries "must hold the line of no conflict and no confrontation" and that the "Thucydides Trap can be overcome." The term refers to the risk of war when a rising power challenges an established one.
-A proposed $14 billion U.S. arms package for Taiwan was still awaiting formal notification to Congress as of mid-December. After meeting Xi in May, Trump called the package a "bargaining chip" and said he was holding it in "abeyance."`,
+    id: "booming-pharma-stocks-face-a-testing-yea-666998de",
+    title: "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+    titleJa: "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+    summaryJa: "Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test.",
+    bodyOriginal: `Big Pharma is heading into 2027 with stock valuations near decade highs and tens of billions of dollars in sales exposed to upcoming patent expirations. Now, investors are looking to two of the industry's biggest markets for signs of where the next wave of growth will come from.
+In obesity, the arrival of cheaper alternatives will test how much market share branded drugs like Wegovy and Zepbound can hold. In oncology, upcoming trial results could show whether a new generation of cancer treatments can work across more tumor types and become the industry's next blockbusters.
+Large U.S. drugmakers are entering the year trading at about 16 times expected 2027 earnings, versus a historical multiple of 12. In Europe, the comparison is 13 times versus 11. RBC Capital analysts said the prospect of gains from artificial intelligence and a lull in U.S. drug-pricing headlines helped draw generalist investors into the sector. At today's valuations, though, analysts added, there's less room for disappointment.
+Barclays, meanwhile, sees fewer big opportunities in late-stage pipelines. It estimates that drugs with trial results due in 2027 represent about $50 billion in potential peak sales, down from $75 billion in 2026, among the companies it covers. The bank also estimates that roughly $70 billion in pharma sales is exposed to loss of exclusivity in 2031, with another $50 billion exposed in 2032.
+Obesity's first big test from cheaper rivals
+The rollout of generic versions of semaglutide, the active ingredient in Novo's Wegovy and Ozempic, in China, India, Canada and Brazil will test whether current treatments can hold on to market share against cheaper alternatives.
+"If branded Mounjaro retains high market penetration despite cheaper alternatives, our bear case weakens," HSBC analysts said about Eli Lilly's megablockbuster medicine, adding that the opposite could offer clues for how the U.S. obesity market could respond to the expected loss of exclusivity of semaglutide in 2032.
+Meanwhile, Novo is facing growing competition from other branded drugs, as well as cheaper copies of its medicines. Citi analysts forecast a 1% decline in Novo's adjusted sales at constant exchange rates in 2027, despite new drug launches and wider access to its weight-loss treatments in the U.S.
+"Visibility on growth remains low," Citi analysts wrote, pointing to pricing pressure and intensifying competition.
+Cancer drugs look beyond their first successes
+Leerink analysts are watching whether newer RAS inhibitors, which block signals that help cancer cells grow, can build on their progress in pancreatic cancer and deliver results in lung and colorectal cancers.
+Revolution Medicines' treatment for pancreatic cancer succeeded in a highly anticipated late-stage trial earlier this year, nearly doubling the average length of survival and slashing the risk of death by 60% compared to chemotherapy.
+Another test for the oncology market is how many cancer types might respond to antibodies that both help the immune system attack tumors and interfere with their blood supply.
+Promising trial results could also spur dealmaking as large drugmakers seek to replace sales from aging blockbusters. However, HSBC cautioned that even when new drugs compensate for lost revenue, they often carry lower margins, putting pressure on profits.
+Chinese biotech companies could play an increasingly important role in filling those gaps. One of the most closely watched new cancer drugs, ivonescimab, was developed by China's Akeso and licensed to U.S. biotech Summit Therapeutics.
+While artificial intelligence has raised hopes of faster and cheaper drug development, HSBC sees licensing medicines already in development in China as a more immediate way to bolster pipelines. The analysts said evidence that AI improves the success rate of drug development remains limited.
+Where analysts are placing bets
+Analysts expect investors to become increasingly selective in 2027, as valuations rose and the trade became more crowded in 2026.
+But they differ on how much further pharma stocks can climb in 2027. Citi sees continued appetite for defensive stocks supporting European drugmakers even as earnings growth slows, with its price targets implying a total return of around 20% over 12 months. Bank of America, by contrast, views European pharma stocks as trading close to fair value.
+RBC expects investors to favor drugmakers with stronger growth prospects and room for earnings upgrades, as U.S. drug-pricing concerns return to the agenda. Meanwhile, Jefferies analysts said: "You must choose, but choose wisely."
+AstraZeneca stands out as a favorite across several banks, including RBC, Jefferies, Citi, Barclays and Bank of America. The British drugmaker estimates its own 2027 trial readouts carry more than $20 billion in revenue potential.
+Jefferies and Barclays also favor Sanofi and Danish cancer drugmaker Genmab, while RBC likes Eli Lilly. Roche is more divisive. The Swiss drugmaker is among Citi's top picks, while Bank of America downgraded it in its outlook.`,
+    bodyJa: `Big Pharma is heading into 2027 with stock valuations near decade highs and tens of billions of dollars in sales exposed to upcoming patent expirations. Now, investors are looking to two of the industry's biggest markets for signs of where the next wave of growth will come from.
+In obesity, the arrival of cheaper alternatives will test how much market share branded drugs like Wegovy and Zepbound can hold. In oncology, upcoming trial results could show whether a new generation of cancer treatments can work across more tumor types and become the industry's next blockbusters.
+Large U.S. drugmakers are entering the year trading at about 16 times expected 2027 earnings, versus a historical multiple of 12. In Europe, the comparison is 13 times versus 11. RBC Capital analysts said the prospect of gains from artificial intelligence and a lull in U.S. drug-pricing headlines helped draw generalist investors into the sector. At today's valuations, though, analysts added, there's less room for disappointment.
+Barclays, meanwhile, sees fewer big opportunities in late-stage pipelines. It estimates that drugs with trial results due in 2027 represent about $50 billion in potential peak sales, down from $75 billion in 2026, among the companies it covers. The bank also estimates that roughly $70 billion in pharma sales is exposed to loss of exclusivity in 2031, with another $50 billion exposed in 2032.
+Obesity's first big test from cheaper rivals
+The rollout of generic versions of semaglutide, the active ingredient in Novo's Wegovy and Ozempic, in China, India, Canada and Brazil will test whether current treatments can hold on to market share against cheaper alternatives.
+"If branded Mounjaro retains high market penetration despite cheaper alternatives, our bear case weakens," HSBC analysts said about Eli Lilly's megablockbuster medicine, adding that the opposite could offer clues for how the U.S. obesity market could respond to the expected loss of exclusivity of semaglutide in 2032.
+Meanwhile, Novo is facing growing competition from other branded drugs, as well as cheaper copies of its medicines. Citi analysts forecast a 1% decline in Novo's adjusted sales at constant exchange rates in 2027, despite new drug launches and wider access to its weight-loss treatments in the U.S.
+"Visibility on growth remains low," Citi analysts wrote, pointing to pricing pressure and intensifying competition.
+Cancer drugs look beyond their first successes
+Leerink analysts are watching whether newer RAS inhibitors, which block signals that help cancer cells grow, can build on their progress in pancreatic cancer and deliver results in lung and colorectal cancers.
+Revolution Medicines' treatment for pancreatic cancer succeeded in a highly anticipated late-stage trial earlier this year, nearly doubling the average length of survival and slashing the risk of death by 60% compared to chemotherapy.
+Another test for the oncology market is how many cancer types might respond to antibodies that both help the immune system attack tumors and interfere with their blood supply.
+Promising trial results could also spur dealmaking as large drugmakers seek to replace sales from aging blockbusters. However, HSBC cautioned that even when new drugs compensate for lost revenue, they often carry lower margins, putting pressure on profits.
+Chinese biotech companies could play an increasingly important role in filling those gaps. One of the most closely watched new cancer drugs, ivonescimab, was developed by China's Akeso and licensed to U.S. biotech Summit Therapeutics.
+While artificial intelligence has raised hopes of faster and cheaper drug development, HSBC sees licensing medicines already in development in China as a more immediate way to bolster pipelines. The analysts said evidence that AI improves the success rate of drug development remains limited.
+Where analysts are placing bets
+Analysts expect investors to become increasingly selective in 2027, as valuations rose and the trade became more crowded in 2026.
+But they differ on how much further pharma stocks can climb in 2027. Citi sees continued appetite for defensive stocks supporting European drugmakers even as earnings growth slows, with its price targets implying a total return of around 20% over 12 months. Bank of America, by contrast, views European pharma stocks as trading close to fair value.
+RBC expects investors to favor drugmakers with stronger growth prospects and room for earnings upgrades, as U.S. drug-pricing concerns return to the agenda. Meanwhile, Jefferies analysts said: "You must choose, but choose wisely."
+AstraZeneca stands out as a favorite across several banks, including RBC, Jefferies, Citi, Barclays and Bank of America. The British drugmaker estimates its own 2027 trial readouts carry more than $20 billion in revenue potential.
+Jefferies and Barclays also favor Sanofi and Danish cancer drugmaker Genmab, while RBC likes Eli Lilly. Roche is more divisive. The Swiss drugmaker is among Citi's top picks, while Bank of America downgraded it in its outlook.`,
     source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-    publishedAt: "2026-12-31T05:39:43+00:00",
-    category: "エネルギー",
-    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "trump-signs-legislation-to-ban-chinese-c-24ba0c8e",
-    title: "Trump signs legislation to ban Chinese cars from US market",
-    titleJa: "Trump signs legislation to ban Chinese cars from US market",
-    summaryJa: "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-    bodyOriginal: `Trump signs legislation to ban Chinese cars from US market
-- Published
-US President Donald Trump has signed legislation to ban Chinese cars from being sold in America until at least 2042, the White House has said.
-It comes after lawmakers raised concerns about national security and jobs despite existing high tariffs on Chinese cars already effectively blocking its cars from the US market.
-The measure, one of the most significant motor industry actions by Washington in decades, will allow the Commerce Department to extend the ban indefinitely.
-Also on Wednesday, Trump signed a proclamation to impose tariffs on copper imports to the US. From 1 January imports of refined copper, including copper alloys, will be subject to tariffs of 15%, doubling to 30% a year later.
-The bill targeting car imports, known as the Connected Vehicle Security Act and backed by both Republicans and Democrats, was passed by lawmakers on 17 December.
-The legislation bans the import, manufacture and sale of Chinese motor vehicles and related technology. It also extends the prohibitions on Chinese heavy-duty trucks and buses to 2032.
-The law also applies to cars from North Korea, Iran and Russia, though China's car industry is by far the largest.
-The move risks increasing tensions between Washington and Beijing as both Trump and his Chinese counterpart Xi Jinping have made public expressions of cooperation between the world's two biggest economies in recent months.
-After the measure was passed by lawmakers, a spokesperson for the Chinese embassy in Washington DC told the BBC that China opposed the measures.
-The ban "violates the principles of a market economy and fair competition, and is typical protectionism and economic coercion," the spokesperson said.
-In a separate move, Trump signed a proclamation to impose tariffs on copper imports to "address the national security threat posed by refined copper imports into the United States and to boost the production of refined copper in the United States."
-It came after the president launched a national security probe in February 2025 into copper imports.
-US Commerce Secretary Howard Lutnick was tasked with reporting to the White House on copper refining capacity and markets by the end of June to determine whether additional duties should be imposed.
-"I also determine that it is necessary and appropriate to enter into negotiations with trading partners to adjust imports of copper articles," Trump said in the proclamation.
-The announcement added that "the Commerce Department will propose additional inclusions to the tariffs on copper derivatives in the coming weeks."
-On Thursday morning in Asia, copper prices surged with the most-traded copper contract on the Shanghai Futures Exchange rising by nearly 9%.
-Tariffs have been central to Trump's foreign and trade policies despite concerns that they could push up prices for consumers, while judges have also ruled against some of his actions.
-On 2 April 2025, he announced sweeping tariffs on goods from countries across the world, on what he called "Liberation Day" .
-After months of legal wrangling, the US Supreme Court struck down the levies in February 2026.
-The following day Trump announced that the US would raise global tariffs to 15%.
-Related topics
-- Published27 May
-- Published19 August
-- Published17 April
-- Published25 September`,
-    bodyJa: `Trump signs legislation to ban Chinese cars from US market
-- Published
-US President Donald Trump has signed legislation to ban Chinese cars from being sold in America until at least 2042, the White House has said.
-It comes after lawmakers raised concerns about national security and jobs despite existing high tariffs on Chinese cars already effectively blocking its cars from the US market.
-The measure, one of the most significant motor industry actions by Washington in decades, will allow the Commerce Department to extend the ban indefinitely.
-Also on Wednesday, Trump signed a proclamation to impose tariffs on copper imports to the US. From 1 January imports of refined copper, including copper alloys, will be subject to tariffs of 15%, doubling to 30% a year later.
-The bill targeting car imports, known as the Connected Vehicle Security Act and backed by both Republicans and Democrats, was passed by lawmakers on 17 December.
-The legislation bans the import, manufacture and sale of Chinese motor vehicles and related technology. It also extends the prohibitions on Chinese heavy-duty trucks and buses to 2032.
-The law also applies to cars from North Korea, Iran and Russia, though China's car industry is by far the largest.
-The move risks increasing tensions between Washington and Beijing as both Trump and his Chinese counterpart Xi Jinping have made public expressions of cooperation between the world's two biggest economies in recent months.
-After the measure was passed by lawmakers, a spokesperson for the Chinese embassy in Washington DC told the BBC that China opposed the measures.
-The ban "violates the principles of a market economy and fair competition, and is typical protectionism and economic coercion," the spokesperson said.
-In a separate move, Trump signed a proclamation to impose tariffs on copper imports to "address the national security threat posed by refined copper imports into the United States and to boost the production of refined copper in the United States."
-It came after the president launched a national security probe in February 2025 into copper imports.
-US Commerce Secretary Howard Lutnick was tasked with reporting to the White House on copper refining capacity and markets by the end of June to determine whether additional duties should be imposed.
-"I also determine that it is necessary and appropriate to enter into negotiations with trading partners to adjust imports of copper articles," Trump said in the proclamation.
-The announcement added that "the Commerce Department will propose additional inclusions to the tariffs on copper derivatives in the coming weeks."
-On Thursday morning in Asia, copper prices surged with the most-traded copper contract on the Shanghai Futures Exchange rising by nearly 9%.
-Tariffs have been central to Trump's foreign and trade policies despite concerns that they could push up prices for consumers, while judges have also ruled against some of his actions.
-On 2 April 2025, he announced sweeping tariffs on goods from countries across the world, on what he called "Liberation Day" .
-After months of legal wrangling, the US Supreme Court struck down the levies in February 2026.
-The following day Trump announced that the US would raise global tariffs to 15%.
-Related topics
-- Published27 May
-- Published19 August
-- Published17 April
-- Published25 September`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-31T05:26:06+00:00",
-    category: "自動車",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
-    readTime: 8,
-  },
-  {
-    id: "is-the-stock-market-open-on-new-year-s-e-14b7c34f",
-    title: "Is the stock market open on New Year’s Eve and New Year’s Day?",
-    titleJa: "Is the stock market open on New Year’s Eve and New Year’s Day?",
-    summaryJa: "Wall Street enjoys another three-day holiday weekend this year as New Year’s Day falls on a Friday.",
-    bodyOriginal: `Wall Street enjoys another three-day holiday weekend this year as New Year’s Day falls on a Friday.`,
-    bodyJa: `Wall Street enjoys another three-day holiday weekend this year as New Year’s Day falls on a Friday.`,
-    source: "MarketWatch",
-    sourceUrl: "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
-    publishedAt: "2026-12-31T05:01:00+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.mktw.net/im-59909071",
-    readTime: 2,
-  },
-  {
-    id: "crypto-hack-losses-more-than-tripled-to-2f6d8490",
-    title: "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
-    titleJa: "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
-    summaryJa: "Crypto hack losses than tripled to a record $9.1 billion in 2026. Binance accounted for most of the total, though losses also rose beyond the biggest hacks.",
-    bodyOriginal: `Cryptocurrency hacks caused record losses in 2026, more than tripling from the previous year, as cyberattacks soared — though average loss per incident declined substantially.
-While decentralized finance analytics and data aggregator DefiLlama pegged losses at $9.06 billion in 2026, compared with $2.72 billion last year, blockchain analytics firm Chainalysis estimates more than $10 billion in cryptocurrency was stolen from January through early December, up from $4.34 billion in all of 2025.
-Chainalysis' broader theft estimate includes losses from attacks on personal wallets, a category DefiLlama generally excludes from its hacks tally.
-Attacks on crypto services such as exchanges caused nearly $9 billion in losses through early December, compared with about $2.7 billion last year, according to Chainalysis. The rest came from compromises of personal wallets, which accounted for just over $1.3 billion.
-The surge in theft has worsened sentiment around crypto that has already been hit by a sharp downturn on the back of macroeconomic factors including higher interest rates, while AI and quantum computing further threaten blockchain security. Bitcoin has plunged 42% this year, and was last trading at $51,010.50.
-Billions of dollars' worth of long-dormant bitcoins moved in early December, including about $714 million traced to a single early miner. The motive for those transfers remains unclear. Bitcoin developers have said they were working on protections against threats from future quantum computers.
-Software flaws exploited
-Hacks exploiting software flaws more than quadrupled in 2026, even as the median loss per incident fell to $125,000 from $640,000 a year earlier, said blockchain analytics firm TRM Labs. AI tools could be making smaller targets more attractive by helping attackers find flaws faster, the firm added, though it could not measure how much AI contributed to the increase.
-DefiLlama's loss tally includes a Wednesday attack on Bittensor, a blockchain network for artificial intelligence projects. The attacker exchanged the stolen tokens for about $12.3 million worth of ether, CoinDesk reported.
-About $6.3 billion stolen from crypto exchange Binance in late October accounted for 65% to 70% of the year's losses, but thefts also rose outside the biggest heists. Excluding the five largest hacks in each year, TRM found that attackers stole $1.37 billion through Dec. 7, up 58% from all of 2025.
-The Federal Bureau of Investigation and TRM attributed the Binance hack to North Korea, though the country denied involvement. South Korea's National Intelligence Service estimated that North Korea stole about $7 billion in cryptocurrency from overseas firms in 2026, including Binance.
-By Nov. 23, the U.S. had helped freeze, seize or return more than $2.9 billion in cryptocurrency linked to the Binance theft, the Justice Department said.
-In 2027, smaller hacks could become more frequent as AI tools help attackers find software flaws, according to TRM. The firm said AI could also make impersonation more convincing, raising the risk of attackers gaining access to systems that control large pools of crypto.
-Stronger identity checks and hardware-backed transaction signing could make it harder to breach systems, TRM said. Withdrawal limits and separate approvals for large transfers could limit the damage if attackers gain access.
-Cyberattacks have also siphoned money from traditional bank accounts in 2026. Four incidents at banks in Singapore, India, Taiwan and Indonesia led to about $20 million in unauthorized transfers.`,
-    bodyJa: `Cryptocurrency hacks caused record losses in 2026, more than tripling from the previous year, as cyberattacks soared — though average loss per incident declined substantially.
-While decentralized finance analytics and data aggregator DefiLlama pegged losses at $9.06 billion in 2026, compared with $2.72 billion last year, blockchain analytics firm Chainalysis estimates more than $10 billion in cryptocurrency was stolen from January through early December, up from $4.34 billion in all of 2025.
-Chainalysis' broader theft estimate includes losses from attacks on personal wallets, a category DefiLlama generally excludes from its hacks tally.
-Attacks on crypto services such as exchanges caused nearly $9 billion in losses through early December, compared with about $2.7 billion last year, according to Chainalysis. The rest came from compromises of personal wallets, which accounted for just over $1.3 billion.
-The surge in theft has worsened sentiment around crypto that has already been hit by a sharp downturn on the back of macroeconomic factors including higher interest rates, while AI and quantum computing further threaten blockchain security. Bitcoin has plunged 42% this year, and was last trading at $51,010.50.
-Billions of dollars' worth of long-dormant bitcoins moved in early December, including about $714 million traced to a single early miner. The motive for those transfers remains unclear. Bitcoin developers have said they were working on protections against threats from future quantum computers.
-Software flaws exploited
-Hacks exploiting software flaws more than quadrupled in 2026, even as the median loss per incident fell to $125,000 from $640,000 a year earlier, said blockchain analytics firm TRM Labs. AI tools could be making smaller targets more attractive by helping attackers find flaws faster, the firm added, though it could not measure how much AI contributed to the increase.
-DefiLlama's loss tally includes a Wednesday attack on Bittensor, a blockchain network for artificial intelligence projects. The attacker exchanged the stolen tokens for about $12.3 million worth of ether, CoinDesk reported.
-About $6.3 billion stolen from crypto exchange Binance in late October accounted for 65% to 70% of the year's losses, but thefts also rose outside the biggest heists. Excluding the five largest hacks in each year, TRM found that attackers stole $1.37 billion through Dec. 7, up 58% from all of 2025.
-The Federal Bureau of Investigation and TRM attributed the Binance hack to North Korea, though the country denied involvement. South Korea's National Intelligence Service estimated that North Korea stole about $7 billion in cryptocurrency from overseas firms in 2026, including Binance.
-By Nov. 23, the U.S. had helped freeze, seize or return more than $2.9 billion in cryptocurrency linked to the Binance theft, the Justice Department said.
-In 2027, smaller hacks could become more frequent as AI tools help attackers find software flaws, according to TRM. The firm said AI could also make impersonation more convincing, raising the risk of attackers gaining access to systems that control large pools of crypto.
-Stronger identity checks and hardware-backed transaction signing could make it harder to breach systems, TRM said. Withdrawal limits and separate approvals for large transfers could limit the damage if attackers gain access.
-Cyberattacks have also siphoned money from traditional bank accounts in 2026. Four incidents at banks in Singapore, India, Taiwan and Indonesia led to about $20 million in unauthorized transfers.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
-    publishedAt: "2026-12-31T03:26:20+00:00",
+    sourceUrl: "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+    publishedAt: "2026-12-31T06:00:01+00:00",
     category: "金融政策",
     imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
-    readTime: 9,
-  },
-  {
-    id: "australian-supermarket-giant-woolworths-372dd128",
-    title: "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-    titleJa: "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-    summaryJa: "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-    bodyOriginal: `Australian supermarket giant Woolworths says cyber-attack cost it $647m
-- Published
-Australian retail giant Woolworths has revealed A$1bn ($647m, £509m) in losses this month after it suffered a cyber-attack that forced it to shut down its online operations.
-The country's largest supermarket chain announced in early December that a database containing the information of 14 million customers had been breached.
-Days later, it said it had detected further potential "unauthorised activity" and shut the Woolworths and Big W department store websites and Milkrun delivery service.
-On Thursday it said the worst impact of its losses, between 8 and 30 December, were in the week before Christmas "as customer demand peaked and availability was most constrained".
-Around A$860m of the total figure was related to food sales in Australia, the company's largest source of revenue.
-The outage also cost the firm's Big W department stores A$80m, while its New Zealand food operations took a NZ$90m ($48.1m; £37.9m) hit.
-The company said it expected online shopping at Woolworths to be restored by the end of January and that customers can now browse its website. Some Milkrun delivery services have also been restored.
-The supermarket's physical stores have remained open but disruption to its distribution network has led to empty shelves in some stores, particularly regional areas.
-Days after the company said hackers had accessed data including the names, addresses, dates of birth and emails of its customers the Australian national broadcaster, ABC, reported that the data of 10 million customers had been put up for sale on the dark web.
-The hack was one of many that have hit Australian companies in the recent weeks.
-Australia Post, DIY chain Bunnings, department store David Jones, home appliances company Electrolux, fertility firm Monash IVF and the country's second largest supermarket chain Coles are among those that have also reported attacks.
-The country's government has also been affected, with the Department of Home Affairs, which is responsible for cyber-security, reporting a cyber-incident just before Christmas and the Attorney General's department confirming a breach on 11 December.
-The hacks have raised concerns that the rapid development of artificial intelligence (AI) has made it easier for cyber criminals to attack businesses and other organisations, including key infrastructure like water and power providers.
-Australian Home Affairs Minister Tony Burke warned on 9 December that cyber-attacks that were previously two and a half years in the making could now take just 31 minutes due to hackers having access to tools that were "previously unheard of".`,
-    bodyJa: `Australian supermarket giant Woolworths says cyber-attack cost it $647m
-- Published
-Australian retail giant Woolworths has revealed A$1bn ($647m, £509m) in losses this month after it suffered a cyber-attack that forced it to shut down its online operations.
-The country's largest supermarket chain announced in early December that a database containing the information of 14 million customers had been breached.
-Days later, it said it had detected further potential "unauthorised activity" and shut the Woolworths and Big W department store websites and Milkrun delivery service.
-On Thursday it said the worst impact of its losses, between 8 and 30 December, were in the week before Christmas "as customer demand peaked and availability was most constrained".
-Around A$860m of the total figure was related to food sales in Australia, the company's largest source of revenue.
-The outage also cost the firm's Big W department stores A$80m, while its New Zealand food operations took a NZ$90m ($48.1m; £37.9m) hit.
-The company said it expected online shopping at Woolworths to be restored by the end of January and that customers can now browse its website. Some Milkrun delivery services have also been restored.
-The supermarket's physical stores have remained open but disruption to its distribution network has led to empty shelves in some stores, particularly regional areas.
-Days after the company said hackers had accessed data including the names, addresses, dates of birth and emails of its customers the Australian national broadcaster, ABC, reported that the data of 10 million customers had been put up for sale on the dark web.
-The hack was one of many that have hit Australian companies in the recent weeks.
-Australia Post, DIY chain Bunnings, department store David Jones, home appliances company Electrolux, fertility firm Monash IVF and the country's second largest supermarket chain Coles are among those that have also reported attacks.
-The country's government has also been affected, with the Department of Home Affairs, which is responsible for cyber-security, reporting a cyber-incident just before Christmas and the Attorney General's department confirming a breach on 11 December.
-The hacks have raised concerns that the rapid development of artificial intelligence (AI) has made it easier for cyber criminals to attack businesses and other organisations, including key infrastructure like water and power providers.
-Australian Home Affairs Minister Tony Burke warned on 9 December that cyber-attacks that were previously two and a half years in the making could now take just 31 minutes due to hackers having access to tools that were "previously unheard of".`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-31T01:52:39+00:00",
-    category: "テクノロジー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
-    readTime: 7,
-  },
-  {
-    id: "inside-india-newsletter-gold-s-worst-dro-31e35705",
-    title: "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
-    titleJa: "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
-    summaryJa: "Bain Capital, Blackstone and Japanese financial behemoth MUFG invested in Indian shadow lenders earlier this year to get a slice of the growing demand for gold loans.",
-    bodyOriginal: `Hello, this is Priyanka Salve, writing to you from Singapore.
-Welcome to the latest edition of "Inside India" — your one-stop destination for stories and developments from the world's fastest-growing large economy.
-India's $224 billion gold loan market is under pressure as the precious metal heads for its worst annual drop since 2013. Bain Capital, Blackstone and Japan's MUFG invested in Indian lenders that had been looking to ride a booming demand for gold loans.
-Now, with collateral values falling, some lenders are starting to feel the squeeze.
-Any thoughts on today's newsletter? Share them with the team.
-The big story
-A sharp drop in bullion prices this year is threatening to pull down India's booming gold loan market, the country's second-largest retail lending segment after home loans.
-Banks and non-banking financial companies in the world's fastest-growing economy had outstanding gold loans of over 21 trillion rupees ($224 billion) at the end of September, according to official government data shared on Tuesday.
-Global investors such as U.S. private equity firm Bain Capital, Blackstone and Japanese financial behemoth MUFG this year invested in Indian shadow lenders that had doubled down on gold loans.
-But as gold prices head for their worst fall since 2013, concerns are mounting about the gold loan sector as some lenders push borrowers to make partial repayment to bridge the loan-to-value gap.
-Last week, India's Finance Minister Nirmala Sitharaman urged gold loan companies to give "reasonable time" to borrowers to repay before lenders choose to auction the precious metal held as collateral. Sitharaman, while cautioning against hasty actions by gold loan firms, underscored that the non-banking financial companies had higher rates of non-performing assets than other banks.
-The country's banking regulator too had warned in December that "a few NBFCs" who pursued a "little aggressive growth" had diluted the underwriting standards.
-Growth & slump
-Experts told CNBC that NBFCs that chased aggressive growth and extended additional loans solely on the rising value of the gold held as collateral, without assessing the repayment ability of borrowers, will face mounting stress in the coming months.
-Shares of some of the leading gold loan companies such as Muthoot Finance, Bain Capital-backed Manappuram Finance and Blackstone-backed IIFL Finance are down 35%, 19% and 20% so far this year, respectively, compared with a 3% gain in the Nifty MidSmallcap 400 index.
-From 2024 to early 2026, gold gained more than 170%, crossing $5,000 per ounce, and setting several records. That rally opened a new credit opportunity for Indian households, which, according to Morgan Stanley, held 34,000 tons of the yellow metal as of October 2025.
-"Many have relied on gold loans to meet emergency expenses or short-term bridging and working capital needs," A.M. Karthik, vice president of ratings, Moody's Ratings, told CNBC. He explained that rising gold prices fueled the loan growth and have "left borrowers overleveraged in a short period of time."
-The expansion of gold loan companies across the country, at a time when the banking regulator clamped down on unsecured loans, also boosted the rapid rise of the industry, experts said.
-Back in 2013-14 and after Covid-19, when gold prices tumbled, but the market was not as big as now, large NBFCs auctioned collateral backing 15%-20% of their gold loans, with shortfalls of 10%-15% of total dues, including interest, as per data from Moody's Ratings.
-Last year, amid the euphoric growth of the gold loan industry, the RBI introduced maximum loan-to-value caps for gold loans at 85% for loans up to 250,000 rupees and 75% for loans above half a million rupees.
-Now, with gold prices plummeting, loans where payments are overdue for 31 days to 90 days have risen to 2.2% year on year for private banks and 3.9% for NBFCs, Simranjeet Singh, chief executive of SME and Retail Business at Anand Rathi Global Finance, told CNBC.
-That is resulting in a "substantial increase in margin calls & auction notices," he added.
-Earlier this month, India's banking regulator had dismissed concerns over broader asset quality of gold loans while acknowledging that some NBFCs were "under stress." The Reserve Bank of India also added that over 75% of gold loans were with banks and have "super" asset quality.
-"The stress is selective to a few lenders rather than being systemic," which will have a limited impact on the economy in the short term, Singh said, adding that "prolonged stress and translation of select borrowers' distress to broader system-wide problem" could lead to tightening of lending resulting in restricted liquidity and muted consumption growth.
-Need to know
-Japan's Sumitomo Mitsui Financial Group to raise stake in Indian lender Yes Bank
-Japan's Sumitomo Mitsui Financial Group on Wednesday agreed to acquire a controlling stake in India's Yes Bank, infusing $5.7 billion in fresh equity. The Japanese firm's shareholding in the Indian lender is set to rise to at least 62% from about 25%.
-India's IT ministry summons Meta over takedowns of Facebook, Instagram posts: Report
-Indian IT Ministry reportedly asked U.S. social media giant Meta on Monday to fix its automated systems, following the arbitrary, large-scale removal and blocking of posts on Facebook and Instagram.
-Coming up
-Dec. 31: India fiscal deficit as of November end.
-Jan. 4: HSBC manufacturing PMI for December.`,
-    bodyJa: `Hello, this is Priyanka Salve, writing to you from Singapore.
-Welcome to the latest edition of "Inside India" — your one-stop destination for stories and developments from the world's fastest-growing large economy.
-India's $224 billion gold loan market is under pressure as the precious metal heads for its worst annual drop since 2013. Bain Capital, Blackstone and Japan's MUFG invested in Indian lenders that had been looking to ride a booming demand for gold loans.
-Now, with collateral values falling, some lenders are starting to feel the squeeze.
-Any thoughts on today's newsletter? Share them with the team.
-The big story
-A sharp drop in bullion prices this year is threatening to pull down India's booming gold loan market, the country's second-largest retail lending segment after home loans.
-Banks and non-banking financial companies in the world's fastest-growing economy had outstanding gold loans of over 21 trillion rupees ($224 billion) at the end of September, according to official government data shared on Tuesday.
-Global investors such as U.S. private equity firm Bain Capital, Blackstone and Japanese financial behemoth MUFG this year invested in Indian shadow lenders that had doubled down on gold loans.
-But as gold prices head for their worst fall since 2013, concerns are mounting about the gold loan sector as some lenders push borrowers to make partial repayment to bridge the loan-to-value gap.
-Last week, India's Finance Minister Nirmala Sitharaman urged gold loan companies to give "reasonable time" to borrowers to repay before lenders choose to auction the precious metal held as collateral. Sitharaman, while cautioning against hasty actions by gold loan firms, underscored that the non-banking financial companies had higher rates of non-performing assets than other banks.
-The country's banking regulator too had warned in December that "a few NBFCs" who pursued a "little aggressive growth" had diluted the underwriting standards.
-Growth & slump
-Experts told CNBC that NBFCs that chased aggressive growth and extended additional loans solely on the rising value of the gold held as collateral, without assessing the repayment ability of borrowers, will face mounting stress in the coming months.
-Shares of some of the leading gold loan companies such as Muthoot Finance, Bain Capital-backed Manappuram Finance and Blackstone-backed IIFL Finance are down 35%, 19% and 20% so far this year, respectively, compared with a 3% gain in the Nifty MidSmallcap 400 index.
-From 2024 to early 2026, gold gained more than 170%, crossing $5,000 per ounce, and setting several records. That rally opened a new credit opportunity for Indian households, which, according to Morgan Stanley, held 34,000 tons of the yellow metal as of October 2025.
-"Many have relied on gold loans to meet emergency expenses or short-term bridging and working capital needs," A.M. Karthik, vice president of ratings, Moody's Ratings, told CNBC. He explained that rising gold prices fueled the loan growth and have "left borrowers overleveraged in a short period of time."
-The expansion of gold loan companies across the country, at a time when the banking regulator clamped down on unsecured loans, also boosted the rapid rise of the industry, experts said.
-Back in 2013-14 and after Covid-19, when gold prices tumbled, but the market was not as big as now, large NBFCs auctioned collateral backing 15%-20% of their gold loans, with shortfalls of 10%-15% of total dues, including interest, as per data from Moody's Ratings.
-Last year, amid the euphoric growth of the gold loan industry, the RBI introduced maximum loan-to-value caps for gold loans at 85% for loans up to 250,000 rupees and 75% for loans above half a million rupees.
-Now, with gold prices plummeting, loans where payments are overdue for 31 days to 90 days have risen to 2.2% year on year for private banks and 3.9% for NBFCs, Simranjeet Singh, chief executive of SME and Retail Business at Anand Rathi Global Finance, told CNBC.
-That is resulting in a "substantial increase in margin calls & auction notices," he added.
-Earlier this month, India's banking regulator had dismissed concerns over broader asset quality of gold loans while acknowledging that some NBFCs were "under stress." The Reserve Bank of India also added that over 75% of gold loans were with banks and have "super" asset quality.
-"The stress is selective to a few lenders rather than being systemic," which will have a limited impact on the economy in the short term, Singh said, adding that "prolonged stress and translation of select borrowers' distress to broader system-wide problem" could lead to tightening of lending resulting in restricted liquidity and muted consumption growth.
-Need to know
-Japan's Sumitomo Mitsui Financial Group to raise stake in Indian lender Yes Bank
-Japan's Sumitomo Mitsui Financial Group on Wednesday agreed to acquire a controlling stake in India's Yes Bank, infusing $5.7 billion in fresh equity. The Japanese firm's shareholding in the Indian lender is set to rise to at least 62% from about 25%.
-India's IT ministry summons Meta over takedowns of Facebook, Instagram posts: Report
-Indian IT Ministry reportedly asked U.S. social media giant Meta on Monday to fix its automated systems, following the arbitrary, large-scale removal and blocking of posts on Facebook and Instagram.
-Coming up
-Dec. 31: India fiscal deficit as of November end.
-Jan. 4: HSBC manufacturing PMI for December.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
-    publishedAt: "2026-12-31T00:24:13+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "kering-ceo-s-remarks-about-crazy-consume-fb8c5564",
-    title: "Kering CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
-    titleJa: "Kering CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
-    summaryJa: "Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods industry doesn’t care so much about its wealthiest customers.",
-    bodyOriginal: `Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods industry doesn’t care so much about its wealthiest customers.`,
-    bodyJa: `Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods industry doesn’t care so much about its wealthiest customers.`,
-    source: "MarketWatch",
-    sourceUrl: "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
-    publishedAt: "2026-12-31T00:22:00+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.mktw.net/im-86912469",
-    readTime: 2,
-  },
-  {
-    id: "rising-costs-and-fears-of-blackouts-insi-5c0e1ff8",
-    title: "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-    titleJa: "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-    summaryJa: "Questions are being raised about Britain's energy security and the system's increasing cost.",
-    bodyOriginal: `For much of Tuesday 23 June, the engineers responsible for keeping Britain's lights on were relatively relaxed.
-Temperatures as high as 34C (93.2F) were driving up demand for air conditioning, and while there was little wind to turn Britain's turbines, there appeared to be enough electricity.
-It was even hotter in France, though, where temperatures topped 44C. Air conditioning units were working overtime and high river temperatures were restricting nuclear power output.
-That's when things started to go wrong.
-As French electricity prices soared, traders at the National Energy System Operator (Neso) began selling British power across the undersea cables connecting us to continental Europe.
-Within a couple of hours, the swing from importing to exporting electricity had deprived Britain's grid operators of power they had been counting on - equivalent to almost a sixth of national demand.
-By around 7pm, grid frequency - a measure of the balance between supply and demand - had fallen below normal operating limits. Engineers struggled for much of the next hour to restore that balance.
-They kept the lights on, but what happened that day exposed what some believe are deep vulnerabilities in the electricity grid and contributed to the resignation in early December of NESO chief executive Fintan Slye.
-An internal report seen by the BBC recorded a troubling conclusion: "During the incident, system constraints were breached and system security [the grid's ability to withstand disruptions] was compromised."
-Neso stresses this was a preliminary operational account and that frequency remained within statutory limits.
-However, an engineer with experience of operating the grid says restoring stability was even harder than it had been in August 2019, when a lightning strike triggered power cuts affecting more than a million customers.
-"That was nothing compared to what we went through [in June]," they told me.
-The incident in June this year would lead to whistleblower allegations, bitter exchanges in Parliament and two investigations separate from the internal report.
-The story of how extreme heat in France put Britain's electricity system under such strain raises questions not just about our energy security, but also about why the cost of keeping supply and demand in balance has reached record levels.
-The cost of achieving that balance has more than doubled from around £1.2bn in 2018/19 to £3.1bn last financial year - accounting for 4.3% of a typical price-capped electricity bill, according to Neso.
-And the costs are rising faster than expected. In its annual report, published shortly before Christmas, NESO warned it was likely to need either more funding from the government or to bring forward an increase in charges to electricity companies.
-So is keeping Britain's lights on becoming more precarious? And does it really need to be this expensive?
-Whistleblower claims
-After the 23 June incident, the shadow energy secretary Claire Coutinho says whistleblowers approached her alleging the grid was being operated insecurely. They also alleged Neso's corporate affairs team was influencing operational decisions and records were not being properly preserved.
-The implication was that protecting Neso's reputation might compromise grid security.
-An independent investigation by law firm Eversheds Sutherland did not substantiate allegations of deliberate suppression of records or direct operational interference. But it identified the potential for indirect pressure on engineers concerned about bad publicity.
-Neso says it has accepted the recommendations and is working with engineers to improve how concerns are raised and acted upon.
-One experienced control room engineer, whose work involves assessing and maintaining the security of Britain's electricity system, says engineers had raised concerns with both the energy regulator Ofgem and the government before 23 June, but felt they were getting nowhere. The government says it has no record of receiving such complaints.
-Ofgem says it cannot confirm or deny such approaches, citing whistleblower protections under the Utilities Act.
-The whistleblower believes they have a duty to speak out. Their assessment is that the risk of a nationwide blackout is increasing.
-"If the grid goes down, people will die," they tell me.
-This is not a universally held view. A source with detailed knowledge of Neso's operations says that while risks may have increased slightly, they remain within acceptable limits.
-A Neso spokesperson said: "Britain has one of the most resilient electricity systems in the world, and keeping it secure is our absolute priority." Meanwhile the government disputes the suggestion that the risk of blackouts has increased.
-The messy middle
-The source with the detailed knowledge of Neso's operations describes this as the "messy middle" of the energy transition away from fossil fuels. The way we generate and consume electricity is changing faster than the infrastructure, computer systems and market rules that allow engineers to manage it.
-Because electricity is so difficult to store in large quantities, supply has to match demand almost exactly, all the time.
-When demand exceeds supply, grid frequency falls. If engineers cannot restore the balance, customers may automatically be disconnected. In extreme circumstances, the entire system could collapse.
-For decades, engineers could adjust the output of relatively few large fossil fuel-fired power stations. Now they contend with thousands of wind turbines and solar installations whose output depends on the weather.
-Demand is becoming more unpredictable too. Some electricity suppliers offer cheaper tariffs to householders in return for the supplier controlling exactly when electric cars charge, meaning large numbers of cars can start charging simultaneously without Neso knowing precisely when, explains Professor Keith Bell, a power systems expert at the University of Strathclyde.
-And large-scale batteries can both draw large amounts of power from the grid and supply it.
-The market was designed so engineers would only need to make adjustments at the margins, a government source explains.
-But now engineers are having to intervene much more frequently - instructing generators to increase or reduce output, for example. In June alone, Neso says it took more than 200,000 of these so-called balancing actions.
-In 2003, the government told Parliament that around 2-3% of electricity demand in England and Wales was traded through the balancing mechanism - the market engineers use to make these adjustments. Neso's latest figures show Britain's balancing volumes are now equivalent to around 15% of demand.
-"It can be harder to do it, but it's not unmanageable," the government source says.
-But do the engineers have the tools they need?
-The whistleblower says Neso's forecasting systems haven't kept pace.
-A confidential April report for Neso by Cornwall Insight, first reported by The Times and seen by the BBC, found no standardised method for calculating how much extra power Neso needed.
-Staff were having to correct computer-generated forecasts manually to compensate for shortcomings in the modelling, using a variety of methods.
-Neso was "highly reliant on skilled individuals who need to account for the shortcomings in the calculation process", the consultants concluded.
-They warned of a "substantial risk" of forecasting errors, likely to grow, although Neso had managed the risks successfully to date.
-Greater uncertainty means holding more generating capacity in reserve - a safety cushion we pay for through our bills.
-Neso says it has spent or committed more than half a billion pounds upgrading its computer systems. Ofgem says it has already told Neso it must improve the accuracy of its forecasts.
-Neso says it has already improved its systems, including its information about electricity available from batteries.
-Some of the current software is still written in a language first introduced in the late 1950s. But better software alone won't solve the problems created by the way the electricity market in England, Scotland and Wales works (Northern Ireland has a different system).
-Too much electricity - and not enough
-When the wind blows hard in Scotland, wholesale electricity prices can fall across Britain. The problem is that not enough power lines have been built to take that cheap electricity south, creating bottlenecks in the system.
-However, the market operates as if those bottlenecks didn't exist. The market allows Scottish wind farms to sell their electricity regardless of the bottlenecks and traders can export this apparently abundant cheap power.
-The result is that Neso ends up paying wind farms not to generate electricity while at the same time either paying gas-fired power stations to generate replacement electricity or having to buy back electricity that has previously been exported.
-When Neso has few alternatives, gas generators can demand very high prices.
-"Some of the gas plants are absolutely gouging the markets," says Adam Bell, an energy analyst at Stonehaven.
-In a separate incident last year, Neso confirmed it had paid gas generators up to £5,750 a megawatt hour - more than 70 times that year's average wholesale price, according to data from energy analysts Montel.
-Ofgem described some prices as "extremely high" but found no breach of the licence condition it examined.
-The gas industry's argument is that its plants need to charge more when called upon because they run less frequently than they once did.
-Ofgem has announced a study of the electricity generation market to assess whether it is delivering fair and competitive outcomes for consumers.
-These market distortions mean Britain can appear awash with cheap electricity while engineers struggle to secure enough power where it is needed.
-Neso says wind power has helped reduce wholesale prices and Britain's reliance on imported gas but acknowledges bottlenecks are pushing up the cost of keeping the system in balance.
-So why didn't we build the power lines?
-Prof Bell says Ofgem was reluctant to approve investment in infrastructure that might not be needed.
-In 2010, a policy known as "connect and manage" allowed generators to connect before the necessary power lines were built. The assumption was that construction would catch up and the additional balancing costs would be relatively modest.
-Ofgem points out that this was government policy and says it raised concerns about the potential costs at the time.
-The additional costs turned out to be anything but modest.
-In November 2024, Neso warned bottleneck costs could reach almost £8bn annually by 2030 unless network construction was accelerated.
-"This cannot be allowed to happen," declared the government's clean power action plan the following month.
-Yet Neso's latest modelling suggests costs could still reach £7.7bn in 2030 if network construction is not accelerated and gas and carbon prices remain high.
-The government says this underlines the need to address years of underinvestment. Ofgem says it has introduced faster approval processes and enabled earlier investment in the electricity network.
-A crisis of confidence
-Which brings us back to the control room. Imagine being one of the engineers trying to manage all of this.
-Your job is not just to keep the grid in balance but to ensure it can withstand the sudden failure of a major power station or a cable connecting Britain to another country's grid.
-It is the fear the system might not withstand another failure that makes the job particularly stressful, according to another engineer who has spoken to the BBC.
-The whistleblower says staff sometimes feel unable even to leave their desks to go to the toilet and some of the most experienced engineers are looking to leave - precisely the kind of loss of expertise Cornwall Insight warned about.
-The Eversheds investigation found high stress levels and a disconnect between engineers and management. Neso says it has approved 20 additional control room posts and is giving engineers a greater role in shaping operations.
-But are the engineers' fears about grid security justified?
-On 3 December, the day Slye resigned, energy minister Michael Shanks told Parliament the safety margin he had previously assured MPs was in place on 23 June might not have been adequate. The government says ministers were alerted two days earlier.
-Could the lights really go out?
-The events of 23 June also illustrate how Britain's electricity relationship with its neighbours is changing. Several European grid operators have announced limits on how much electricity Neso can trade with them at short notice amid concerns that its requests were putting their grids under strain. Neso is working with neighbouring grid operators to improve those arrangements.
-But what if Britain and its neighbours all find themselves short of electricity at the same time?
-Neso's winter outlook concluded Britain had sufficient supplies to meet expected demand.
-The whistleblower's concern is whether the system delivering that electricity can always be operated securely.
-However, Professor Bell says that although frequency appears to stray outside normal operating limits more often, breaches of the wider statutory limits remain rare.
-"So that's not really changed very much, which suggests that things are okay."
-There are layers of defence against a nationwide blackout, Bell explains. In August 2019, the first of eight stages of automatic disconnection of customers was enough to arrest the fall in grid frequency.
-Ofgem's technical investigation, due to report by the end of January, will shed light on how close Britain came to losing supplies on 23 June. Wider findings are expected by the end of March.
-All this is happening at a time of wider argument about Britain's energy policy, with the dispute over grid security becoming entwined with it. As energy secretary in the last Conservative government, Claire Coutinho had supported the net zero commitment. She now opposes it.
-Yet despite the disagreements about operating Britain's electricity system today, there is a surprising level of agreement about its future.
-"Renewables are not the problem," the whistleblower tells me. "It is a problem if you don't develop your control systems to work with them."
-Both the whistleblower and the source with detailed knowledge of Neso's operations believe digital technology - including artificial intelligence - could give engineers more sophisticated control.
-More from InDepth
-Why some cyclists run red lights - and what could stop them
-- Published18 December
-Britain's tap water is overwhelmingly safe. So why are some people worried?
-- Published17 December
-The system we are building could ultimately be more resilient than the one it is replacing, the government source argues.
-Prof Bell points out that batteries respond far faster than conventional power stations, while advances in power electronics allow more precise control of wind and solar farms.
-Neso acknowledges bottlenecks are pushing up the cost of keeping the system in balance, but it expects balancing costs to fall significantly as major new power lines come into service and the electricity market is reformed.
-That, however, is little solace for the engineers maintaining that increasingly delicate balance, minute by minute.
-Britain is attempting to transform the way it generates electricity, rebuild the network that carries it, replace the computer systems that control it and redesign the markets through which it is traded - all at the same time.
-And the engineers charged with managing this extraordinary transformation don't have the luxury of being able to switch the system off while the work is done.
-Top image credit: PA/Getty
-BBC InDepth is the home on the website and app for the best analysis, with fresh perspectives that challenge assumptions and deep reporting on the biggest issues of the day. Emma Barnett and John Simpson bring their pick of the most thought-provoking deep reads and analysis, every Saturday. Sign up for the newsletter here
-Get in touch
-Are you personally affected by the issues raised in this story?`,
-    bodyJa: `For much of Tuesday 23 June, the engineers responsible for keeping Britain's lights on were relatively relaxed.
-Temperatures as high as 34C (93.2F) were driving up demand for air conditioning, and while there was little wind to turn Britain's turbines, there appeared to be enough electricity.
-It was even hotter in France, though, where temperatures topped 44C. Air conditioning units were working overtime and high river temperatures were restricting nuclear power output.
-That's when things started to go wrong.
-As French electricity prices soared, traders at the National Energy System Operator (Neso) began selling British power across the undersea cables connecting us to continental Europe.
-Within a couple of hours, the swing from importing to exporting electricity had deprived Britain's grid operators of power they had been counting on - equivalent to almost a sixth of national demand.
-By around 7pm, grid frequency - a measure of the balance between supply and demand - had fallen below normal operating limits. Engineers struggled for much of the next hour to restore that balance.
-They kept the lights on, but what happened that day exposed what some believe are deep vulnerabilities in the electricity grid and contributed to the resignation in early December of NESO chief executive Fintan Slye.
-An internal report seen by the BBC recorded a troubling conclusion: "During the incident, system constraints were breached and system security [the grid's ability to withstand disruptions] was compromised."
-Neso stresses this was a preliminary operational account and that frequency remained within statutory limits.
-However, an engineer with experience of operating the grid says restoring stability was even harder than it had been in August 2019, when a lightning strike triggered power cuts affecting more than a million customers.
-"That was nothing compared to what we went through [in June]," they told me.
-The incident in June this year would lead to whistleblower allegations, bitter exchanges in Parliament and two investigations separate from the internal report.
-The story of how extreme heat in France put Britain's electricity system under such strain raises questions not just about our energy security, but also about why the cost of keeping supply and demand in balance has reached record levels.
-The cost of achieving that balance has more than doubled from around £1.2bn in 2018/19 to £3.1bn last financial year - accounting for 4.3% of a typical price-capped electricity bill, according to Neso.
-And the costs are rising faster than expected. In its annual report, published shortly before Christmas, NESO warned it was likely to need either more funding from the government or to bring forward an increase in charges to electricity companies.
-So is keeping Britain's lights on becoming more precarious? And does it really need to be this expensive?
-Whistleblower claims
-After the 23 June incident, the shadow energy secretary Claire Coutinho says whistleblowers approached her alleging the grid was being operated insecurely. They also alleged Neso's corporate affairs team was influencing operational decisions and records were not being properly preserved.
-The implication was that protecting Neso's reputation might compromise grid security.
-An independent investigation by law firm Eversheds Sutherland did not substantiate allegations of deliberate suppression of records or direct operational interference. But it identified the potential for indirect pressure on engineers concerned about bad publicity.
-Neso says it has accepted the recommendations and is working with engineers to improve how concerns are raised and acted upon.
-One experienced control room engineer, whose work involves assessing and maintaining the security of Britain's electricity system, says engineers had raised concerns with both the energy regulator Ofgem and the government before 23 June, but felt they were getting nowhere. The government says it has no record of receiving such complaints.
-Ofgem says it cannot confirm or deny such approaches, citing whistleblower protections under the Utilities Act.
-The whistleblower believes they have a duty to speak out. Their assessment is that the risk of a nationwide blackout is increasing.
-"If the grid goes down, people will die," they tell me.
-This is not a universally held view. A source with detailed knowledge of Neso's operations says that while risks may have increased slightly, they remain within acceptable limits.
-A Neso spokesperson said: "Britain has one of the most resilient electricity systems in the world, and keeping it secure is our absolute priority." Meanwhile the government disputes the suggestion that the risk of blackouts has increased.
-The messy middle
-The source with the detailed knowledge of Neso's operations describes this as the "messy middle" of the energy transition away from fossil fuels. The way we generate and consume electricity is changing faster than the infrastructure, computer systems and market rules that allow engineers to manage it.
-Because electricity is so difficult to store in large quantities, supply has to match demand almost exactly, all the time.
-When demand exceeds supply, grid frequency falls. If engineers cannot restore the balance, customers may automatically be disconnected. In extreme circumstances, the entire system could collapse.
-For decades, engineers could adjust the output of relatively few large fossil fuel-fired power stations. Now they contend with thousands of wind turbines and solar installations whose output depends on the weather.
-Demand is becoming more unpredictable too. Some electricity suppliers offer cheaper tariffs to householders in return for the supplier controlling exactly when electric cars charge, meaning large numbers of cars can start charging simultaneously without Neso knowing precisely when, explains Professor Keith Bell, a power systems expert at the University of Strathclyde.
-And large-scale batteries can both draw large amounts of power from the grid and supply it.
-The market was designed so engineers would only need to make adjustments at the margins, a government source explains.
-But now engineers are having to intervene much more frequently - instructing generators to increase or reduce output, for example. In June alone, Neso says it took more than 200,000 of these so-called balancing actions.
-In 2003, the government told Parliament that around 2-3% of electricity demand in England and Wales was traded through the balancing mechanism - the market engineers use to make these adjustments. Neso's latest figures show Britain's balancing volumes are now equivalent to around 15% of demand.
-"It can be harder to do it, but it's not unmanageable," the government source says.
-But do the engineers have the tools they need?
-The whistleblower says Neso's forecasting systems haven't kept pace.
-A confidential April report for Neso by Cornwall Insight, first reported by The Times and seen by the BBC, found no standardised method for calculating how much extra power Neso needed.
-Staff were having to correct computer-generated forecasts manually to compensate for shortcomings in the modelling, using a variety of methods.
-Neso was "highly reliant on skilled individuals who need to account for the shortcomings in the calculation process", the consultants concluded.
-They warned of a "substantial risk" of forecasting errors, likely to grow, although Neso had managed the risks successfully to date.
-Greater uncertainty means holding more generating capacity in reserve - a safety cushion we pay for through our bills.
-Neso says it has spent or committed more than half a billion pounds upgrading its computer systems. Ofgem says it has already told Neso it must improve the accuracy of its forecasts.
-Neso says it has already improved its systems, including its information about electricity available from batteries.
-Some of the current software is still written in a language first introduced in the late 1950s. But better software alone won't solve the problems created by the way the electricity market in England, Scotland and Wales works (Northern Ireland has a different system).
-Too much electricity - and not enough
-When the wind blows hard in Scotland, wholesale electricity prices can fall across Britain. The problem is that not enough power lines have been built to take that cheap electricity south, creating bottlenecks in the system.
-However, the market operates as if those bottlenecks didn't exist. The market allows Scottish wind farms to sell their electricity regardless of the bottlenecks and traders can export this apparently abundant cheap power.
-The result is that Neso ends up paying wind farms not to generate electricity while at the same time either paying gas-fired power stations to generate replacement electricity or having to buy back electricity that has previously been exported.
-When Neso has few alternatives, gas generators can demand very high prices.
-"Some of the gas plants are absolutely gouging the markets," says Adam Bell, an energy analyst at Stonehaven.
-In a separate incident last year, Neso confirmed it had paid gas generators up to £5,750 a megawatt hour - more than 70 times that year's average wholesale price, according to data from energy analysts Montel.
-Ofgem described some prices as "extremely high" but found no breach of the licence condition it examined.
-The gas industry's argument is that its plants need to charge more when called upon because they run less frequently than they once did.
-Ofgem has announced a study of the electricity generation market to assess whether it is delivering fair and competitive outcomes for consumers.
-These market distortions mean Britain can appear awash with cheap electricity while engineers struggle to secure enough power where it is needed.
-Neso says wind power has helped reduce wholesale prices and Britain's reliance on imported gas but acknowledges bottlenecks are pushing up the cost of keeping the system in balance.
-So why didn't we build the power lines?
-Prof Bell says Ofgem was reluctant to approve investment in infrastructure that might not be needed.
-In 2010, a policy known as "connect and manage" allowed generators to connect before the necessary power lines were built. The assumption was that construction would catch up and the additional balancing costs would be relatively modest.
-Ofgem points out that this was government policy and says it raised concerns about the potential costs at the time.
-The additional costs turned out to be anything but modest.
-In November 2024, Neso warned bottleneck costs could reach almost £8bn annually by 2030 unless network construction was accelerated.
-"This cannot be allowed to happen," declared the government's clean power action plan the following month.
-Yet Neso's latest modelling suggests costs could still reach £7.7bn in 2030 if network construction is not accelerated and gas and carbon prices remain high.
-The government says this underlines the need to address years of underinvestment. Ofgem says it has introduced faster approval processes and enabled earlier investment in the electricity network.
-A crisis of confidence
-Which brings us back to the control room. Imagine being one of the engineers trying to manage all of this.
-Your job is not just to keep the grid in balance but to ensure it can withstand the sudden failure of a major power station or a cable connecting Britain to another country's grid.
-It is the fear the system might not withstand another failure that makes the job particularly stressful, according to another engineer who has spoken to the BBC.
-The whistleblower says staff sometimes feel unable even to leave their desks to go to the toilet and some of the most experienced engineers are looking to leave - precisely the kind of loss of expertise Cornwall Insight warned about.
-The Eversheds investigation found high stress levels and a disconnect between engineers and management. Neso says it has approved 20 additional control room posts and is giving engineers a greater role in shaping operations.
-But are the engineers' fears about grid security justified?
-On 3 December, the day Slye resigned, energy minister Michael Shanks told Parliament the safety margin he had previously assured MPs was in place on 23 June might not have been adequate. The government says ministers were alerted two days earlier.
-Could the lights really go out?
-The events of 23 June also illustrate how Britain's electricity relationship with its neighbours is changing. Several European grid operators have announced limits on how much electricity Neso can trade with them at short notice amid concerns that its requests were putting their grids under strain. Neso is working with neighbouring grid operators to improve those arrangements.
-But what if Britain and its neighbours all find themselves short of electricity at the same time?
-Neso's winter outlook concluded Britain had sufficient supplies to meet expected demand.
-The whistleblower's concern is whether the system delivering that electricity can always be operated securely.
-However, Professor Bell says that although frequency appears to stray outside normal operating limits more often, breaches of the wider statutory limits remain rare.
-"So that's not really changed very much, which suggests that things are okay."
-There are layers of defence against a nationwide blackout, Bell explains. In August 2019, the first of eight stages of automatic disconnection of customers was enough to arrest the fall in grid frequency.
-Ofgem's technical investigation, due to report by the end of January, will shed light on how close Britain came to losing supplies on 23 June. Wider findings are expected by the end of March.
-All this is happening at a time of wider argument about Britain's energy policy, with the dispute over grid security becoming entwined with it. As energy secretary in the last Conservative government, Claire Coutinho had supported the net zero commitment. She now opposes it.
-Yet despite the disagreements about operating Britain's electricity system today, there is a surprising level of agreement about its future.
-"Renewables are not the problem," the whistleblower tells me. "It is a problem if you don't develop your control systems to work with them."
-Both the whistleblower and the source with detailed knowledge of Neso's operations believe digital technology - including artificial intelligence - could give engineers more sophisticated control.
-More from InDepth
-Why some cyclists run red lights - and what could stop them
-- Published18 December
-Britain's tap water is overwhelmingly safe. So why are some people worried?
-- Published17 December
-The system we are building could ultimately be more resilient than the one it is replacing, the government source argues.
-Prof Bell points out that batteries respond far faster than conventional power stations, while advances in power electronics allow more precise control of wind and solar farms.
-Neso acknowledges bottlenecks are pushing up the cost of keeping the system in balance, but it expects balancing costs to fall significantly as major new power lines come into service and the electricity market is reformed.
-That, however, is little solace for the engineers maintaining that increasingly delicate balance, minute by minute.
-Britain is attempting to transform the way it generates electricity, rebuild the network that carries it, replace the computer systems that control it and redesign the markets through which it is traded - all at the same time.
-And the engineers charged with managing this extraordinary transformation don't have the luxury of being able to switch the system off while the work is done.
-Top image credit: PA/Getty
-BBC InDepth is the home on the website and app for the best analysis, with fresh perspectives that challenge assumptions and deep reporting on the biggest issues of the day. Emma Barnett and John Simpson bring their pick of the most thought-provoking deep reads and analysis, every Saturday. Sign up for the newsletter here
-Get in touch
-Are you personally affected by the issues raised in this story?`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-31T00:07:05+00:00",
-    category: "エネルギー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41e2/live/2e0bedd0-fdf3-11f1-83aa-1be806eb3ef7.jpg",
     readTime: 10,
   },
 ];
