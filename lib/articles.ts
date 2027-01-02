@@ -15,6 +15,384 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: "ai-driven-layoffs-jumped-160-in-2026-but-f418ef82",
+    title: "AI-driven layoffs jumped 160% in 2026 — but there’s a bigger worry for job seekers in 2027",
+    titleJa: "AI-driven layoffs jumped 160% in 2026 — but there’s a bigger worry for job seekers in 2027",
+    summaryJa: "AI is giving companies reason to hire fewer workers, with Anthropic saying half of all entry-level white-collar jobs could be displaced by 2030.",
+    bodyOriginal: `AI is giving companies reason to hire fewer workers, with Anthropic saying half of all entry-level white-collar jobs could be displaced by 2030.`,
+    bodyJa: `AI is giving companies reason to hire fewer workers, with Anthropic saying half of all entry-level white-collar jobs could be displaced by 2030.`,
+    source: "MarketWatch",
+    sourceUrl: "https://www.marketwatch.com/story/ai-driven-layoffs-jumped-160-in-2026-but-theres-a-bigger-worry-for-job-seekers-in-2027-4d6d904e?mod=mw_rss_topstories",
+    publishedAt: "2027-01-02T13:00:00+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.mktw.net/im-31748287",
+    readTime: 2,
+  },
+  {
+    id: "what-we-know-about-us-and-israel-s-lates-4b00f80b",
+    title: "What we know about US and Israel's latest strikes on Iran",
+    titleJa: "What we know about US and Israel's latest strikes on Iran",
+    summaryJa: "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+    bodyOriginal: `What we know about US and Israel's latest strikes on Iran
+- Published
+The US and Israel have launched a series of strikes on Iran, reigniting the war that began last February, with Tehran responding by attacking countries across the Middle East.
+Explosions were heard in capital Tehran and across the country as US President Donald Trump confirmed a "missile, aerial, and drone attack" on Iran, while the Israel Defense Forces (IDF) said targets had included "military commanders, missile launch sites, and aerial defense systems in central and western Iran".
+Iranian leaders have vowed a "crushing" response. Air raid sirens have sounded across Israel, and explosions and missile threats have been reported elsewhere in the Middle East, including Jordan and Dubai.
+These strikes mark the resumption of significant hostilities between the two sides after months of pressure and diplomacy failed to make headway.
+The war began in February, when the US and Israel launched a joint attack on Iran that killed Supreme Leader Ayatollah Ali Khamenei.
+Top Iranian leaders targeted
+Iranian state media first reported explosions - in areas including Tehran, Mashhad and Isfahan - at about 22:15 GMT on Friday.
+US Central Command (Centcom), which oversees military operations in the Middle East, issued a statement, external at 00:46 GMT saying it had "initiated major combat operations against Iran's Islamic Revolutionary Guard Corps".
+Trump confirmed the US was behind the attacks in a post on Truth Social, adding that he had declassified previously secret intelligence, external about Iran's plans.
+The US president said Iran had engaged in "increasingly brazen conduct in recent months" and made a series of allegations including assassination plots against American officials and "plans to disperse aerosolized fentanyl" over large population centres.
+Trump said the strikes were also aimed at preventing Tehran from ever having a nuclear weapon.
+The IDF said that senior Iranian commanders were targeted and later added it was conducting an "extensive strike" on the Natanz nuclear facility which, it said, had already been damaged during the initial US-Israeli attacks last year.
+The International Atomic Energy Agency (IAEA) said it had been informed that Iran's Isfahan and Fordo nuclear sites had also been attacked.
+Israel's military has said that planning for the attacks had been under way for months.
+A senior US military official and intelligence official told the BBC's US partner CBS News that the Iranian Supreme Leader Mojtaba Khamenei was a target in the attacks.
+In an interview with the New York Times, external, Trump said there is a "50-50, maybe 70-30" chance that Khamenei and the head of the Islamic Revolutionary Guard Corps (IRGC) have been killed.
+Iranian state media reported that Saeed Jalili, a senior adviser to Iran's supreme leader and former nuclear negotiator, and his family had been killed in an attack.
+The semi-official Tasnim news agency further said that Ali Bagheri Kani, the Supreme National Security Council deputy secretary, has been killed.
+Attacks targeted two major bridges near the north-western city of Tabriz and the Abadan oil refinery near the Iraqi border, state media reported.
+It put the total death toll from the strikes so far at 97 and said almost 400 people had been injured.
+Official casualty reports since the strikes began in February estimate thousands have been killed in Iran and other parts of the Middle East as the conflict spread, but experts believe this is still an undercount.
+Did the US drop a MOAB?
+Centcom said a GBU-43 Massive Ordnance Air Blast Bomb, widely reported to be one of the most powerful non-nuclear munitions in the US arsenal - also known as the "Mother of All Bombs" (MOAB) - was dropped on Farsi island during the first hour of the attack. The Iranian island is home to a key naval installation.
+The MOAB is 30ft (9m), 21,600lb (9,800kg), GPS-guided munition that detonates before it hits the ground.
+Separately, the IDF said over 200 of its aircraft were involved in attacks against "missile launch command centers and air defense systems in western and central Iran".
+The extent of the damage on across Iran remains unclear with details on the ground difficult to verify.
+Social media video clips, verified by the BBC, showed a large cloud of smoke rising in Mashhad, external and a damaged building and fire at an apartment complex in Tehran.
+BBC News has been told that British bases in the region were not used in US strikes on Iran. The UK government has previously said that British bases could only be used by the US for what they described as "specific defensive operations".
+Iran responds with attacks across wider region
+On Saturday, Iran's top joint military command said its armed forces had started a "crushing and decisive response".
+The country's Islamic Revolutionary Guard Corps (IRGC) said it had used ballistic missiles and "swarms" of drones to attack bases from which the US and Israel launched the strikes.
+The IRGC said it had targeted US military assets at Ali Al Salem airbase in Kuwait, King Khalid airbase in Saudi Arabia, Al-Udeid airbase in Qatar, and Al-Minhad airbase in the United Arab Emirates.
+Authorities in Dubai say an Indian national was killed and two other people were injured when debris from an air defence interception fell on a building.
+The Abu Dhabi media office said a Nepali national has been injured after debris fell on an administrative building in the Sweihan area.
+Saudi Arabia's defence ministry said five ballistic missiles launched from Iran towards the Al-Kharj Governorate had been intercepted.
+Many airlines have halted or delayed flights in the region, as Iran, Israel and Iraq have closed their airspace to civilian flights.
+In Israel, sirens sounded shortly after the initial strikes on Iran and emergency alerts were sent to phones urging people to stay close to protected spaces.
+Pictures showed missiles over Israeli cities and munitions being intercepted by the Iron Dome air defence system.
+Police in Tel Aviv said debris had falled on the city. On Saturday morning, Israeli officials 108 people had been treated with minor injuries sustained while travelling to protected areas.
+Trump calls strikes 'successful' as Israel said it may be a 'prolonged effort'
+Trump described the attacks as "very successful" and announced he would give updates in a Mar-a-Lago news conference at 09:00 EST (14:00 GMT) on Saturday.
+However, Democrats have condemned the attacks, launched two days before their party takes control of Congress.
+Israel's Prime Minister Gadi Eisenkot, who is just three weeks into office, released a statement warning that the operation in Iran may be a "prolonged effort" and that the "coming days will be challenging".
+Related topics
+- Published46 minutes ago
+- Published22 December 2026`,
+    bodyJa: `What we know about US and Israel's latest strikes on Iran
+- Published
+The US and Israel have launched a series of strikes on Iran, reigniting the war that began last February, with Tehran responding by attacking countries across the Middle East.
+Explosions were heard in capital Tehran and across the country as US President Donald Trump confirmed a "missile, aerial, and drone attack" on Iran, while the Israel Defense Forces (IDF) said targets had included "military commanders, missile launch sites, and aerial defense systems in central and western Iran".
+Iranian leaders have vowed a "crushing" response. Air raid sirens have sounded across Israel, and explosions and missile threats have been reported elsewhere in the Middle East, including Jordan and Dubai.
+These strikes mark the resumption of significant hostilities between the two sides after months of pressure and diplomacy failed to make headway.
+The war began in February, when the US and Israel launched a joint attack on Iran that killed Supreme Leader Ayatollah Ali Khamenei.
+Top Iranian leaders targeted
+Iranian state media first reported explosions - in areas including Tehran, Mashhad and Isfahan - at about 22:15 GMT on Friday.
+US Central Command (Centcom), which oversees military operations in the Middle East, issued a statement, external at 00:46 GMT saying it had "initiated major combat operations against Iran's Islamic Revolutionary Guard Corps".
+Trump confirmed the US was behind the attacks in a post on Truth Social, adding that he had declassified previously secret intelligence, external about Iran's plans.
+The US president said Iran had engaged in "increasingly brazen conduct in recent months" and made a series of allegations including assassination plots against American officials and "plans to disperse aerosolized fentanyl" over large population centres.
+Trump said the strikes were also aimed at preventing Tehran from ever having a nuclear weapon.
+The IDF said that senior Iranian commanders were targeted and later added it was conducting an "extensive strike" on the Natanz nuclear facility which, it said, had already been damaged during the initial US-Israeli attacks last year.
+The International Atomic Energy Agency (IAEA) said it had been informed that Iran's Isfahan and Fordo nuclear sites had also been attacked.
+Israel's military has said that planning for the attacks had been under way for months.
+A senior US military official and intelligence official told the BBC's US partner CBS News that the Iranian Supreme Leader Mojtaba Khamenei was a target in the attacks.
+In an interview with the New York Times, external, Trump said there is a "50-50, maybe 70-30" chance that Khamenei and the head of the Islamic Revolutionary Guard Corps (IRGC) have been killed.
+Iranian state media reported that Saeed Jalili, a senior adviser to Iran's supreme leader and former nuclear negotiator, and his family had been killed in an attack.
+The semi-official Tasnim news agency further said that Ali Bagheri Kani, the Supreme National Security Council deputy secretary, has been killed.
+Attacks targeted two major bridges near the north-western city of Tabriz and the Abadan oil refinery near the Iraqi border, state media reported.
+It put the total death toll from the strikes so far at 97 and said almost 400 people had been injured.
+Official casualty reports since the strikes began in February estimate thousands have been killed in Iran and other parts of the Middle East as the conflict spread, but experts believe this is still an undercount.
+Did the US drop a MOAB?
+Centcom said a GBU-43 Massive Ordnance Air Blast Bomb, widely reported to be one of the most powerful non-nuclear munitions in the US arsenal - also known as the "Mother of All Bombs" (MOAB) - was dropped on Farsi island during the first hour of the attack. The Iranian island is home to a key naval installation.
+The MOAB is 30ft (9m), 21,600lb (9,800kg), GPS-guided munition that detonates before it hits the ground.
+Separately, the IDF said over 200 of its aircraft were involved in attacks against "missile launch command centers and air defense systems in western and central Iran".
+The extent of the damage on across Iran remains unclear with details on the ground difficult to verify.
+Social media video clips, verified by the BBC, showed a large cloud of smoke rising in Mashhad, external and a damaged building and fire at an apartment complex in Tehran.
+BBC News has been told that British bases in the region were not used in US strikes on Iran. The UK government has previously said that British bases could only be used by the US for what they described as "specific defensive operations".
+Iran responds with attacks across wider region
+On Saturday, Iran's top joint military command said its armed forces had started a "crushing and decisive response".
+The country's Islamic Revolutionary Guard Corps (IRGC) said it had used ballistic missiles and "swarms" of drones to attack bases from which the US and Israel launched the strikes.
+The IRGC said it had targeted US military assets at Ali Al Salem airbase in Kuwait, King Khalid airbase in Saudi Arabia, Al-Udeid airbase in Qatar, and Al-Minhad airbase in the United Arab Emirates.
+Authorities in Dubai say an Indian national was killed and two other people were injured when debris from an air defence interception fell on a building.
+The Abu Dhabi media office said a Nepali national has been injured after debris fell on an administrative building in the Sweihan area.
+Saudi Arabia's defence ministry said five ballistic missiles launched from Iran towards the Al-Kharj Governorate had been intercepted.
+Many airlines have halted or delayed flights in the region, as Iran, Israel and Iraq have closed their airspace to civilian flights.
+In Israel, sirens sounded shortly after the initial strikes on Iran and emergency alerts were sent to phones urging people to stay close to protected spaces.
+Pictures showed missiles over Israeli cities and munitions being intercepted by the Iron Dome air defence system.
+Police in Tel Aviv said debris had falled on the city. On Saturday morning, Israeli officials 108 people had been treated with minor injuries sustained while travelling to protected areas.
+Trump calls strikes 'successful' as Israel said it may be a 'prolonged effort'
+Trump described the attacks as "very successful" and announced he would give updates in a Mar-a-Lago news conference at 09:00 EST (14:00 GMT) on Saturday.
+However, Democrats have condemned the attacks, launched two days before their party takes control of Congress.
+Israel's Prime Minister Gadi Eisenkot, who is just three weeks into office, released a statement warning that the operation in Iran may be a "prolonged effort" and that the "coming days will be challenging".
+Related topics
+- Published46 minutes ago
+- Published22 December 2026`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2027-01-02T12:31:31+00:00",
+    category: "エネルギー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
+    readTime: 10,
+  },
+  {
+    id: "flights-across-the-middle-east-disrupted-9fb7d3a0",
+    title: "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+    titleJa: "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+    summaryJa: "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman.",
+    bodyOriginal: `Flights across the Middle East were disrupted on Saturday morning after the U.S. and Israel resumed strikes across Iran.
+Iran responded with counterattacks across the region, hitting the United Arab Emirates, Qatar, Bahrain, Saudi Arabia, Oman, Jordan and Israel.
+In the UAE, Emirates airline temporarily suspended check-in for flights departing from Dubai, which have now resumed.
+Dubai Airports also issued a statement on Saturday saying "some flights at DXB and DWC are delayed or cancelled following the temporary partial closure of UAE airspace earlier this morning," referring to the city's two airports.
+Dubai International Airport is the busiest aviation hub in the Middle East and one of the world's busiest airports, though regional disruptions in 2026 trimmed its overall capacity.
+Zayed International Airport in Abu Dhabi advised passengers to "check their flight status directly with their respective airlines before heading to the airport." Sharjah Airport also advised all passengers to stay up to date on the latest flight information, "as a number of flights have been cancelled or delayed."
+Some flights were diverted from landing in Gulf capitals with several UAE-bound flights landing in neighboring Muscat in Oman early Saturday.
+Saudia, Saudi Arabia's national carrier announced the suspension of flights to and from Kuwait, Abu Dhabi, Dubai, Doha and Bahrain until 08:00 GMT on Sunday, January 3.
+Qatar Airways reported delays at Doha's Hamad International Airport and said it is closely monitoring the situation in the region and remains in close coordination with the relevant authorities. Doha's flag carrier announced the cancellation of flights to all destinations in Iraq, Kuwait, Bahrain, Damascus, Amman and Beirut. The airline also canceled nine flights connecting Doha with London Heathrow, Manchester, Paris, São Paulo and Dallas/Fort Worth between Saturday and Monday, according to its website.
+Jordan's flag carrier Royal Jordanian announced changes to its flight schedule, citing "current security developments in the region and the closure of several airspaces," and cancelled all flights on Saturday to Syria and Iraq. The airline said "several other flights have been affected due to changes in flight routes."
+Iraq's Civil Aviation Authority announced the closure of Iraqi airspace for 24 hours, halting all incoming, outgoing and transit flights as a precaution amid renewed conflict in the region while flights in Kuwait have been cancelled or diverted to alternative airports.
+The U.S. Embassy raised its advisory level for the UAE to a "Level 4 - Do Not Travel" status, saying "Americans should not travel to United Arab Emirates due to terrorism and armed conflict."
+International carriers also adjusted flights and issued warnings, Air France announced it had halted flights to and from Dubai, Tel Aviv and Beirut citing the "situation in the Middle East."
+Holiday Travel Disruption
+Dubai International Airport handled 50.4 million passengers in the first nine months of 2026. The facility usually welcomes almost 100 million per year prior to the conflict, which began in February 2026.
+Hotel occupancy in Dubai fell to around 30 percent at the height of the crisis in March, but rebounded to 71 percent in October, according to the Dubai Department of Economy and Tourism.
+The Emirate, which is the UAE's travel and tourism hub, had been banking on a Christmas rebound, with residents heading overseas for the holidays and international visitor numbers expected to recover as the war with Iran settled into a prolonged stalemate.`,
+    bodyJa: `Flights across the Middle East were disrupted on Saturday morning after the U.S. and Israel resumed strikes across Iran.
+Iran responded with counterattacks across the region, hitting the United Arab Emirates, Qatar, Bahrain, Saudi Arabia, Oman, Jordan and Israel.
+In the UAE, Emirates airline temporarily suspended check-in for flights departing from Dubai, which have now resumed.
+Dubai Airports also issued a statement on Saturday saying "some flights at DXB and DWC are delayed or cancelled following the temporary partial closure of UAE airspace earlier this morning," referring to the city's two airports.
+Dubai International Airport is the busiest aviation hub in the Middle East and one of the world's busiest airports, though regional disruptions in 2026 trimmed its overall capacity.
+Zayed International Airport in Abu Dhabi advised passengers to "check their flight status directly with their respective airlines before heading to the airport." Sharjah Airport also advised all passengers to stay up to date on the latest flight information, "as a number of flights have been cancelled or delayed."
+Some flights were diverted from landing in Gulf capitals with several UAE-bound flights landing in neighboring Muscat in Oman early Saturday.
+Saudia, Saudi Arabia's national carrier announced the suspension of flights to and from Kuwait, Abu Dhabi, Dubai, Doha and Bahrain until 08:00 GMT on Sunday, January 3.
+Qatar Airways reported delays at Doha's Hamad International Airport and said it is closely monitoring the situation in the region and remains in close coordination with the relevant authorities. Doha's flag carrier announced the cancellation of flights to all destinations in Iraq, Kuwait, Bahrain, Damascus, Amman and Beirut. The airline also canceled nine flights connecting Doha with London Heathrow, Manchester, Paris, São Paulo and Dallas/Fort Worth between Saturday and Monday, according to its website.
+Jordan's flag carrier Royal Jordanian announced changes to its flight schedule, citing "current security developments in the region and the closure of several airspaces," and cancelled all flights on Saturday to Syria and Iraq. The airline said "several other flights have been affected due to changes in flight routes."
+Iraq's Civil Aviation Authority announced the closure of Iraqi airspace for 24 hours, halting all incoming, outgoing and transit flights as a precaution amid renewed conflict in the region while flights in Kuwait have been cancelled or diverted to alternative airports.
+The U.S. Embassy raised its advisory level for the UAE to a "Level 4 - Do Not Travel" status, saying "Americans should not travel to United Arab Emirates due to terrorism and armed conflict."
+International carriers also adjusted flights and issued warnings, Air France announced it had halted flights to and from Dubai, Tel Aviv and Beirut citing the "situation in the Middle East."
+Holiday Travel Disruption
+Dubai International Airport handled 50.4 million passengers in the first nine months of 2026. The facility usually welcomes almost 100 million per year prior to the conflict, which began in February 2026.
+Hotel occupancy in Dubai fell to around 30 percent at the height of the crisis in March, but rebounded to 71 percent in October, according to the Dubai Department of Economy and Tourism.
+The Emirate, which is the UAE's travel and tourism hub, had been banking on a Christmas rebound, with residents heading overseas for the holidays and international visitor numbers expected to recover as the war with Iran settled into a prolonged stalemate.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+    publishedAt: "2027-01-02T10:42:00+00:00",
+    category: "マクロ経済",
+    imageUrl: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80",
+    readTime: 9,
+  },
+  {
+    id: "oil-prices-could-top-100-again-analysts-28669315",
+    title: "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
+    titleJa: "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
+    summaryJa: "Oil prices jumped on Thursday, after The New York Times reported President Donald Trump was considering a fresh wave of major strikes on Iran.",
+    bodyOriginal: `Oil prices could top $100 again, analysts told CNBC after the U.S. and Israel launched strikes against Iran, triggering retaliation across the Middle East by Tehran.
+"Crude oil will trade $5 per barrel higher on this news, and if energy infrastructure is damaged, Brent crude oil will be at $100 per barrel very quickly," Andy Lipow, president of Lipow Oil Associates told CNBC.
+Oil prices jumped on Thursday, after The New York Times reported President Donald Trump was considering a fresh wave of major strikes on Iran.
+Front-month Brent crude oil futures, the global benchmark, added 7% to close at $90.33 a barrel. U.S. West Texas Intermediate futures gained 5.9% to settle at $80.87 a barrel.
+Benchmarks posted their biggest annual gain in five years but have pulled back drastically from their 2026 highs, which saw both Brent and WTI futures trade well above $100 per barrel during the height of the conflict with Iran, which began on Feb. 28, 2026. WTI added nearly 41% this year for its largest annual gain since 2021. Brent gained 48% in 2026.
+"Oil could return towards $130, and LNG towards $50/mmbtu in coming weeks," Saul Kavonic, Head of Energy Research at MST Marquee told CNBC on Saturday, adding "this is the development that oil and gas markets have been deeply concerned about since the ceasefire was put in place."
+"Unless this campaign is sufficient to cower Iran's behavior, which is doubtful, it risks developing into a protracted, escalatory situation that envelops the regions energy infrastructure and export routes," Kavonic added.
+It remains unclear if energy infrastructure has been hit across the Gulf, but the UAE, Saudi Arabia, Kuwait, Bahrain and Qatar all were targeted in Iran's counterattacks across the region.
+Potential energy shipment disruptions
+QatarEnergy said all its port operations have been suspended.
+"In light of the direct threat to regional ports, all vessels - including oil and gas carriers - have been instructed to immediately clear QatarEnergy's Ras Laffan and Mesaieed Industrial City ports," the company said in a post on X.
+Iran's Islamic Revolutionary Guard Corps said that starting at 5pm local time on Saturday, they will ban oil tankers from docking in the Gulf, and that they consider a "legitimate target" any facility in the Persian Gulf and Sea of Oman that allows such vessels to dock.
+"Any oil pier that defies this order will be considered a legitimate target. Furthermore, if attacks on civilian infrastructure and individuals continue, our next response will be directed at infrastructure," the IRGC was quoted by Iran's Mehr News Agency.`,
+    bodyJa: `Oil prices could top $100 again, analysts told CNBC after the U.S. and Israel launched strikes against Iran, triggering retaliation across the Middle East by Tehran.
+"Crude oil will trade $5 per barrel higher on this news, and if energy infrastructure is damaged, Brent crude oil will be at $100 per barrel very quickly," Andy Lipow, president of Lipow Oil Associates told CNBC.
+Oil prices jumped on Thursday, after The New York Times reported President Donald Trump was considering a fresh wave of major strikes on Iran.
+Front-month Brent crude oil futures, the global benchmark, added 7% to close at $90.33 a barrel. U.S. West Texas Intermediate futures gained 5.9% to settle at $80.87 a barrel.
+Benchmarks posted their biggest annual gain in five years but have pulled back drastically from their 2026 highs, which saw both Brent and WTI futures trade well above $100 per barrel during the height of the conflict with Iran, which began on Feb. 28, 2026. WTI added nearly 41% this year for its largest annual gain since 2021. Brent gained 48% in 2026.
+"Oil could return towards $130, and LNG towards $50/mmbtu in coming weeks," Saul Kavonic, Head of Energy Research at MST Marquee told CNBC on Saturday, adding "this is the development that oil and gas markets have been deeply concerned about since the ceasefire was put in place."
+"Unless this campaign is sufficient to cower Iran's behavior, which is doubtful, it risks developing into a protracted, escalatory situation that envelops the regions energy infrastructure and export routes," Kavonic added.
+It remains unclear if energy infrastructure has been hit across the Gulf, but the UAE, Saudi Arabia, Kuwait, Bahrain and Qatar all were targeted in Iran's counterattacks across the region.
+Potential energy shipment disruptions
+QatarEnergy said all its port operations have been suspended.
+"In light of the direct threat to regional ports, all vessels - including oil and gas carriers - have been instructed to immediately clear QatarEnergy's Ras Laffan and Mesaieed Industrial City ports," the company said in a post on X.
+Iran's Islamic Revolutionary Guard Corps said that starting at 5pm local time on Saturday, they will ban oil tankers from docking in the Gulf, and that they consider a "legitimate target" any facility in the Persian Gulf and Sea of Oman that allows such vessels to dock.
+"Any oil pier that defies this order will be considered a legitimate target. Furthermore, if attacks on civilian infrastructure and individuals continue, our next response will be directed at infrastructure," the IRGC was quoted by Iran's Mehr News Agency.`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html",
+    publishedAt: "2027-01-02T10:28:23+00:00",
+    category: "エネルギー",
+    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
+    readTime: 7,
+  },
+  {
+    id: "watch-moment-strikes-hit-iran-sending-cl-94cbe5ba",
+    title: "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+    titleJa: "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+    summaryJa: "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+    bodyOriginal: `Watch: Moment strikes hit Iran, sending clouds of smoke into sky
+The US and Israel launched missile and drone strikes on Friday night against Iran, resuming hostilities in the nearly year-long war.
+The US said it targeted launch sites and dropped what is known as the Mother of All Bombs, reported to be its most powerful non-nuclear munition in the first hour of the attack.
+It's hard to verify details on the ground so the extent of the damage is still unclear.
+Iran has since launched retaliatory strikes on countries across the region.`,
+    bodyJa: `Watch: Moment strikes hit Iran, sending clouds of smoke into sky
+The US and Israel launched missile and drone strikes on Friday night against Iran, resuming hostilities in the nearly year-long war.
+The US said it targeted launch sites and dropped what is known as the Mother of All Bombs, reported to be its most powerful non-nuclear munition in the first hour of the attack.
+It's hard to verify details on the ground so the extent of the damage is still unclear.
+Iran has since launched retaliatory strikes on countries across the region.`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2027-01-02T06:53:12+00:00",
+    category: "貿易",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/360a/live/de52d7c0-0678-11f2-ae2e-3b4238893bcf.jpg",
+    readTime: 2,
+  },
+  {
+    id: "domain-experts-how-industry-experience-c-8f7a953e",
+    title: "Domain experts: How industry experience can help you land your dream AI job",
+    titleJa: "Domain experts: How industry experience can help you land your dream AI job",
+    summaryJa: "For some startups, the most important artificial intelligence hire right now isn't a software engineer — it's a domain expert.London-based AI event planning platform Darcy, for example, is looking for event producers, according to co-founder and CEO Hannah Porter-Jones. She doesn't have a technical degree, either.",
+    bodyOriginal: `For some startups, the most important artificial intelligence hire right now isn't a software engineer — it's a domain expert.
+London-based AI event planning platform Darcy, for example, is looking for event producers, according to co-founder and CEO Hannah Porter-Jones. She doesn't have a technical degree, either.
+"Our software can only plan a brilliant event if someone who has spent years doing it teaches it what good looks like," Porter-Jones told CNBC.
+Companies are discovering that engineers who build AI aren't enough. They also need people who know their industries well enough to spot problems AI could solve and help colleagues use it.
+A good event planner knows what to do when a venue lets you down at the last minute, how to calm a nervous client and "what to do when it rains," according to Porter-Jones; engineers can't be expected to know these things.
+It takes someone who has run hundreds of real events to spot that the timings won't work or the venue is wrong for that client.Hannah Porter-JonesDarcy
+"AI can produce a plan that looks perfect on paper, and it takes someone who has run hundreds of real events to spot that the timings won't work or the venue is wrong for that client," she said. "You can teach a good producer to use our tools in weeks, but you can't teach years of judgment that quickly."
+Skills AI employers value
+At London-headquartered international money transfer company Wise, AI is prompting a rethink of the qualities employers should look for in workers, according to Isabel Naidoo, the company's chief people officer.
+"AI is shifting the value towards judgment, towards empathy, towards problem solving," she told CNBC. "Some of the things that we've already always been hiring for, like problem solving, have just become more acute."
+In customer service, for example, AI can handle routine queries, while humans take on more complex, high-value interactions, she said.
+"We want to hire for what technology can't replicate," Naidoo said. "We want context, human connection, those kinds of things that are as important as ever regardless of the tech that's underneath it."
+AI jobs beyond engineering
+Across the job market, titles such as AI deployment strategist, implementation specialist and transformation consultant are appearing, with companies asking for experience in consulting, product management and customer-facing positions, rather than writing code.
+A.Team, a platform for coders and AI experts headquartered in New York, has advertised for a London-based deployment strategist, explicitly stating that candidates don't need to be engineers. French consulting giant Capgemini is also looking for an AI-enabled business change and adoption lead, requiring strategic experience and knowledge of technology, rather than a software engineering background.
+Even the companies developing some of the world's most advanced AI systems are listing roles designed to help customers put the technology to use, such as a customer education adoption lead at OpenAI and a customer success manager at Anthropic.
+That could also open doors for workers in heavily regulated fields. Chris Stirling, managing director of U.K. life sciences recruiter Stirling Q&R, says people from professions such as compliance, audit and regulation could be well suited to AI-related work by applying the expertise they already have.
+These workers already know how to figure out what's going right or wrong and decide who is accountable, he told CNBC.
+"It's easier to teach that person how to use an AI tool than to teach a technical hire how the business really runs," Stirling said.
+Building an AI portfolio
+Some people are applying this expertise within established companies; others are using it to build AI-powered products of their own.
+Lauren Zanedis, London-based general manager at DoorDash, drew on her operations experience to build AI billing product Pyx using Anthropic's Claude, despite not having any software engineering credentials.
+The people getting the interesting AI jobs aren't the ones who can train a model.Lauren ZanedisDoorDash
+"The people getting the interesting AI jobs aren't the ones who can train a model," Zanedis told CNBC. "They're the ones who can look at a messy operational process and see exactly where AI removes work. That's business judgment honed over years of being on the floor."
+Her advice for getting started is to "take one process you know cold, and rebuild it end to end with AI."
+"That portfolio beats any certificate," she said.
+Jenni Munroe, founder of JEN_AI, a London-based creative lab exploring how people can use AI across technology, media and culture, has worked in AI for much of her career without being a software engineer. She told CNBC that some of the most valuable people in the field are those with different experiences who can spot what AI could be useful for.
+For example, people with backgrounds in teaching, storytelling, design and consulting will have the skills to explain a complicated technology simply, imagine unexpected applications for it and persuade people to change the way they work — three very different skills, she said.
+"None requires you to be a software engineer," she said. "If you're a teacher, a lawyer or a theater producer, you've probably spent years developing exactly the sort of domain expertise that someone with a PhD in machine learning might lack."
+Munroe suggests anyone thinking about a career in AI should "take something that drives you nuts about your industry and see if you can build something with AI that fixes it."
+"Congratulations," she said. "You've just started your portfolio."`,
+    bodyJa: `For some startups, the most important artificial intelligence hire right now isn't a software engineer — it's a domain expert.
+London-based AI event planning platform Darcy, for example, is looking for event producers, according to co-founder and CEO Hannah Porter-Jones. She doesn't have a technical degree, either.
+"Our software can only plan a brilliant event if someone who has spent years doing it teaches it what good looks like," Porter-Jones told CNBC.
+Companies are discovering that engineers who build AI aren't enough. They also need people who know their industries well enough to spot problems AI could solve and help colleagues use it.
+A good event planner knows what to do when a venue lets you down at the last minute, how to calm a nervous client and "what to do when it rains," according to Porter-Jones; engineers can't be expected to know these things.
+It takes someone who has run hundreds of real events to spot that the timings won't work or the venue is wrong for that client.Hannah Porter-JonesDarcy
+"AI can produce a plan that looks perfect on paper, and it takes someone who has run hundreds of real events to spot that the timings won't work or the venue is wrong for that client," she said. "You can teach a good producer to use our tools in weeks, but you can't teach years of judgment that quickly."
+Skills AI employers value
+At London-headquartered international money transfer company Wise, AI is prompting a rethink of the qualities employers should look for in workers, according to Isabel Naidoo, the company's chief people officer.
+"AI is shifting the value towards judgment, towards empathy, towards problem solving," she told CNBC. "Some of the things that we've already always been hiring for, like problem solving, have just become more acute."
+In customer service, for example, AI can handle routine queries, while humans take on more complex, high-value interactions, she said.
+"We want to hire for what technology can't replicate," Naidoo said. "We want context, human connection, those kinds of things that are as important as ever regardless of the tech that's underneath it."
+AI jobs beyond engineering
+Across the job market, titles such as AI deployment strategist, implementation specialist and transformation consultant are appearing, with companies asking for experience in consulting, product management and customer-facing positions, rather than writing code.
+A.Team, a platform for coders and AI experts headquartered in New York, has advertised for a London-based deployment strategist, explicitly stating that candidates don't need to be engineers. French consulting giant Capgemini is also looking for an AI-enabled business change and adoption lead, requiring strategic experience and knowledge of technology, rather than a software engineering background.
+Even the companies developing some of the world's most advanced AI systems are listing roles designed to help customers put the technology to use, such as a customer education adoption lead at OpenAI and a customer success manager at Anthropic.
+That could also open doors for workers in heavily regulated fields. Chris Stirling, managing director of U.K. life sciences recruiter Stirling Q&R, says people from professions such as compliance, audit and regulation could be well suited to AI-related work by applying the expertise they already have.
+These workers already know how to figure out what's going right or wrong and decide who is accountable, he told CNBC.
+"It's easier to teach that person how to use an AI tool than to teach a technical hire how the business really runs," Stirling said.
+Building an AI portfolio
+Some people are applying this expertise within established companies; others are using it to build AI-powered products of their own.
+Lauren Zanedis, London-based general manager at DoorDash, drew on her operations experience to build AI billing product Pyx using Anthropic's Claude, despite not having any software engineering credentials.
+The people getting the interesting AI jobs aren't the ones who can train a model.Lauren ZanedisDoorDash
+"The people getting the interesting AI jobs aren't the ones who can train a model," Zanedis told CNBC. "They're the ones who can look at a messy operational process and see exactly where AI removes work. That's business judgment honed over years of being on the floor."
+Her advice for getting started is to "take one process you know cold, and rebuild it end to end with AI."
+"That portfolio beats any certificate," she said.
+Jenni Munroe, founder of JEN_AI, a London-based creative lab exploring how people can use AI across technology, media and culture, has worked in AI for much of her career without being a software engineer. She told CNBC that some of the most valuable people in the field are those with different experiences who can spot what AI could be useful for.
+For example, people with backgrounds in teaching, storytelling, design and consulting will have the skills to explain a complicated technology simply, imagine unexpected applications for it and persuade people to change the way they work — three very different skills, she said.
+"None requires you to be a software engineer," she said. "If you're a teacher, a lawyer or a theater producer, you've probably spent years developing exactly the sort of domain expertise that someone with a PhD in machine learning might lack."
+Munroe suggests anyone thinking about a career in AI should "take something that drives you nuts about your industry and see if you can build something with AI that fixes it."
+"Congratulations," she said. "You've just started your portfolio."`,
+    source: "CNBC",
+    sourceUrl: "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
+    publishedAt: "2027-01-02T05:01:01+00:00",
+    category: "テクノロジー",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    readTime: 10,
+  },
+  {
+    id: "analysis-trump-reignites-iran-war-and-re-ce8930b5",
+    title: "Analysis: Trump reignites Iran war and readies for fight with Congress",
+    titleJa: "Analysis: Trump reignites Iran war and readies for fight with Congress",
+    summaryJa: "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+    bodyOriginal: `Analysis: Trump reignites Iran war and readies for fight with Congress
+- Published
+In the aftermath of November's bruising midterm elections, it appeared that President Donald Trump had backed away from the prospect of launching a renewed military campaign against Iran.
+American voters had given his Republican Party a sweeping rebuke, and polls indicated that the economic costs of the Iran War - namely rising fuel prices - were a major reason why.
+When asked just days after those elections whether he planned to escalate that conflict, he told CBS: "Well, I'm not looking to. I don't think there's any reason to."
+As always with a Trump presidency, much can change in a short amount of time.
+At some point recently, he appears to have reversed course - culminating in a series of meetings with top military advisers and these major New Year's Day missile and drone strikes.
+In announcing the latest attacks on his Truth Social website, Trump offered a familiar list of justifications. This time, however, he added that he was declassifying new evidence of Iranian malfeasance – including what he said were ongoing efforts to develop nuclear and chemical weapons and plots against US political leaders and civilian populations.
+Trump also warned Iran that if they responded to the attacks by targeting regional energy facilities, he would order the "obliteration" of its economy and infrastructure. Already, however, there are reports of Iran firing missiles at US allies in the region, including the United Arab Emirates and Saudi Arabia.
+Burnham urged alternative to Iran strikes in Trump call, No 10 says
+- Published46 minutes ago
+Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes
+- Published31 December 2026
+Watch: BBC reports from inside Havana shipyard targeted by US strikes
+- Published20 hours ago
+It remains to be seen how substantive Trump's declassified evidence may be, and he is likely to make the case for this major military action at a news conference at Mar-a-Lago on Saturday morning where he will be flanked by his top officials.
+It is also unclear just how far the American president is willing to go to use the US military to break a conflict that had been mired in an uneasy deadlock for months. It appears, however, that his appetite for diplomacy had waned.
+"I've negotiated with them," he told the New York Times on Friday night. "I've given them every chance. I'm not really looking for negotiations. We're not looking for a deal."
+Trump's decision to renew major hostilities, however, comes just two days before Democrats take control of Congress after they won majorities in both the House and Senate in November. That timing may not be a coincidence.
+Just days ago, Trump also ordered a bombing strike on military warehouses in Havana, Cuba. These dramatic moves abroad might be harder for the president to make in the days and months ahead.
+Democrats are already promising to use Congress's power to aggressively investigate Trump's military actions, and they say they will vote to cut off funding for offensive US military operations against both nations.
+"Trump has spent ten months digging America deeper into this disastrous war," incoming Senate Majority Leader Chuck Schumer said in a statement. "The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in."
+"House Democrats will advance binding legislation to end the reckless and costly war of choice in Iran," Hakeem Jeffries, the incoming House Speaker, said after the strikes were launched on Friday.
+Trump is sure to veto any such measures, setting up a high-stakes showdown just days into the new year.
+That could be just the start of his battle with Congress, potentially shaping the final chapter of his presidency. California Congressman Ro Khanna for example, said he intends to bring impeachment proceedings against Trump for what he says is the illegal use of US military force.
+Trump may welcome such a political fight, which could help rally conservatives back to his side as past impeachment efforts did. One of his top aides is already lobbing rhetorical barbs at the opposition party.
+"The president just declassified intelligence showing Iran has launched a vast effort to assassinate US public officials," White House Chief of Staff Stephen Miller wrote on X. "The first official response from the Democrat Party is to force a US surrender to the Islamists planning these attacks."
+It is an early sign that the White House is ready and willing to take an aggressive approach with Congress as Democrats try to rein in its actions in Iran.
+Ten months ago, Trump believed he could reshape the Middle East and topple Iran's government with American bombs and missiles directed at the nation's leaders and military facilities.
+Now he is counting on more bombs and missiles - directed at new leaders and facilities - to do what the first round of warfare was unable to accomplish.
+Trump has two years until his presidency comes to an end. He will never again stand before voters, so any further electoral risks will be borne by his fellow Republicans. It is his legacy – and history's judgement on his decision to go to war with Iran – that is clearly on his mind with Friday's actions.
+Democrats, who have roundly condemned the Iran War and Trump's latest moves, already have made up theirs.`,
+    bodyJa: `Analysis: Trump reignites Iran war and readies for fight with Congress
+- Published
+In the aftermath of November's bruising midterm elections, it appeared that President Donald Trump had backed away from the prospect of launching a renewed military campaign against Iran.
+American voters had given his Republican Party a sweeping rebuke, and polls indicated that the economic costs of the Iran War - namely rising fuel prices - were a major reason why.
+When asked just days after those elections whether he planned to escalate that conflict, he told CBS: "Well, I'm not looking to. I don't think there's any reason to."
+As always with a Trump presidency, much can change in a short amount of time.
+At some point recently, he appears to have reversed course - culminating in a series of meetings with top military advisers and these major New Year's Day missile and drone strikes.
+In announcing the latest attacks on his Truth Social website, Trump offered a familiar list of justifications. This time, however, he added that he was declassifying new evidence of Iranian malfeasance – including what he said were ongoing efforts to develop nuclear and chemical weapons and plots against US political leaders and civilian populations.
+Trump also warned Iran that if they responded to the attacks by targeting regional energy facilities, he would order the "obliteration" of its economy and infrastructure. Already, however, there are reports of Iran firing missiles at US allies in the region, including the United Arab Emirates and Saudi Arabia.
+Burnham urged alternative to Iran strikes in Trump call, No 10 says
+- Published46 minutes ago
+Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes
+- Published31 December 2026
+Watch: BBC reports from inside Havana shipyard targeted by US strikes
+- Published20 hours ago
+It remains to be seen how substantive Trump's declassified evidence may be, and he is likely to make the case for this major military action at a news conference at Mar-a-Lago on Saturday morning where he will be flanked by his top officials.
+It is also unclear just how far the American president is willing to go to use the US military to break a conflict that had been mired in an uneasy deadlock for months. It appears, however, that his appetite for diplomacy had waned.
+"I've negotiated with them," he told the New York Times on Friday night. "I've given them every chance. I'm not really looking for negotiations. We're not looking for a deal."
+Trump's decision to renew major hostilities, however, comes just two days before Democrats take control of Congress after they won majorities in both the House and Senate in November. That timing may not be a coincidence.
+Just days ago, Trump also ordered a bombing strike on military warehouses in Havana, Cuba. These dramatic moves abroad might be harder for the president to make in the days and months ahead.
+Democrats are already promising to use Congress's power to aggressively investigate Trump's military actions, and they say they will vote to cut off funding for offensive US military operations against both nations.
+"Trump has spent ten months digging America deeper into this disastrous war," incoming Senate Majority Leader Chuck Schumer said in a statement. "The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in."
+"House Democrats will advance binding legislation to end the reckless and costly war of choice in Iran," Hakeem Jeffries, the incoming House Speaker, said after the strikes were launched on Friday.
+Trump is sure to veto any such measures, setting up a high-stakes showdown just days into the new year.
+That could be just the start of his battle with Congress, potentially shaping the final chapter of his presidency. California Congressman Ro Khanna for example, said he intends to bring impeachment proceedings against Trump for what he says is the illegal use of US military force.
+Trump may welcome such a political fight, which could help rally conservatives back to his side as past impeachment efforts did. One of his top aides is already lobbing rhetorical barbs at the opposition party.
+"The president just declassified intelligence showing Iran has launched a vast effort to assassinate US public officials," White House Chief of Staff Stephen Miller wrote on X. "The first official response from the Democrat Party is to force a US surrender to the Islamists planning these attacks."
+It is an early sign that the White House is ready and willing to take an aggressive approach with Congress as Democrats try to rein in its actions in Iran.
+Ten months ago, Trump believed he could reshape the Middle East and topple Iran's government with American bombs and missiles directed at the nation's leaders and military facilities.
+Now he is counting on more bombs and missiles - directed at new leaders and facilities - to do what the first round of warfare was unable to accomplish.
+Trump has two years until his presidency comes to an end. He will never again stand before voters, so any further electoral risks will be borne by his fellow Republicans. It is his legacy – and history's judgement on his decision to go to war with Iran – that is clearly on his mind with Friday's actions.
+Democrats, who have roundly condemned the Iran War and Trump's latest moves, already have made up theirs.`,
+    source: "BBC",
+    sourceUrl: "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+    publishedAt: "2027-01-02T03:28:53+00:00",
+    category: "エネルギー",
+    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg",
+    readTime: 10,
+  },
+  {
     id: "oil-jumps-in-offshore-trading-bitcoin-sl-794f9f70",
     title: "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
     titleJa: "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
@@ -1419,432 +1797,6 @@ Related topics
     category: "金融政策",
     imageUrl: "https://images.mktw.net/im-98036692",
     readTime: 2,
-  },
-  {
-    id: "nike-just-buy-it-for-less-says-mike-khou-6d23ae7e",
-    title: "Nike: Just buy it — for less, says Mike Khouw",
-    titleJa: "Nike: Just buy it — for less, says Mike Khouw",
-    summaryJa: "Many years ago, \"Options Action\" featured a guest star, my son Sam, whose closing trade idea was to \"Buy Nike shoes, not Nike stock.\" Out of the mouths of babes.Since Q4 of 2021, Nike has been the second worst performing large-cap stock, trailing only Rivian. Closing out 2026 near $33.42—down roughly 47% on the year and more than 80% off its all-time high — Nike has become one of the market's most polarizing turnaround stories. Fiscal Q2 2027 revenue fell 11% year over year to $11 billion, earni",
-    bodyOriginal: `Many years ago, "Options Action" featured a guest star, my son Sam, whose closing trade idea was to "Buy Nike shoes, not Nike stock." Out of the mouths of babes.
-Since Q4 of 2021, Nike has been the second worst performing large-cap stock, trailing only Rivian. Closing out 2026 near $33.42—down roughly 47% on the year and more than 80% off its all-time high — Nike has become one of the market's most polarizing turnaround stories. Fiscal Q2 2027 revenue fell 11% year over year to $11 billion, earnings per share dropped 30% to $0.37, and sales declined across every major geography, including a 10th consecutive quarterly drop in Greater China. Management hasn’t painted a rosy picture, guiding to high-single-digit revenue declines through fiscal 2027 and signaling that top-line growth may not return until fiscal 2029.
-Beneath the top-line contraction, a viable core business remains. Despite a ~$9 billion decline in annual revenues in the past three years, Nike remains profitable and cash-flow positive, generating $2.18 billion in fiscal 2026 free cash flow, and sell-side consensus projects a rebound toward $2.7 billion in fiscal 2027, putting the stock near ~5% anticipated free cash flow yield on its ~$50 billion market cap. Gross margins ticked up 20 basis points to 40.8% last quarter (generally, as companies shrink, so do margins, as overhead often doesn’t compress as quickly as sales do), inventories are down 3%, and the company holds $7.1 billion in cash and short-term investments.
-Most importantly, Nike is actively reversing the strategic blunder that caused its slide: former CEO John Donahoe’s aggressive pivot to Direct-to-Consumer (DTC) that alienated wholesale partners and ceded shelf space to rivals. Now led by 32-year Nike veteran Elliott Hill, the company is rebuilding its wholesale relationships (re-engaging Foot Locker, Macy’s, and Amazon) and refocusing on grassroots performance sport.
-When a turnaround is likely to be muted and prolonged rather than a V-shaped snapback, buying common stock outright carries a steep opportunity cost. Sitting in a range-bound stock for 12 to 18 months while waiting for revenue stabilization exposes you to full downside risk if another quarter disappoints, with little near-term catalyst to force a multiple re-rating.
-Selling cash-covered (cash-secured) puts aligns directly with a grinding, multi-year bottoming process:
-- You get paid to set your entry price: Selling out-of-the-money (OTM) puts allows you to collect upfront premium while agreeing to buy NKE only at a further discount to today’s depressed ~$33.42 level.
-- You earn two streams of yield: In a ~4%+ short-term interest rate environment, the cash set aside to secure the put sits in Treasury bills or a money-market fund. Stacking T-bill interest on top of rolling option premiums can generate an annualized double-digit return even if NKE does nothing for a year.
-- Time decay works for you: Because Nike’s turnaround timeline stretches into FY 2028–2029, implied volatility remains elevated around quarterly earnings and macro headlines. Put sellers monetize that fear rather than paying for it.
-Illustrative trade sstructure: The rolling cash-covered Put
-- Setup: With NKE near $33.42, sell the March 19, 2027 $30.00 Put (roughly 10% out-of-the-money, just below the 52-week low of $31.33).
-- Outcome A (NKE stays above $30.00): The put expires worthless. You keep 100% of the option premium plus the T-bill yield on your cash collateral, and roll into the next 60-to-90-day cycle.
-- Outcome B (NKE drops below $30.00): You are assigned shares at an effective cost basis below $30.00 (strike minus premium)—entering a profitable global brand at a ~6%+ FCF yield—and can immediately transition to selling covered calls (the "Wheel" strategy).
-Disclosures: Tidal owns/holds all the securities mentioned in the article.
-All opinions expressed by CNBC Pro contributors are solely their opinions and do not reflect the opinions of CNBC, or its parent company or affiliates, and may have been previously disseminated by them on television, radio, internet or another medium. This content is provided as part of our editorial output for informational purposes only and does not constitute financial, investment, tax or legal advice or a recommendation to buy any security or other financial asset. The content is general in nature and does not reflect any individual's unique personal circumstances. The above content might not be suitable for your particular circumstances. Before making any financial decisions, you should strongly consider seeking advice from your own financial or investment advisor.
-THIS CONTENT IS PROVIDED FOR INFORMATIONAL PURPOSES ONLY AND DOES NOT CONSTITUTE FINANCIAL, INVESTMENT, TAX OR LEGAL ADVICE OR A RECOMMENDATION TO BUY ANY SECURITY OR OTHER FINANCIAL ASSET. THE CONTENT IS GENERAL IN NATURE AND DOES NOT REFLECT ANY INDIVIDUAL'S UNIQUE PERSONAL CIRCUMSTANCES. THE ABOVE CONTENT MIGHT NOT BE SUITABLE FOR YOUR PARTICULAR CIRCUMSTANCES. BEFORE MAKING ANY FINANCIAL DECISIONS, YOU SHOULD STRONGLY CONSIDER SEEKING ADVICE FROM YOUR OWN FINANCIAL OR INVESTMENT ADVISOR.
-Click here for the full disclaimer.`,
-    bodyJa: `Many years ago, "Options Action" featured a guest star, my son Sam, whose closing trade idea was to "Buy Nike shoes, not Nike stock." Out of the mouths of babes.
-Since Q4 of 2021, Nike has been the second worst performing large-cap stock, trailing only Rivian. Closing out 2026 near $33.42—down roughly 47% on the year and more than 80% off its all-time high — Nike has become one of the market's most polarizing turnaround stories. Fiscal Q2 2027 revenue fell 11% year over year to $11 billion, earnings per share dropped 30% to $0.37, and sales declined across every major geography, including a 10th consecutive quarterly drop in Greater China. Management hasn’t painted a rosy picture, guiding to high-single-digit revenue declines through fiscal 2027 and signaling that top-line growth may not return until fiscal 2029.
-Beneath the top-line contraction, a viable core business remains. Despite a ~$9 billion decline in annual revenues in the past three years, Nike remains profitable and cash-flow positive, generating $2.18 billion in fiscal 2026 free cash flow, and sell-side consensus projects a rebound toward $2.7 billion in fiscal 2027, putting the stock near ~5% anticipated free cash flow yield on its ~$50 billion market cap. Gross margins ticked up 20 basis points to 40.8% last quarter (generally, as companies shrink, so do margins, as overhead often doesn’t compress as quickly as sales do), inventories are down 3%, and the company holds $7.1 billion in cash and short-term investments.
-Most importantly, Nike is actively reversing the strategic blunder that caused its slide: former CEO John Donahoe’s aggressive pivot to Direct-to-Consumer (DTC) that alienated wholesale partners and ceded shelf space to rivals. Now led by 32-year Nike veteran Elliott Hill, the company is rebuilding its wholesale relationships (re-engaging Foot Locker, Macy’s, and Amazon) and refocusing on grassroots performance sport.
-When a turnaround is likely to be muted and prolonged rather than a V-shaped snapback, buying common stock outright carries a steep opportunity cost. Sitting in a range-bound stock for 12 to 18 months while waiting for revenue stabilization exposes you to full downside risk if another quarter disappoints, with little near-term catalyst to force a multiple re-rating.
-Selling cash-covered (cash-secured) puts aligns directly with a grinding, multi-year bottoming process:
-- You get paid to set your entry price: Selling out-of-the-money (OTM) puts allows you to collect upfront premium while agreeing to buy NKE only at a further discount to today’s depressed ~$33.42 level.
-- You earn two streams of yield: In a ~4%+ short-term interest rate environment, the cash set aside to secure the put sits in Treasury bills or a money-market fund. Stacking T-bill interest on top of rolling option premiums can generate an annualized double-digit return even if NKE does nothing for a year.
-- Time decay works for you: Because Nike’s turnaround timeline stretches into FY 2028–2029, implied volatility remains elevated around quarterly earnings and macro headlines. Put sellers monetize that fear rather than paying for it.
-Illustrative trade sstructure: The rolling cash-covered Put
-- Setup: With NKE near $33.42, sell the March 19, 2027 $30.00 Put (roughly 10% out-of-the-money, just below the 52-week low of $31.33).
-- Outcome A (NKE stays above $30.00): The put expires worthless. You keep 100% of the option premium plus the T-bill yield on your cash collateral, and roll into the next 60-to-90-day cycle.
-- Outcome B (NKE drops below $30.00): You are assigned shares at an effective cost basis below $30.00 (strike minus premium)—entering a profitable global brand at a ~6%+ FCF yield—and can immediately transition to selling covered calls (the "Wheel" strategy).
-Disclosures: Tidal owns/holds all the securities mentioned in the article.
-All opinions expressed by CNBC Pro contributors are solely their opinions and do not reflect the opinions of CNBC, or its parent company or affiliates, and may have been previously disseminated by them on television, radio, internet or another medium. This content is provided as part of our editorial output for informational purposes only and does not constitute financial, investment, tax or legal advice or a recommendation to buy any security or other financial asset. The content is general in nature and does not reflect any individual's unique personal circumstances. The above content might not be suitable for your particular circumstances. Before making any financial decisions, you should strongly consider seeking advice from your own financial or investment advisor.
-THIS CONTENT IS PROVIDED FOR INFORMATIONAL PURPOSES ONLY AND DOES NOT CONSTITUTE FINANCIAL, INVESTMENT, TAX OR LEGAL ADVICE OR A RECOMMENDATION TO BUY ANY SECURITY OR OTHER FINANCIAL ASSET. THE CONTENT IS GENERAL IN NATURE AND DOES NOT REFLECT ANY INDIVIDUAL'S UNIQUE PERSONAL CIRCUMSTANCES. THE ABOVE CONTENT MIGHT NOT BE SUITABLE FOR YOUR PARTICULAR CIRCUMSTANCES. BEFORE MAKING ANY FINANCIAL DECISIONS, YOU SHOULD STRONGLY CONSIDER SEEKING ADVICE FROM YOUR OWN FINANCIAL OR INVESTMENT ADVISOR.
-Click here for the full disclaimer.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html",
-    publishedAt: "2026-12-31T13:28:05+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "copper-prices-surge-as-trump-puts-15-tar-b7bf623b",
-    title: "Copper prices surge as Trump puts 15% tariff on refined product",
-    titleJa: "Copper prices surge as Trump puts 15% tariff on refined product",
-    summaryJa: "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
-    bodyOriginal: `Copper prices spiked on Thursday after the White House announced a 15% tariff on refined imports of the metal, in a bid to boost domestic production that analysts say is likely to increase manufacturing costs.
-President Donald Trump said the duties on refined copper such as cathodes and wire rods, which are used to make products ranging from electrical wiring and power cables to plumbing pipes and cars, would apply from Jan. 1 and double to 30% from Jan. 1, 2028.
-The announcement also said the Commerce Department would propose "additional inclusions to the tariffs on copper derivatives in the coming weeks."
-Front-month U.S. copper futures rose 11.32% to $6.097 per pound overnight, and were around 8.2% higher at 7:45 a.m. ET. Three-month copper futures in London and the most-traded copper contract in Shanghai both gained up to 9% before easing slightly.
-U.S.-listed copper miners jumped in extended trading, with Freeport-McMoRan up 13.1% and Teck Resources gaining 5.8%. London-listed mining giants set to benefit from higher selling prices also caught a tailwind, with Rio Tinto and BHP Group up 1.46% and 3.5%, respectively.
-The moves suggested U.S. buyers "raced to snap up available stock before the new tariffs come into effect," said Dan Coatsworth, head of markets at AJ Bell.
-"While many copper buyers had feared for some time Trump would impose further tariffs on the metal, many have been caught off guard by the eleventh-hour announcement," he added.
-The new measures expand the copper tariffs of up to 50% introduced in 2025 on semi-finished and some derivative copper products. That announcement jolted markets as it unexpectedly exempted refined products, which were being stockpiled. The surprise sent the premium in U.S. copper prices over those in London and Shanghai markets soaring.
-Importers have been bringing larger-than-usual amounts of refined copper into the U.S. for nearly two years in anticipation of tariffs, causing supply tightness elsewhere and elevating market prices, but expectations of imminent new tariffs had cooled.
-In a statement, the White House said late Wednesday that the U.S.'s increasing reliance on imported copper was an issue of national security and had left the country "vulnerable to disruption in this critical commodity," which is used in defense, infrastructure, building and plumbing, power grids and electronics.
-The White House added that a Commerce Department review had concluded that U.S. refining output needed to increase more quickly to meet domestic demand, and said the administration would negotiate with trading partners over copper imports, opening the door to potential country-specific arrangements or exemptions.
-The U.S. relied on imports for an estimated 57% of its refined copper consumption in 2025, according to the U.S. Geological Survey. Chile is by far its biggest source, followed by Canada, Peru and Mexico.
-Global copper prices have had a volatile year, gaining on expectations of strong demand due to the artificial-intelligence projects and supply tightness, and weakening toward the end of the year on concerns over the pace of the data center buildout and slower Chinese demand.
-A key challenge for Trump's push to reduce import reliance is that expanding U.S. mining, smelting and refining capacity enough to meet all or most of domestic demand would likely take decades, analysts say, pointing to permitting and logistical challenges.
-The new tariffs are "likely to deepen the divide between U.S. and international copper markets," Ewa Manthey, commodities strategist at ING, said by email.
-"In the short term, we expect U.S. copper prices to command a higher premium over London prices, while the prospect of tariffs doubling to 30% in 2028 will encourage traders to keep moving metal into the U.S," she said.
-"That could leave less copper available elsewhere, particularly in China, supporting international prices and physical premiums even as inventories build in American warehouses."
-Even if U.S. buyers have already stockpiled significant quantities of copper, limiting any immediate domestic shortages, longer-term the tariffs will make copper more expensive for U.S. manufacturers and encourage investment in domestic production, she also noted.
-"Ultimately, the tariffs won't create more copper. They will redistribute existing supply, potentially leaving the U.S. well stocked while other regions face tighter availability and higher prices," Manthey said.`,
-    bodyJa: `Copper prices spiked on Thursday after the White House announced a 15% tariff on refined imports of the metal, in a bid to boost domestic production that analysts say is likely to increase manufacturing costs.
-President Donald Trump said the duties on refined copper such as cathodes and wire rods, which are used to make products ranging from electrical wiring and power cables to plumbing pipes and cars, would apply from Jan. 1 and double to 30% from Jan. 1, 2028.
-The announcement also said the Commerce Department would propose "additional inclusions to the tariffs on copper derivatives in the coming weeks."
-Front-month U.S. copper futures rose 11.32% to $6.097 per pound overnight, and were around 8.2% higher at 7:45 a.m. ET. Three-month copper futures in London and the most-traded copper contract in Shanghai both gained up to 9% before easing slightly.
-U.S.-listed copper miners jumped in extended trading, with Freeport-McMoRan up 13.1% and Teck Resources gaining 5.8%. London-listed mining giants set to benefit from higher selling prices also caught a tailwind, with Rio Tinto and BHP Group up 1.46% and 3.5%, respectively.
-The moves suggested U.S. buyers "raced to snap up available stock before the new tariffs come into effect," said Dan Coatsworth, head of markets at AJ Bell.
-"While many copper buyers had feared for some time Trump would impose further tariffs on the metal, many have been caught off guard by the eleventh-hour announcement," he added.
-The new measures expand the copper tariffs of up to 50% introduced in 2025 on semi-finished and some derivative copper products. That announcement jolted markets as it unexpectedly exempted refined products, which were being stockpiled. The surprise sent the premium in U.S. copper prices over those in London and Shanghai markets soaring.
-Importers have been bringing larger-than-usual amounts of refined copper into the U.S. for nearly two years in anticipation of tariffs, causing supply tightness elsewhere and elevating market prices, but expectations of imminent new tariffs had cooled.
-In a statement, the White House said late Wednesday that the U.S.'s increasing reliance on imported copper was an issue of national security and had left the country "vulnerable to disruption in this critical commodity," which is used in defense, infrastructure, building and plumbing, power grids and electronics.
-The White House added that a Commerce Department review had concluded that U.S. refining output needed to increase more quickly to meet domestic demand, and said the administration would negotiate with trading partners over copper imports, opening the door to potential country-specific arrangements or exemptions.
-The U.S. relied on imports for an estimated 57% of its refined copper consumption in 2025, according to the U.S. Geological Survey. Chile is by far its biggest source, followed by Canada, Peru and Mexico.
-Global copper prices have had a volatile year, gaining on expectations of strong demand due to the artificial-intelligence projects and supply tightness, and weakening toward the end of the year on concerns over the pace of the data center buildout and slower Chinese demand.
-A key challenge for Trump's push to reduce import reliance is that expanding U.S. mining, smelting and refining capacity enough to meet all or most of domestic demand would likely take decades, analysts say, pointing to permitting and logistical challenges.
-The new tariffs are "likely to deepen the divide between U.S. and international copper markets," Ewa Manthey, commodities strategist at ING, said by email.
-"In the short term, we expect U.S. copper prices to command a higher premium over London prices, while the prospect of tariffs doubling to 30% in 2028 will encourage traders to keep moving metal into the U.S," she said.
-"That could leave less copper available elsewhere, particularly in China, supporting international prices and physical premiums even as inventories build in American warehouses."
-Even if U.S. buyers have already stockpiled significant quantities of copper, limiting any immediate domestic shortages, longer-term the tariffs will make copper more expensive for U.S. manufacturers and encourage investment in domestic production, she also noted.
-"Ultimately, the tariffs won't create more copper. They will redistribute existing supply, potentially leaving the U.S. well stocked while other regions face tighter availability and higher prices," Manthey said.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-    publishedAt: "2026-12-31T13:11:15+00:00",
-    category: "貿易",
-    imageUrl: "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=800&q=80",
-    readTime: 10,
-  },
-  {
-    id: "oil-prices-jump-6-on-report-trump-is-wei-246c1662",
-    title: "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-    titleJa: "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-    summaryJa: "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-    bodyOriginal: `Oil prices jumped on Thursday, after The New York Times reported President Donald Trump was considering a fresh wave of major strikes on Iran.
-Front-month Brent crude oil futures, the global benchmark, added 5.9% to trade at $89.31 per barrel by 5:30 a.m. ET. U.S. West Texas Intermediate futures also gained 5.9% to trade at $80.88 a barrel.
-Citing U.S. and Israeli officials, the Times reported late on Wednesday that the president was seriously contemplating a return to extensive military action amid a diplomatic impasse when it comes to ending the 10-month war with Iran.
-Trump is yet to make a final decision, according to the Times, which said the time and scale of the plans under consideration remain unclear.
-The White House and the Iranian government did not immediately respond to requests for comment from CNBC. A representative for the Pentagon declined to comment.
-Iranian Foreign Minister Abbas Araghchi posted to Telegram on Thursday, "Iran is not a land that can be brought to its knees by threats or coerced into submission." He added, "Do not threaten us."
-The Trump administration has backed off from various plans to resume strikes on Iran, and in recent months has shifted its strategy to focus on piling intense economic pressure on Tehran.
-But ships transiting the Strait of Hormuz have continued to come under attack, while Araghchi told Euronews on Dec. 24 that "no sanction, no pressure can make us surrender."
-Trump told reporters earlier in December that he and Israel's new prime minister, Gadi Eisenkot, had "no immediate plan" for fresh military action against Iran, but had said less than two weeks earlier that the U.S. "may go offensive and just finish it all up."
-Oil prices have cooled drastically from their 2026 highs — which saw both Brent and WTI futures trade well above $100 — but have still notched huge gains over the course of the year as blockades and attacks on ships in the Strait of Hormuz created supply constraints.
-Brent is on track for a 2026 gain of 47%, its biggest annual surge since 2021. WTI, on course for a 41% yearly increase, is also poised for its largest annual gain in five years.
-On Monday, U.S. forces launched what Trump called a "precision strike" against Cuba. Trump said the attack targeted a drone and missile program. In January, the U.S. carried out a "large-scale strike" on Venezuela, capturing its president, Nicolás Maduro, and his wife.`,
-    bodyJa: `Oil prices jumped on Thursday, after The New York Times reported President Donald Trump was considering a fresh wave of major strikes on Iran.
-Front-month Brent crude oil futures, the global benchmark, added 5.9% to trade at $89.31 per barrel by 5:30 a.m. ET. U.S. West Texas Intermediate futures also gained 5.9% to trade at $80.88 a barrel.
-Citing U.S. and Israeli officials, the Times reported late on Wednesday that the president was seriously contemplating a return to extensive military action amid a diplomatic impasse when it comes to ending the 10-month war with Iran.
-Trump is yet to make a final decision, according to the Times, which said the time and scale of the plans under consideration remain unclear.
-The White House and the Iranian government did not immediately respond to requests for comment from CNBC. A representative for the Pentagon declined to comment.
-Iranian Foreign Minister Abbas Araghchi posted to Telegram on Thursday, "Iran is not a land that can be brought to its knees by threats or coerced into submission." He added, "Do not threaten us."
-The Trump administration has backed off from various plans to resume strikes on Iran, and in recent months has shifted its strategy to focus on piling intense economic pressure on Tehran.
-But ships transiting the Strait of Hormuz have continued to come under attack, while Araghchi told Euronews on Dec. 24 that "no sanction, no pressure can make us surrender."
-Trump told reporters earlier in December that he and Israel's new prime minister, Gadi Eisenkot, had "no immediate plan" for fresh military action against Iran, but had said less than two weeks earlier that the U.S. "may go offensive and just finish it all up."
-Oil prices have cooled drastically from their 2026 highs — which saw both Brent and WTI futures trade well above $100 — but have still notched huge gains over the course of the year as blockades and attacks on ships in the Strait of Hormuz created supply constraints.
-Brent is on track for a 2026 gain of 47%, its biggest annual surge since 2021. WTI, on course for a 41% yearly increase, is also poised for its largest annual gain in five years.
-On Monday, U.S. forces launched what Trump called a "precision strike" against Cuba. Trump said the attack targeted a drone and missile program. In January, the U.S. carried out a "large-scale strike" on Venezuela, capturing its president, Nicolás Maduro, and his wife.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-    publishedAt: "2026-12-31T13:02:21+00:00",
-    category: "エネルギー",
-    imageUrl: "https://images.unsplash.com/photo-1473172367879-2dca04a4dca4?w=800&q=80",
-    readTime: 6,
-  },
-  {
-    id: "from-gucci-to-lululemon-how-a-boss-s-blu-0c493d56",
-    title: "From Gucci to Lululemon: How a boss's blunder can hurt a business",
-    titleJa: "From Gucci to Lululemon: How a boss's blunder can hurt a business",
-    summaryJa: "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
-    bodyOriginal: `From Gucci to Lululemon: How a boss's blunder can hurt a business
-- Published
-It has not been a good week for Kering, the French luxury company that owns Gucci.
-In leaked footage on social media, Luca de Meo, chief executive of Kering, referred to Gucci's high-spending customers as "crazy" who should be milked "like cows".
-His remarks sparked outrage, forcing de Meo to issue a public apology. But his mea culpa was not enough to stop Kering's share price from falling by 4%.
-Whether the controversy will further dent Gucci's falling sales - they dropped by 22% in 2025 - remains to be seen.
-But the incident highlights how gaffes by company bosses risk sparking a backlash, bruising reputations and, in some cases, costing a business millions of pounds.
-Some followers of the Gucci brand have said de Meo's apology has done little to help Kering at a critical time for the business, which also owns Yves Saint Laurent and Balenciaga among others.
-Prior to joining the company last year, de Meo had worked almost exclusively in the automotive industry.
-He was brought in to boost sales for its luxury goods as demand dipped in major markets such as China.
-De Meo's remarks "call into question the authenticity" of Gucci's relationship with its most loyal customers, according to Cho Pei Lin, a crisis communications strategist.
-She said the situation is "particularly damaging" because luxury brands thrive on "selling aspiration, exclusivity and an emotional connection" to the people who shop with them - or dream of buying something from Gucci.
-Katharina Wolf, a public relations expert at Curtin University, added that it was a reminder that "leaders need to be aware that their mics are always on", despite the remarks being made at an internal meeting.
-Technology has made media preparation more important than ever as any comment in a private exchange or internal meeting can be recorded and shared as a "hot-mic moment", Wolf said.
-But de Meo isn't the first chief executive to find himself in this position.
-Doing a 'Ratner'
-Probably one of the most infamous examples is Gerald Ratner who, in 1991, made some extremely ill-judged comments about what was then nation's biggest jewellery group.
-Explaining the low cost of his firm's £4.95 sherry decanters, he said: "People say, 'how can you sell this for such a low price?' I say because it's total crap, external."
-He went on to say the brand's earrings were "cheaper than a prawn sandwich from Marks & Spencer's" and unlikely to last as long as one.
-The remarks have become notorious for accelerating a £500m plunge in the value of his firm.
-It is still talked about more than three decades on, to the extent that when someone in business messes up, it is called "doing a Ratner".
-Cho said Ratner has parallels with Gucci's recent controversy as both involve business leaders "undermining their own brand" and potentially making customers "feel foolish".
-That said, de Meo's remarks may not necessarily damage Gucci as severely because its bags are still seen largely as a luxury product, according to David Gomulya, business lecturer at Singapore Management University.
-What the Kering chief executive needs to focus on is what the company will do different now, and to reassure customers about the quality of its products, he added.
-'Fragile trust'
-Whether or not a business can bounce back from such a gaffe depends on being able to convince customers that a moment of failure is out of character for the brand, experts say.
-That can sometimes involve a leader being forced to step down.
-In 2013, Chip Wilson, founder of athleisure brand Lululemon, resigned as the firm's chair after widespread backlash over his comments that some women's bodies were not suited to the brand's often tight-fitting garments.
-That did not stop Lululemon from becoming a dominant global powerhouse in the sportswear market but those comments, made in response to complaints about the fabric's quality, are still remembered years later.
-The Canadian firm has since invested heavily in reaching new customers by expanding globally and launching a men's range.
-But last month, Wilson provoked shock following his remarks to a women's leadership conference where he told attendees women in Canada are having too few children and it could lead some men to bring in brides from Thailand.
-Part of Lululemon's resilience has come from "having built a brand identity beyond its founder" such as through local fitness groups, Gomulya said. "Customers may dislike Chip Wilson but still identify with the Lululemon community."
-Who you bring in to replace an embattled boss also matters, he said, citing Lululemon's appointment of Laurent Potdevin, from a cause-driven shoe firm called Toms, to stabilise the brand.
-However, Wolf said that while Lululemon may have expanded: "I'd be cautious about assuming that commercial growth means Wilson's comments have been forgotten.
-"More than a decade later, we're still talking about them and his later comments have prompted fresh criticism, indicating fragile trust."
-The BBC has contacted Lululemon for comment.
-BP, the British energy giant, found itself in a controversy that contributed to the resignation of its chief executive, Tony Hayward.
-Following the the deadly Deepwater Horizon explosion and oil spill in 2010 - during which 11 workers died - Hayward famously said he would "like my life back" in a series of public relations blunders.
-Hayward also said he believed the environmental impact of the spill - one of the worst in US history - would be "very, very modest".
-The then-President Barack Obama publicly rebuked Hayward's handling of the crisis, remarking: "He wouldn't be working for me after any of those statements."
-Wolf said: "You'd think leaders would have learned from these examples.
-"But I'm still surprised by how often they seem to forget that they are effectively always on record."
-Related topics
-- Published21 hours ago
-- Published3 days ago`,
-    bodyJa: `From Gucci to Lululemon: How a boss's blunder can hurt a business
-- Published
-It has not been a good week for Kering, the French luxury company that owns Gucci.
-In leaked footage on social media, Luca de Meo, chief executive of Kering, referred to Gucci's high-spending customers as "crazy" who should be milked "like cows".
-His remarks sparked outrage, forcing de Meo to issue a public apology. But his mea culpa was not enough to stop Kering's share price from falling by 4%.
-Whether the controversy will further dent Gucci's falling sales - they dropped by 22% in 2025 - remains to be seen.
-But the incident highlights how gaffes by company bosses risk sparking a backlash, bruising reputations and, in some cases, costing a business millions of pounds.
-Some followers of the Gucci brand have said de Meo's apology has done little to help Kering at a critical time for the business, which also owns Yves Saint Laurent and Balenciaga among others.
-Prior to joining the company last year, de Meo had worked almost exclusively in the automotive industry.
-He was brought in to boost sales for its luxury goods as demand dipped in major markets such as China.
-De Meo's remarks "call into question the authenticity" of Gucci's relationship with its most loyal customers, according to Cho Pei Lin, a crisis communications strategist.
-She said the situation is "particularly damaging" because luxury brands thrive on "selling aspiration, exclusivity and an emotional connection" to the people who shop with them - or dream of buying something from Gucci.
-Katharina Wolf, a public relations expert at Curtin University, added that it was a reminder that "leaders need to be aware that their mics are always on", despite the remarks being made at an internal meeting.
-Technology has made media preparation more important than ever as any comment in a private exchange or internal meeting can be recorded and shared as a "hot-mic moment", Wolf said.
-But de Meo isn't the first chief executive to find himself in this position.
-Doing a 'Ratner'
-Probably one of the most infamous examples is Gerald Ratner who, in 1991, made some extremely ill-judged comments about what was then nation's biggest jewellery group.
-Explaining the low cost of his firm's £4.95 sherry decanters, he said: "People say, 'how can you sell this for such a low price?' I say because it's total crap, external."
-He went on to say the brand's earrings were "cheaper than a prawn sandwich from Marks & Spencer's" and unlikely to last as long as one.
-The remarks have become notorious for accelerating a £500m plunge in the value of his firm.
-It is still talked about more than three decades on, to the extent that when someone in business messes up, it is called "doing a Ratner".
-Cho said Ratner has parallels with Gucci's recent controversy as both involve business leaders "undermining their own brand" and potentially making customers "feel foolish".
-That said, de Meo's remarks may not necessarily damage Gucci as severely because its bags are still seen largely as a luxury product, according to David Gomulya, business lecturer at Singapore Management University.
-What the Kering chief executive needs to focus on is what the company will do different now, and to reassure customers about the quality of its products, he added.
-'Fragile trust'
-Whether or not a business can bounce back from such a gaffe depends on being able to convince customers that a moment of failure is out of character for the brand, experts say.
-That can sometimes involve a leader being forced to step down.
-In 2013, Chip Wilson, founder of athleisure brand Lululemon, resigned as the firm's chair after widespread backlash over his comments that some women's bodies were not suited to the brand's often tight-fitting garments.
-That did not stop Lululemon from becoming a dominant global powerhouse in the sportswear market but those comments, made in response to complaints about the fabric's quality, are still remembered years later.
-The Canadian firm has since invested heavily in reaching new customers by expanding globally and launching a men's range.
-But last month, Wilson provoked shock following his remarks to a women's leadership conference where he told attendees women in Canada are having too few children and it could lead some men to bring in brides from Thailand.
-Part of Lululemon's resilience has come from "having built a brand identity beyond its founder" such as through local fitness groups, Gomulya said. "Customers may dislike Chip Wilson but still identify with the Lululemon community."
-Who you bring in to replace an embattled boss also matters, he said, citing Lululemon's appointment of Laurent Potdevin, from a cause-driven shoe firm called Toms, to stabilise the brand.
-However, Wolf said that while Lululemon may have expanded: "I'd be cautious about assuming that commercial growth means Wilson's comments have been forgotten.
-"More than a decade later, we're still talking about them and his later comments have prompted fresh criticism, indicating fragile trust."
-The BBC has contacted Lululemon for comment.
-BP, the British energy giant, found itself in a controversy that contributed to the resignation of its chief executive, Tony Hayward.
-Following the the deadly Deepwater Horizon explosion and oil spill in 2010 - during which 11 workers died - Hayward famously said he would "like my life back" in a series of public relations blunders.
-Hayward also said he believed the environmental impact of the spill - one of the worst in US history - would be "very, very modest".
-The then-President Barack Obama publicly rebuked Hayward's handling of the crisis, remarking: "He wouldn't be working for me after any of those statements."
-Wolf said: "You'd think leaders would have learned from these examples.
-"But I'm still surprised by how often they seem to forget that they are effectively always on record."
-Related topics
-- Published21 hours ago
-- Published3 days ago`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-31T12:06:55+00:00",
-    category: "エネルギー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9853/live/28b6cd60-0509-11f2-83aa-1be806eb3ef7.jpg",
-    readTime: 10,
-  },
-  {
-    id: "household-energy-bills-forecast-to-fall-bfd2d57c",
-    title: "Household energy bills forecast to fall in spring - but by just 1%",
-    titleJa: "Household energy bills forecast to fall in spring - but by just 1%",
-    summaryJa: "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-    bodyOriginal: `Household energy bills forecast to fall in spring - but by just 1%
-- Published
-Household gas and electricity bills are forecast to fall next April, according to new analysis, but energy costs will remain close to the highest level since 2023 because of a sharp rise on 1 January.
-Energy consultancy Cornwall Insight predicts that bills will fall by less than 1%, or £18, in spring, leaving a typical home paying £2,148 a year.
-From Friday, energy costs will soar by 26% for millions of people in England, Scotland and Wales when the price cap - which is set by the regulator Ofgem every three months - comes into force.
-The government has said it will pay £100 to many households in England to help with energy costs and has removed VAT from electricity bills until next July.
-Cornwall Insight said a fall next April would end a run of energy price rises, spurred by the Iran war which has severely disrupted global oil and shipments.
-But Craig Lowrey, retail markets principal at the firm, said: "Anyone hoping April would bring some real relief is likely to be disappointed."
-It would leave bills close to their highest since 2023.
-Lowrey said: "People will also be using less energy as the weather warms up, which will take some of the pressure off, but the price they're paying for that energy will remain high."
-The £100 government payment will be made to 20 million households in England in council tax bands from A to D.
-For those who pay by direct debit, the money will be paid into their bank accounts
-For those who do not, their local council will contact them to see if they want the money directly in their bank account, or as a council tax credit.
-Energy Secretary Miatta Fahnbulleh, said: "We want everyone eligible to get this payment as quickly and easily as possible, so I urge those who want to get the money automatically to check their local authority has their bank details."
-The price cap is the maximum amount energy firms can bill per unit of gas and electricity for households on a variable tariff and it changes every three months. It is not a cap on a total bill because that depends on how much energy is used.
-While wholesale energy costs had risen because of the Middle East conflict, they have started to ease. Cornwall said the wholesale part of a typical annual bill is forecast to be around £130 lower in spring.
-However, that saving will go to "the rising cost of running and upgrading the energy network".
-This includes upgrading the main lines that carry power across the country from renewable energy sources such as wind turbines as well as local cables that bring it into homes.
-Cornwall Insight's forecast is "reasonably informative", according to Dhara Vyas, chief executive of Energy UK, which represents the industry but she said: "We can't bank on it."
-"The thing that we can be certain of is that we are very dependent on gas, which is incredibly volatile," she told the BBC's Today programme.
-"There are things government should be doing to try and bring down some of those fixed costs on bills," she said. "But at the same time, we have to keep investing in clean power to reduce our dependence on gas because it is the volatile bit of that energy price we pay that has been driving up the prices over the last year."
-Simon Francis, coordinator from the End Fuel Poverty Coalition, said more should be done to help people weather the price rises, as many face living in cold and damp conditions that can cause illness.
-"Ministers can still help this winter by increasing the warm home discount, letting doctors, social workers and debt advisers refer people for support, and pausing debt repayments for people on prepayment meters," he said.
-Get in touch
-How is the cost of energy impacting your quality of life?
-Related topics
-- Published24 November`,
-    bodyJa: `Household energy bills forecast to fall in spring - but by just 1%
-- Published
-Household gas and electricity bills are forecast to fall next April, according to new analysis, but energy costs will remain close to the highest level since 2023 because of a sharp rise on 1 January.
-Energy consultancy Cornwall Insight predicts that bills will fall by less than 1%, or £18, in spring, leaving a typical home paying £2,148 a year.
-From Friday, energy costs will soar by 26% for millions of people in England, Scotland and Wales when the price cap - which is set by the regulator Ofgem every three months - comes into force.
-The government has said it will pay £100 to many households in England to help with energy costs and has removed VAT from electricity bills until next July.
-Cornwall Insight said a fall next April would end a run of energy price rises, spurred by the Iran war which has severely disrupted global oil and shipments.
-But Craig Lowrey, retail markets principal at the firm, said: "Anyone hoping April would bring some real relief is likely to be disappointed."
-It would leave bills close to their highest since 2023.
-Lowrey said: "People will also be using less energy as the weather warms up, which will take some of the pressure off, but the price they're paying for that energy will remain high."
-The £100 government payment will be made to 20 million households in England in council tax bands from A to D.
-For those who pay by direct debit, the money will be paid into their bank accounts
-For those who do not, their local council will contact them to see if they want the money directly in their bank account, or as a council tax credit.
-Energy Secretary Miatta Fahnbulleh, said: "We want everyone eligible to get this payment as quickly and easily as possible, so I urge those who want to get the money automatically to check their local authority has their bank details."
-The price cap is the maximum amount energy firms can bill per unit of gas and electricity for households on a variable tariff and it changes every three months. It is not a cap on a total bill because that depends on how much energy is used.
-While wholesale energy costs had risen because of the Middle East conflict, they have started to ease. Cornwall said the wholesale part of a typical annual bill is forecast to be around £130 lower in spring.
-However, that saving will go to "the rising cost of running and upgrading the energy network".
-This includes upgrading the main lines that carry power across the country from renewable energy sources such as wind turbines as well as local cables that bring it into homes.
-Cornwall Insight's forecast is "reasonably informative", according to Dhara Vyas, chief executive of Energy UK, which represents the industry but she said: "We can't bank on it."
-"The thing that we can be certain of is that we are very dependent on gas, which is incredibly volatile," she told the BBC's Today programme.
-"There are things government should be doing to try and bring down some of those fixed costs on bills," she said. "But at the same time, we have to keep investing in clean power to reduce our dependence on gas because it is the volatile bit of that energy price we pay that has been driving up the prices over the last year."
-Simon Francis, coordinator from the End Fuel Poverty Coalition, said more should be done to help people weather the price rises, as many face living in cold and damp conditions that can cause illness.
-"Ministers can still help this winter by increasing the warm home discount, letting doctors, social workers and debt advisers refer people for support, and pausing debt repayments for people on prepayment meters," he said.
-Get in touch
-How is the cost of energy impacting your quality of life?
-Related topics
-- Published24 November`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-31T09:21:59+00:00",
-    category: "エネルギー",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e568/live/f3333160-04ef-11f2-b114-f7f97bf34b2c.jpg",
-    readTime: 9,
-  },
-  {
-    id: "bet365-boss-gets-276m-payout-but-profits-ec9ea5d9",
-    title: "Bet365 boss gets £276m payout but profits fall",
-    titleJa: "Bet365 boss gets £276m payout but profits fall",
-    summaryJa: "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
-    bodyOriginal: `Bet365 boss gets £276m payout but profits fall
-- Published
-The boss of gambling firm Bet365 remains one of the UK's highest paid executives after she was given a £276m pay and dividend package.
-Billionaire Denise Coates, who runs the betting company with her brother, received the deal on the back of record revenues for the past year.
-But they came as annual profits dropped to £173.9m, from £348.7m a year earlier, after the business faced pressure from further tightening of gambling regulations.
-Coates is estimated to have received more than £3bn in pay and dividends from Bet365 since 2011, according to an analysis of company accounts.
-They showed its highest-paid executive, understood to be Coates, received more than £107m in pay for the year to March 2026.
-She is also entitled to more than half of a £338m dividend payment handed to shareholders of the business.
-More from Stoke & Staffordshire
-Bereaved mother appointed MBE for road safety work
-- Published4 hours ago
-Councillor steps down to take new role with Reform
-- Published23 hours ago
-Boater stranded for months on overnight canal trip
-- Published1 day ago
-The firm's revenue rose to a record £4.038bn, a marginal rise from the past year, after a 19% increase in gaming revenue, partly offset by a 5% decline from its sports business.
-The company reported compliance costs jumped beyond £1.1bn as its expansion across new territories meant it was affected by global gambling regulations.
-In September, the Stoke-on-Trent-based firm announced plans to cut 340 of its 10,300 staff as part of a business restructure, with workers at its offices in Stoke-on-Trent, Malta and Gibraltar affected.
-Coates founded the Bet365 website from a portable building in a car park in 2000 and it has grown to become the city's biggest private sector employer.
-She also set up the Denise Coates Foundation, which has donated millions to charity, and was appointed a CBE in 2012 for services to the community and business.
-She was also among those awarded the Honorary Freedom of the City of Stoke-on-Trent in 2025 during the city's centenary celebrations.
-Coates, her father Peter Coates and her brother John Coates, who owns Stoke City FC, were worth more than £9.7bn, according to the most recent Sunday Times Rich List, making them the 17th wealthiest family in the UK.
-Get in touch
-Tell us which stories we should cover in Staffordshire
-Follow BBC Stoke & Staffordshire on BBC Sounds, Facebook, external, X, external and Instagram, external.
-Related topics
-- Published8 September
-- Published23 December 2025
-- Published7 January 2025`,
-    bodyJa: `Bet365 boss gets £276m payout but profits fall
-- Published
-The boss of gambling firm Bet365 remains one of the UK's highest paid executives after she was given a £276m pay and dividend package.
-Billionaire Denise Coates, who runs the betting company with her brother, received the deal on the back of record revenues for the past year.
-But they came as annual profits dropped to £173.9m, from £348.7m a year earlier, after the business faced pressure from further tightening of gambling regulations.
-Coates is estimated to have received more than £3bn in pay and dividends from Bet365 since 2011, according to an analysis of company accounts.
-They showed its highest-paid executive, understood to be Coates, received more than £107m in pay for the year to March 2026.
-She is also entitled to more than half of a £338m dividend payment handed to shareholders of the business.
-More from Stoke & Staffordshire
-Bereaved mother appointed MBE for road safety work
-- Published4 hours ago
-Councillor steps down to take new role with Reform
-- Published23 hours ago
-Boater stranded for months on overnight canal trip
-- Published1 day ago
-The firm's revenue rose to a record £4.038bn, a marginal rise from the past year, after a 19% increase in gaming revenue, partly offset by a 5% decline from its sports business.
-The company reported compliance costs jumped beyond £1.1bn as its expansion across new territories meant it was affected by global gambling regulations.
-In September, the Stoke-on-Trent-based firm announced plans to cut 340 of its 10,300 staff as part of a business restructure, with workers at its offices in Stoke-on-Trent, Malta and Gibraltar affected.
-Coates founded the Bet365 website from a portable building in a car park in 2000 and it has grown to become the city's biggest private sector employer.
-She also set up the Denise Coates Foundation, which has donated millions to charity, and was appointed a CBE in 2012 for services to the community and business.
-She was also among those awarded the Honorary Freedom of the City of Stoke-on-Trent in 2025 during the city's centenary celebrations.
-Coates, her father Peter Coates and her brother John Coates, who owns Stoke City FC, were worth more than £9.7bn, according to the most recent Sunday Times Rich List, making them the 17th wealthiest family in the UK.
-Get in touch
-Tell us which stories we should cover in Staffordshire
-Follow BBC Stoke & Staffordshire on BBC Sounds, Facebook, external, X, external and Instagram, external.
-Related topics
-- Published8 September
-- Published23 December 2025
-- Published7 January 2025`,
-    source: "BBC",
-    sourceUrl: "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
-    publishedAt: "2026-12-31T08:11:04+00:00",
-    category: "自動車",
-    imageUrl: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82f4/live/80bd9dd0-04ec-11f2-9514-49a7f04c362c.jpg",
-    readTime: 6,
-  },
-  {
-    id: "booming-pharma-stocks-face-a-testing-yea-666998de",
-    title: "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
-    titleJa: "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
-    summaryJa: "Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test.",
-    bodyOriginal: `Big Pharma is heading into 2027 with stock valuations near decade highs and tens of billions of dollars in sales exposed to upcoming patent expirations. Now, investors are looking to two of the industry's biggest markets for signs of where the next wave of growth will come from.
-In obesity, the arrival of cheaper alternatives will test how much market share branded drugs like Wegovy and Zepbound can hold. In oncology, upcoming trial results could show whether a new generation of cancer treatments can work across more tumor types and become the industry's next blockbusters.
-Large U.S. drugmakers are entering the year trading at about 16 times expected 2027 earnings, versus a historical multiple of 12. In Europe, the comparison is 13 times versus 11. RBC Capital analysts said the prospect of gains from artificial intelligence and a lull in U.S. drug-pricing headlines helped draw generalist investors into the sector. At today's valuations, though, analysts added, there's less room for disappointment.
-Barclays, meanwhile, sees fewer big opportunities in late-stage pipelines. It estimates that drugs with trial results due in 2027 represent about $50 billion in potential peak sales, down from $75 billion in 2026, among the companies it covers. The bank also estimates that roughly $70 billion in pharma sales is exposed to loss of exclusivity in 2031, with another $50 billion exposed in 2032.
-Obesity's first big test from cheaper rivals
-The rollout of generic versions of semaglutide, the active ingredient in Novo's Wegovy and Ozempic, in China, India, Canada and Brazil will test whether current treatments can hold on to market share against cheaper alternatives.
-"If branded Mounjaro retains high market penetration despite cheaper alternatives, our bear case weakens," HSBC analysts said about Eli Lilly's megablockbuster medicine, adding that the opposite could offer clues for how the U.S. obesity market could respond to the expected loss of exclusivity of semaglutide in 2032.
-Meanwhile, Novo is facing growing competition from other branded drugs, as well as cheaper copies of its medicines. Citi analysts forecast a 1% decline in Novo's adjusted sales at constant exchange rates in 2027, despite new drug launches and wider access to its weight-loss treatments in the U.S.
-"Visibility on growth remains low," Citi analysts wrote, pointing to pricing pressure and intensifying competition.
-Cancer drugs look beyond their first successes
-Leerink analysts are watching whether newer RAS inhibitors, which block signals that help cancer cells grow, can build on their progress in pancreatic cancer and deliver results in lung and colorectal cancers.
-Revolution Medicines' treatment for pancreatic cancer succeeded in a highly anticipated late-stage trial earlier this year, nearly doubling the average length of survival and slashing the risk of death by 60% compared to chemotherapy.
-Another test for the oncology market is how many cancer types might respond to antibodies that both help the immune system attack tumors and interfere with their blood supply.
-Promising trial results could also spur dealmaking as large drugmakers seek to replace sales from aging blockbusters. However, HSBC cautioned that even when new drugs compensate for lost revenue, they often carry lower margins, putting pressure on profits.
-Chinese biotech companies could play an increasingly important role in filling those gaps. One of the most closely watched new cancer drugs, ivonescimab, was developed by China's Akeso and licensed to U.S. biotech Summit Therapeutics.
-While artificial intelligence has raised hopes of faster and cheaper drug development, HSBC sees licensing medicines already in development in China as a more immediate way to bolster pipelines. The analysts said evidence that AI improves the success rate of drug development remains limited.
-Where analysts are placing bets
-Analysts expect investors to become increasingly selective in 2027, as valuations rose and the trade became more crowded in 2026.
-But they differ on how much further pharma stocks can climb in 2027. Citi sees continued appetite for defensive stocks supporting European drugmakers even as earnings growth slows, with its price targets implying a total return of around 20% over 12 months. Bank of America, by contrast, views European pharma stocks as trading close to fair value.
-RBC expects investors to favor drugmakers with stronger growth prospects and room for earnings upgrades, as U.S. drug-pricing concerns return to the agenda. Meanwhile, Jefferies analysts said: "You must choose, but choose wisely."
-AstraZeneca stands out as a favorite across several banks, including RBC, Jefferies, Citi, Barclays and Bank of America. The British drugmaker estimates its own 2027 trial readouts carry more than $20 billion in revenue potential.
-Jefferies and Barclays also favor Sanofi and Danish cancer drugmaker Genmab, while RBC likes Eli Lilly. Roche is more divisive. The Swiss drugmaker is among Citi's top picks, while Bank of America downgraded it in its outlook.`,
-    bodyJa: `Big Pharma is heading into 2027 with stock valuations near decade highs and tens of billions of dollars in sales exposed to upcoming patent expirations. Now, investors are looking to two of the industry's biggest markets for signs of where the next wave of growth will come from.
-In obesity, the arrival of cheaper alternatives will test how much market share branded drugs like Wegovy and Zepbound can hold. In oncology, upcoming trial results could show whether a new generation of cancer treatments can work across more tumor types and become the industry's next blockbusters.
-Large U.S. drugmakers are entering the year trading at about 16 times expected 2027 earnings, versus a historical multiple of 12. In Europe, the comparison is 13 times versus 11. RBC Capital analysts said the prospect of gains from artificial intelligence and a lull in U.S. drug-pricing headlines helped draw generalist investors into the sector. At today's valuations, though, analysts added, there's less room for disappointment.
-Barclays, meanwhile, sees fewer big opportunities in late-stage pipelines. It estimates that drugs with trial results due in 2027 represent about $50 billion in potential peak sales, down from $75 billion in 2026, among the companies it covers. The bank also estimates that roughly $70 billion in pharma sales is exposed to loss of exclusivity in 2031, with another $50 billion exposed in 2032.
-Obesity's first big test from cheaper rivals
-The rollout of generic versions of semaglutide, the active ingredient in Novo's Wegovy and Ozempic, in China, India, Canada and Brazil will test whether current treatments can hold on to market share against cheaper alternatives.
-"If branded Mounjaro retains high market penetration despite cheaper alternatives, our bear case weakens," HSBC analysts said about Eli Lilly's megablockbuster medicine, adding that the opposite could offer clues for how the U.S. obesity market could respond to the expected loss of exclusivity of semaglutide in 2032.
-Meanwhile, Novo is facing growing competition from other branded drugs, as well as cheaper copies of its medicines. Citi analysts forecast a 1% decline in Novo's adjusted sales at constant exchange rates in 2027, despite new drug launches and wider access to its weight-loss treatments in the U.S.
-"Visibility on growth remains low," Citi analysts wrote, pointing to pricing pressure and intensifying competition.
-Cancer drugs look beyond their first successes
-Leerink analysts are watching whether newer RAS inhibitors, which block signals that help cancer cells grow, can build on their progress in pancreatic cancer and deliver results in lung and colorectal cancers.
-Revolution Medicines' treatment for pancreatic cancer succeeded in a highly anticipated late-stage trial earlier this year, nearly doubling the average length of survival and slashing the risk of death by 60% compared to chemotherapy.
-Another test for the oncology market is how many cancer types might respond to antibodies that both help the immune system attack tumors and interfere with their blood supply.
-Promising trial results could also spur dealmaking as large drugmakers seek to replace sales from aging blockbusters. However, HSBC cautioned that even when new drugs compensate for lost revenue, they often carry lower margins, putting pressure on profits.
-Chinese biotech companies could play an increasingly important role in filling those gaps. One of the most closely watched new cancer drugs, ivonescimab, was developed by China's Akeso and licensed to U.S. biotech Summit Therapeutics.
-While artificial intelligence has raised hopes of faster and cheaper drug development, HSBC sees licensing medicines already in development in China as a more immediate way to bolster pipelines. The analysts said evidence that AI improves the success rate of drug development remains limited.
-Where analysts are placing bets
-Analysts expect investors to become increasingly selective in 2027, as valuations rose and the trade became more crowded in 2026.
-But they differ on how much further pharma stocks can climb in 2027. Citi sees continued appetite for defensive stocks supporting European drugmakers even as earnings growth slows, with its price targets implying a total return of around 20% over 12 months. Bank of America, by contrast, views European pharma stocks as trading close to fair value.
-RBC expects investors to favor drugmakers with stronger growth prospects and room for earnings upgrades, as U.S. drug-pricing concerns return to the agenda. Meanwhile, Jefferies analysts said: "You must choose, but choose wisely."
-AstraZeneca stands out as a favorite across several banks, including RBC, Jefferies, Citi, Barclays and Bank of America. The British drugmaker estimates its own 2027 trial readouts carry more than $20 billion in revenue potential.
-Jefferies and Barclays also favor Sanofi and Danish cancer drugmaker Genmab, while RBC likes Eli Lilly. Roche is more divisive. The Swiss drugmaker is among Citi's top picks, while Bank of America downgraded it in its outlook.`,
-    source: "CNBC",
-    sourceUrl: "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
-    publishedAt: "2026-12-31T06:00:01+00:00",
-    category: "金融政策",
-    imageUrl: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
-    readTime: 10,
   },
 ];
 
